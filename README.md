@@ -4,6 +4,8 @@
 
 **Course directed by [M. en C. Gabriel Hurtado Avilés](https://github.com/gabrielhuav)** · IPN · ESCOM
 
+<a href="README.es.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Espa%C3%B1ol&amp;color=6F1D46&amp;style=for-the-badge" alt="Español" loading="lazy"></a>
+
 Student project portfolio for **Databases**, semester **2027-1**, for Computer Systems Engineering (ISC) and Artificial Intelligence Engineering (IIA).
 
 <p align="center">
@@ -36,3 +38,67 @@ Use test data and keep sensitive information out of screenshots. If you revised 
 Show both complete projects on YouTube. Use one video or two, aiming for **up to 15 minutes per project**. For a single video, link each project's start time.
 
 Use the [Native Mobile Application Development portfolio](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1) as a reference for project pages, linked screenshots, video thumbnails, and navigation buttons.
+
+## Semester portfolio
+
+Open the submission to find both project pages, live site links, and screenshots. Select an image to open it at full size.
+
+<details>
+<summary><b>3CV4 · Actronix09 / Samuel-Hdzx07</b> · Sistema de Comandas Profesional · Sismos y fuentes alternas</summary>
+
+<p align="center">
+  <a href="https://github.com/Actronix09"><img src="https://img.shields.io/static/v1?label=&amp;message=Actronix09&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Actronix09" loading="lazy"></a>
+  <a href="https://github.com/Samuel-Hdzx07"><img src="https://img.shields.io/static/v1?label=&amp;message=Samuel-Hdzx07&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Samuel-Hdzx07" loading="lazy"></a>
+  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/1"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%231&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #1" loading="lazy"></a>
+</p>
+
+### Sistema de Comandas Profesional
+
+Original project. An order management system for event halls. It records table orders, coordinates kitchen and bar preparation, and tracks accounts at checkout. It uses PostgreSQL, a C server, and a Qt/WebAssembly client.
+
+<p>
+  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/Actronix09/Sistema-de-Comandas/tree/98ea7b471b092b65741006a5ac61916f399ea08e"><img src="https://img.shields.io/static/v1?label=&amp;message=Application%20source&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Application source" loading="lazy"></a>
+  <a href="https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca14d8380a4c86a4452a5096daa922a9ab85"><img src="https://img.shields.io/static/v1?label=&amp;message=Schema%20and%20migrations&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Schema and migrations" loading="lazy"></a>
+  <a href="https://actronix09.github.io/Sistema-de-Comandas/"><img src="https://img.shields.io/static/v1?label=&amp;message=Public%20application&amp;color=116466&amp;style=for-the-badge" alt="Public application" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/02-cocina.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/02-cocina.png" width="720" alt="Kitchen order board" loading="lazy"></a><br>
+  <sub>Kitchen order board</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/04-caja.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/04-caja.png" width="720" alt="Open accounts at checkout" loading="lazy"></a><br>
+  <sub>Open accounts at checkout</sub>
+</p>
+
+### Sismos y fuentes alternas
+
+Assigned project. The team extended the earthquake warehouse by cross-matching records from the SSN and USGS ComCat catalogues. It also integrated SACMEX water reports and SHCP public works records into their respective warehouses.
+
+<p>
+  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/Actronix09/fuentes-alternas/tree/55ba6aec3f0779d03185d4b89f0b429c825a5c97"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
+  <a href="https://actronix09.github.io/fuentes-alternas/"><img src="https://img.shields.io/static/v1?label=&amp;message=Published%20dashboards&amp;color=116466&amp;style=for-the-badge" alt="Published dashboards" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-01-sismos-fechas.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-01-sismos-fechas.png" width="720" alt="Earthquake cross-match with the original and corrected dates" loading="lazy"></a><br>
+  <sub>Earthquake cross-match with the original and corrected dates</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-02-agua-despues.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-02-agua-despues.png" width="720" alt="Water consumption reports dashboard for Mexico City" loading="lazy"></a><br>
+  <sub>Water consumption reports dashboard for Mexico City</sub>
+</p>
+
+<p align="center">
+  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-despues.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-despues.png" width="720" alt="Public works dashboard with SHCP records" loading="lazy"></a><br>
+  <sub>Public works dashboard with SHCP records</sub>
+</p>
+
+_The team portfolio lists the YouTube demos as pending._
+
+</details>
