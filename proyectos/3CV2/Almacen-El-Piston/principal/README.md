@@ -1,13 +1,25 @@
-# Assigned project · PROJECT_NAME
-
-<!-- Replace the placeholder links and paths with your team's work. -->
+# Assigned project · Municipal Public Works Data Warehouse
 
 ## Run and verify
 
-- **Tested environment.** Specify the DBMS and version, app stack, ports and prerequisites.
-- **Setup.** Paste the exact commands to start the assigned system, apply any new migrations, load test data, and verify the improvements. Link a sample configuration file with placeholders.
-- **Submitted revision.** Link the [fork at the submitted commit or tag](ASSIGNED_SOURCE_TREE_URL) and identify the upstream revision.
-- **Public demo.** Link [GitHub Pages](ASSIGNED_PAGES_URL) and specify how to reproduce features that need the DBMS or backend.
+- **Tested environment.** PostgreSQL 16 (`postgres:16` Docker container, port `5432`/`5433`), SQL analytical scripts, and the dimensional star-schema warehouse (`PublicMunicipalWorks_DWH` / `PublicMunicipalWorks_IJCOPI`).
+- **Setup.**
+```bash
+  git clone https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI.git
+  cd Fork-PublicMunicipalWorks_IJCOPI
+
+  docker compose -f docker/compose.yml up -d db
+  docker compose -f docker/compose.yml --profile tools run --rm seed
+  docker compose -f docker/compose.yml up -d db api
+
+  docker compose -f lakehouse/compose.yml up -d
+  python -m venv lakehouse/.venv
+  lakehouse\.venv\Scripts\python -m pip install -r lakehouse/requeriments.txt
+
+lakehouse/-venv/Scripts/python lakehouse/etl/ejecutar.py
+```
+- **Submitted revision.** Link the [fork at the submitted commit or tag](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/) · Upstream repository: [`gabrielhuav/PublicMunicipalWorks_IJCOPI`](https://github.com/gabrielhuav/PublicMunicipalWorks_IJCOPI) (Partial 1 baseline from [`gabrielhuav/PublicMunicipalWorks_DWH`](https://github.com/gabrielhuav/PublicMunicipalWorks_DWH) at commit `59a0f9d96f6def17b3f9cb109bc37314a48c2cb6`).
+- **Public demo.** Link [GitHub Pages](https://gabrielhuav.github.io/PublicMunicipalWorks_IJCOPI/). Analytical queries, referential integrity checks, and schema improvements requiring live DBMS execution are reproduced locally via Docker/PostgreSQL 16 using [`scripts-carga-asignado.sql`](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica4/proyecto-asignado/scripts-carga-asignado.sql), [`consultas-almacen.sql`](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica9-12/consultas/consultas-almacen.sql), and the migration scripts in `Fork-PublicMunicipalWorks_IJCOPI`.
 
 <p>
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
@@ -18,60 +30,72 @@
 
 ## Partial 1
 
-- **Download.** Link the [original repository](UPSTREAM_URL) and the [commit or tag you downloaded](UPSTREAM_REVISION_URL). Link your [fork](FORK_URL) if you used one.
-- **Original reading.** Link the [original article](P1_ARTICLE_URL). Identify its title, authors, and DOI or publication source, cite it in APA 7, and explain the problem, data, model, and result your team identified.
-- **Reconstructed model.** Link the [EER domain model and its correspondence with the published schema](P1_EER_MAPPING_URL) if you documented them in the practices.
+- **Download.** Link the [original repository](https://github.com/gabrielhuav/PublicMunicipalWorks_DWH) and the [commit downloaded (`59a0f9d`)](https://github.com/gabrielhuav/PublicMunicipalWorks_DWH/tree/59a0f9d96f6def17b3f9cb109bc37314a48c2cb6). Link your [fork (`Fork-PublicMunicipalWorks_DWH`)](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_DWH) and [local setup log (`levantamiento.md`)](https://github.com/Kazuto834/BD-Practica-2/blob/main/proyecto-asignado/levantamiento.md).
+- **Original reading.** Link the [original article summary (`resumenes.pdf`)](https://github.com/Kazuto834/BD-Practica-2/blob/main/articulos/resumenes.pdf).
+  - **APA 7 Citation:** González Casiano, U., Maldonado Mejía, M. T., & Hurtado Avilés, G. (in press). A dimensional data warehouse for geospatial monitoring of municipal public works, with an evolution path toward a lakehouse architecture. In *Advances in Computer Science Applications and Research*. Springer.
+  - **Domain & Data Summary:** Addresses the fragmentation of budgetary, physical-progress, and geospatial records in municipal public works management. Integrates administrative contracts, contractors, geographic coordinates, and periodic inspections into a star-schema dimensional warehouse to enable spatial and financial oversight.
+- **Reconstructed model.** Link the [reconstructed EER domain model (`eer.png`)](https://github.com/Kazuto834/BD-Practica-2/blob/main/proyecto-asignado/eer.png) and its [correspondence with the published schema (`correspondencia-con-esquema.pdf`)](https://github.com/Kazuto834/BD-Practica-2/blob/main/proyecto-asignado/correspondencia-con-esquema.pdf).
 
 ### Evidence for Partial 1
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors, and DOI if available, or the publication source |
-| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Project location and the commit or tag downloaded |
-| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files on the computer |
-| [Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Where the repository or article shows or describes the data and database |
+| [Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors, and Springer publication source |
+| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Upstream repository location and downloaded commit `59a0f9d` |
+| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files cloned on the team's local machine |
+| [Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Star-schema DDL and data definitions matching the article |
 
 ## Partial 2
 
-- **Updated article.** Link the [updated manuscript](P2_ARTICLE_URL) and cite the version you used in APA 7. Link the corresponding code and data revision. Compare the problem, data, method, and result with the reading from Partial 1.
-- **Local clones.** Each team member clones the repository on their own computer and provides a screenshot identified with their GitHub username.
-- **Relational algebra and SQL.** Link the [three queries from the backend or documentation](P2_ALGEBRA_SQL_URL). Provide the question, algebraic expression, operator tree, runnable SQL, and results from the database you set up.
-- **Relational model or normalization.** Link the [relational model or normalization analysis](P2_MODEL_OR_NORMALIZATION_URL). If you document the warehouse's normalization, identify the normal form of each dimension, the transitive dependencies it retains, and how those dependencies support analysis.
-- **Proposed improvements.** Link the [issues for the proposed improvements](P2_PROPOSALS_URL). For each, describe the limitation, proposed change, and how you would verify it.
+- **Updated article.** Link the [updated manuscript (`Paper37_IJCOPI_v1_extendida.docx`)](https://github.com/gabrielhuav/PublicMunicipalWorks_IJCOPI/blob/main/paper/ijcopi/Paper37_IJCOPI_v1_extendida.docx) and the [associated code fork (`Fork-PublicMunicipalWorks_IJCOPI`)](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI).
+  - **APA 7 Citation:** González Casiano, U., Maldonado Mejía, M. T., & Hurtado Avilés, G. (2026). *A dimensional data warehouse for geospatial monitoring of municipal public works, with an evolution path toward a lakehouse architecture* [Extended manuscript, `Paper37_IJCOPI_v1_extendida`]. International Journal of Combinatorial Optimization Problems and Informatics (IJCOPI).
+  - **Comparison with Partial 1:** Expands the experimental evaluation, geospatial aggregation queries, and architectural transition toward a lakehouse governance layer compared to the initial Springer book chapter.
+- **Local clones.** Each team member cloned the repository on their own computer and provided a screenshot identified with their GitHub username below.
+- **Relational algebra and SQL.** Link the [three queries from the documentation (`algebra.md`)](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica6-8/algebra.md) and [analytical window queries (`consultas-almacen.sql`)](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica9-12/consultas/consultas-almacen.sql). Each query includes the domain question, relational algebra expression (covering selection, projection, and joins), operator tree, main operator, runnable PostgreSQL SQL, and verified output.
+- **Relational model or normalization.** Link the [dimensional normalization analysis (`almacen-y-formas-normales.md`)](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica6-8/almacen-y-formas-normales.md) and [referential integrity audit (`integridad-almacen.md`)](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica5/integridad-almacen.md). Dimension tables intentionally remain in 2FN—preserving transitive dependencies (such as geographic hierarchy attributes)—to eliminate multi-way joins and accelerate OLAP roll-up aggregations.
+- **Proposed improvements.** Link the [complete proposals document (`propuestas-de-mejora.pdf`)](https://github.com/Kazuto834/BD-Practica-2/blob/main/propuestas/propuestas-de-mejora.pdf) and the tracked GitHub Issues:
+  - **Garcia Castillo Mario:** Financial movement audit log ([Issue #1](https://github.com/Kazuto834/BD-Practica-2/issues/1)), Interactive citizen map ([Issue #2](https://github.com/Kazuto834/BD-Practica-2/issues/2)), Project quality control ([Issue #3](https://github.com/Kazuto834/BD-Practica-2/issues/3)).
+  - **González Martínez Danaet Montserrath:** Cost-variation alert system & payment freeze ([Issue #7](https://github.com/Kazuto834/BD-Practica-2/issues/8)), Contractor technical rating & feedback module ([Issue #8](https://github.com/Kazuto834/BD-Practica-2/issues/9)), On-site geofencing validation for supervision evidence ([Issue #9](https://github.com/Kazuto834/BD-Practica-2/issues/10)).
+  - **Islas Ramirez Diego:** Role-based access control & session expiration ([Issue #4](https://github.com/Kazuto834/BD-Practica-2/issues/4)), Orphaned object-storage evidence reconciliation ([Issue #5](https://github.com/Kazuto834/BD-Practica-2/issues/5)), [Issue #6](https://github.com/Kazuto834/BD-Practica-2/issues/6).
 
 ### Evidence for Partial 2
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Identity and version of the manuscript used |
-| [Repository cloned by GITHUB_USER](docs/img/parcial-2/clon-GITHUB_USER.png) | Repository cloned on this team member's own computer |
-| [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | Executed expression and its result |
-| [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | Project schema or analysis of the normal forms |
-
-Include one clone screenshot per team member and screenshots of the relational algebra queries and their results.
+| [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Identity and version of the extended IJCOPI manuscript used |
+| [Repository cloned by Kazuto834](docs/img/parcial-2/clon-Kazuto834.png) | Repository cloned on Mario Garcia Castillo's computer |
+| [Repository cloned by [DANAET_GITHUB_USER]](docs/img/parcial-2/clon-[DANAET_GITHUB_USER].png) | Repository cloned on Danaet Montserrath González Martínez's computer |
+| [Repository cloned by [DIEGO_GITHUB_USER]](docs/img/parcial-2/clon-[DIEGO_GITHUB_USER].png) | Repository cloned on Diego Islas Ramirez's computer |
+| [Relational algebra query 1](docs/img/parcial-2/consulta-01.png) | Executed algebraic expression 1, operator tree, and SQL result |
+| [Relational algebra query 2](docs/img/parcial-2/consulta-02.png) | Executed algebraic expression 2, operator tree, and SQL result |
+| [Relational algebra query 3](docs/img/parcial-2/consulta-03.png) | Executed algebraic expression 3, operator tree, and SQL result |
+| [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | Warehouse star schema and normal form analysis of dimension tables |
 
 ## Partial 3
 
-- **Implementation.** Build on the proposals from Partial 2. For each improvement, link the issue, the pull request or commit that implements it, and the evidence used to verify the change.
-- **Verification.** Use comparable data and criteria. Record the steps and results before and after the change. Link the scripts and any configuration adjustments needed to reproduce the results.
-- **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
-- **Demo.** Link the [submitted revision](ASSIGNED_SOURCE_TREE_URL), the [complete project demo on YouTube](ASSIGNED_YOUTUBE_URL), and any [applicable analytical queries](ANALYTICAL_QUERIES_URL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
-- **Completed extras.** Where applicable, link the [SQL injection lab report](ASSIGNED_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ASSIGNED_DATA_CUBE_URL).
+- **Implementation.** Built directly upon the Partial 2 proposals on [`Fork-PublicMunicipalWorks_IJCOPI`](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI). Each improvement is linked to its originating issue, implementing commit, and verification test in the table below.
+- **Verification.** Comparable synthetic warehouse datasets ([`carga-asignado.md`](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica4/proyecto-asignado/carga-asignado.md)) were executed before and after applying the DDL/trigger migrations to verify that audit logs, cost-overrun alerts, and role-based permissions operate accurately without breaking existing analytical roll-ups.
+- **Final models.** Link both the [editable](docs/diagramas/) and [exported](docs/diagramas/modelo-final-asignado.png) versions of the extended star schema. The new audit, alert, and RBAC tables map directly to the migration scripts in [`Fork-PublicMunicipalWorks_IJCOPI`](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/tree/[SUBMITTED_FORK_COMMIT]).
+- **Demo.** Link the [submitted revision](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/tree/[SUBMITTED_FORK_COMMIT]), the [complete project demo on YouTube]([YOUTUBE_DEMO_URL]) (within 15 minutes; starts at `15:00` if using a shared video for both projects), and the [analytical queries (`consultas-almacen.sql`)](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica9-12/consultas/consultas-almacen.sql) comparing results with the IJCOPI manuscript. Includes work through Practice 12.
+- **Completed extras.** Covered within the dimensional warehouse analytical window functions (`ROLLUP`/window aggregations in `consultas-almacen.sql`) and RBAC least-privilege hardening.
 
 ### Evidence for Partial 3
 
 | Proposed improvement | Implementation | Screenshot | Verification |
 | --- | --- | --- | --- |
-| [Issue from Partial 2](IMPROVEMENT_ISSUE_URL) | [Pull request or commit](IMPROVEMENT_CHANGE_URL) | [Result of the improvement](docs/img/parcial-3/mejora-01.png) | [Test with before-and-after results](IMPROVEMENT_TEST_URL) |
+| [Issue #1 · Financial movement audit log](https://github.com/Kazuto834/BD-Practica-2/issues/1) | [Commit [IMPROVEMENT_1_COMMIT]](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commit/[IMPROVEMENT_1_COMMIT]) | [Result of improvement 1](docs/img/parcial-3/mejora-01.png) | [Before-and-after SQL test]([IMPROVEMENT_1_TEST_URL]) |
+| [Issue #7 · Cost-variation alerts & payment freeze](https://github.com/Kazuto834/BD-Practica-2/issues/8) | [Commit [IMPROVEMENT_2_COMMIT]](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commit/[IMPROVEMENT_2_COMMIT]) | [Result of improvement 2](docs/img/parcial-3/mejora-02.png) | [Before-and-after SQL test]([IMPROVEMENT_2_TEST_URL]) |
+| [Issue #4 · Role-based access control](https://github.com/Kazuto834/BD-Practica-2/issues/4) | [Commit [IMPROVEMENT_3_COMMIT]](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commit/[IMPROVEMENT_3_COMMIT]) | [Result of improvement 3](docs/img/parcial-3/mejora-03.png) | [Before-and-after SQL test]([IMPROVEMENT_3_TEST_URL]) |
 
-Include at least one screenshot per implemented improvement. Describe what it shows and link reproducible evidence for the before-and-after comparison.
-
-[Automated checks](CHECKS_URL), when available.
+[Automated checks](https://github.com/Kazuto834/BD-Practica-4a12/tree/main/.github/workflows), when available.
 
 ## Contributions and credits
 
 | Team member | Contribution | Evidence |
 | --- | --- | --- |
-| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
+| Garcia Castillo Mario (`2025630545`) | Partials 1–3: Docker warehouse setup, EER reconstruction, relational algebra queries, financial audit log implementation (#1) | [Commits](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commits?author=Kazuto834) |
+| González Martínez Danaet Montserrath (`2025630554`) | Partials 1–3: Article synthesis, dimensional normalization analysis, cost-variation alert & payment freeze implementation (#7) | [Commits](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commits?author=[DANAET_GITHUB_USER]) |
+| Islas Ramirez Diego (`2025630905`) | Partials 1–3: EER-to-schema mapping, warehouse referential integrity audit, RBAC security implementation (#4) | [Commits](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commits?author=[DIEGO_GITHUB_USER]) |
 
-Credit the original team, data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.
+- **Credits & licenses.** Original Municipal Public Works Data Warehouse (`PublicMunicipalWorks_DWH` and `PublicMunicipalWorks_IJCOPI`) created by U. González Casiano, M. T. Maldonado Mejía, and G. Hurtado Avilés (`gabrielhuav`). Reused and extended under the upstream repository license terms.
+- **Generative AI disclosure.** Generative AI coding assistants were used to help draft SQL migration templates and Markdown documentation. All queries, schema modifications, and before-and-after verification tests were reviewed and executed locally on PostgreSQL 16 by the team members.

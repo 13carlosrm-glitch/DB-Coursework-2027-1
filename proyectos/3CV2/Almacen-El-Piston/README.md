@@ -1,4 +1,4 @@
-# Database projects · El Pistón (Team 3CV2)
+# Database projects · Almacén El Pistón
 
 Semester 2027-1 · 3CV2 · IPN · ESCOM
 
@@ -8,15 +8,13 @@ Semester 2027-1 · 3CV2 · IPN · ESCOM
   <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
 </p>
 
-Format reference · [Android coursework repository](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1) · [Android project README example](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/blob/main/plantillas/README_PROYECTO.md)
-
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-| Garcia Castillo Mario (2025630545) | [@Kazuto834](https://github.com/Kazuto834) | [COMPLETAR: e.g., Full-stack web app & Docker deployment, ER/EER modeling, normalization, triggers, and DWH improvement #1] |
-| González Martínez Danaet Montserrath (2025630554) | [@[COMPLETAR_USER_DANAET]](https://github.com/[COMPLETAR_USER_DANAET]) | [COMPLETAR: e.g., Extended requirements, Crow's Feet EER, relational algebra, stored procedures, and DWH improvement #2] |
-| Islas Ramirez Diego (2025630905) | [@[COMPLETAR_USER_DIEGO]](https://github.com/[COMPLETAR_USER_DIEGO]) | [COMPLETAR: e.g., Data dictionary, domain/referential constraints, relational calculus, RBAC permissions, and DWH improvement #3] |
+| Garcia Castillo Mario (2025630545) | [@Kazuto834](https://github.com/Kazuto834) | Full-stack web app & Docker deployment, ER modeling, triggers, and DWH improvement |
+| González Martínez Danaet Montserrath (2025630554) | [@Ouh-danikalol](https://github.com/[COMPLETAR_USER_DANAET]) | EER modeling, Extended requirements, Crow's Feet EER, relational algebra, stored procedures, and DWH improvement |
+| Islas Ramirez Diego (2025630905) | [@DiegoIslasRamirez](https://github.com/[COMPLETAR_USER_DIEGO]) | Data dictionary, domain/referential constraints, relational calculus, RBAC permissions, and DWH improvement |
 
-[Team pull request]([COMPLETAR: URL_DEL_PR_EN_DB-Coursework-2027-1]). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
+[Team pull request](). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
 ## Partial 1
 
@@ -60,16 +58,15 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ### Original project · El Pistón
 
-Web-based Warehouse and Automotive Distribution Center Management System (**"El Pistón"**) backed by PostgreSQL 16, FastAPI, and Docker Compose. The team designed the conceptual and extended ER models, normalized the relational schema to 3FN/BCNF, enforced domain and referential integrity constraints, built an automated ETL/bulk-loading pipeline, and implemented triggers, stored procedures, RBAC permissions, and a dual-mode web interface.
+Web-based Warehouse and Automotive Distribution Center Management System (**"El Pistón"**) backed by PostgreSQL 16, FastAPI, and Docker Compose. The team designed the conceptual and extended ER models, normalized the relational schema to 3FN, enforced domain and referential integrity constraints, built an automated ETL pipeline, and implemented triggers, stored procedures, RBAC permissions, and a dual-mode web interface.
 
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="https://github.com/Kazuto834/BD-Practica-4a12/tree/[COMPLETAR_COMMIT_PROPIO]"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="[COMPLETAR_URL_TUNEL_PUBLICO]"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
-  <a href="[COMPLETAR_URL_YOUTUBE_PROPIO]"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="https://github.com/Kazuto834/BD-Practica-4a12/"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://kazuto834.github.io/BD-Practica-4a12/"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
 </p>
 
-[Team contributions](https://github.com/Kazuto834/BD-Practica-4a12/commits/main) · [GitHub Pages (Static Demo)](https://kazuto834.github.io/BD-Practica-4a12/)
+[Team contributions](https://github.com/Kazuto834/BD-Practica-4a12/commits/main)
 
 #### Demo video
 
@@ -83,12 +80,9 @@ Geospatial dimensional data warehouse for monitoring municipal public works (`Pu
 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/tree/[COMPLETAR_COMMIT_ASIGNADO]"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="[COMPLETAR_URL_PAGES_ASIGNADO]"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
-  <a href="[COMPLETAR_URL_YOUTUBE_ASIGNADO]"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://gabrielhuav.github.io/PublicMunicipalWorks_IJCOPI/"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
 </p>
-
-[Team contributions](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commits/main)
 
 #### Demo video
 
