@@ -1,41 +1,82 @@
 # Assigned project · Seismic Data Geosciences
 
-Upstream repository: [gabrielhuav/Seismic_Data_Geosciences](https://github.com/gabrielhuav/Seismic_Data_Geosciences). [Back to the team portfolio](../README.md)
+<!-- Replace the placeholder links and paths with your team's work. -->
+
+## Run and verify
+
+- **Tested environment.** TODO_CONFIRM: DBMS and version, stack and ports used to run the assigned project on our computers (both team members run it locally).
+- **Setup.** TODO_CONFIRM: exact commands to start the assigned system, load data, and verify the improvements.
+- **Submitted revision.** Link the [fork at the submitted commit or tag](TODO_FORK_AT_COMMIT_URL) and the upstream revision (TODO_COMMIT_OR_TAG_URL).
+- **Public demo.** TODO_CONFIRM: GitHub Pages of the project if it has one, and how to reproduce the features that need the backend.
+
+<p>
+  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
+  <a href="../README.md"><img alt="Back to the portfolio" src="https://img.shields.io/badge/Portfolio-116466?style=for-the-badge"></a>
+</p>
 
 ## Partial 1
 
-1. **Repository and revision read.** TODO: link the commit or tag you downloaded.
-2. **Original article.** "Cuando México tiembla" (Azcatl; Villa, Hurtado, Climent). TODO: add DOI or source and a two-line summary of the problem and the data.
-3. **Four captures** (article title/authors/source, repository and revision, downloaded folder, a data or schema view) are in the [portfolio gallery](../README.md#gallery--partial-1).
+- **Download.** Link the [original repository](https://github.com/gabrielhuav/Seismic_Data_Geosciences) and the [commit or tag you downloaded](TODO_COMMIT_OR_TAG_URL). Link your [fork](TODO_FORK_URL) if you used one.
+- **Original reading.** Link the [original article](TODO_ARTICLE_URL). Identify its title, authors, and DOI or publication source, cite it in APA 7, and explain the problem, data, model, and result your team identified.
+- **Reconstructed model.** Link the [EER domain model and its correspondence with the published schema](https://github.com/jcmj3256-collab/Practica_2/blob/main/Practica3/proyecto-asignado/comparacion-eer-relacional.pdf) if you documented them in the practices.
+
+### Evidence for Partial 1
+
+| Screenshot | What it verifies |
+| --- | --- |
+| [Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors, and DOI if available, or the publication source |
+| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Project location and the commit or tag downloaded |
+| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files on the computer |
+| [Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Where the repository or article shows or describes the data and database |
 
 ## Partial 2
 
-1. **Updated manuscript.** "A browser-based seismic data observatory…" (Villa Vargas and Hurtado Avilés), manuscript R3. TODO: cite the exact version and the matching code/data version, and explain what changed from the original reading.
-2. **Relational algebra (Practices 6-8).** Three queries on the assigned warehouse (filas por catálogo, estadísticas de magnitud mww, miembros de grupos de copias exactas), each with question, algebra expression, tree, main operator, equivalent SQL and result: [algebra.md · Ejercicio 2.3](https://github.com/jcmj3256-collab/Practica_2/blob/main/practica6-8/algebra.md). Trees: [A](https://github.com/jcmj3256-collab/Practica_2/blob/main/practica6-8/evidencias/arbol-asignado-a.png), [B](https://github.com/jcmj3256-collab/Practica_2/blob/main/practica6-8/evidencias/arbol-asignado-b.png), [C](https://github.com/jcmj3256-collab/Practica_2/blob/main/practica6-8/evidencias/arbol-asignado-c.png).
-3. **Normalization of the dimensions.** [normalizacion.md · Ejercicio 1.4](https://github.com/jcmj3256-collab/Practica_2/blob/main/practica6-8/normalizacion.md) (normal forms, preserved dependencies, reasons for denormalization).
-4. **Proposed improvements.**
+- **Updated article.** Link the [updated manuscript](TODO_MANUSCRIPT_R3_URL) and cite the version you used in APA 7. Link the corresponding code and data revision. Compare the problem, data, method, and result with the reading from Partial 1.
+- **Local clones.** Each team member clones the repository on their own computer and provides a screenshot identified with their GitHub username.
+- **Relational algebra and SQL.** Link the [three queries from the backend or documentation](https://github.com/jcmj3256-collab/Practica_2/blob/main/practica6-8/algebra.md). Provide the question, algebraic expression, operator tree, runnable SQL, and results from the database you set up.
+- **Relational model or normalization.** Link the [relational model or normalization analysis](https://github.com/jcmj3256-collab/Practica_2/blob/main/practica6-8/normalizacion.md). If you document the warehouse's normalization, identify the normal form of each dimension, the transitive dependencies it retains, and how those dependencies support analysis.
+- **Proposed improvements.** Link the [issues for the proposed improvements](TODO_ISSUES_URL). For each, describe the limitation, proposed change, and how you would verify it.
 
-| # | Limitation | Planned change | Test to verify |
-| --- | --- | --- | --- |
-| 1 | TODO_CONFIRM: candidate event pairs (possible duplicates across catalogs) are not reviewed | Adjudicate a sample of candidate event pairs and record the decision | TODO: precision on the adjudicated sample before/after |
-| 2 | TODO_CONFIRM: browser performance was not measured across devices | Measure real browser performance across devices, with and without the IndexedDB cache | TODO: load time per device with and without cache |
+### Evidence for Partial 2
 
-5. **Clones.** One capture per member: `clon-jcmj3256-collab.png` and `clon-FERVERDZ18.png` in the [gallery](../README.md#gallery--partial-2).
+| Screenshot | What it verifies |
+| --- | --- |
+| [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Identity and version of the manuscript used |
+| [Repository cloned by jcmj3256-collab](docs/img/parcial-2/clon-jcmj3256-collab.png) | Repository cloned on this team member's own computer |
+| [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | Executed expression and its result |
+| [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | Project schema or analysis of the normal forms |
+
+| [Repository cloned by FERVERDZ18](docs/img/parcial-2/clon-FERVERDZ18.png) | Repository cloned on this team member's own computer |
+| [Relational algebra query 2 and result](docs/img/parcial-2/consulta-02.png) | Executed expression and its result |
+| [Relational algebra query 3 and result](docs/img/parcial-2/consulta-03.png) | Executed expression and its result |
+
+The three queries (A: rows per catalog, B: mww magnitude statistics, C: members of exact-copy groups) are in [algebra.md, Exercise 2.3](https://github.com/jcmj3256-collab/Practica_2/blob/main/practica6-8/algebra.md) with their operator trees.
 
 ## Partial 3
 
-Implemented improvements (one subsection each). For every improvement: where the change is, how to run it, commit or tag link, and before/after evidence.
+- **Implementation.** Build on the proposals from Partial 2. For each improvement, link the issue, the pull request or commit that implements it, and the evidence used to verify the change.
+- **Verification.** Use comparable data and criteria. Record the steps and results before and after the change. Link the scripts and any configuration adjustments needed to reproduce the results.
+- **Final models.** If the design changed, link both the [editable](TODO_REMOVE_IF_UNCHANGED) and [exported](TODO_REMOVE_IF_UNCHANGED) versions of the final EER and relational models. Explain how they map to the [implemented schema](TODO_REMOVE_IF_UNCHANGED).
+- **Demo.** Link the [submitted revision](TODO_FORK_AT_COMMIT_URL), the [complete project demo on YouTube](TODO_YOUTUBE_URL), and any [applicable analytical queries](TODO_OPTIONAL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
+- **Completed extras.** Where applicable, link the [SQL injection lab report](TODO_REMOVE_IF_NOT_DONE) with lab evidence free of sensitive data, and the [data cube evidence](TODO_REMOVE_IF_NOT_DONE).
 
-### Improvement 1
+### Evidence for Partial 3
 
-- **Change:** TODO (files and commit/tag link)
-- **How to run:** TODO
-- **Before / after:** TODO (comparable evidence)
-- **Capture:** [mejora-01.png](docs/img/parcial-3/mejora-01.png)
+| Proposed improvement | Implementation | Screenshot | Verification |
+| --- | --- | --- | --- |
+| [Issue from Partial 2](TODO_ISSUE_URL) | [Pull request or commit](TODO_COMMIT_URL) | [Result of the improvement](docs/img/parcial-3/mejora-01.png) | [Test with before-and-after results](TODO_TEST_URL) |
 
-### Improvement 2
+Include at least one screenshot per implemented improvement. Describe what it shows and link reproducible evidence for the before-and-after comparison.
 
-- **Change:** TODO
-- **How to run:** TODO
-- **Before / after:** TODO
-- **Capture:** [mejora-02.png](docs/img/parcial-3/mejora-02.png)
+[Automated checks](TODO_OPTIONAL_CHECKS_URL), when available.
+
+## Contributions and credits
+
+| Team member | Contribution | Evidence |
+| --- | --- | --- |
+| José Carlos Muñoz Jaimes (@jcmj3256-collab) | TODO_CONFIRM: database download and local setup, relational algebra and normalization (Practices 6-8) | TODO_COMMITS_URL |
+| Fernando García Verduzco (@FERVERDZ18) | TODO_CONFIRM | TODO_COMMITS_URL |
+
+Original project: [gabrielhuav/Seismic_Data_Geosciences](https://github.com/gabrielhuav/Seismic_Data_Geosciences) and its authors; articles by Villa Vargas and Hurtado Avilés (manuscript R3) and "Cuando México tiembla" (Azcatl; Villa, Hurtado, Climent). Generative AI: we used Claude (Anthropic) to help explain concepts, draft SQL and Markdown, and check results.
