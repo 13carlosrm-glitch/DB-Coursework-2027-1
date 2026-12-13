@@ -13,7 +13,7 @@ Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 | Damas Garnica Adrian · 2023630785 | [@Actronix09](https://github.com/Actronix09) | Original project: interview, models, schema and migrations, landing page, C server, Qt client and the public demo on our home server. Assigned project: USGS cross-match and the date finding for earthquakes |
 | Hernandez Barrios Samuel Rodrigo · 2026630008 | [@Samuel-Hdzx07](https://github.com/Samuel-Hdzx07) | Original project: package charging rules and his sections of Practices 4–12. Assigned project: Partial 1 fork and setup, water and public works ETL, and Practices 6–12 on the earthquake warehouse |
 
-**Team pull request:** the URL is added here once the pull request is open. Each student pastes it in their own Classroom submission.
+[Team pull request](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/1). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
 **Team history.** Fernando Adán Esparza Ramón and Jesús Emmanuel Ramos Padrón joined on 14 October 2026 and left on 3 November 2026. Since Practices 4 and 5 the team has been Adrian and Samuel. The details are in the [database repository README](https://github.com/Actronix09/BD-Sistema-de-Comandas/blob/92f4ca1/README.md).
 
