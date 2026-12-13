@@ -1,0 +1,350 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2220" height="2620" viewBox="0 0 2220 2620"><rect width="100%" height="100%" fill="#eff4f2"/>
+<text x="44" y="66" font-family="Arial, sans-serif" font-size="40" fill="#173d3b" font-weight="700">HuellaRed    /    PostgreSQL 17</text>
+<text x="44" y="109" font-family="Arial, sans-serif" font-size="24" fill="#173d3b" font-weight="400">24 tables    ·    29 foreign keys    ·    migrations 001–012    ·    revision 54be13b</text>
+<text x="44" y="148" font-family="Arial, sans-serif" font-size="21" fill="#173d3b" font-weight="400">PK   primary key      U   unique constraint      →   referenced table (same column names except id_madre → animal.id_animal)     ·     Keys on the same line are composite.</text>
+<text x="40" y="208" font-family="Arial, sans-serif" font-size="25" fill="#147462" font-weight="700">01   Rescue and species</text>
+<rect x="40" y="242" width="510" height="257" rx="12" fill="white"/><rect x="40" y="242" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="56" y="273" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">zona</text>
+<text x="57" y="318" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_zona</text>
+<text x="428" y="318" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="57" y="347" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">colonia</text>
+<text x="428" y="347" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="376" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">municipio</text>
+<text x="428" y="376" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="405" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">entidad</text>
+<text x="428" y="405" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="442" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">U    colonia, municipio, entidad</text>
+<text x="57" y="471" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_zona</text>
+<rect x="40" y="519" width="510" height="315" rx="12" fill="white"/><rect x="40" y="519" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="56" y="550" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">rescate</text>
+<text x="57" y="595" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_rescate</text>
+<text x="428" y="595" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="57" y="624" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">descripcion_lugar</text>
+<text x="428" y="624" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="653" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha_hora</text>
+<text x="428" y="653" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">timestamp</text>
+<text x="57" y="682" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">condicion_inicial</text>
+<text x="428" y="682" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="711" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">tipo_ingreso</text>
+<text x="428" y="711" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="740" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_zona</text>
+<text x="428" y="740" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="57" y="777" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_rescate</text>
+<text x="57" y="806" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_zona → zona</text>
+<rect x="40" y="854" width="510" height="460" rx="12" fill="white"/><rect x="40" y="854" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="56" y="885" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">animal</text>
+<text x="57" y="930" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="428" y="930" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="57" y="959" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">nombre</text>
+<text x="428" y="959" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="988" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">especie</text>
+<text x="428" y="988" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">especie_t</text>
+<text x="57" y="1017" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">sexo</text>
+<text x="428" y="1017" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="1046" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha_nacimiento_aprox</text>
+<text x="428" y="1046" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">date</text>
+<text x="57" y="1075" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">color</text>
+<text x="428" y="1075" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="1104" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">senas</text>
+<text x="428" y="1104" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="1133" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">estado_actual</text>
+<text x="428" y="1133" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="1162" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_rescate</text>
+<text x="428" y="1162" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="57" y="1191" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_madre</text>
+<text x="428" y="1191" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="57" y="1228" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_animal</text>
+<text x="57" y="1257" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_rescate → rescate</text>
+<text x="57" y="1286" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_madre → animal</text>
+<rect x="40" y="1334" width="510" height="257" rx="12" fill="white"/><rect x="40" y="1334" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="56" y="1365" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">perro</text>
+<text x="57" y="1410" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="428" y="1410" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="57" y="1439" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">tamano</text>
+<text x="428" y="1439" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="1468" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">nivel_energia</text>
+<text x="428" y="1468" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="1497" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">apto_con_ninos</text>
+<text x="428" y="1497" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">bool</text>
+<text x="57" y="1534" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_animal</text>
+<text x="57" y="1563" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_animal → animal</text>
+<rect x="40" y="1611" width="510" height="228" rx="12" fill="white"/><rect x="40" y="1611" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="56" y="1642" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">gato</text>
+<text x="57" y="1687" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="428" y="1687" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="57" y="1716" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">resultado_fiv</text>
+<text x="428" y="1716" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">bool</text>
+<text x="57" y="1745" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">resultado_felv</text>
+<text x="428" y="1745" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">bool</text>
+<text x="57" y="1782" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_animal</text>
+<text x="57" y="1811" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_animal → animal</text>
+<rect x="40" y="1859" width="510" height="228" rx="12" fill="white"/><rect x="40" y="1859" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="56" y="1890" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">otro</text>
+<text x="57" y="1935" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="428" y="1935" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="57" y="1964" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">descripcion_especie</text>
+<text x="428" y="1964" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="1993" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">cuidados_especiales</text>
+<text x="428" y="1993" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="57" y="2030" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_animal</text>
+<text x="57" y="2059" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_animal → animal</text>
+<text x="585" y="208" font-family="Arial, sans-serif" font-size="25" fill="#147462" font-weight="700">02   People and accounts</text>
+<rect x="585" y="242" width="510" height="344" rx="12" fill="white"/><rect x="585" y="242" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="601" y="273" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">persona</text>
+<text x="602" y="318" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_persona</text>
+<text x="973" y="318" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="602" y="347" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">nombres</text>
+<text x="973" y="347" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="602" y="376" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">ap_paterno</text>
+<text x="973" y="376" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="602" y="405" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">ap_materno</text>
+<text x="973" y="405" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="602" y="434" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">telefono</text>
+<text x="973" y="434" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">bpchar</text>
+<text x="602" y="463" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">correo</text>
+<text x="973" y="463" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="602" y="492" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha_registro</text>
+<text x="973" y="492" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">date</text>
+<text x="602" y="529" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">U    correo</text>
+<text x="602" y="558" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_persona</text>
+<rect x="585" y="606" width="510" height="228" rx="12" fill="white"/><rect x="585" y="606" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="601" y="637" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">rescatista</text>
+<text x="602" y="682" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_persona</text>
+<text x="973" y="682" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="602" y="711" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">vehiculo_propio</text>
+<text x="973" y="711" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">bool</text>
+<text x="602" y="740" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">disponibilidad</text>
+<text x="973" y="740" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="602" y="777" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_persona</text>
+<text x="602" y="806" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_persona → persona</text>
+<rect x="585" y="854" width="510" height="257" rx="12" fill="white"/><rect x="585" y="854" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="601" y="885" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">adoptante</text>
+<text x="602" y="930" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_persona</text>
+<text x="973" y="930" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="602" y="959" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">tipo_vivienda</text>
+<text x="973" y="959" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="602" y="988" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">tiene_patio</text>
+<text x="973" y="988" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">bool</text>
+<text x="602" y="1017" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">otras_mascotas</text>
+<text x="973" y="1017" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">bool</text>
+<text x="602" y="1054" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_persona</text>
+<text x="602" y="1083" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_persona → persona</text>
+<rect x="585" y="1131" width="510" height="257" rx="12" fill="white"/><rect x="585" y="1131" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="601" y="1162" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">veterinario</text>
+<text x="602" y="1207" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_persona</text>
+<text x="973" y="1207" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="602" y="1236" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">cedula</text>
+<text x="973" y="1236" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="602" y="1265" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">especialidad</text>
+<text x="973" y="1265" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="602" y="1302" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">U    cedula</text>
+<text x="602" y="1331" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_persona</text>
+<text x="602" y="1360" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_persona → persona</text>
+<rect x="585" y="1408" width="510" height="228" rx="12" fill="white"/><rect x="585" y="1408" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="601" y="1439" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">rescate_rescatista</text>
+<text x="602" y="1484" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_rescate</text>
+<text x="973" y="1484" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="602" y="1513" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_persona</text>
+<text x="973" y="1513" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="602" y="1550" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_rescate, id_persona</text>
+<text x="602" y="1579" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_rescate → rescate</text>
+<text x="602" y="1608" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_persona → rescatista</text>
+<rect x="585" y="1656" width="510" height="228" rx="12" fill="white"/><rect x="585" y="1656" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="601" y="1687" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">cuenta</text>
+<text x="602" y="1732" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">usuario</text>
+<text x="973" y="1732" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="602" y="1761" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">clave_hash</text>
+<text x="973" y="1761" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">text</text>
+<text x="602" y="1790" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">rol</text>
+<text x="973" y="1790" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">text</text>
+<text x="602" y="1819" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">activa</text>
+<text x="973" y="1819" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">bool</text>
+<text x="602" y="1856" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   usuario</text>
+<text x="1130" y="208" font-family="Arial, sans-serif" font-size="25" fill="#147462" font-weight="700">03   Placement and adoption</text>
+<rect x="1130" y="242" width="510" height="431" rx="12" fill="white"/><rect x="1130" y="242" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1146" y="273" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">hogar_temporal</text>
+<text x="1147" y="318" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_hogar</text>
+<text x="1518" y="318" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="347" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">alias</text>
+<text x="1518" y="347" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1147" y="376" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">calle</text>
+<text x="1518" y="376" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1147" y="405" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">numero</text>
+<text x="1518" y="405" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1147" y="434" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">cp</text>
+<text x="1518" y="434" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">bpchar</text>
+<text x="1147" y="463" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">capacidad_max</text>
+<text x="1518" y="463" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="492" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">activo</text>
+<text x="1518" y="492" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">bool</text>
+<text x="1147" y="521" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_persona</text>
+<text x="1518" y="521" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="550" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_zona</text>
+<text x="1518" y="550" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="587" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_hogar</text>
+<text x="1147" y="616" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_persona → persona</text>
+<text x="1147" y="645" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_zona → zona</text>
+<rect x="1130" y="693" width="510" height="199" rx="12" fill="white"/><rect x="1130" y="693" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1146" y="724" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">hogar_especie</text>
+<text x="1147" y="769" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_hogar</text>
+<text x="1518" y="769" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="798" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">especie</text>
+<text x="1518" y="798" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">especie_t</text>
+<text x="1147" y="835" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_hogar, especie</text>
+<text x="1147" y="864" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_hogar → hogar_temporal</text>
+<rect x="1130" y="912" width="510" height="373" rx="12" fill="white"/><rect x="1130" y="912" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1146" y="943" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">estancia</text>
+<text x="1147" y="988" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="1518" y="988" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="1017" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_hogar</text>
+<text x="1518" y="1017" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="1046" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_persona</text>
+<text x="1518" y="1046" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="1075" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha_inicio</text>
+<text x="1518" y="1075" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">date</text>
+<text x="1147" y="1104" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha_fin</text>
+<text x="1518" y="1104" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">date</text>
+<text x="1147" y="1133" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">motivo_salida</text>
+<text x="1518" y="1133" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1147" y="1170" font-family="Arial, sans-serif" font-size="17" fill="#7b304c" font-weight="600">PK   id_animal, id_hogar, id_persona, fecha_inicio</text>
+<text x="1147" y="1199" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_animal → animal</text>
+<text x="1147" y="1228" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_hogar → hogar_temporal</text>
+<text x="1147" y="1257" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_persona → rescatista</text>
+<rect x="1130" y="1305" width="510" height="315" rx="12" fill="white"/><rect x="1130" y="1305" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1146" y="1336" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">solicitud_adopcion</text>
+<text x="1147" y="1381" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="1518" y="1381" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="1410" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_persona</text>
+<text x="1518" y="1410" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="1439" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha_solicitud</text>
+<text x="1518" y="1439" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">date</text>
+<text x="1147" y="1468" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">estado</text>
+<text x="1518" y="1468" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1147" y="1497" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">observaciones</text>
+<text x="1518" y="1497" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1147" y="1534" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_animal, id_persona, fecha_solicitud</text>
+<text x="1147" y="1563" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_animal → animal</text>
+<text x="1147" y="1592" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_persona → adoptante</text>
+<rect x="1130" y="1640" width="510" height="315" rx="12" fill="white"/><rect x="1130" y="1640" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1146" y="1671" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">adopcion</text>
+<text x="1147" y="1716" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="1518" y="1716" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="1745" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_persona</text>
+<text x="1518" y="1745" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="1774" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha_adopcion</text>
+<text x="1518" y="1774" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">date</text>
+<text x="1147" y="1803" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha_devolucion</text>
+<text x="1518" y="1803" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">date</text>
+<text x="1147" y="1832" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">motivo_devolucion</text>
+<text x="1518" y="1832" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1147" y="1869" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_animal, id_persona, fecha_adopcion</text>
+<text x="1147" y="1898" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_animal → animal</text>
+<text x="1147" y="1927" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_persona → adoptante</text>
+<rect x="1130" y="1975" width="510" height="373" rx="12" fill="white"/><rect x="1130" y="1975" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1146" y="2006" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">seguimiento</text>
+<text x="1147" y="2051" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="1518" y="2051" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="2080" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_persona</text>
+<text x="1518" y="2080" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="2109" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha_adopcion</text>
+<text x="1518" y="2109" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">date</text>
+<text x="1147" y="2138" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">num_seguimiento</text>
+<text x="1518" y="2138" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1147" y="2167" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha</text>
+<text x="1518" y="2167" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">date</text>
+<text x="1147" y="2196" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">medio</text>
+<text x="1518" y="2196" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1147" y="2225" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">estado_del_animal</text>
+<text x="1518" y="2225" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1147" y="2254" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">observaciones</text>
+<text x="1518" y="2254" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1147" y="2291" font-family="Arial, sans-serif" font-size="14" fill="#7b304c" font-weight="600">PK   id_animal, id_persona, fecha_adopcion, num_seguimiento</text>
+<text x="1147" y="2320" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_animal, id_persona, fecha_adopcion → adopcion</text>
+<text x="1675" y="208" font-family="Arial, sans-serif" font-size="25" fill="#147462" font-weight="700">04   Medical care</text>
+<rect x="1675" y="242" width="510" height="402" rx="12" fill="white"/><rect x="1675" y="242" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1691" y="273" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">atencion_medica</text>
+<text x="1692" y="318" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="2063" y="318" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="347" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">num_atencion</text>
+<text x="2063" y="347" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="376" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha</text>
+<text x="2063" y="376" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">date</text>
+<text x="1692" y="405" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">tipo</text>
+<text x="2063" y="405" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1692" y="434" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">observaciones</text>
+<text x="2063" y="434" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1692" y="463" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_persona</text>
+<text x="2063" y="463" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="492" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_clinica</text>
+<text x="2063" y="492" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="529" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_animal, num_atencion</text>
+<text x="1692" y="558" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_clinica → clinica</text>
+<text x="1692" y="587" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_animal → animal</text>
+<text x="1692" y="616" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_persona → veterinario</text>
+<rect x="1675" y="664" width="510" height="286" rx="12" fill="white"/><rect x="1675" y="664" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1691" y="695" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">clinica</text>
+<text x="1692" y="740" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_clinica</text>
+<text x="2063" y="740" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="769" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">nombre</text>
+<text x="2063" y="769" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1692" y="798" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">direccion</text>
+<text x="2063" y="798" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1692" y="827" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">telefono</text>
+<text x="2063" y="827" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">bpchar</text>
+<text x="1692" y="856" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">tipo</text>
+<text x="2063" y="856" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1692" y="893" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">U    nombre, direccion</text>
+<text x="1692" y="922" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_clinica</text>
+<rect x="1675" y="970" width="510" height="257" rx="12" fill="white"/><rect x="1675" y="970" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1691" y="1001" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">vacuna</text>
+<text x="1692" y="1046" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_vacuna</text>
+<text x="2063" y="1046" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="1075" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">nombre</text>
+<text x="2063" y="1075" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1692" y="1104" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">especie_destino</text>
+<text x="2063" y="1104" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">especie_t</text>
+<text x="1692" y="1133" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">intervalo_refuerzo_dias</text>
+<text x="2063" y="1133" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="1170" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">U    nombre, especie_destino</text>
+<text x="1692" y="1199" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_vacuna</text>
+<rect x="1675" y="1247" width="510" height="344" rx="12" fill="white"/><rect x="1675" y="1247" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1691" y="1278" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">vacunacion</text>
+<text x="1692" y="1323" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="2063" y="1323" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="1352" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">num_atencion</text>
+<text x="2063" y="1352" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="1381" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">dosis_num</text>
+<text x="2063" y="1381" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="1410" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">fecha_proxima_dosis</text>
+<text x="2063" y="1410" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">date</text>
+<text x="1692" y="1439" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_vacuna</text>
+<text x="2063" y="1439" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="1476" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">U    id_animal, id_vacuna, dosis_num</text>
+<text x="1692" y="1505" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_animal, num_atencion</text>
+<text x="1692" y="1534" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_vacuna → vacuna</text>
+<text x="1692" y="1563" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_animal, num_atencion → atencion_medica</text>
+<rect x="1675" y="1611" width="510" height="257" rx="12" fill="white"/><rect x="1675" y="1611" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1691" y="1642" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">cirugia</text>
+<text x="1692" y="1687" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="2063" y="1687" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="1716" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">num_atencion</text>
+<text x="2063" y="1716" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="1745" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">tipo_cirugia</text>
+<text x="2063" y="1745" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1692" y="1774" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">complicaciones</text>
+<text x="2063" y="1774" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1692" y="1811" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_animal, num_atencion</text>
+<text x="1692" y="1840" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_animal, num_atencion → atencion_medica</text>
+<rect x="1675" y="1888" width="510" height="257" rx="12" fill="white"/><rect x="1675" y="1888" width="510" height="46" rx="8" fill="#124d46"/>
+<text x="1691" y="1919" font-family="Arial, sans-serif" font-size="24" fill="white" font-weight="700">tratamiento</text>
+<text x="1692" y="1964" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">id_animal</text>
+<text x="2063" y="1964" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="1993" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">num_atencion</text>
+<text x="2063" y="1993" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="2022" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">diagnostico</text>
+<text x="2063" y="2022" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">varchar</text>
+<text x="1692" y="2051" font-family="Arial, sans-serif" font-size="20" fill="#173d3b" font-weight="400">duracion_dias</text>
+<text x="2063" y="2051" font-family="Arial, sans-serif" font-size="17" fill="#546d6e" font-weight="400">int4</text>
+<text x="1692" y="2088" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">PK   id_animal, num_atencion</text>
+<text x="1692" y="2117" font-family="Arial, sans-serif" font-size="18" fill="#7b304c" font-weight="600">id_animal, num_atencion → atencion_medica</text>
+</svg>
