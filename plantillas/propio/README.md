@@ -1,6 +1,6 @@
-# Proyecto propio · NOMBRE_DEL_PROYECTO
+# Original project · PROJECT_NAME
 
-<!-- Completen esta ficha y reemplacen los enlaces y rutas de ejemplo. -->
+<!-- Replace the placeholder links and paths with your team's work. -->
 
 ## Run and verify
 
@@ -10,43 +10,69 @@
 - **Public demo.** Link the [public application](ORIGINAL_APP_URL) and [GitHub Pages](ORIGINAL_PAGES_URL). Identify the functions available in each and explain how to verify that the online database saved a test record.
 
 <p>
-  <a href="#parcial-1"><img alt="Ir al Parcial 1" src="https://img.shields.io/badge/Parcial%201-6F1D46?style=for-the-badge"></a>
-  <a href="#parcial-2"><img alt="Ir al Parcial 2" src="https://img.shields.io/badge/Parcial%202-6F1D46?style=for-the-badge"></a>
-  <a href="#parcial-3"><img alt="Ir al Parcial 3" src="https://img.shields.io/badge/Parcial%203-6F1D46?style=for-the-badge"></a>
-  <a href="../README.md"><img alt="Volver al portafolio" src="https://img.shields.io/badge/Portafolio-116466?style=for-the-badge"></a>
+  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
+  <a href="../README.md"><img alt="Back to the portfolio" src="https://img.shields.io/badge/Portfolio-116466?style=for-the-badge"></a>
 </p>
 
-## Parcial 1
+## Partial 1
 
-- **Idea.** Describan el problema, a quién afecta y qué propone su equipo.
-- **Modelos.** Enlacen el [ER](ER_DIAGRAM_URL), el [EER](EER_DIAGRAM_URL) y el [modelo relacional completo](P1_RELATIONAL_MODEL_URL) con tablas, claves y restricciones. Expliquen cómo preservaron cada generalización o especialización, incluidas la completitud y la disyunción. Incluyan la [versión editable de los diagramas](EDITABLE_MODELS_URL) y el [script del esquema ejecutado](P1_SCHEMA_URL).
-- **Publicación.** Enlacen la [landing page en GitHub Pages](P1_LANDING_URL) y el [código en la revisión del parcial](P1_SOURCE_TREE_URL).
+- **Project idea.** Describe the problem, who it affects, and what your team proposes.
+- **Models.** Link the [ER diagram](ER_DIAGRAM_URL), [EER diagram](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL), including its tables, keys, and constraints. Explain how you preserved each generalization or specialization, including completeness and disjointness. Include the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script you ran](P1_SCHEMA_URL).
+- **Published landing page.** Link the [landing page on GitHub Pages](P1_LANDING_URL) and the [source tree at the revision submitted for this partial](P1_SOURCE_TREE_URL).
 
-## Parcial 2
+### Evidence for Partial 1
 
-- **Aplicación pública conectada al SGBD.** Enlacen la [aplicación de este parcial](P2_APP_URL). Comprueben desde fuera de su red local el recorrido formulario → backend o API → SGBD. Usen datos de prueba y comprueben el registro por su clave.
-- **Arquitectura.** Enlacen el [diagrama del despliegue real](P2_ARCHITECTURE_URL). Indiquen tecnologías, hosts, contenedores cuando apliquen, y el acceso desde Internet por alojamiento público, túnel, dominio/DNS o reenvío de puertos, según lo que usaron. El SGBD puede permanecer en la red privada.
-- **Esquema.** Enlacen el [diagrama relacional actualizado](P2_RELATIONAL_DIAGRAM_URL), las [migraciones y datos de prueba](P2_MIGRATIONS_URL) y la [justificación de normalización e integridad](P2_DESIGN_EVIDENCE_URL). Indiquen qué tablas y claves intervienen en el registro.
-- **Evidencia.** Enlacen la [evidencia del registro](docs/img/registro.png), el [SQL de verificación](P2_REGISTRATION_QUERY_URL) y el [resultado del SELECT](docs/img/consulta-sql.png). Usen la misma clave o valor identificable en ambas pruebas.
-
-## Parcial 3
-
-- **Aplicación terminada.** Enlacen la [aplicación pública final](ORIGINAL_APP_URL) y la [revisión entregada](ORIGINAL_SOURCE_TREE_URL). Describan qué puede hacer la versión final y cómo demuestra los requisitos de los dos primeros parciales.
-- **Reproducción.** Enlacen el [modelo y los scripts finales](FINAL_SCHEMA_URL), las [consultas y pruebas de las Prácticas 9–12](PRACTICES_9_12_URL) y las [comprobaciones automatizadas](CHECKS_URL), cuando estén disponibles. Indiquen cómo reproducir con datos de prueba un registro válido y el rechazo de una operación inválida.
-- **Demostración.** Enlacen el [video en YouTube](ORIGINAL_YOUTUBE_URL) con la demostración completa del proyecto y una [prueba de integridad](docs/img/prueba-integridad.png). Procuren que dure hasta 15 minutos. Si un mismo video reúne los dos proyectos, enlacen al minuto donde empieza el proyecto propio.
-
-## Evidencias / Evidence
-
-| Evidencia / Evidence | Qué comprueba / What it verifies |
+| Screenshot | What it verifies |
 | --- | --- |
-| [Registro desde la aplicación](docs/img/registro.png) | VALOR_CAPTURADO_Y_CLAVE |
-| [Consulta SQL del mismo registro](docs/img/consulta-sql.png) | CLAVE_Y_VALORES_GUARDADOS |
-| [Resultado de una prueba de integridad](docs/img/prueba-integridad.png) | REGLA_PROBADA_Y_RESULTADO |
+| [ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships, and cardinalities in the domain |
+| [EER diagram](docs/img/parcial-1/02-eer.png) | Extended model elements and constraints |
+| [Relational model](docs/img/parcial-1/03-relacional.png) | Tables, keys, and correspondence with the EER model |
+| [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
 
-## Aportaciones y créditos / Contributions and credits
+## Partial 2
 
-| Integrante / Team member | Aportación / Contribution | Evidencia / Evidence |
+- **Public application connected to the DBMS.** Link the [application for this partial](P2_APP_URL). From outside your local network, verify the path from the form through the backend or API to the DBMS. Submit a test record and verify it by its key.
+- **Architecture.** Link the [diagram of the actual deployment](P2_ARCHITECTURE_URL). Identify technologies, hosts, and any containers. Show how users reach the application over the Internet, including any public hosting, tunnel, domain or DNS, or port forwarding you used. The DBMS can remain on a private network.
+- **Schema.** Link the [updated relational diagram](P2_RELATIONAL_DIAGRAM_URL), [migrations and test data](P2_MIGRATIONS_URL), and [normalization and integrity rationale](P2_DESIGN_EVIDENCE_URL). Identify the tables and keys used during registration.
+- **Verification.** Link the [verification SQL](P2_REGISTRATION_QUERY_URL). Match the key or identifiable test value submitted in the application with the result of the SELECT query.
+
+### Evidence for Partial 2
+
+| Screenshot | What it verifies |
+| --- | --- |
+| [Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Entry screen with the public URL visible |
+| [Registration flow](docs/img/parcial-2/02-app-registro.png) | Submitted test record and its identifier |
+| [Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Working connection with credentials, connection strings, and other secrets out of view |
+| [SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | Stored key and fields match the submitted record |
+
+Attach the [architecture diagram](P2_ARCHITECTURE_URL) separately from these four screenshots.
+
+## Partial 3
+
+- **Finished application.** Link the [final public application](ORIGINAL_APP_URL) and the [submitted revision](ORIGINAL_SOURCE_TREE_URL). Describe what the final version does and how it demonstrates the requirements of the first two partials.
+- **Reproduction.** Link the [final model and scripts](FINAL_SCHEMA_URL), the [applicable queries and tests](PRACTICES_9_12_URL), and any [automated checks](CHECKS_URL). Include applicable work through Practice 11 or 12, depending on the group. Explain how to use test data to reproduce a valid registration and the rejection of an invalid operation.
+- **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
+- **Demo.** Link the [complete project demo on YouTube](ORIGINAL_YOUTUBE_URL). Aim for up to 15 minutes. If one video covers both projects, link to the timestamp where the original project's demo starts.
+- **Completed extras.** Where applicable, link the [SQL injection lab report](ORIGINAL_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ORIGINAL_DATA_CUBE_URL).
+
+### Evidence for Partial 3
+
+Include five distinct screenshots of the working final application. Replace the examples with views or results from your own project.
+
+| Screenshot | What it verifies |
+| --- | --- |
+| [Public entry screen](docs/img/parcial-3/01-inicio.png) | Access to the final system |
+| [Registration](docs/img/parcial-3/02-registro.png) | Successful submission |
+| [Query](docs/img/parcial-3/03-consulta.png) | Result that answers a question from the domain |
+| [Report](docs/img/parcial-3/04-reporte.png) | Summary presented to the user |
+| [Validation](docs/img/parcial-3/05-validacion.png) | A rule verified with test data |
+
+## Contributions and credits
+
+| Team member | Contribution | Evidence |
 | --- | --- | --- |
-| NOMBRE | APORTACIÓN_Y_PARCIAL | [Commits o Pull Requests](CONTRIBUTIONS_URL) |
+| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
 
-Reconozcan las fuentes de datos, el código reutilizado y sus licencias. Declaren en el README el uso de herramientas de inteligencia artificial generativa si las emplearon.
+Credit data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.

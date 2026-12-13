@@ -1,6 +1,6 @@
-# Proyecto asignado · NOMBRE_DEL_PROYECTO
+# Assigned project · PROJECT_NAME
 
-<!-- Completen esta ficha y reemplacen los enlaces y rutas de ejemplo. -->
+<!-- Replace the placeholder links and paths with your team's work. -->
 
 ## Run and verify
 
@@ -10,49 +10,68 @@
 - **Public demo.** Link [GitHub Pages](ASSIGNED_PAGES_URL) and specify how to reproduce features that need the DBMS or backend.
 
 <p>
-  <a href="#parcial-1"><img alt="Ir al Parcial 1" src="https://img.shields.io/badge/Parcial%201-6F1D46?style=for-the-badge"></a>
-  <a href="#parcial-2"><img alt="Ir al Parcial 2" src="https://img.shields.io/badge/Parcial%202-6F1D46?style=for-the-badge"></a>
-  <a href="#parcial-3"><img alt="Ir al Parcial 3" src="https://img.shields.io/badge/Parcial%203-6F1D46?style=for-the-badge"></a>
-  <a href="../README.md"><img alt="Volver al portafolio" src="https://img.shields.io/badge/Portafolio-116466?style=for-the-badge"></a>
+  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
+  <a href="../README.md"><img alt="Back to the portfolio" src="https://img.shields.io/badge/Portfolio-116466?style=for-the-badge"></a>
 </p>
 
-## Parcial 1
+## Partial 1
 
-- **Descarga.** Enlacen el [repositorio original](UPSTREAM_URL) y el [commit o etiqueta que descargaron](UPSTREAM_REVISION_URL). Enlacen su [fork](FORK_URL) si lo usaron.
-- **Lectura original.** Enlacen el [artículo original](P1_ARTICLE_URL), citen la fuente en APA 7 y expliquen el problema, los datos, el modelo y el resultado que entendió el equipo.
-- **Modelo reconstruido.** Enlacen el [EER del dominio y su correspondencia con el esquema publicado](P1_EER_MAPPING_URL) si los documentaron en las prácticas.
+- **Download.** Link the [original repository](UPSTREAM_URL) and the [commit or tag you downloaded](UPSTREAM_REVISION_URL). Link your [fork](FORK_URL) if you used one.
+- **Original reading.** Link the [original article](P1_ARTICLE_URL). Identify its title, authors, and DOI or publication source, cite it in APA 7, and explain the problem, data, model, and result your team identified.
+- **Reconstructed model.** Link the [EER domain model and its correspondence with the published schema](P1_EER_MAPPING_URL) if you documented them in the practices.
 
-## Parcial 2
+### Evidence for Partial 1
 
-- **Artículo actualizado.** Enlacen el [manuscrito actualizado](P2_ARTICLE_URL) y citen la versión consultada en APA 7. Enlacen la revisión de código y datos que corresponde al manuscrito. Comparen problema, datos, método y resultado con la lectura del primer parcial.
-- **Álgebra y SQL.** Enlacen las [tres consultas del backend o de la documentación](P2_ALGEBRA_SQL_URL). Dejen la pregunta, expresión algebraica, árbol de operadores, SQL ejecutable y resultados en la base montada.
-- **Normalización.** Enlacen el [análisis del almacén](P2_NORMALIZATION_URL) con la forma normal de cada dimensión, la dependencia transitiva que conserva y la razón analítica de esa decisión.
-- **Propuestas.** Enlacen los [issues de las mejoras sugeridas](P2_PROPOSALS_URL). Expliquen para cada una la limitación, el cambio y cómo comprobarían que funciona.
-
-## Parcial 3
-
-- **Implementación.** Partan de las propuestas del parcial anterior. Para cada mejora, enlacen el issue, el Pull Request o commit que la implementó y la evidencia con la que verificaron el cambio.
-- **Verificación.** Usen datos y criterios comparables. Documenten los pasos y resultados antes y después. Enlacen los scripts y cualquier ajuste de configuración necesario para reproducirlos.
-- **Demostración.** Enlacen la [versión entregada](ASSIGNED_SOURCE_TREE_URL), el [video completo en YouTube](ASSIGNED_YOUTUBE_URL) y las [consultas analíticas](ANALYTICAL_QUERIES_URL) que contrastan los resultados con el artículo o el tablero. Procuren que la demostración dure hasta 15 minutos. Si un mismo video reúne los dos proyectos, enlacen al minuto donde empieza el proyecto asignado.
-
-| Mejora propuesta / Proposed improvement | Implementación / Implementation | Evidencia / Evidence |
-| --- | --- | --- |
-| [Issue del parcial 2](IMPROVEMENT_ISSUE_URL) | [Pull Request o commit](IMPROVEMENT_CHANGE_URL) | [Prueba con resultado antes y después](IMPROVEMENT_TEST_URL) |
-
-## Evidencias / Evidence
-
-| Evidencia / Evidence | Qué comprueba / What it verifies |
+| Screenshot | What it verifies |
 | --- | --- |
-| [Sistema asignado en funcionamiento](docs/img/sistema.png) | VERSIÓN_PROBADA_Y_DATOS |
-| [Resultado de una consulta analítica](docs/img/consulta-analitica.png) | PREGUNTA_Y_RESULTADO |
-| [Resultado de la mejora implementada](docs/img/mejora.png) | CAMBIO_VERIFICADO |
+| [Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors, and DOI if available, or the publication source |
+| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Project location and the commit or tag downloaded |
+| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files on the computer |
+| [Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Where the repository or article shows or describes the data and database |
 
-[Comprobaciones automatizadas](CHECKS_URL), cuando estén disponibles.
+## Partial 2
 
-## Aportaciones y créditos / Contributions and credits
+- **Updated article.** Link the [updated manuscript](P2_ARTICLE_URL) and cite the version you used in APA 7. Link the corresponding code and data revision. Compare the problem, data, method, and result with the reading from Partial 1.
+- **Local clones.** Each team member clones the repository on their own computer and provides a screenshot identified with their GitHub username.
+- **Relational algebra and SQL.** Link the [three queries from the backend or documentation](P2_ALGEBRA_SQL_URL). Provide the question, algebraic expression, operator tree, runnable SQL, and results from the database you set up.
+- **Relational model or normalization.** Link the [relational model or normalization analysis](P2_MODEL_OR_NORMALIZATION_URL). If you document the warehouse's normalization, identify the normal form of each dimension, the transitive dependencies it retains, and how those dependencies support analysis.
+- **Proposed improvements.** Link the [issues for the proposed improvements](P2_PROPOSALS_URL). For each, describe the limitation, proposed change, and how you would verify it.
 
-| Integrante / Team member | Aportación / Contribution | Evidencia / Evidence |
+### Evidence for Partial 2
+
+| Screenshot | What it verifies |
+| --- | --- |
+| [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Identity and version of the manuscript used |
+| [Repository cloned by GITHUB_USER](docs/img/parcial-2/clon-GITHUB_USER.png) | Repository cloned on this team member's own computer |
+| [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | Executed expression and its result |
+| [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | Project schema or analysis of the normal forms |
+
+Include one clone screenshot per team member and screenshots of the relational algebra queries and their results.
+
+## Partial 3
+
+- **Implementation.** Build on the proposals from Partial 2. For each improvement, link the issue, the pull request or commit that implements it, and the evidence used to verify the change.
+- **Verification.** Use comparable data and criteria. Record the steps and results before and after the change. Link the scripts and any configuration adjustments needed to reproduce the results.
+- **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
+- **Demo.** Link the [submitted revision](ASSIGNED_SOURCE_TREE_URL), the [complete project demo on YouTube](ASSIGNED_YOUTUBE_URL), and any [applicable analytical queries](ANALYTICAL_QUERIES_URL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
+- **Completed extras.** Where applicable, link the [SQL injection lab report](ASSIGNED_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ASSIGNED_DATA_CUBE_URL).
+
+### Evidence for Partial 3
+
+| Proposed improvement | Implementation | Screenshot | Verification |
+| --- | --- | --- | --- |
+| [Issue from Partial 2](IMPROVEMENT_ISSUE_URL) | [Pull request or commit](IMPROVEMENT_CHANGE_URL) | [Result of the improvement](docs/img/parcial-3/mejora-01.png) | [Test with before-and-after results](IMPROVEMENT_TEST_URL) |
+
+Include at least one screenshot per implemented improvement. Describe what it shows and link reproducible evidence for the before-and-after comparison.
+
+[Automated checks](CHECKS_URL), when available.
+
+## Contributions and credits
+
+| Team member | Contribution | Evidence |
 | --- | --- | --- |
-| NOMBRE | APORTACIÓN_Y_PARCIAL | [Commits o Pull Requests](CONTRIBUTIONS_URL) |
+| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
 
-Reconozcan al equipo original, las fuentes de datos, el código reutilizado y sus licencias. Declaren en el README el uso de herramientas de inteligencia artificial generativa si las emplearon.
+Credit the original team, data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.
