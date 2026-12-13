@@ -10,6 +10,8 @@ Semester 2027-1 · 3BV1 · Artificial Intelligence Engineering · IPN · ESCOM
   <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
 </p>
 
+**HuellaRed diagrams** · [EER](propio/docs/eer.png) · [Relational model](propio/docs/schema.png) · [Notation and editable files](propio/README.md#database-diagrams)
+
 Two projects, three assessment periods. HuellaRed follows an animal from rescue to adoption. The seismic project compares national earthquake activity across two periods and saves a reproducible report.
 
 | Team member | GitHub | Contribution |
@@ -32,8 +34,8 @@ Team pull request pending authorization. Each member must submit its URL individ
 | Original project · HuellaRed | Assigned project · Sismos |
 | --- | --- |
 | [![ER · rescue network](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER · rescue network | [![AZCATL · title, authors and DOI](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>AZCATL · title, authors and DOI |
-| [![EER · roles and species](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER · roles and species | [![Upstream · 8569667](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Upstream · 8569667 |
-| [![Course relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Course relational model | [![Local checkout · Gael](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Local checkout · Gael |
+| [![EER · three specializations](propio/docs/eer.png)](propio/docs/eer.png)<br>EER · three specializations | [![Upstream · 8569667](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Upstream · 8569667 |
+| [![Relational model · keys and cardinalities](propio/docs/schema.png)](propio/docs/schema.png)<br>Relational model · keys and cardinalities | [![Local checkout · Gael](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Local checkout · Gael |
 | [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | [![State population in pgAdmin](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>State population in pgAdmin |
 |  | [![Original map running locally](principal/docs/img/parcial-1/05-mapa.png)](principal/docs/img/parcial-1/05-mapa.png)<br>Original map running locally |
 

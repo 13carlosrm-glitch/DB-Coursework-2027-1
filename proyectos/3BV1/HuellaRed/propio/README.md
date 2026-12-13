@@ -1,5 +1,7 @@
 # Original project · HuellaRed
 
+[Database diagrams](#database-diagrams) · [Full-size EER](docs/eer.png) · [Full-size relational model](docs/schema.png)
+
 ## Run and verify
 
 **Submitted revision** · [v1.0.0 · 54be13b](https://github.com/GaelZamudio/huella-red/tree/54be13bd8da94d9aac4dc765982279b7523f71e2) · [Configuration example](https://github.com/GaelZamudio/huella-red/blob/54be13bd8da94d9aac4dc765982279b7523f71e2/env.example) · [Compose services](https://github.com/GaelZamudio/huella-red/blob/54be13bd8da94d9aac4dc765982279b7523f71e2/compose.yaml)
@@ -34,9 +36,33 @@ Wait for a healthy database, successful configurar and semilla jobs and a runnin
 
 ## Partial 1
 
+### Database diagrams
+
+**Enhanced entity–relationship model** · [Full-size PNG](docs/eer.png) · [Editable SVG](docs/eer.svg)
+
+Read each hierarchy from top to bottom for specialization or from bottom to top for generalization. A circle marked **o** allows overlapping subtypes. A circle marked **d** requires disjoint subtypes. A double line requires membership in a subtype, while a single line makes it optional. In the relationship panels, each (min, max) pair counts the participation of the adjacent entity.
+
+[![EER with person roles, animal species, medical visit subtypes and domain relationships](docs/eer.png)](docs/eer.png)
+
+**Relational model** · [Full-size PNG](docs/schema.png) · [Editable SVG](docs/schema.svg)
+
+Arrows run from foreign key to primary key. Read the number at the far end to count matching rows. Each burgundy branch represents a subtype whose primary key also references its parent. A parent has zero or one row in each individual subtype table. The rule across the whole family depends on the specialization.
+
+| Supertype | Specialization | Relational implementation |
+| --- | --- | --- |
+| Persona | Partial, overlapping | A person may have zero to three roles. Each role uses id_persona as both primary and foreign key. |
+| Animal | Total, disjoint | The application creates exactly one matching species record. Direct SQL can bypass this rule across tables. |
+| Atención médica | Partial, disjoint | A general consultation has no detail row. Migration 009 checks the visit type for specialized details sharing the key (id_animal, num_atencion). |
+
+[![PostgreSQL schema with 24 tables, 29 foreign keys and relationship cardinalities](docs/schema.png)](docs/schema.png)
+
+The EER requires at least one animal and one rescuer per rescue. Foreign keys alone allow a rescue to exist before either link is recorded. The relational diagram shows this minimum as zero.
+
+### Original practice materials
+
 Volunteer rescuers, veterinarians, foster families and adoption coordinators need one history per animal. Scattered messages can hide a previous visit or an occupied foster place. HuellaRed connects the initial rescue to treatment, placement, adoption and follow-up.
 
-[Practice 1](https://github.com/GaelZamudio/Practica-1-/tree/e397a426b06b5a30e25f42f0ad199ec1107a6b62) · [Expanded requirements](https://github.com/GaelZamudio/practica-2-eer/blob/81b948eae10f0674619ff5c5bbad13b6b77debbb/docs/proyecto-propio/requisitos-ampliados.md) · [Editable diagrams](https://github.com/GaelZamudio/practica-2-eer/tree/81b948eae10f0674619ff5c5bbad13b6b77debbb/docs/proyecto-propio) · [Landing source](https://github.com/GaelZamudio/practica-2-eer/blob/81b948eae10f0674619ff5c5bbad13b6b77debbb/index.html) · [EER inventory](https://github.com/GaelZamudio/practica-3-eer-a-relacional/blob/89fffdb92ebc0aff9ee5e3094b494635556814cb/proyecto-propio/inventario-eer.pdf) · [Practice 3 DDL](https://github.com/GaelZamudio/practica-3-eer-a-relacional/blob/89fffdb92ebc0aff9ee5e3094b494635556814cb/proyecto-propio/sql/esquema.sql)
+[Practice 1](https://github.com/GaelZamudio/Practica-1-/tree/e397a426b06b5a30e25f42f0ad199ec1107a6b62) · [Expanded requirements](https://github.com/GaelZamudio/practica-2-eer/blob/81b948eae10f0674619ff5c5bbad13b6b77debbb/docs/proyecto-propio/requisitos-ampliados.md) · [Original editable diagrams](https://github.com/GaelZamudio/practica-2-eer/tree/81b948eae10f0674619ff5c5bbad13b6b77debbb/docs/proyecto-propio) · [Landing source](https://github.com/GaelZamudio/practica-2-eer/blob/81b948eae10f0674619ff5c5bbad13b6b77debbb/index.html) · [EER inventory](https://github.com/GaelZamudio/practica-3-eer-a-relacional/blob/89fffdb92ebc0aff9ee5e3094b494635556814cb/proyecto-propio/inventario-eer.pdf) · [Practice 3 DDL](https://github.com/GaelZamudio/practica-3-eer-a-relacional/blob/89fffdb92ebc0aff9ee5e3094b494635556814cb/proyecto-propio/sql/esquema.sql)
 
 Open the three original PNGs in diagrams.net to edit their embedded models. The [proposed landing update](https://github.com/GaelZamudio/practica-2-eer/blob/b503c412b4789b38d6dac821dfc21081de19d282/index.html) adds diagram, repository and application links. Publication of that branch on the original site is pending.
 
@@ -108,7 +134,7 @@ Open Canela’s profile, record a vaccine, check the next dose, approve the pend
 
 [Guided demo](https://github.com/GaelZamudio/huella-red/tree/54be13bd8da94d9aac4dc765982279b7523f71e2#guided-demo) · [Editable final schema](docs/schema.svg) · [Full-size export](docs/schema.png) · [Practices 9–12](https://github.com/GaelZamudio/bd-practicas-9-12/tree/c802fded18dcca127ec5ba1738bd8785d957e9a8/practica9-12) · [Database checks](https://github.com/GaelZamudio/bd-practicas-9-12/tree/c802fded18dcca127ec5ba1738bd8785d957e9a8/practica9-12/pruebas)
 
-The final schema adds the account table to the 23 domain tables. The diagram lists all 29 foreign keys from PostgreSQL after the twelve migrations. The conceptual EER remains the course model. The practice database uses a different synthetic population. Development mode does not certify the separate University exercise.
+The final schema adds the account table to the 23 domain tables. The [database diagrams](#database-diagrams) show the conceptual rules and all 29 foreign keys after the twelve migrations. The practice database uses a different synthetic population. Development mode does not certify the separate University exercise.
 
 **YouTube demo** · Pending recording and access check.
 
