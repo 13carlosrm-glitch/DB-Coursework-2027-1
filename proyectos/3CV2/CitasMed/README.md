@@ -17,7 +17,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Joel Sánchez Palma (`2026630122`) | [@alcatel04](https://github.com/alcatel04) | Docker environment setup, P3/P5/P6–12 schema changes & individual queries, manuscript R3 analysis |
 | Kevin Edú Vega Treviño (`2026630108`) | [@ElSlowee](https://github.com/ElSlowee) | EER modeling, expanded requirements, P3/P5/P6–12 individual queries, PR review & merge |
 
-[Team pull request](PENDIENTE_URL_PR_DB_COURSEWORK) · [Team presentation (Canva)](https://www.canva.com/design/DAHdp3xQMeM/RifKg2g5P87T3l1Y393pcw/edit). Each student pastes the pull request URL in their own Classroom submission. All team members use the same pull request URL.
+[Team pull request](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/6) · [Team presentation (Canva)](https://www.canva.com/design/DAHdp3xQMeM/RifKg2g5P87T3l1Y393pcw/edit). Each student pastes the pull request URL in their own Classroom submission. All team members use the same pull request URL.
 
 ## Partial 1
 
