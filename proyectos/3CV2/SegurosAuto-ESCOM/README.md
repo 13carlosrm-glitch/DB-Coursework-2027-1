@@ -1,6 +1,6 @@
-# Database projects · TEAM_NAME
+# Database projects · SegurosAuto-ESCOM
 
-Semester 2027-1 · GROUP · IPN · ESCOM
+Semester 2027-1 · 3CV2 · IPN · ESCOM
 
 <!-- Copy this file and both project folders to proyectos/GROUP/TEAM_NAME/. Replace the placeholders with your team's links and media. -->
 
@@ -14,7 +14,9 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-| FULL_NAME | [@GITHUB_USER](https://github.com/GITHUB_USER) | CONTRIBUTION |
+| Ávalos Hernández Joshua Jasiel | [@JoshuaAvalos06](https://github.com/JoshuaAvalos06) | Original & Assigned project contributions |
+| Bravo Mina Liam Valapai | [@l14mbr4v0](https://github.com/l14mbr4v0) | Original & Assigned project contributions |
+| Navarro Domínguez Antonio | [@A7LAS-1](https://github.com/A7LAS-1) | Original & Assigned project contributions |
 
 [Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
@@ -22,7 +24,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · PROJECT_NAME](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Original project · SegurosAuto-ESCOM](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
 | [Assigned project · PROJECT_NAME](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
 
 ### Gallery · Partial 1
@@ -38,7 +40,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · PROJECT_NAME](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](P2_ARCHITECTURE_URL) |
+| [Original project · SegurosAuto-ESCOM](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](P2_ARCHITECTURE_URL) |
 | [Assigned project · PROJECT_NAME](principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
 
 ### Gallery · Partial 2
@@ -56,18 +58,20 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
-### Original project · PROJECT_NAME
+### Original project · SegurosAuto-ESCOM
 
-<!-- Explain what the finished application does and what the team contributed. -->
+`SegurosAuto-ESCOM` is an Auto Insurance Management System built with an Alpine.js static frontend hosted on GitHub Pages, a Python FastAPI REST API (`BACKEND/main.py`) and PostgreSQL 16 database (`seguros_db`) orchestrated in Docker (`postgres-practica4-5` and `api-seguros-escom`), and public HTTPS ingress exposed via a Cloudflare Tunnel (`cloudflared`). See [`propio/docs/README-proyecto-entregado.md`](propio/docs/README-proyecto-entregado.md) for full reproduction instructions and [`propio/docs/img/parcial-3/diagrama-arquitectura-repositorio.png`](propio/docs/img/parcial-3/diagrama-arquitectura-repositorio.png) for the architecture diagram.
+
+**Note on Final Models (Point 4):** The ER and EER models were not modified (*No se corrigieron los modelos ER-EER*); the relational model matches the executed DDL and BCNF normalization (`17 tables`).
 
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="ORIGINAL_APP_URL"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
+  <a href="https://github.com/A7LAS-1/SEGUNDA_ENTREGA_PROYECTO"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://a7las-1.github.io/SEGUNDA_ENTREGA_PROYECTO/"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
   <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
-[Team contributions](ORIGINAL_CONTRIBUTIONS_URL) · [GitHub Pages](ORIGINAL_PAGES_URL)
+[Team contributions](ORIGINAL_CONTRIBUTIONS_URL) · [GitHub Pages](https://a7las-1.github.io/SEGUNDA_ENTREGA_PROYECTO/) · [Reproduction instructions](propio/docs/README-proyecto-entregado.md) · [Architecture diagram](propio/docs/img/parcial-3/diagrama-arquitectura-repositorio.png)
 
 #### Demo video
 
@@ -96,12 +100,10 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ### Gallery · Partial 3
 
-| Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
+| Original project · 3 verified captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
-| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | |
-| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
-| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | |
-| [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
+| [![Docker Desktop containers](propio/docs/img/parcial-3/01-docker-containers.png)](propio/docs/img/parcial-3/01-docker-containers.png)<br>Docker Desktop containers (`postgres-practica4-5` and `api-seguros-escom`) | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
+| [![pgAdmin 4 SELECT verification](propio/docs/img/parcial-3/02-pgadmin-select-cliente.png)](propio/docs/img/parcial-3/02-pgadmin-select-cliente.png)<br>pgAdmin 4 `SELECT` verification (`ID_CLIENTE = 2026`) | |
+| [![cloudflared public HTTPS tunnel](propio/docs/img/parcial-3/03-cloudflared-tunnel.png)](propio/docs/img/parcial-3/03-cloudflared-tunnel.png)<br>`cloudflared` public HTTPS tunnel to `http://localhost:8000` | |
 
 <!-- Use five different features or states that show your final public application working. Repeat the assigned project entry for every implemented improvement. -->

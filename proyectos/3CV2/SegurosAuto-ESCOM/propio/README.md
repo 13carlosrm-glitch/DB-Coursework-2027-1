@@ -101,3 +101,76 @@ A live end-to-end test record was submitted from an external browser through the
 
 #### Public Ingress via Cloudflare Tunnel (`05-tunel-cloudflare.png`)
 ![Cloudflare Tunnel Active Connection](docs/img/parcial-2/05-tunel-cloudflare.png)
+
+---
+
+## Partial 3
+
+### Point 1 — Finished Delivery, Reproduction Guide & Architecture
+
+- **Public Application URL:** https://a7las-1.github.io/SEGUNDA_ENTREGA_PROYECTO/
+- **Implementation Repository:** https://github.com/A7LAS-1/SEGUNDA_ENTREGA_PROYECTO
+- **Delivery Documentation:** [`docs/README-proyecto-entregado.md`](docs/README-proyecto-entregado.md)
+- **Architecture Documentation:** [`docs/arquitectura.md`](docs/arquitectura.md)
+
+#### Reproduction Guide
+
+1. **Full Docker Compose Deployment (`postgres` + FastAPI `api` + `cloudflared` tunnel):**
+   ```bash
+   docker compose up -d
+   ```
+   The `postgres` service (`postgres:16-alpine`, port `5432:5432`) automatically initializes `SQL/esquema.sql`, migrations `001`, `002`, `003`, and `datos_prueba.sql` via `/docker-entrypoint-initdb.d/`. The FastAPI `api` service runs on port `8000:8000` (health check at `GET /api/health`), exposed externally through the `cloudflared` tunnel.
+
+2. **Manual Schema & Migrations Execution:**
+   ```bash
+   export PGHOST=localhost
+   export PGPORT=5432
+   export PGDATABASE=seguros_db
+   export PGUSER=postgres
+   export PGPASSWORD=postgres123
+
+   # Base schema
+   psql -h $PGHOST -p $PGPORT -U $PGUSER -d $PGDATABASE -f SQL/esquema.sql
+
+   # Migration 001: Domains, custom types, and CHECK constraints
+   psql -h $PGHOST -p $PGPORT -U $PGUSER -d $PGDATABASE -f practica4/migraciones/001-dominios.sql
+
+   # Migration 002: Foreign keys and referential actions (ON DELETE / ON UPDATE)
+   psql -h $PGHOST -p $PGPORT -U $PGUSER -d $PGDATABASE -f practica5/sql/002-referencias.sql
+
+   # Migration 003: Roles, users, and privileges
+   psql -h $PGHOST -p $PGPORT -U $PGUSER -d $PGDATABASE -f practica4/migraciones/003-permisos.sql
+   ```
+
+3. **Automated Idempotent Population:**
+   ```bash
+   bash practica4/poblar/poblar.sh
+   ```
+
+4. **Integrity Audit Queries:**
+   ```bash
+   psql -h $PGHOST -p $PGPORT -U $PGUSER -d $PGDATABASE -f practica5/sql/consultas_integridad.sql
+   ```
+
+#### Repository Architecture Diagram
+
+![Architecture Diagram](docs/img/parcial-3/diagrama-arquitectura-repositorio.png)
+
+### Point 2 — Partial 3 Captures
+
+#### Docker Compose Active Containers (`01-docker-containers.png`)
+![Docker Desktop showing the proyecto Compose stack running postgres-practica4-5 (postgres:16, port 5432:5432) and api-seguros-escom (port 8000:8000)](docs/img/parcial-3/01-docker-containers.png)
+*Docker Desktop showing the `proyecto` Compose stack running `postgres-practica4-5` (`postgres:16`, port `5432:5432`) and `api-seguros-escom` (port `8000:8000`).*
+
+#### pgAdmin 4 Live Record Verification (`02-pgadmin-select-cliente.png`)
+![pgAdmin 4 Query Tool executing SELECT * FROM "CLIENTE" WHERE "ID_CLIENTE" = 2026; returning Zoe Pwain Castellanos.](docs/img/parcial-3/02-pgadmin-select-cliente.png)
+*pgAdmin 4 Query Tool executing `SELECT * FROM "CLIENTE" WHERE "ID_CLIENTE" = 2026;` returning the live test record (`Zoe Pwain Castellanos.`, RFC `PWCZ950522XWA`, CP `55000`, `Estado de México`).*
+
+#### Public Ingress via Cloudflare Tunnel (`03-cloudflared-tunnel.png`)
+![Terminal running cloudflared tunnel --url http://localhost:8000 establishing https://comparing-cheats-optimization-programme.trycloudflare.com with PASS connectivity pre-checks](docs/img/parcial-3/03-cloudflared-tunnel.png)
+*Terminal running `cloudflared tunnel --url http://localhost:8000` establishing the public HTTPS tunnel (`https://comparing-cheats-optimization-programme.trycloudflare.com`) with `PASS` connectivity pre-checks.*
+
+### Point 4 — Final Models
+
+- **ER / EER Models:** The ER and EER models were **not modified** (*"No se corrigieron los modelos ER-EER"*).
+- **Final Relational Model:** The relational model corresponds directly to the executed DDL and BCNF normalization across **17 tables**, defined and enforced by `SQL/esquema.sql`, `001-dominios.sql`, `002-referencias.sql`, `003-permisos.sql`, and [`docs/004-normalizacion.sql`](docs/004-normalizacion.sql).
