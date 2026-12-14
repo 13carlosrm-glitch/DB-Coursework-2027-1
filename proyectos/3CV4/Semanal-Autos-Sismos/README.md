@@ -56,6 +56,6 @@
 
 ## Demostraciones y entrega
 
-La grabación de Semanal Autos y Sismos, las cinco vistas de Autos y las dos capturas de los clones locales están pendientes. El equipo entregará el enlace de un único pull request del curso.
+Autos incluye el acceso en Render y el alta del cliente 6. Quedan por incorporar tres vistas de Autos, el clon local de Daniel y la grabación. El equipo entregará el enlace de un único pull request del curso.
 
 Se utilizó IA generativa como apoyo para revisar el código, organizar la documentación y preparar las pruebas de las mejoras. Las fichas distinguen los datos de prueba, los resultados del equipo y los hallazgos de los autores.

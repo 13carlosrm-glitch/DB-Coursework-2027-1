@@ -84,7 +84,11 @@ En RelaX se evaluó `π vin, marca, nombre (σ vin = 'TEST0000000000001' (vehicu
 
 [Aplicación de Semanal Autos](https://semanal-autos.onrender.com/) · [Versión de referencia del servicio](https://github.com/Danonnninoooo/practica-1-bases-de-datos/tree/f32db18b496a12e81adc895210c84275f092ddc3/web) · [Código de la aplicación](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/561333f96fb610c0465d79973fed89e3e1a94e6b/web/app.py)
 
-**Evidencia final pendiente.** Se deben capturar cinco estados nuevos de la versión publicada. El recorrido pasa por acceso, alta ficticia, verificación del código en PostgreSQL, consulta de unidades disponibles y rechazo del mismo registro duplicado. La galería del parcial anterior se conserva como antecedente.
+| Acceso público en Render | Alta de prueba confirmada por la aplicación |
+| --- | --- |
+| [![Portada de Autos con el dominio público](docs/img/parcial-3/01-acceso.png)](docs/img/parcial-3/01-acceso.png) | [![Confirmación del alta del cliente 6](docs/img/parcial-3/02-alta.png)](docs/img/parcial-3/02-alta.png) |
+
+La aplicación devolvió el código **6** y el correo ficticio `demo186047@ejemplo.test`. Faltan la consulta independiente en Neon, el catálogo filtrado y la validación del registro duplicado.
 
 ### Procedimientos y pruebas de laboratorio
 

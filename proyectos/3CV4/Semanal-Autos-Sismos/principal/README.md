@@ -45,7 +45,7 @@ python -m http.server 8787 --bind 127.0.0.1 --directory system/dist
 
 Abrir `http://localhost:8787/` con el servidor activo. [Montaje ya documentado](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/561333f96fb610c0465d79973fed89e3e1a94e6b/practica6-8/sismos/evidencias/29-sismos-observatorio-local.png) · [Datos de la revisión](https://github.com/Danonnninoooo/Seismic_Data_Geosciences/tree/61bdf734d72bef9e43b2efb8d6c7c472b3b6576f/system/dist/sequences/data)
 
-**Evidencias de los clones.** Faltan dos capturas del observatorio abierto en equipos distintos, una de Daniel Patiño Farias y otra de Arath Sebastian Sanchez Valenzuela. La captura anterior documenta el montaje general.
+**Clon local.** El equipo trabajó con una sola computadora. La captura del clon de Daniel Patiño Farias está pendiente.
 
 ### Tres consultas en SQLite y RelaX
 
