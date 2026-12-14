@@ -1,8 +1,6 @@
-# Database projects · TEAM_NAME
+# Database projects · Ekaizen
 
-Semester 2027-1 · GROUP · IPN · ESCOM
-
-<!-- Copy this file and both project folders to proyectos/GROUP/TEAM_NAME/. Replace the placeholders with your team's links and media. -->
+Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 
 <p align="center">
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
@@ -10,20 +8,21 @@ Semester 2027-1 · GROUP · IPN · ESCOM
   <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
 </p>
 
-Format reference · [Android coursework repository](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1) · [Android project README example](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/blob/main/plantillas/README_PROYECTO.md)
-
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-| FULL_NAME | [@GITHUB_USER](https://github.com/GITHUB_USER) | CONTRIBUTION |
+| Ramirez Rodriguez Andres · 2026630109 | [@AndresGzX](https://github.com/AndresGzX) | Original project: Frontend, Supabase integration and applying the migrations (Partials 1–3) |
+| Alvarez Cariño Jonathan Xavier · 2024300053 | [@Xavxd](https://github.com/Xavxd) | Original project: Seven SQL migrations (organization dashboard, 01 identity to 06 API |
 
-[Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
+**Team pull request:** the URL is added here once the pull request is open. Each student pastes it in their own Classroom submission.
+[database repository README](https://github.com/Xavxd/eKaizen/blob/main/README.md).
+
 
 ## Partial 1
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · PROJECT_NAME](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · PROJECT_NAME](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+| [Original project · Ekaizen](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Sismos](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
 
 ### Gallery · Partial 1
 
