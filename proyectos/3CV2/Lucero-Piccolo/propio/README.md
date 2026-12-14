@@ -75,6 +75,6 @@ Include five distinct screenshots of the working final application. Replace the 
 
 | Team member | Contribution | Evidence |
 | --- | --- | --- |
-| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
+| Fiorella Karina del Carmen Piccolo Amendola | Designed and built the EER model and relational model, created and managed the relational database, and developed the data warehouse (DW) for the original project. | [Commits or pull requests](CONTRIBUTIONS_URL) |
 
 Credit data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.
