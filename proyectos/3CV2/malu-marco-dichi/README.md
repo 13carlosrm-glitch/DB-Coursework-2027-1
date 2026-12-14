@@ -14,7 +14,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-| FULL_NAME | [@GITHUB_USER](https://github.com/GITHUB_USER) | CONTRIBUTION |
+| MarkShark | [@GITHUB_USER](https://github.com/GITHUB_USER) | CONTRIBUTION |
 
 [Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
