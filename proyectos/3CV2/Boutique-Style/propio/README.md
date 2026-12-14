@@ -33,10 +33,10 @@
 
 ## Partial 2
 
-- **Public application connected to the DBMS.** Link the [application for this partial](P2_APP_URL). From outside your local network, verify the path from the form through the backend or API to the DBMS. Submit a test record and verify it by its key.
+- **Public application connected to the DBMS.** Link the [application for this partial](https://concave-citable-catwalk.ngrok-free.dev/). Desde una red externa al entorno local (celular) se envió un registro de prueba desde el formulario **Registrar Nuevo Cliente** (`idcliente = 11`, `Valeria Peña`), que viajó por el backend hacia la base de datos `practica1` en PostgreSQL y se verificó mediante consulta `SELECT` en `public.cliente_3fn` por su clave `idcliente = 11`.
 - **Architecture.** Link the [diagram of the actual deployment](P2_ARCHITECTURE_URL). Identify technologies, hosts, and any containers. Show how users reach the application over the Internet, including any public hosting, tunnel, domain or DNS, or port forwarding you used. The DBMS can remain on a private network.
 - **Schema.** Link the [updated relational diagram](P2_RELATIONAL_DIAGRAM_URL), [migrations and test data](P2_MIGRATIONS_URL), and [normalization and integrity rationale](P2_DESIGN_EVIDENCE_URL). Identify the tables and keys used during registration.
-- **Verification.** Link the [verification SQL](P2_REGISTRATION_QUERY_URL). Match the key or identifiable test value submitted in the application with the result of the SELECT query.
+- **Verification.** Consulta ejecutada en `practica1` sobre la tabla `public.cliente_3fn` para comprobar el registro `idcliente = 11` (`Valeria Peña`): `SELECT idcliente, nombre_cliente, apellidos_cliente, correo_cliente, telefono_cliente FROM public.cliente_3fn WHERE idcliente = 11;`.
 
 ### Evidence for Partial 2
 
