@@ -26,10 +26,11 @@
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships, and cardinalities in the domain |
-| [EER diagram](docs/img/parcial-1/02-eer.png) | Extended model elements and constraints |
-| [Relational model](docs/img/parcial-1/03-relacional.png) | Tables, keys, and correspondence with the EER model |
-| [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
+| [ER diagram](docs/img/parcial-1/diagrama-er.png) | Entities, relationships, and cardinalities in the domain |
+| [EER diagram](docs/img/parcial-1/diagrama-eer.png) | Extended model elements and constraints |
+| [Relational model](docs/img/parcial-1/modelo-relacional.png) | Tables, keys, and correspondence with the EER model |
+| [Public landing page](docs/img/parcial-1/landing-page.png) | Published introductory page |
+
 
 ## Partial 2
 
