@@ -67,6 +67,35 @@ Relaciones: Sismo (1) tiene (N) Reporte_Ciudadano. Ubicación_Geográfica (1) se
     * **Problema que atiende:** La jerarquía actual solo contempla causas tectónicas y volcánicas, excluyendo sismos por actividad humana (minería, fracking o colapsos).
     * **Cambios en el modelo de datos:** Modificación de Restricción: La completitud en la jerarquía de Sismo pasa de Parcial (p) a Total (t).Nueva Subclase Disjunta: Sismo_Inducido (id_sismo [PK, FK], actividad_asociada, empresa_responsable, profundidad_inyeccion_m). Atributos Modificados: Se agregan atributos específicos para esta subclase en la estructura de disyunción (d).
     * **En qué se apoya:** En la justificación del modelo EER sobre la completitud parcial (p) dada la presencia de sismos inducidos sin tipificar.
+  
+### Propuestas de mejora — Martinez Gonzalez Irvin
+
+#### Propuesta 1. Módulo de Alertas en Tiempo Real y Notificaciones por Correo/Webhooks
+
+- **Limitación:** El sistema carece de un mecanismo de notificaciones automáticas ante eventos sísmicos de gran magnitud, obligando al usuario a consultar constantemente la aplicación.
+- **Cambio planteado:** Implementar un módulo de alertas que permita configurar un umbral de magnitud y un canal de notificación mediante correo electrónico o webhook.
+- **Cambios en el modelo de datos:** Crear la entidad `configuracion_alertas`, con los atributos `id_alerta`, `id_usuario`, `magnitud_minima`, `canal_notificacion` y `estado_activo`, estableciendo una relación de 1:N con la tabla de usuarios.
+- **Prueba de comprobación:** Registrar un evento sísmico que supere el umbral configurado y verificar que se genere la notificación correspondiente.
+- **Dificultad estimada:** Media.
+
+
+#### Propuesta 2. Tablero de Análisis Estadístico de Recurrencia y Tendencias Sísmicas
+
+- **Limitación:** El sistema carece de herramientas estadísticas avanzadas que permitan identificar patrones de actividad sísmica por meses o años.
+- **Cambio planteado:** Implementar un tablero con gráficas dinámicas de líneas y barras para analizar la frecuencia, recurrencia y tendencias de los eventos sísmicos.
+- **Cambios en el modelo de datos:** Crear una vista materializada en PostgreSQL denominada `vista_tendencias_anuales`, que almacene resultados agrupados por mes, año y rangos de magnitud, sin modificar las entidades principales.
+- **Prueba de comprobación:** Ejecutar consultas estadísticas sobre la vista materializada, comparar sus resultados con los registros originales y verificar el rendimiento de las consultas.
+- **Dificultad estimada:** Media.
+
+
+#### Propuesta 3. Módulo de Clasificación de Intensidad Mercalli y Estimación de Riesgo Estructural
+
+- **Limitación:** La magnitud de un sismo no proporciona por sí sola información suficiente sobre su intensidad percibida ni sobre sus posibles efectos en las construcciones.
+- **Cambio planteado:** Incorporar un clasificador de intensidad estimada basado en la escala de Mercalli Modificada, utilizando indicadores visuales de color verde, amarillo y rojo para representar posibles niveles de afectación.
+- **Cambios en el modelo de datos:** Agregar el atributo `intensidad_mercalli_estimada` de tipo VARCHAR y, en caso de no existir, `profundidad_km` de tipo INT dentro de la tabla `dim_sismos`.
+- **Prueba de comprobación:** Procesar eventos sísmicos con diferentes magnitudes y profundidades mediante un modelo de estimación adecuado y verificar que la clasificación corresponda con los criterios establecidos.
+- **Dificultad estimada originalmente:** baja
+
 
 ### Evidence for Partial 2
 
