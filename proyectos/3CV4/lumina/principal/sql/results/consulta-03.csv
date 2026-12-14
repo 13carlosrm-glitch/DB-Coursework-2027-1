@@ -1,0 +1,62 @@
+record_key,year,mag,catalogue_id,label,provider
+usgs-mx-historical~official19020419022400000,1902,7.5,usgs-mx-historical,Mexico region · paper snapshot,usgs
+usgs-mx-historical~official19020923201800000,1902,7.8,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-64f95468cba01c63ce9ef9b8-1,1902,7.5,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+ssn-mx-historical~ssn-local-fbcc0c71a71eb4e8d3c646fa-1,1902,7.7,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+ssn-mx-historical~ssn-local-3ebcd5d87bc23d61206d18cd-1,1903,7.6,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~iscgem16957951,1907,7.8,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-79531a1b9f61de89d0d900b5-1,1907,7.6,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+ssn-mx-historical~ssn-local-2ea87aed057bf03a30bdc90e-1,1908,7.5,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~iscgem16958045,1909,7.5,usgs-mx-historical,Mexico region · paper snapshot,usgs
+usgs-mx-historical~iscgem16958148,1911,7.6,usgs-mx-historical,Mexico region · paper snapshot,usgs
+usgs-mx-historical~iscgem16958175,1911,7.51,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-34d2a45a5df938d11ea69c0c-1,1911,7.6,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+ssn-mx-historical~ssn-local-29d659fbbdca1d7d73f0dad7-1,1911,7.5,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~iscgem913939,1915,7.7,usgs-mx-historical,Mexico region · paper snapshot,usgs
+usgs-mx-historical~iscgem908744,1928,7.99,usgs-mx-historical,Mexico region · paper snapshot,usgs
+usgs-mx-historical~iscgem908920,1928,7.51,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-b2766f557565090dfa34b9b7-1,1928,7.5,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+ssn-mx-historical~ssn-local-fb93638da98e56305887cf36-1,1928,7.6,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+ssn-mx-historical~ssn-local-a4d0ff9f4fee4f8835edac3c-1,1928,7.5,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~iscgem906564,1931,7.6,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-0a6032c9cc824f5eb8e1b2a6-1,1931,7.8,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~iscgem906183,1932,8.1,usgs-mx-historical,Mexico region · paper snapshot,usgs
+usgs-mx-historical~iscgem906234,1932,7.8,usgs-mx-historical,Mexico region · paper snapshot,usgs
+usgs-mx-historical~iscgem906247,1932,7.7,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-21e02f842b5c108f04633023-1,1932,8.2,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+ssn-mx-historical~ssn-local-6dfa36bce879e177bad018ca-1,1932,7.8,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~iscgem900764,1941,7.6,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-2784f905f292a36b9c5121cb-1,1941,7.6,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+ssn-mx-historical~ssn-local-ca322cbeb2f2a053c0b5e926-1,1942,7.9,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~iscgem886928,1957,7.6,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-257150bc82669fe6f0d8a965-1,1957,7.8,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~usp00000bf,1973,7.5,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-e5ea45355a1d5eea52768574-1,1973,7.6,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~usp0000ex3,1976,7.5,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-717abfd62a27cf734d3bf6c8-1,1976,7.5,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~usp0000xp7,1978,7.7,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-400fb365b2e58f395fa45cc8-1,1978,7.6,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~usp0000zbw,1979,7.6,usgs-mx-historical,Mexico region · paper snapshot,usgs
+usgs-mx-historical~usp0002jwe,1985,8.0,usgs-mx-historical,Mexico region · paper snapshot,usgs
+usgs-mx-historical~usp0002jyp,1985,7.6,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-1df5c2fe2815950a5391ae33-1,1985,8.1,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+ssn-mx-historical~ssn-local-975147b5d104b16241725aab-1,1985,7.6,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+nrcan-ca-historical~nrcan-local-79e2637fe4f0f6f2181530d9-1,1988,7.6,nrcan-ca-historical,Canada and surroundings · 1985–2019,nrcan
+usgs-mx-historical~usp00074vc,1995,8.0,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-08e872b32e8352d85578f58e-1,1995,8.0,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-mx-historical~usp0009f7v,1999,7.5,usgs-mx-historical,Mexico region · paper snapshot,usgs
+usgs-mx-historical~usp000bnyr,2003,7.6,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-3c50f3a6ad66a0149a30c3a9-1,2003,7.6,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+nrcan-ca-historical~nrcan-local-278bccc3713e93af6021dd9c-1,2012,7.7,nrcan-ca-historical,Canada and surroundings · 1985–2019,nrcan
+ssn-mx-historical~ssn-local-0810ba4db13d973f71d10344-1,2012,7.5,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+nrcan-ca-historical~nrcan-local-1bb7a91d44cab2a7c7dc355f-1,2013,7.5,nrcan-ca-historical,Canada and surroundings · 1985–2019,nrcan
+usgs-mx-historical~us2000ahv0,2017,8.2,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-3ec35ed592c96fcdf1d59319-1,2017,8.2,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-na-2020-2025~us60007idc,2020,7.7,usgs-na-2020-2025,North America · 2020–2025,usgs
+usgs-na-2020-2025~us7000asvb,2020,7.8,usgs-na-2020-2025,North America · 2020–2025,usgs
+usgs-na-2020-2025~us6000c9hg,2020,7.6,usgs-na-2020-2025,North America · 2020–2025,usgs
+usgs-na-2020-2025~ak0219neiszm,2021,8.2,usgs-na-2020-2025,North America · 2020–2025,usgs
+usgs-na-2020-2025~us7000i9bw,2022,7.6,usgs-na-2020-2025,North America · 2020–2025,usgs
+usgs-mx-historical~us7000i9bw,2022,7.6,usgs-mx-historical,Mexico region · paper snapshot,usgs
+ssn-mx-historical~ssn-local-92077fb37af89cbe196caaed-1,2022,7.7,ssn-mx-historical,Mexico · direct SSN · 1900–2026,ssn
+usgs-na-2020-2025~us7000pcdl,2025,7.6,usgs-na-2020-2025,North America · 2020–2025,usgs

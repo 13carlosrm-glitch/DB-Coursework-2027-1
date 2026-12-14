@@ -1,0 +1,14 @@
+flowchart LR
+  U["Browser<br/>(any network)"] -->|"HTTPS<br/>lumina-omega-lemon.vercel.app"| V
+  subgraph VERCEL["Vercel · public hosting, DNS and TLS"]
+    V["Edge network<br/>(entry point for Internet traffic)"] --> L["Laravel 12 · PHP 8.3<br/>Blade + Bootstrap 5 views<br/>routes: /catalogo, /registro, /pago"]
+  end
+  L -->|"PDO pgsql · TLS<br/>env vars DB_* (not in repo)"| N
+  subgraph NEON["Neon · managed cloud"]
+    N[("PostgreSQL<br/>usuarios, tipo_usuario, pagos,<br/>producciones, obras, autores,<br/>resenias, playlists, canciones")]
+  end
+  L -.->|"external links"| S["Spotify"]
+  subgraph DEV["Local development"]
+    D["VS Code · php artisan serve"] --> DP[("PostgreSQL in Docker")]
+  end
+  G["GitHub · Monse-Teran/lumina"] -->|"git push → build & deploy"| VERCEL

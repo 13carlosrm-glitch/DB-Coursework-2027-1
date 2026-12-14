@@ -1,0 +1,23 @@
+{
+  "total_records": 287936,
+  "queries": {
+    "consulta-01": {
+      "question": "SSN historical earthquakes with magnitude >= 7.0",
+      "algebra": "π record_key, time, year, mag, latitude, longitude (σ catalogue_id = 'ssn-mx-historical' ∧ mag ≥ 7.0 (records))",
+      "sql": "SELECT record_key, time, year, mag, latitude, longitude FROM records\nWHERE catalogue_id = 'ssn-mx-historical' AND mag >= 7.0 ORDER BY time;",
+      "rows": 88
+    },
+    "consulta-02": {
+      "question": "Earthquakes before 1950 with magnitude > 6.5, any catalogue",
+      "algebra": "π catalogue_id, record_key, year, mag, latitude, longitude (σ year < 1950 ∧ mag > 6.5 (records))",
+      "sql": "SELECT catalogue_id, record_key, year, mag, latitude, longitude FROM records\nWHERE year < 1950 AND mag > 6.5 ORDER BY year, catalogue_id;",
+      "rows": 159
+    },
+    "consulta-03": {
+      "question": "Earthquakes with magnitude >= 7.5 with their source catalogue",
+      "algebra": "π r.record_key, r.year, r.mag, c.catalogue_id, c.label, c.provider (ρ r (σ mag ≥ 7.5 (records)) ⋈ r.catalogue_id = c.catalogue_id ρ c (catalogs))",
+      "sql": "SELECT r.record_key, r.year, r.mag, c.catalogue_id, c.label, c.provider\nFROM (SELECT * FROM records WHERE mag >= 7.5) AS r\nJOIN catalogs AS c ON r.catalogue_id = c.catalogue_id ORDER BY r.year;",
+      "rows": 61
+    }
+  }
+}
