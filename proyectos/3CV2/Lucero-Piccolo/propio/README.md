@@ -1,4 +1,4 @@
-# Original project · PROJECT_NAME
+# Original project · SUPERMERCADO
 
 <!-- Replace the placeholder links and paths with your team's work. -->
 
@@ -18,7 +18,7 @@
 
 ## Partial 1
 
-- **Project idea.** Describe the problem, who it affects, and what your team proposes.
+- **Project idea.** It addresses a very common problem in retail and supermarkets: lack of inventory control, stock discrepancies, and difficulty tracking products, categories, suppliers, and sales operations. This directly affects store owners, employees, suppliers, and customers—causing stockouts, overstocking, slow checkout or restocking workflows, and unreliable records. Our team proposes a structured database system to centralize and standardize supermarket data, supporting reliable transactional operations and analytical reporting.
 - **Models.** Link the [ER diagram](ER_DIAGRAM_URL), [EER diagram](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL), including its tables, keys, and constraints. Explain how you preserved each generalization or specialization, including completeness and disjointness. Include the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script you ran](P1_SCHEMA_URL).
 - **Published landing page.** Link the [landing page on GitHub Pages](P1_LANDING_URL) and the [source tree at the revision submitted for this partial](P1_SOURCE_TREE_URL).
 
@@ -26,9 +26,9 @@
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships, and cardinalities in the domain |
-| [EER diagram](docs/img/parcial-1/02-eer.png) | Extended model elements and constraints |
-| [Relational model](docs/img/parcial-1/03-relacional.png) | Tables, keys, and correspondence with the EER model |
+| [ER diagram](docs/img/parcial-1/ModeloER.png) | Entities, relationships, and cardinalities in the domain |
+| [EER diagram](docs/img/parcial-1/ModeloEERI.jpg) | Extended model elements and constraints |
+| [Relational model](docs/img/parcial-1/relacional.jpg) | Tables, keys, and correspondence with the EER model |
 | [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
 
 ## Partial 2
