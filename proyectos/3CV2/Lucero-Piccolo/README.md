@@ -96,7 +96,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
     <img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white">
   </a>
   <a href="ASSIGNED_YOUTUBE_URL">
-    <img alt="Watch the assigned project demo on YouTube" src="https://youtu.be/aZWA_gxk1y4">
+    <img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
   </a>
 </p>
 
