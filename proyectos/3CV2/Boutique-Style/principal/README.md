@@ -1,4 +1,4 @@
-# Assigned project · PROJECT_NAME
+# Assigned project · Boutique-Style
 
 <!-- Replace the placeholder links and paths with your team's work. -->
 
@@ -18,8 +18,8 @@
 
 ## Partial 1
 
-- **Download.** Link the [original repository](UPSTREAM_URL) and the [commit or tag you downloaded](UPSTREAM_REVISION_URL). Link your [fork](FORK_URL) if you used one.
-- **Original reading.** Link the [original article](P1_ARTICLE_URL). Identify its title, authors, and DOI or publication source, cite it in APA 7, and explain the problem, data, model, and result your team identified.
+- **Download.** Link the [original repository](https://github.com/gabrielhuav/Seismic-Data-Visualization-System) and the [commit or tag you downloaded](https://github.com/gabrielhuav/Seismic-Data-Visualization-System/tree/main). Link your [fork](https://github.com/ValeAlonso-star/practica1-bd) if you used one.
+- **Original reading.** Link the [original article](https://doi.org/10.24275/AZC2026E1004). Villa Vargas, J. M., Hurtado Avilés, G., & Climent Hernández, J. A. (2026). *Cuando México tiembla: la historia contada por los datos*. AZCATL Revista de Divulgación en Ciencias, Ingeniería e Innovación, 4(6), 28-33. https://doi.org/10.24275/AZC2026E1004 — Aborda la dificultad para consultar e interpretar registros sísmicos mediante una interfaz visual que apoya la prevención y la investigación, utilizando datos CSV del Servicio Sismológico Nacional (SSN) y del INEGI (población y economía) procesados con Python para depurar valores vacíos, coordenadas inconsistentes y formatos incompatibles y cargados en PostgreSQL para relacionar epicentros con poblaciones cercanas.
 - **Reconstructed model.** Link the [EER domain model and its correspondence with the published schema](P1_EER_MAPPING_URL) if you documented them in the practices.
 
 ### Evidence for Partial 1
