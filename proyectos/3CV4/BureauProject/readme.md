@@ -17,9 +17,9 @@ Both projects were developed and documented throughout the three course partials
 
 | Team member | GitHub | Contribution |
 |---|---|---|
-| Carapia | [@Francesbran23](https://github.com/Francesbran23) | System foundation, database design, relational structure, and financial and operational dashboard development. |
-| Taylin | [@taylinjimenez69-rgb](https://github.com/taylinjimenez69-rgb) | Report testing, normalization documentation, citizen participation improvements, and system verification. |
-| Yerai | [@ruizyeraai-CD](https://github.com/ruizyeraai-CD)| Practices 9–11, deployment and service integration, financial analysis, and anomaly detection. |
+| Gonzalez Carapia Brandon Uziel | [@Francesbran23](https://github.com/Francesbran23) | System foundation, database design, relational structure, and financial and operational dashboard development. |
+| Jimenez Sanchez Taylin | [@taylinjimenez69-rgb](https://github.com/taylinjimenez69-rgb) | Report testing, normalization documentation, citizen participation improvements, and system verification. |
+| Castillo Ruiz Adair Yerai | [@ruizyeraai-CD](https://github.com/ruizyeraai-CD)| Practices 9–11, deployment and service integration, financial analysis, and anomaly detection. |
 
 
 
@@ -35,8 +35,8 @@ Both projects were developed and documented throughout the three course partials
 
 | Project | Type | Main technologies | Documentation |
 |---|---|---|---|
-| Bureau-Manager | Personal project | React 18, Node.js, Express, PostgreSQL, Neon, Vercel, Render, Resend | [Project README](propio/README.md) |
-| PublicMunicipalWorks_DWH | Assigned project | PostgreSQL 16, Python, Flask, Docker, Nginx, JavaScript | [Project README](principal/README.md) |
+| Bureau-Manager | Personal project | React 18, Node.js, Express, PostgreSQL, Neon, Vercel, Render, Resend | [Project README](https://github.com/Francesbran23/DB-Coursework-2027-1/blob/entrega/proyectos/3CV4/BureauProject/readme.md) |
+| PublicMunicipalWorks_DWH | Assigned project | PostgreSQL 16, Python, Flask, Docker, Nginx, JavaScript | [Project README](https://github.com/Francesbran23/DB-Coursework-2027-1/blob/entrega/proyectos/3CV4/BureauProject/Principal/README.md) |
 
 ### Repository Structure
 
@@ -64,14 +64,14 @@ TEAM_NAME/
 
 ---
 
-# Partial 1
+# Partials
 
-The first partial focused on identifying the original and assigned projects, understanding their requirements, and developing their corresponding database models.
+
 
 | Project | Documentation and evidence |
 |---|---|
 | [Personal Project – Bureau-Manager](https://github.com/Francesbran23/proyecto_condominios) | Project concept, problem statement, EER diagram, relational model, database structure, and public landing page. |
-| [Assigned Project – PublicMunicipalWorks_DWH](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/tree/main) | Original research article, source repository, downloaded project, dimensional model, and database architecture. |
+| [Assigned Project – PublicMunicipalWorks_DWH](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/main/README.md) | Original research article, source repository, downloaded project, dimensional model, and database architecture. |
 
 ## Personal Project – Bureau-Manager
 
