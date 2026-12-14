@@ -1,6 +1,6 @@
-# Database projects · TEAM_NAME
+# Database projects · Boutique Style
 
-Semester 2027-1 · GROUP · IPN · ESCOM
+Semester 2027-1 · GROUP 3CV2 · IPN · ESCOM
 
 <!-- Copy this file and both project folders to proyectos/GROUP/TEAM_NAME/. Replace the placeholders with your team's links and media. -->
 
