@@ -23,7 +23,7 @@ docker compose up --build
 ## Parcial 1
 
 - **Idea del proyecto.** Centraliza la gestión académica, financiera y operativa de una escuela primaria de alto volumen (6 grados, 18 grupos activos `1°A`–`6°C`, hasta 1,800 alumnos), eliminando inconsistencias de hojas de cálculo, empalmes de horarios docentes y pérdida de historial para dirección, docentes, padres y personal operativo.
-- **Modelos.** [Diagrama ER](docs/img/parcial-1/01-er.svg) · [Diagrama EER](docs/img/parcial-1/02-eer.png) · [Modelo relacional completo](docs/img/parcial-1/03-relacional.svg) · [Modelos editables](docs/modelos/) · [DDL base (`01`–`05`)](https://github.com/SebasTMC/Primer-Entrega-de-Proyecto/tree/main/practica6-8/migraciones).
+- **Modelos.** [Diagrama ER](docs/img/parcial-1/01-er.png) · [Diagrama EER](docs/img/parcial-1/02-eer.png) · [Modelo relacional completo](docs/img/parcial-1/03-relacional.png) · [Modelos editables](docs/modelos/) · [DDL base (`01`–`05`)](https://github.com/SebasTMC/Primer-Entrega-de-Proyecto/tree/main/practica6-8/migraciones).
   - **Generalización y especialización:**
     1. `PERSONAL` (`personal.puesto`): **total y disjunta** en 6 puestos mediante `NOT NULL CHECK (puesto IN (...))`, con especialización **parcial** hacia `docentes` para atributos académicos y titularidad de grupos.
     2. `USUARIOS` (`usuarios.rol`): **total y disjunta** en 7 roles mediante `usuarios_rol_check`, con enlaces **parciales y disjuntos** a `docentes` (`id_docente UNIQUE`) y `alumnos` (`id_alumno UNIQUE`).
@@ -34,9 +34,9 @@ docker compose up --build
 
 | Captura | Qué comprueba |
 | --- | --- |
-| [Diagrama ER](docs/img/parcial-1/01-er.svg) | Entidades, relaciones y cardinalidades del dominio |
+| [Diagrama ER](docs/img/parcial-1/01-er.png) | Entidades, relaciones y cardinalidades del dominio |
 | [Diagrama EER](docs/img/parcial-1/02-eer.png) | Elementos extendidos, jerarquías ISA y restricciones |
-| [Modelo relacional](docs/img/parcial-1/03-relacional.svg) | Tablas, claves y correspondencia con el EER |
+| [Modelo relacional](docs/img/parcial-1/03-relacional.png) | Tablas, claves y correspondencia con el EER |
 | [Landing pública](docs/img/parcial-1/04-landing-publica.png) | Portada publicada en GitHub Pages |
 
 ## Parcial 2
