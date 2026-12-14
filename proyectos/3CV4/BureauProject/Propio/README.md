@@ -31,7 +31,7 @@ Developed by **INOVA Software** for the Database Systems course (ESCOM-IPN, 2020
 
   The migration command reads `DATABASE_URL` from the environment, the root `.env.local`, or `back/.env`, and applies `database/neon-schema.sql`. A local PostgreSQL installation is not required when using the hosted Neon database.
 
-- **Submitted revision.** [Source code at the submitted commit or tag](https://github.com/Francesbran23/proyecto_condominios) [TO COMPLETE: exact commit or tag link].
+- **Submitted revision.** [Source code at the submitted commit or tag](https://github.com/Francesbran23/proyecto_condominios) 
 - **Public demo.**
   - [Public application (Vercel)](https://proyecto-condominios-g2jf.vercel.app/): sign-in, condominium, building, and apartment registration, tenant management, receipt creation, receipt lookup and filtering, payment status updates, PDF receipt downloads, and password recovery.
   - [Landing page (GitHub Pages)](https://francesbran23.github.io/practica3_1/): project overview, problem statement, team, diagrams, and repositories.
@@ -59,7 +59,7 @@ Developed by **INOVA Software** for the Database Systems course (ESCOM-IPN, 2020
   - **Problem:** She manually prepares numerous monthly receipts for each apartment to track and report payments. The process is lengthy and repetitive, taking approximately **28 hours per month**.
   - **Beneficiaries:** The property manager and, indirectly, the tenants, who receive clear and timely payment receipts.
   - **Proposal (scope):** Register condominiums, buildings, apartments, and tenants; generate receipts with an itemized breakdown of fees (regular, special, penalties, reserve fund, and previous outstanding balances); search and filter receipts by tenant, date, and category; mark payments as paid; download PDF receipts; and allow the administrator to recover their password.
-- **Models.** [ER diagram](ER_DIAGRAM_URL), [EER diagram (Peter Chen notation)](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL) [TO COMPLETE: links]. In addition, the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script](https://github.com/Francesbran23/proyecto_condominios/tree/main/database).
+- **Models.** [ER diagram](ER_DIAGRAM_URL), [EER diagram (Peter Chen notation)](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL)   and the [schema script](https://github.com/Francesbran23/proyecto_condominios/tree/main/database).
 
   The EER model includes a specialization, weak entities, aggregation, and derived attributes. The model was implemented in PostgreSQL (Neon), with an equivalent version in MySQL 8.0:
 
@@ -71,9 +71,9 @@ Developed by **INOVA Software** for the Database Systems course (ESCOM-IPN, 2020
   | Receipt | `recibo` table with references to the condominium, apartment, tenant, and administrator. `CHECK` constraints ensure consistency between `estado_pago` and `fecha_pago`. |
   | Payment Fee specialization | Each subtype has its own table (regular fee, special fee, penalty, reserve fund, and previous outstanding balances), with `monto >= 0` enforced by `CHECK`. The `total_pagado` table combines the five subtypes and the total amount. |
 
-  **Generalization/specialization.** The EER model defines the *Payment Fee* specialization as **total and disjoint**: every fee belongs to exactly one of the five subtypes. [TO COMPLETE: indicate whether the supertype was implemented as a table or absorbed into `recibo` and `total_pagado`, and where each rule is enforced (constraints, foreign keys, or application logic).]
+  **Generalization/specialization.** The EER model defines the *Payment Fee* specialization as **total and disjoint**: every fee belongs to exactly one of the five subtypes. [ indicate whether the supertype was implemented as a table or absorbed into `recibo` and `total_pagado`, and where each rule is enforced (constraints, foreign keys, or application logic).]
 
-- **Published landing page.** [Landing page on GitHub Pages](https://francesbran23.github.io/practica3_1/) and [source tree for this submission](P1_SOURCE_TREE_URL) [TO COMPLETE: link to the Midterm 1 commit].
+- **Published landing page.** [Landing page on GitHub Pages](https://francesbran23.github.io/practica3_1/) and [source tree for this submission](P1_SOURCE_TREE_URL) 
 
 ### Midterm 1 Evidence
 
@@ -105,10 +105,10 @@ The [architecture diagram](https://github.com/Francesbran23/proyecto_condominios
 ## Midterm 3
 
 - **Completed application.** [Final public application](https://proyecto-condominios-g2jf.vercel.app/) and [submitted revision](https://github.com/Francesbran23/proyecto_condominios). The main operations were tested over the Internet against the database: sign-in, receipt lookup and filtering, PDF receipt downloads, and private storage of a copy in **Neon Storage**. Password recovery is also included. This covers the data registration requirements from Midterm 2 and the model from Midterm 1 (hierarchy, tenants, receipts, and fee breakdown).
-- **Reproduction.** The main PostgreSQL schema is in [`database/neon-schema.sql`](https://github.com/Francesbran23/proyecto_condominios/blob/main/database/neon-schema.sql), and the migration command is `npm --prefix back run db:migrate`. The project also includes [queries and exercises for Practices 9, 10, and 11](https://github.com/Francesbran23/proyecto_condominios/blob/main/practica_9_10_11.md) and the [normalization and integrity report](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md). To reproduce the application locally, follow the installation steps above, configure valid environment variables, apply the schema, and run `npm start`. [TO COMPLETE: attach or identify the exact test data and screenshots/logs showing one successful operation and one rejected invalid operation.]
-- **Final models.** The models were corrected and updated in their [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions [TO COMPLETE: links]. [TO COMPLETE: explain how they correspond to the implemented schema.]
+- **Reproduction.** The main PostgreSQL schema is in [`database/neon-schema.sql`](https://github.com/Francesbran23/proyecto_condominios/blob/main/database/neon-schema.sql), and the migration command is `npm --prefix back run db:migrate`. The project also includes [queries and exercises for Practices 9, 10, and 11](https://github.com/Francesbran23/proyecto_condominios/blob/main/practica_9_10_11.md) and the [normalization and integrity report](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md). To reproduce the application locally, follow the installation steps above, configure valid environment variables, apply the schema, and run `npm start`. 
+- **Final models.** The models were corrected and updated in their [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions . 
 - **Demo.** [Full YouTube demo](ORIGINAL_YOUTUBE_URL) [TO COMPLETE: link; maximum 15 minutes]. If a single video covers both projects, link to the timestamp where this project begins.
-- **Additional completed work.** [TO COMPLETE, if applicable: SQL injection lab report and data cube evidence.]
+- **Additional completed work.** 
 
 ### Midterm 3 Evidence
 
@@ -118,7 +118,7 @@ The [architecture diagram](https://github.com/Francesbran23/proyecto_condominios
 | [Registration](docs/img/parcial-3/02-registro.png) | Successful submission of a record |
 | [Lookup](docs/img/parcial-3/03-consulta.png) | Receipt list with filters by tenant, date, and category |
 | [Report](docs/img/parcial-3/04-reporte.png) | “Payment Receipt” showing the fee breakdown and total amount due |
-| [Validation](docs/img/parcial-3/05-validacion.png) | [TO COMPLETE: a rule verified using test data. Suggestion: PDF download with a private copy in Neon Storage, or rejection of an invalid operation] |
+| [Validation](docs/img/parcial-3/05-validacion.png) | |
 
 ## Contributions and Credits
 
