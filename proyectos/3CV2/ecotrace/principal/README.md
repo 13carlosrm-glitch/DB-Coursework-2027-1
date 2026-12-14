@@ -17,7 +17,7 @@ Repository revision, downloaded project setup, and dimensional warehouse tables.
 
 Original Paper: [["Territorial Information Retrieval from Heterogeneous Open Data through the Construction of a Data Warehouse for Water Management in Mexico City"]](./Paper_38_1.pdf)
 
-Evidence: [Partial 1 PDF](./parcial-1/Parcial-1-Proyecto-asignado-Agua-CDMX.pdf)
+Evidence: [Partial 1 PDF](proyectos/3CV2/ecotrace/principal/principal/parcial-1/Parcial-1-Proyecto-asignado-Agua-CDMX.pdf)
 
 ## Partial 2
 
