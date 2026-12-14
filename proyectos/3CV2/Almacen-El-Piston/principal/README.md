@@ -14,9 +14,9 @@
 
   docker compose -f lakehouse/compose.yml up -d
   python -m venv lakehouse/.venv
-  lakehouse\.venv\Scripts\python -m pip install -r lakehouse/requeriments.txt
+  lakehouse\.venv\Scripts\python -m pip install -r lakehouse/requirements.txt
 
-lakehouse/-venv/Scripts/python lakehouse/etl/ejecutar.py
+lakehouse/.venv/Scripts/python lakehouse/etl/ejecutar.py
 ```
 - **Submitted revision.** Link the [fork at the submitted commit or tag](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/) · Upstream repository: [`gabrielhuav/PublicMunicipalWorks_IJCOPI`](https://github.com/gabrielhuav/PublicMunicipalWorks_IJCOPI) (Partial 1 baseline from [`gabrielhuav/PublicMunicipalWorks_DWH`](https://github.com/gabrielhuav/PublicMunicipalWorks_DWH) at commit `59a0f9d96f6def17b3f9cb109bc37314a48c2cb6`).
 - **Public demo.** Link [GitHub Pages](https://gabrielhuav.github.io/PublicMunicipalWorks_IJCOPI/). Analytical queries, referential integrity checks, and schema improvements requiring live DBMS execution are reproduced locally via Docker/PostgreSQL 16 using [`scripts-carga-asignado.sql`](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica4/proyecto-asignado/scripts-carga-asignado.sql), [`consultas-almacen.sql`](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica9-12/consultas/consultas-almacen.sql), and the migration scripts in `Fork-PublicMunicipalWorks_IJCOPI`.
@@ -41,7 +41,7 @@ lakehouse/-venv/Scripts/python lakehouse/etl/ejecutar.py
 | Screenshot | What it verifies |
 | --- | --- |
 | ![Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors, and Springer publication source |
-| ![Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Upstream repository location and downloaded commit `59a0f9d` |
+| ![Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Upstream repository location |
 | ![Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files cloned on the team's local machine |
 | ![Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Star-schema DDL and data definitions matching the article |
 
@@ -63,39 +63,37 @@ lakehouse/-venv/Scripts/python lakehouse/etl/ejecutar.py
 | Screenshot | What it verifies |
 | --- | --- |
 | ![Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Identity and version of the extended IJCOPI manuscript used |
-| [Repository cloned by Kazuto834](docs/img/parcial-2/clon-Kazuto834.png) | Repository cloned on Mario Garcia Castillo's computer |
-| [Repository cloned by [DANAET_GITHUB_USER]](docs/img/parcial-2/clon-[DANAET_GITHUB_USER].png) | Repository cloned on Danaet Montserrath González Martínez's computer |
-| [Repository cloned by [DIEGO_GITHUB_USER]](docs/img/parcial-2/clon-[DIEGO_GITHUB_USER].png) | Repository cloned on Diego Islas Ramirez's computer |
-| [Relational algebra query 1](docs/img/parcial-2/consulta-01.png) | Executed algebraic expression 1, operator tree, and SQL result |
-| [Relational algebra query 2](docs/img/parcial-2/consulta-02.png) | Executed algebraic expression 2, operator tree, and SQL result |
-| [Relational algebra query 3](docs/img/parcial-2/consulta-03.png) | Executed algebraic expression 3, operator tree, and SQL result |
-| [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | Warehouse star schema and normal form analysis of dimension tables |
+| ![Repository cloned by Kazuto834](docs/img/parcial-2/clon-Kazuto834.png) | Repository cloned on Mario Garcia Castillo's computer |
+| ![Repository cloned by [DANAET_GITHUB_USER]](docs/img/parcial-2/clon-[DANAET_GITHUB_USER].png) | Repository cloned on Danaet Montserrath González Martínez's computer |
+| ![Repository cloned by DiegoIslasRamirez](docs/img/parcial-2/clon-DiegoIslasRamirez.png) | Repository cloned on Diego Islas Ramirez's computer |
+| ![Relational algebra query 1](docs/img/parcial-2/consulta-01.png) | Executed algebraic expression 1, and SQL result |
+| ![Relational algebra query 2](docs/img/parcial-2/consulta-02.png) | Executed algebraic expression 2, and SQL result |
+| ![Relational algebra query 3](docs/img/parcial-2/consulta-03.png) | Executed algebraic expression 3, and SQL result |
+| ![Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | Warehouse star schema and normal form analysis of dimension tables |
 
 ## Partial 3
 
 - **Implementation.** Built directly upon the Partial 2 proposals on [`Fork-PublicMunicipalWorks_IJCOPI`](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI). Each improvement is linked to its originating issue, implementing commit, and verification test in the table below.
 - **Verification.** Comparable synthetic warehouse datasets ([`carga-asignado.md`](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica4/proyecto-asignado/carga-asignado.md)) were executed before and after applying the DDL/trigger migrations to verify that audit logs, cost-overrun alerts, and role-based permissions operate accurately without breaking existing analytical roll-ups.
-- **Final models.** Link both the [editable](docs/diagramas/) and [exported](docs/diagramas/modelo-final-asignado.png) versions of the extended star schema. The new audit, alert, and RBAC tables map directly to the migration scripts in [`Fork-PublicMunicipalWorks_IJCOPI`](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/tree/[SUBMITTED_FORK_COMMIT]).
-- **Demo.** Link the [submitted revision](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/tree/[SUBMITTED_FORK_COMMIT]), the [complete project demo on YouTube]([YOUTUBE_DEMO_URL]) (within 15 minutes; starts at `15:00` if using a shared video for both projects), and the [analytical queries (`consultas-almacen.sql`)](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica9-12/consultas/consultas-almacen.sql) comparing results with the IJCOPI manuscript. Includes work through Practice 12.
+- **Final models.** Link the [exported](docs/diagramas/modelo-final-asignado.png) version of the extended star schema. The new audit, alert, and RBAC tables map directly to the migration scripts in `Fork-PublicMunicipalWorks_IJCOPI`.
+- **Demo.** Link the [submitted revision](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/), the [complete project demo on YouTube](https://www.youtube.com/watch?v=Yqqzslec6c0), and the [analytical queries (`consultas-almacen.sql`)](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica9-12/consultas/consultas-almacen.sql) comparing results with the IJCOPI manuscript. Includes work through Practice 12.
 - **Completed extras.** Covered within the dimensional warehouse analytical window functions (`ROLLUP`/window aggregations in `consultas-almacen.sql`) and RBAC least-privilege hardening.
 
 ### Evidence for Partial 3
 
-| Proposed improvement | Implementation | Screenshot | Verification |
-| --- | --- | --- | --- |
-| [Issue #1 · Financial movement audit log](https://github.com/Kazuto834/BD-Practica-2/issues/1) | [Commit [IMPROVEMENT_1_COMMIT]](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commit/[IMPROVEMENT_1_COMMIT]) | [Result of improvement 1](docs/img/parcial-3/mejora-01.png) | [Before-and-after SQL test]([IMPROVEMENT_1_TEST_URL]) |
-| [Issue #7 · Cost-variation alerts & payment freeze](https://github.com/Kazuto834/BD-Practica-2/issues/8) | [Commit [IMPROVEMENT_2_COMMIT]](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commit/[IMPROVEMENT_2_COMMIT]) | [Result of improvement 2](docs/img/parcial-3/mejora-02.png) | [Before-and-after SQL test]([IMPROVEMENT_2_TEST_URL]) |
-| [Issue #4 · Role-based access control](https://github.com/Kazuto834/BD-Practica-2/issues/4) | [Commit [IMPROVEMENT_3_COMMIT]](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commit/[IMPROVEMENT_3_COMMIT]) | [Result of improvement 3](docs/img/parcial-3/mejora-03.png) | [Before-and-after SQL test]([IMPROVEMENT_3_TEST_URL]) |
-
-[Automated checks](https://github.com/Kazuto834/BD-Practica-4a12/tree/main/.github/workflows), when available.
+| Proposed improvement | Implementation | Screenshot |
+| --- | --- | --- |
+| [Issue #1 · Financial movement audit log](https://github.com/Kazuto834/BD-Practica-2/issues/1) | [Commit adaede9](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commit/adaede9c24ca9e70f38c9ac4a7786acba14fa1e3) | ![Result of improvement 1](docs/img/parcial-3/mejora-01.png) |
+| [Issue #7 · Cost-variation alerts & payment freeze](https://github.com/Kazuto834/BD-Practica-2/issues/8) | [Commit ccf88d9](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commit/ccf88d9eb258667f08b6b1bb0d0b75147b1175ad) | ![Result of improvement 2](docs/img/parcial-3/mejora-02.png) |
+| [Issue #4 · Role-based access control](https://github.com/Kazuto834/BD-Practica-2/issues/4) | [Commit 8edbee0](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commit/8edbee0959c53f9a8c2cc3881f637a084068ada7) | ![Result of improvement 3](docs/img/parcial-3/mejora-03.png) |
 
 ## Contributions and credits
 
 | Team member | Contribution | Evidence |
 | --- | --- | --- |
 | Garcia Castillo Mario (`2025630545`) | Partials 1–3: Docker warehouse setup, EER reconstruction, relational algebra queries, financial audit log implementation (#1) | [Commits](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commits?author=Kazuto834) |
-| González Martínez Danaet Montserrath (`2025630554`) | Partials 1–3: Article synthesis, dimensional normalization analysis, cost-variation alert & payment freeze implementation (#7) | [Commits](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commits?author=[DANAET_GITHUB_USER]) |
-| Islas Ramirez Diego (`2025630905`) | Partials 1–3: EER-to-schema mapping, warehouse referential integrity audit, RBAC security implementation (#4) | [Commits](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commits?author=[DIEGO_GITHUB_USER]) |
+| González Martínez Danaet Montserrath (`2025630554`) | Partials 1–3: Article synthesis, dimensional normalization analysis, cost-variation alert & payment freeze implementation (#7) | [Commits](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commits?author=Ouh-danikalo) |
+| Islas Ramirez Diego (`2025630905`) | Partials 1–3: EER-to-schema mapping, warehouse referential integrity audit, RBAC security implementation (#4) | [Commits](https://github.com/Kazuto834/Fork-PublicMunicipalWorks_IJCOPI/commits?author=DiegoIslasRamirez) |
 
 - **Credits & licenses.** Original Municipal Public Works Data Warehouse (`PublicMunicipalWorks_DWH` and `PublicMunicipalWorks_IJCOPI`) created by U. González Casiano, M. T. Maldonado Mejía, and G. Hurtado Avilés (`gabrielhuav`). Reused and extended under the upstream repository license terms.
 - **Generative AI disclosure.** Generative AI coding assistants were used to help draft SQL migration templates and Markdown documentation. All queries, schema modifications, and before-and-after verification tests were reviewed and executed locally on PostgreSQL 16 by the team members.

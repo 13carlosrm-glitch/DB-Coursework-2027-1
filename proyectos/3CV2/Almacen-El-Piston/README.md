@@ -86,16 +86,15 @@ Geospatial dimensional data warehouse for monitoring municipal public works (`Pu
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)]([\[COMPLETAR_URL_YOUTUBE_ASIGNADO\]](https://youtu.be/Yqqzslec6c0))
-
+[![Assigned project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/Yqqzslec6c0)
 [Watch the assigned project demo on YouTube](https://youtu.be/Yqqzslec6c0) *(Timestamp: `43:20` – `1:15:18`)*
 
 ### Gallery · Partial 3
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of implemented improvement 1](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement 1 · [Before-and-after verification](principal/README.md#verification) |
-| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | [![Result of implemented improvement 2](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Implemented improvement 2 · [Before-and-after verification](principal/README.md#verification) |
-| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | [![Result of implemented improvement 3](principal/docs/img/parcial-3/mejora-03.png)](principal/docs/img/parcial-3/mejora-03.png)<br>Implemented improvement 3 · [Before-and-after verification](principal/README.md#verification) |
+| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of implemented improvement 1](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement |
+| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | [![Result of implemented improvement 2](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Implemented improvement |
+| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | [![Result of implemented improvement 3](principal/docs/img/parcial-3/mejora-03.png)](principal/docs/img/parcial-3/mejora-03.png)<br>Implemented improvement |
 | [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | |
 | [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
