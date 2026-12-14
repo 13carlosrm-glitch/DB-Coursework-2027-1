@@ -53,7 +53,7 @@
     * **Limitación:** Los datos filtrados en pantalla no se pueden descargar directamente para análisis estadístico externo (Python, R, Excel) ni para reportes institucionales.
     * **Cambio planteado:** Agregar un filtro por rango de fechas y magnitudes con botón de exportación que genere archivos CSV (datos crudos) o PDF (resumen gráfico con histogramas de magnitud y mapas de distribución), junto con una bitácora `reportes_generados` (`id_reporte`, `id_usuario`, `fecha_generacion`, `parametros_filtro`, `formato`).
     * **Prueba de comprobación:** Aplicar un filtro de fechas y magnitudes, ejecutar la exportación en CSV y en PDF, verificar que el archivo descargado contenga los registros/resumen correspondientes al filtro y confirmar que se inserte el registro de descarga en `reportes_generados`.
-   
+ * **Propuestas PEREZ MATEOS EVELYN YAMILET** 
     * **Propuesta 1- Sistema de Alertas de Daños y Reportes Ciudadanos en Tiempo Real:**
     * **Problema que atiende:** Tras un sismo, el almacén de datos actual descarta los reportes intermedios y las observaciones comunitarias, perdiendo trazabilidad sobre los daños.
     * **Cambios en el modelo de datos:** Nueva Entidad: Reporte_Ciudadano (id_reporte_ciudadano [PK], fecha_hora, nivel_severidad, descripcion, fotografia_url).
