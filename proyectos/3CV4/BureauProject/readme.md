@@ -1,107 +1,150 @@
-# Database projects · TEAM_NAME
+# Database Projects · INOVA Software
 
-Semester 2027-1 · GROUP · IPN · ESCOM
+**Semester 2027-1 · Group 3CV4 · IPN · ESCOM**
 
-<!-- Copy this file and both project folders to proyectos/GROUP/TEAM_NAME/. Replace the placeholders with your team's links and media. -->
+This repository documents the academic work developed by **INOVA Software** for the Database Systems course at the Escuela Superior de Cómputo (ESCOM), Instituto Politécnico Nacional (IPN).
 
-<p align="center">
-  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
-</p>
+The portfolio contains two projects:
 
-Format reference · [Android coursework repository](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1) · [Android project README example](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/blob/main/plantillas/README_PROYECTO.md)
+1. **Personal Project – Bureau-Manager:** A condominium management system designed to manage condominiums, buildings, apartments, tenants, payment receipts, and financial information.
+2. **Assigned Project – PublicMunicipalWorks_DWH:** A dimensional data warehouse for geospatial monitoring, financial analysis, and citizen participation in municipal public works.
+
+Both projects were developed and documented throughout the three course partials, including database modeling, relational design, implementation, deployment, testing, and documentation.
+
+---
+
+## Team Members
 
 | Team member | GitHub | Contribution |
-| --- | --- | --- |
-| FULL_NAME | [@GITHUB_USER](https://github.com/GITHUB_USER) | CONTRIBUTION |
+|---|---|---|
+| Carapia | [@Francesbran23](https://github.com/Francesbran23) | System foundation, database design, relational structure, and financial and operational dashboard development. |
+| Taylin | GitHub account pending | Report testing, normalization documentation, citizen participation improvements, and system verification. |
+| Yerai | GitHub account pending | Practices 9–11, deployment and service integration, financial analysis, and anomaly detection. |
 
-[Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
+**Team:** INOVA Software  
+**Group:** 3CV4  
+**Institution:** Escuela Superior de Cómputo – IPN  
+**Semester:** 2027-1
 
-## Partial 1
+[Team pull request](TEAM_PR_URL) — Pending link. Each team member must submit the same pull request URL through their respective Classroom assignment.
 
-| Project | Evidence |
-| --- | --- |
-| [Original project · PROJECT_NAME](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · PROJECT_NAME](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+---
 
-### Gallery · Partial 1
+## Project Overview
 
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram | [![Title and authors of the original article](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Original article with title, authors, and DOI or source |
-| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Original repository and downloaded revision |
-| [![Complete relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Downloaded folder |
-| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Source, data, or schema in the repository or article |
+| Project | Type | Main technologies | Documentation |
+|---|---|---|---|
+| Bureau-Manager | Personal project | React 18, Node.js, Express, PostgreSQL, Neon, Vercel, Render, Resend | [Project README](propio/README.md) |
+| PublicMunicipalWorks_DWH | Assigned project | PostgreSQL 16, Python, Flask, Docker, Nginx, JavaScript | [Project README](principal/README.md) |
 
-## Partial 2
+### Repository Structure
 
-| Project | Evidence |
-| --- | --- |
-| [Original project · PROJECT_NAME](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](P2_ARCHITECTURE_URL) |
-| [Assigned project · PROJECT_NAME](principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+```text
+TEAM_NAME/
+│
+├── README.md
+│
+├── propio/
+│   ├── README.md
+│   └── docs/
+│       └── img/
+│           ├── parcial-1/
+│           ├── parcial-2/
+│           └── parcial-3/
+│
+└── principal/
+    ├── README.md
+    └── docs/
+        └── img/
+            ├── parcial-1/
+            ├── parcial-2/
+            └── parcial-3/
+```
 
-### Gallery · Partial 2
+---
 
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
-| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](principal/docs/img/parcial-2/clon-GITHUB_USER.png)](principal/docs/img/parcial-2/clon-GITHUB_USER.png)<br>Clone on GITHUB_USER's PC |
-| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result |
-| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
+# Partial 1
 
-<!-- Add one clone capture per member and the captures for all relational algebra queries and their results. -->
+The first partial focused on identifying the original and assigned projects, understanding their requirements, and developing their corresponding database models.
 
-## Partial 3
+| Project | Documentation and evidence |
+|---|---|
+| [Personal Project – Bureau-Manager](propio/README.md#midterm-1) | Project concept, problem statement, EER diagram, relational model, database structure, and public landing page. |
+| [Assigned Project – PublicMunicipalWorks_DWH](principal/README.md#partial-1) | Original research article, source repository, downloaded project, dimensional model, and database architecture. |
 
-Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
+## Personal Project – Bureau-Manager
 
-### Original project · PROJECT_NAME
+**Project objective:**
 
-<!-- Explain what the finished application does and what the team contributed. -->
+Develop a condominium administration system to simplify the management of residential properties and automate the generation of monthly payment receipts.
 
-<p>
-  <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="ORIGINAL_APP_URL"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
-  <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
-</p>
+The project addresses the administrative workload involved in managing multiple condominiums, buildings, apartments, tenants, and payment records.
 
-[Team contributions](ORIGINAL_CONTRIBUTIONS_URL) · [GitHub Pages](ORIGINAL_PAGES_URL)
+The database design includes:
 
-#### Demo video
+- Condominium, building, and apartment hierarchy.
+- Tenant and administrator management.
+- Payment receipt registration.
+- Payment fee specialization.
+- Referential integrity and database constraints.
+- EER and relational modeling.
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
+**Main evidence:**
 
-[Watch the original project demo on YouTube](ORIGINAL_YOUTUBE_URL)
+| Evidence | Description |
+|---|---|
+| ER diagram | Initial entity-relationship model. |
+| EER diagram | Extended model with specialization, weak entities, aggregation, and derived attributes. |
+| Relational model | Tables, primary keys, foreign keys, and relationships. |
+| Public landing page | Published project overview. |
 
-### Assigned project · PROJECT_NAME
+**Project documentation:** [Bureau-Manager – Partial 1](propio/README.md#midterm-1)
 
-<!-- Explain what the assigned project does and which improvements the team implemented. -->
+## Assigned Project – PublicMunicipalWorks_DWH
 
-<p>
-  <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ASSIGNED_SOURCE_TREE_URL"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="ASSIGNED_PAGES_URL"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
-  <a href="ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
-</p>
+**Project objective:**
 
-[Team contributions](ASSIGNED_CONTRIBUTIONS_URL)
+Study and reconstruct a dimensional data warehouse designed to monitor municipal public works through geographical, financial, and administrative information.
 
-#### Demo video
+The project is based on the original research article:
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](ASSIGNED_YOUTUBE_URL)
+*A Dimensional Data Warehouse for Geospatial Monitoring of Municipal Public Works, with an Evolution Path Toward a Lakehouse Architecture.*
 
-[Watch the assigned project demo on YouTube](ASSIGNED_YOUTUBE_URL)
+Original authors:
 
-### Gallery · Partial 3
+- Uriel González Casiano.
+- Marco Tulio Maldonado Mejía.
+- Gabriel Hurtado Avilés.
 
-| Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
-| --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
-| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | |
-| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
-| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | |
-| [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
+Institution: Escuela Superior de Cómputo, Instituto Politécnico Nacional.
 
-<!-- Use five different features or states that show your final public application working. Repeat the assigned project entry for every implemented improvement. -->
+Publication: ICOKG 2026.
+
+The project includes:
+
+- An operational database and a dimensional warehouse.
+- 10 dimensions and 2 fact tables.
+- Slowly Changing Dimensions (SCD) Types 0, 1, and 2.
+- Analytical views and database triggers.
+- Historical, financial, and geographical analysis.
+
+**Main evidence:**
+
+| Evidence | Description |
+|---|---|
+| Original research article | Identifies the authors and research proposal. |
+| Original repository | Shows the source project and its history. |
+| Downloaded project | Documents the local project files. |
+| Warehouse architecture | Shows the operational and analytical database structure. |
+
+**Project documentation:** [PublicMunicipalWorks_DWH – Partial 1](principal/README.md#partial-1)
+
+## Gallery – Partial 1
+
+The following gallery follows the evidence organization specified for both projects.
+
+| Personal Project – Bureau-Manager | Assigned Project – PublicMunicipalWorks_DWH |
+|---|---|
+| ![ER diagram](propio/docs/img/parcial-1/01-er.png) | ![Original article](principal/docs/img/parcial-1/01-articulo-original.png) |
+| ER diagram | Original research article |
+| ![EER diagram](propio/docs/img/parcial-1/02-eer.png) |
