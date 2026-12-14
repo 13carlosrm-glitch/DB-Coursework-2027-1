@@ -18,7 +18,7 @@
 
 ## Partial 1
 
-<<<<<<< HEAD
+<<<<<<< 
 - **Download.** Link the [original repository](https://github.com/gabrielhuav/Data_Warehouse_static) and the [commit or tag you downloaded](https://github.com/LuceroPenaPiccoloAmendola/Data_Warehouse_static/tags). Link your [fork](https://github.com/LuceroPenaPiccoloAmendola/Data_Warehouse_static) if you used one.
 >>>>>>> 
 - **Original reading.** Link the [original article](https://drive.google.com/drive/folders/1RLz5NjNSt2c0lkzcqEa5C5PJ8cML2wi7). Identify its title, authors, and DOI or publication source, cite it in APA 7, and explain the problem, data, model, and result your team identified.
