@@ -13,7 +13,7 @@ Semester 2027-1 · Group 3CV2 · Computer Systems Engineering · IPN · ESCOM
 | Sánchez Rodríguez Santiago | [@tiagosanchezrod-ux](https://github.com/tiagosanchezrod-ux) | Original project (EcoTrace E-Waste): initial landing page, ER/EER/relational models, local PostgreSQL + Docker setup, Node.js/Express REST API on Render, GitHub Pages deployment, Neon schema and queries, architecture diagram, and demo video |
 | Casasola Avalos Diana Valeria | [@val0444](https://github.com/val0444) | Original project (EcoTrace E-Waste): recycling plant interview, ER/EER/relational modeling, normalization (1FN–FNBC) and RelaX analysis, and presentation documentation |
 
-**Team pull request:** the URL is added here once the pull request is open. Each student pastes it in their own Classroom submission.
+**Team pull request:** https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/3 (each student pastes it in their own Classroom submission).
 
 ## Partial 1
 
