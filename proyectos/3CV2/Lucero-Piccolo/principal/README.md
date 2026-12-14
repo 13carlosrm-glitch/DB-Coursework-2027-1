@@ -47,7 +47,7 @@
 | --- | --- |
 | [Updated article](docs/img/parcial-2/01-articulo-actualizado.jpeg) | Identity and version of the manuscript used |
 | [Repository cloned by GITHUB_USER](docs/img/parcial-2/clon-GITHUB_USER.jpeg) | Repository cloned on this team member's own computer |
-| [Relational algebra query and result](docs/img/parcial-2/consulta-01.jpeg) | Executed expression and its result |
+| [Relational algebra query and result](docs/img/parcial-2/consulta-01.jpg) | Executed expression and its result |
 | [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.jpeg) | Project schema or analysis of the normal forms |
 
 Include one clone screenshot per team member and screenshots of the relational algebra queries and their results.
