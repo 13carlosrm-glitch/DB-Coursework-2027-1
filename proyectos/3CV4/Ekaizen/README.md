@@ -32,24 +32,22 @@ Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 | [![EER diagram](../Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png)](../Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png)<br>EER diagram | [![Original repository and revision](../Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png)](../Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png)<br>Original repository and downloaded revision |
 | [![Complete relational model](../Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png)](../Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png)<br>Complete relational model | [![Downloaded local project folder](../Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png)](../Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png)<br>Downloaded folder |
 | [![Public landing page](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)<br>Public landing page | [![Source, data, or schema](../Ekaizen/propio/docs/img/parcial-1/conexionBD.png)](../Ekaizen/propio/docs/img/parcial-1/conexionBD.png)<br>Source, data, or schema in the repository or article |
-
+.
 ## Partial 2
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · PROJECT_NAME](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](P2_ARCHITECTURE_URL) |
-| [Assigned project · PROJECT_NAME](principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+| [Original project · Ekaizen](../Ekaizen/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](../Ekaizen/propio/docs/img/parcial-2/arquitectura.png) |
+| [Assigned project · Sismos](../Ekaizen/propio/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
 
 ### Gallery · Partial 2
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
-| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](principal/docs/img/parcial-2/clon-GITHUB_USER.png)](principal/docs/img/parcial-2/clon-GITHUB_USER.png)<br>Clone on GITHUB_USER's PC |
-| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result |
-| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
-
-<!-- Add one clone capture per member and the captures for all relational algebra queries and their results. -->
+| [![Entry screen of the public application](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)<br>Entry screen of the public application | [![Updated manuscript](../Ekaizen/propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png)](01-articulo-actualizado-sismos.png)<br>Updated manuscript |
+| [![Test record submitted through the public application](../Ekaizen/propio/docs/img/parcial-2/test_app.png)](../Ekaizen/propio/docs/img/parcial-2/test_app.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](../Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png)](../Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png)<br>Clone on @AndriuxGzX PC |
+| [![Backend connection to the DBMS](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](../Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png)](../Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png)<br>Relational algebra query and result |
+| [![SELECT shows the same test record](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
 
 ## Partial 3
 
@@ -60,7 +58,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 <!-- Explain what the finished application does and what the team contributed. -->
 
 <p>
-  <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
+  <a href="../Ekaizen/propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="ORIGINAL_APP_URL"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
   <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
