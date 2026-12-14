@@ -137,25 +137,41 @@ The [architecture diagram](https://github.com/Francesbran23/proyecto_condominios
 | ![Public entry screen](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_inicio.png) | Access to the final system (Bureau-Manager login screen) |
 | ![Registration](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_registro_condom.png) | Successful submission of a record |
 | ![Lookup](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_funcionmes.png) | Receipt list with filters by tenant, date, and category |
-| ![Report](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/recibo) | “Payment Receipt” showing the fee breakdown and total amount due |
+| ![Report](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/recibo.png) | “Payment Receipt” showing the fee breakdown and total amount due |
 
 
 ## Contributions and Credits
 
-| Team member | Contribution | Evidence |
+Bureau-Manager was developed collaboratively by the members of **INOVA Software**. Each team member contributed to a different part of the project, including the initial system and database structure, the integration of online services, academic practice work, documentation, and functional testing.
+
+### Individual Contributions
+
+| Team member | Contributions | Related project work |
 | --- | --- | --- |
-| Carapia | [TO CONFIRM WITH THE TEAM: describe the specific design, database, frontend, backend, documentation, or testing tasks completed by this member, and identify the midterm(s).] | [Add the member's commits, pull requests, files, diagrams, or other verifiable work.] |
-| Yerai | [TO CONFIRM WITH THE TEAM: describe the specific design, database, frontend, backend, documentation, or testing tasks completed by this member, and identify the midterm(s).] | [Add the member's commits, pull requests, files, diagrams, or other verifiable work.] |
-| Taylin | [TO CONFIRM WITH THE TEAM: describe the specific design, database, frontend, backend, documentation, or testing tasks completed by this member, and identify the midterm(s).] | [Add the member's commits, pull requests, files, diagrams, or other verifiable work.] |
+| **Carapia** | Developed the foundation of the system and worked on the database structure. This included organizing the data model and establishing the tables and relationships required to manage condominiums, buildings, apartments, tenants, administrators, and payment receipts. | Initial system foundation; database model and schema; relational structure and database implementation. |
+| **Yerai** | Completed the work corresponding to the last three course practices (Practices 9, 10, and 11). Also worked on connecting and integrating the project's online services, including Vercel, Resend, and Neon, supporting the deployment of the application, database connectivity, and transactional email functionality. | Practices 9–11; deployment and service integration; connection between the application, Neon, and Resend. |
+| **Taylin** | Performed tests on the system's reports, checking their operation and the information presented. Also prepared part of the documentation for the normalization practices, contributing to the explanation of the database organization and normalization work. | Report testing; normalization-practice documentation. |
 
-**Collaboration and evidence note.** The public Git history may not show every task completed by every team member. Work carried out outside GitHub should be identified transparently and supported, where possible, with the corresponding files, diagrams, messages, screenshots, or submission records. If email access or communication problems genuinely affected the team's coordination or the preservation of evidence, describe that circumstance briefly and accurately; do not present it as a technical explanation for missing commits or attribute undocumented work to a specific person.
+### Collaborative Development
 
-Credits: [TO COMPLETE: identify any external data sources, reused code, and applicable licenses]. [TO COMPLETE: disclose the use of generative AI tools, if applicable.]
+In addition to their individual responsibilities, the team worked toward integrating the components required for the complete condominium management system. The project includes:
 
+- Registration and management of condominiums, buildings, apartments, and tenants.
+- Database design and implementation, including tables, relationships, keys, and integrity constraints.
+- Backend operations for authentication and data management (CRUD).
+- Receipt creation, lookup, and filtering.
+- Payment-status updates and PDF receipt generation and downloads.
+- Private storage for PDF documents using Neon Object Storage.
+- Transactional email functionality through Resend.
+- Application deployment with a React frontend on Vercel, an Express/Node.js backend on Render, and PostgreSQL hosted on Neon.
+- Academic documentation, database diagrams, normalization work, and evidence for the course practices.
 
-**Collaboration and evidence note.** The public Git history may not show every task completed by every team member. Work carried out outside GitHub should be identified transparently and supported, where possible, with the corresponding files, diagrams, messages, screenshots, or submission records. If email access or communication problems genuinely affected the team's coordination or the preservation of evidence, describe that circumstance briefly and accurately; do not present it as a technical explanation for missing commits or attribute undocumented work to a specific person.
+### Project Evidence
 
-Credits: [TO COMPLETE: identify any external data sources, reused code, and applicable licenses]. [TO COMPLETE: disclose the use of generative AI tools, if applicable.]
-screenshots, or submission records. If email access or communication problems genuinely affected the team's coordination or the preservation of evidence, describe that circumstance briefly and accurately; do not present it as a technical explanation for missing commits or attribute undocumented work to a specific person.
+The following repository resources provide supporting evidence of the project's implementation and academic work:
 
-Credits: [TO COMPLETE: identify any external data sources, reused code, and applicable licenses]. [TO COMPLETE: disclose the use of generative AI tools, if applicable.]
+- [Main project repository](https://github.com/Francesbran23/proyecto_condominios)
+- [Main PostgreSQL schema](https://github.com/Francesbran23/proyecto_condominios/blob/main/database/neon-schema.sql)
+- [Database migrations](https://github.com/Francesbran23/proyecto_condominios/tree/main/database/migrations)
+- [Practices 9, 10, and 11](https://github.com/Francesbran23/proyecto_condominios/blob/main/practica_9_10_11.md)
+- [Normalization and integrity report](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md)
