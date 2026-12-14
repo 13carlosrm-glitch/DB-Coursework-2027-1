@@ -29,7 +29,7 @@
 | [ER diagram](docs/img/parcial-1/ModeloER.png) | Entities, relationships, and cardinalities in the domain |
 | [EER diagram](docs/img/parcial-1/ModeloEER.jpg) | Extended model elements and constraints |
 | [Relational model](docs/img/parcial-1/relacional.jpg) | Tables, keys, and correspondence with the EER model |
-| [Public landing page](docs/img/parcial-1/04-landing-publica.jpeg) | Published introductory page |
+| [Public landing page](docs/img/parcial-1/04-landing-publica2.jpeg) | Published introductory page |
 
 In our EER diagram, `Persona` is specialized into `Cliente`, `Empleado`, and `Proveedores` with disjointness (`d`). We preserved this hierarchy in the relational model by mapping `Persona` as the base entity (with its common identifier and attributes) and representing each subtype (`Cliente`, `Empleado`, `Proveedores`) with its own table referencing the `Persona` primary key, enforcing disjointness so an instance belongs to a single subtype at a time (or checking completeness according to whether every `Persona` must be classified into at least one subtype).
 
