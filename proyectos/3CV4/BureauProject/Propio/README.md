@@ -81,7 +81,7 @@ The following images are stored in the repository under [`docs/img`](docs/img):
   - **Problem:** She manually prepares numerous monthly receipts for each apartment to track and report payments. The process is lengthy and repetitive, taking approximately **28 hours per month**.
   - **Beneficiaries:** The property manager and, indirectly, the tenants, who receive clear and timely payment receipts.
   - **Proposal (scope):** Register condominiums, buildings, apartments, and tenants; generate receipts with an itemized breakdown of fees (regular, special, penalties, reserve fund, and previous outstanding balances); search and filter receipts by tenant, date, and category; mark payments as paid; download PDF receipts; and allow the administrator to recover their password.
-- **Models.** [ER diagram](ER_DIAGRAM_URL), [EER diagram (Peter Chen notation)](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL) [TO COMPLETE: links]. In addition, the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script](https://github.com/Francesbran23/proyecto_condominios/tree/main/database).
+- **Models.** [EER diagram (Peter Chen notation)](https://Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_diagrama_err.png), and [complete relational model](https://Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_diagrama_relacional.png) . In addition, the [schema script](https://github.com/Francesbran23/proyecto_condominios/tree/main/database).
 
   The EER model includes a specialization, weak entities, aggregation, and derived attributes. The model was implemented in PostgreSQL (Neon), with an equivalent version in MySQL 8.0:
 
@@ -95,23 +95,22 @@ The following images are stored in the repository under [`docs/img`](docs/img):
 
   **Generalization/specialization.** The EER model defines the *Payment Fee* specialization as **total and disjoint**: every fee belongs to exactly one of the five subtypes. [TO COMPLETE: indicate whether the supertype was implemented as a table or absorbed into `recibo` and `total_pagado`, and where each rule is enforced (constraints, foreign keys, or application logic).]
 
-- **Published landing page.** [Landing page on GitHub Pages](https://francesbran23.github.io/practica3_1/) and [source tree for this submission](P1_SOURCE_TREE_URL) [TO COMPLETE: link to the Midterm 1 commit].
+- **Published landing page.** [Landing page on GitHub Pages](https://francesbran23.github.io/practica3_1/) .
 
 ### Midterm 1 Evidence
 
 | Screenshot | What it verifies |
 | --- | --- |
-| ![ER diagram](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-1/01-er.png) | Domain entities, relationships, and cardinalities |
-| ![EER diagram](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-1/02-eer.png) | Extended model elements and constraints |
-| ![Relational model](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-1/03-relacional.png) | Tables, keys, and correspondence with the EER model |
-| ![Public landing page](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
+| ![EER diagram](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_diagrama_err.png) | Extended model elements and constraints |
+| ![Relational model](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_diagrama_relacional.png) | Tables, keys, and correspondence with the EER model |
+| ![Public landing page](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_landing_page.png) | Published introductory page |
 
 ## Midterm 2
 
 - **Public application connected to the DBMS.** [Midterm application](https://proyecto-condominios-g2jf.vercel.app/). It was accessed from a mobile phone using **mobile data** (outside the local network). The test condominium **“Mendivil”** was submitted through *New Condominium Registration*. The application confirmed the operation with “Registration successful,” and the record was verified in Neon using its natural key (`id_condominio = 9`, `direccion_condominio = Mar estrecho num 22`).
 - **Architecture.** The deployed architecture is: browser → **React 18 frontend on Vercel** → **Express API on Render** → **PostgreSQL on Neon**. The backend handles authentication and CRUD operations, generates PDF receipts with PDF-Lib, stores private files in Neon Object Storage, uses Neon Realtime for live receipt queries, and sends transactional messages through Resend. The repository README contains the deployment and sequence diagrams.
-- **Schema.** [Updated relational diagram](P2_RELATIONAL_DIAGRAM_URL), [migrations and test data](P2_MIGRATIONS_URL), and [normalization and integrity justification](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md) (dependencies, candidate keys, 3NF justification, BCNF verification, and a comparative query in RelaX and SQL). The table used for registration is `condominio`, with key `id_condominio`.
-- **Verification.** [Verification SQL](P2_REGISTRATION_QUERY_URL): the query `SELECT ... WHERE nombre_condominio = 'Mendivil'` returns the row `9 | Mendivil | Mar estrecho num 22`, matching the information entered in the application.
+- **Schema.** [Updated relational diagram](https://Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_diagrama_relacional.png), [migrations and test data](https://github.com/Francesbran23/proyecto_condominios/tree/main/database/migrations), and [normalization and integrity justification](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md) (dependencies, candidate keys, 3NF justification, BCNF verification, and a comparative query in RelaX and SQL). The table used for registration is `condominio`, with key `id_condominio`.
+- **Verification.** [Verification SQL](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_select_database.png): the query `SELECT ... WHERE nombre_condominio = 'Mendivil'` returns the row `9 | Mendivil | Mar estrecho num 22`, matching the information entered in the application.
 
 ### Midterm 2 Evidence
 
@@ -127,10 +126,9 @@ The [architecture diagram](https://github.com/Francesbran23/proyecto_condominios
 ## Midterm 3
 
 - **Completed application.** [Final public application](https://proyecto-condominios-g2jf.vercel.app/) and [submitted revision](https://github.com/Francesbran23/proyecto_condominios). The main operations were tested over the Internet against the database: sign-in, receipt lookup and filtering, PDF receipt downloads, and private storage of a copy in **Neon Storage**. Password recovery is also included. This covers the data registration requirements from Midterm 2 and the model from Midterm 1 (hierarchy, tenants, receipts, and fee breakdown).
-- **Reproduction.** The main PostgreSQL schema is in [`database/neon-schema.sql`](https://github.com/Francesbran23/proyecto_condominios/blob/main/database/neon-schema.sql), and the migration command is `npm --prefix back run db:migrate`. The project also includes [queries and exercises for Practices 9, 10, and 11](https://github.com/Francesbran23/proyecto_condominios/blob/main/practica_9_10_11.md) and the [normalization and integrity report](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md). To reproduce the application locally, follow the installation steps above, configure valid environment variables, apply the schema, and run `npm start`. [TO COMPLETE: attach or identify the exact test data and screenshots/logs showing one successful operation and one rejected invalid operation.]
-- **Final models.** The models were corrected and updated in their [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions [TO COMPLETE: links]. [TO COMPLETE: explain how they correspond to the implemented schema.]
+- **Reproduction.** The main PostgreSQL schema is in [`database/neon-schema.sql`](https://github.com/Francesbran23/proyecto_condominios/blob/main/database/neon-schema.sql), and the migration command is `npm --prefix back run db:migrate`. The project also includes [queries and exercises for Practices 9, 10, and 11](https://github.com/Francesbran23/proyecto_condominios/blob/main/practica_9_10_11.md) and the [normalization and integrity report](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md). To reproduce the application locally, follow the installation steps above, configure valid environment variables, apply the schema, and run `npm start`. [TO COMPLETE: attach or identify the exact test data and screenshots/logs showing one successful operation and one rejected invalid operation.][TO COMPLETE: links]. [TO COMPLETE: explain how they correspond to the implemented schema.]
 - **Demo.** [Full YouTube demo](ORIGINAL_YOUTUBE_URL) [TO COMPLETE: link; maximum 15 minutes]. If a single video covers both projects, link to the timestamp where this project begins.
-- **Additional completed work.** [TO COMPLETE, if applicable: SQL injection lab report and data cube evidence.]
+
 
 ### Midterm 3 Evidence
 
