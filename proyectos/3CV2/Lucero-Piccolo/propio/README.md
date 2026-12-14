@@ -19,7 +19,7 @@
 ## Partial 1
 
 - **Project idea.** It addresses a very common problem in retail and supermarkets: lack of inventory control, stock discrepancies, and difficulty tracking products, categories, suppliers, and sales operations. This directly affects store owners, employees, suppliers, and customers—causing stockouts, overstocking, slow checkout or restocking workflows, and unreliable records. Our team proposes a structured database system to centralize and standardize supermarket data, supporting reliable transactional operations and analytical reporting.
-- **Models.** Link the [ER diagram](ER_DIAGRAM_URL), [EER diagram](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL), including its tables, keys, and constraints. Explain how you preserved each generalization or specialization, including completeness and disjointness. Include the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script you ran](P1_SCHEMA_URL).
+- **Models.** Link the [ER diagram]((docs/img/parcial-1/ModeloER.png)), [EER diagram](docs/img/parcial-1/ModeloEERI.jpg), and [complete relational model](docs/img/parcial-1/relacional.jpg), including its tables, keys, and constraints. Explain how you preserved each generalization or specialization, including completeness and disjointness. Include the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script you ran](P1_SCHEMA_URL).
 - **Published landing page.** Link the [landing page on GitHub Pages](P1_LANDING_URL) and the [source tree at the revision submitted for this partial](P1_SOURCE_TREE_URL).
 
 ### Evidence for Partial 1
