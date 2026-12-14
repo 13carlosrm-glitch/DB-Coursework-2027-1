@@ -16,7 +16,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Morales González Emmanuel · 2025630602 | [@EMMAUELMG15](https://github.com/EMMAUELMG15) | Original project: EER modeling and queries. Assigned project: three improvement proposals for Partial 2, one of them implemented in Partial 3, fork and revision setup, relational algebra queries, normalization analysis, and a clone of the repository. |
 | Romero Sayún Jonathan · 2025630298 | [@romerosj26](https://github.com/romerosj26) | Original project: database design and models, backend and web application, deployment on Render and Neon, relational algebra queries, normalization analysis, practices 4 to 12. Assigned project: fork and revision setup, article reading and comparison of versions,  three improvement proposals, implementation and verification of both improvements, final models, analytical queries and GitHub Pages. |
 
-[Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
+[Team pull request](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/15). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
 ## Partial 1
 
