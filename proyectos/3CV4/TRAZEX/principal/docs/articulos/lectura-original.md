@@ -32,4 +32,4 @@ El [DDL](https://github.com/gabrielhuav/Data_Warehouse_static/blob/c4de86d76106b
 - [Demostración original](https://gabrielhuav.github.io/Data_Warehouse_static/).
 - [Fork del almacén ampliado](https://github.com/adamighti2/Data_Warehouse_IJCOPI), utilizado posteriormente; no acredita el clon local de esta revisión original.
 
-Se utilizó ChatGPT para asistir en la revisión de fuentes y redacción de esta ficha.
+Se utilizó ChatGPT (OpenAI) durante el desarrollo y la documentación.
