@@ -2,7 +2,9 @@
 
 Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 
-[PARTIAL 1](#partial-1) · [PARTIAL 2](#partial-2) · [PARTIAL 3](#partial-3)
+[![PARTIAL 1](https://img.shields.io/badge/PARTIAL%201-7A1C4B?style=for-the-badge)](#partial-1)
+[![PARTIAL 2](https://img.shields.io/badge/PARTIAL%202-7A1C4B?style=for-the-badge)](#partial-2)
+[![PARTIAL 3](https://img.shields.io/badge/PARTIAL%203-7A1C4B?style=for-the-badge)](#partial-3)
 
 | Team member | GitHub | Contribution |
 | :--- | :--- | :--- |
@@ -58,7 +60,10 @@ Each complete project gets its own YouTube demo of up to 15 minutes. *The videos
 
 The finished system covers elementary school management workflows across roles and portals, connected to PostgreSQL and published on the web with a static GitHub Pages frontend and a Flask/Gunicorn API on Render (alongside local Docker Compose support). Database rules, schemas, migrations, views, triggers, procedures, and queries are documented and verified in the project repository.
 
-[PROJECT DETAILS](./propio/README.md) · [DATABASE SOURCE](https://github.com/SebasTMC/Proyecto_BD_Parcial2/tree/practica9-12/practica9-12) · [APP SOURCE](https://github.com/SebasTMC/Proyecto_BD_Parcial2) · [PUBLIC APPLICATION](https://sebastmc.github.io/Primer-Entrega-de-Proyecto/)
+[![PROJECT DETAILS](https://img.shields.io/badge/PROJECT%20DETAILS-7A1C4B?style=for-the-badge)](./propio/README.md)
+[![DATABASE SOURCE](https://img.shields.io/badge/DATABASE%20SOURCE-155E75?style=for-the-badge&logo=github)](https://github.com/SebasTMC/Proyecto_BD_Parcial2/tree/practica9-12/practica9-12)
+[![APP SOURCE](https://img.shields.io/badge/APP%20SOURCE-155E75?style=for-the-badge&logo=github)](https://github.com/SebasTMC/Proyecto_BD_Parcial2)
+[![PUBLIC APPLICATION](https://img.shields.io/badge/PUBLIC%20APPLICATION-0F766E?style=for-the-badge)](https://sebastmc.github.io/Primer-Entrega-de-Proyecto/)
 
 [Team contributions](./propio/README.md) · [GitHub Pages](https://sebastmc.github.io/Primer-Entrega-de-Proyecto/)
 
@@ -66,7 +71,9 @@ The finished system covers elementary school management workflows across roles a
 
 We documented and reviewed the assigned seismic warehouse and partial deliverables across Partials 1, 2, and 3, covering the updated manuscript/repository review, relational algebra and normalization, analytical queries, and implemented improvements verified against the warehouse data.
 
-[PROJECT DETAILS](./principal/README.md) · [REPOSITORY](https://github.com/SebasTMC/Data_Warehouse_static) · [GITHUB PAGES](https://sebastmc.github.io/Data_Warehouse_static/)
+[![PROJECT DETAILS](https://img.shields.io/badge/PROJECT%20DETAILS-7A1C4B?style=for-the-badge)](./principal/README.md)
+[![REPOSITORY](https://img.shields.io/badge/REPOSITORY-155E75?style=for-the-badge&logo=github)](https://github.com/SebasTMC/Data_Warehouse_static)
+[![GITHUB PAGES](https://img.shields.io/badge/GITHUB%20PAGES-0F766E?style=for-the-badge)](https://sebastmc.github.io/Data_Warehouse_static/)
 
 [Team contributions](./principal/README.md)
 
