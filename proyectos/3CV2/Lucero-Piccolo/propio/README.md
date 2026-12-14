@@ -54,8 +54,8 @@ Attach the [architecture diagram](docs/img/Parcial2/Arquitecture_Diagram.jpeg) s
 
 ## Partial 3
 
-- **Finished application.** Link the [final public application](ORIGINAL_APP_URL) and the [submitted revision](ORIGINAL_SOURCE_TREE_URL). Describe what the final version does and how it demonstrates the requirements of the first two partials.
-- **Reproduction.** Link the [final model and scripts](FINAL_SCHEMA_URL), the [applicable queries and tests](PRACTICES_9_12_URL), and any [automated checks](CHECKS_URL). Include applicable work through Practice 11 or 12, depending on the group. Explain how to use test data to reproduce a valid registration and the rejection of an invalid operation.
+- **Finished application.** Link the [final public application](https://luceropenapiccoloamendola.github.io/LandingPage/) and the [submitted revision](ORIGINAL_SOURCE_TREE_URL). Describe what the final version does and how it demonstrates the requirements of the first two partials.
+- **Reproduction.** Link the [final model and scripts](FINAL_SCHEMA_URL), the [applicable queries and tests](https://github.com/Fkpiccolo22/Practica9-12), and any [automated checks](CHECKS_URL). Include applicable work through Practice 11 or 12, depending on the group. Explain how to use test data to reproduce a valid registration and the rejection of an invalid operation.
 - **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
 - **Demo.** Link the [complete project demo on YouTube](ORIGINAL_YOUTUBE_URL). Aim for up to 15 minutes. If one video covers both projects, link to the timestamp where the original project's demo starts.
 - **Completed extras.** Where applicable, link the [SQL injection lab report](ORIGINAL_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ORIGINAL_DATA_CUBE_URL).
