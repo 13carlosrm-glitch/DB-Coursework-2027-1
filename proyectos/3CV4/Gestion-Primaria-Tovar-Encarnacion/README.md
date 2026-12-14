@@ -26,9 +26,9 @@ Semestre 2027-1 · 3CV4 · IPN · ESCOM
 
 | Proyecto propio · 4 capturas | Proyecto asignado · 4 capturas |
 | --- | --- |
-| [![Diagrama ER](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>Diagrama ER | [![Artículo original](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Artículo original con título, autores y DOI |
+| [![Diagrama ER](propio/docs/img/parcial-1/01-er.svg)](propio/docs/img/parcial-1/01-er.svg)<br>Diagrama ER | [![Artículo original](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Artículo original con título, autores y DOI |
 | [![Diagrama EER](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>Diagrama EER | [![Repositorio original](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Repositorio original y revisión descargada |
-| [![Modelo relacional](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Modelo relacional completo | [![Carpeta descargada](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Carpeta local descargada |
+| [![Modelo relacional](propio/docs/img/parcial-1/03-relacional.svg)](propio/docs/img/parcial-1/03-relacional.svg)<br>Modelo relacional completo | [![Carpeta descargada](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Carpeta local descargada |
 | [![Landing pública](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Landing page pública | [![Datos y esquema](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Vista de datos o esquema del almacén |
 
 ## Parcial 2
