@@ -54,7 +54,7 @@ Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 
 ## Partial 3
 
-Each complete project gets its own YouTube demo of up to 15 minutes. *The videos are coming soon.*
+YouTube demo (up to 15 minutes): [Watch on YouTube](https://youtu.be/bVEp9TXQ2gE)
 
 ### Original project · Primary School Management (Gestion-Primaria-Tovar-Encarnacion)
 
