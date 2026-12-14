@@ -116,17 +116,17 @@ The following images are stored in the repository under [`docs/img`](docs/img):
 
 | Screenshot | What it verifies |
 | --- | --- |
-| ![Public application entry screen](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-2/01-app-entrada.png) | Login screen with the public URL visible |
-| ![Registration flow](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-2/02-app-registro.png) | Test registration submitted and “Registration successful” message displayed |
-| ![Backend-to-DBMS connection](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-2/03-backend-sgbd.png) | Tables visible in the Neon console, with no credentials or connection strings exposed |
-| ![SELECT query for the same record](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-2/04-select-registro.png) | The key and stored fields match the submitted information |
+| ![Public application entry screen](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_inicio.png) | Login screen with the public URL visible |
+| ![Registration flow](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/img/propio_web_registro.png) | Test registration submitted and “Registration successful” message displayed |
+| ![Backend-to-DBMS connection](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_databse.png) | Tables visible in the Neon console, with no credentials or connection strings exposed |
+| ![SELECT query for the same record](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_select_database.png) | The key and stored fields match the submitted information |
 
 The [architecture diagram](https://github.com/Francesbran23/proyecto_condominios) is attached separately from these four screenshots.
 
 ## Midterm 3
 
 - **Completed application.** [Final public application](https://proyecto-condominios-g2jf.vercel.app/) and [submitted revision](https://github.com/Francesbran23/proyecto_condominios). The main operations were tested over the Internet against the database: sign-in, receipt lookup and filtering, PDF receipt downloads, and private storage of a copy in **Neon Storage**. Password recovery is also included. This covers the data registration requirements from Midterm 2 and the model from Midterm 1 (hierarchy, tenants, receipts, and fee breakdown).
-- **Reproduction.** The main PostgreSQL schema is in [`database/neon-schema.sql`](https://github.com/Francesbran23/proyecto_condominios/blob/main/database/neon-schema.sql), and the migration command is `npm --prefix back run db:migrate`. The project also includes [queries and exercises for Practices 9, 10, and 11](https://github.com/Francesbran23/proyecto_condominios/blob/main/practica_9_10_11.md) and the [normalization and integrity report](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md). To reproduce the application locally, follow the installation steps above, configure valid environment variables, apply the schema, and run `npm start`. [TO COMPLETE: attach or identify the exact test data and screenshots/logs showing one successful operation and one rejected invalid operation.][TO COMPLETE: links]. [TO COMPLETE: explain how they correspond to the implemented schema.]
+- **Reproduction.** The main PostgreSQL schema is in [`database/neon-schema.sql`](https://github.com/Francesbran23/proyecto_condominios/blob/main/database/neon-schema.sql), and the migration command is `npm --prefix back run db:migrate`. The project also includes [queries and exercises for Practices 9, 10, and 11](https://github.com/Francesbran23/proyecto_condominios/blob/main/practica_9_10_11.md) and the [normalization and integrity report](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md). To reproduce the application locally, follow the installation steps above, configure valid environment variables, apply the schema, and run `npm start`. 
 - **Demo.** [Full YouTube demo](ORIGINAL_YOUTUBE_URL) [TO COMPLETE: link; maximum 15 minutes]. If a single video covers both projects, link to the timestamp where this project begins.
 
 
@@ -134,11 +134,11 @@ The [architecture diagram](https://github.com/Francesbran23/proyecto_condominios
 
 | Screenshot | What it verifies |
 | --- | --- |
-| ![Public entry screen](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-3/01-inicio.png) | Access to the final system (Bureau-Manager login screen) |
-| ![Registration](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-3/02-registro.png) | Successful submission of a record |
-| ![Lookup](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-3/03-consulta.png) | Receipt list with filters by tenant, date, and category |
-| ![Report](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-3/04-reporte.png) | “Payment Receipt” showing the fee breakdown and total amount due |
-| ![Validation](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-3/05-validacion.png) | [TO COMPLETE: a rule verified using test data. Suggestion: PDF download with a private copy in Neon Storage, or rejection of an invalid operation] |
+| ![Public entry screen](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_inicio.png) | Access to the final system (Bureau-Manager login screen) |
+| ![Registration](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_registro_condom.png) | Successful submission of a record |
+| ![Lookup](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_funcionmes.png) | Receipt list with filters by tenant, date, and category |
+| ![Report](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/recibo) | “Payment Receipt” showing the fee breakdown and total amount due |
+
 
 ## Contributions and Credits
 
