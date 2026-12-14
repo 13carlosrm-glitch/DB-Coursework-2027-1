@@ -31,9 +31,9 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
 | [![ER diagram](propio/docs/img/parcial-1/ModeloER.png)](propio/docs/img/parcial-1/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](principal/docs/img/parcial-1/articulo.jpg)](principal/docs/img/parcial-1/articulo.jpg)<br>Original article with title, authors, and DOI or source |
-| <img width="1543" height="878" alt="ModeloEER1" src="https://github.com/user-attachments/assets/142110ba-afbe-42d8-9267-22e550796c3b" /><br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Original repository and downloaded revision |
-| [![Complete relational model](propio/docs/img/parcial-1/relacional.jpg)](propio/docs/img/parcial-1/relacional.jpg)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Downloaded folder |
-| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Source, data, or schema in the repository or article |
+| <img width="1543" height="878" alt="ModeloEER1" src="https://github.com/user-attachments/assets/142110ba-afbe-42d8-9267-22e550796c3b" /><br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.jpeg)](principal/docs/img/parcial-1/02-repositorio-revision.jpeg)<br>Original repository and downloaded revision |
+| [![Complete relational model](propio/docs/img/parcial-1/relacional.jpg)](propio/docs/img/parcial-1/relacional.jpg)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.jpeg)](principal/docs/img/parcial-1/03-carpeta-descargada.jpeg)<br>Downloaded folder |
+| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica2.jpeg)](propio/docs/img/parcial-1/04-landing-publica2.jpeg)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg)](principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg)<br>Source, data, or schema in the repository or article |
 
 ## Partial 2
 
