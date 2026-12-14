@@ -31,6 +31,8 @@
 | [Relational model](docs/img/parcial-1/relacional.jpg) | Tables, keys, and correspondence with the EER model |
 | [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
 
+In our EER diagram, `Persona` is specialized into `Cliente`, `Empleado`, and `Proveedores` with disjointness (`d`). We preserved this hierarchy in the relational model by mapping `Persona` as the base entity (with its common identifier and attributes) and representing each subtype (`Cliente`, `Empleado`, `Proveedores`) with its own table referencing the `Persona` primary key, enforcing disjointness so an instance belongs to a single subtype at a time (or checking completeness according to whether every `Persona` must be classified into at least one subtype).
+
 ## Partial 2
 
 - **Public application connected to the DBMS.** Link the [application for this partial](P2_APP_URL). From outside your local network, verify the path from the form through the backend or API to the DBMS. Submit a test record and verify it by its key.
