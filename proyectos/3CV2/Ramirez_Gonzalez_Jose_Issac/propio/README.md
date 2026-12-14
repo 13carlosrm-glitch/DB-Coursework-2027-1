@@ -32,13 +32,13 @@ El **Transformador** actúa como entidad central que conecta la infraestructura 
 
 ### 3. Landing Page y Evidencias Visuales (Primer Parcial)
 * **URL de Landing Page:** [COMPLETAR: URL pública de portada del 1er parcial]
-* ![Diagrama ER](docs/img/parcial-1/01-er.png)
+* ![Diagrama ER](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Modelo Entidad-Relación (ER) inicial del sistema de prevención de apagones.
-* ![Diagrama EER](docs/img/parcial-1/02-eer.png)
+* ![Diagrama EER](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Modelo Entidad-Relación Extendido (EER) detallando entidades débiles (`colonia`, `lectura_carga`, `orden_trabajo`) y la especialización de `reporte`.
-* ![Modelo Relacional](docs/img/parcial-1/03-relacional.png)
+* ![Modelo Relacional](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Diagrama del esquema relacional con claves primarias, foráneas e índices.
-* ![Landing Page Pública](docs/img/parcial-1/04-landing-publica.png)
+* ![Landing Page Pública](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Portada web publicada del proyecto en el primer parcial.
 
 ---
@@ -51,17 +51,17 @@ El **Transformador** actúa como entidad central que conecta la infraestructura 
 
 ### 2. Diagrama de Arquitectura
 * **Flujo de comunicación:** `Navegador del usuario (HTTPS)` -> `[COMPLETAR: Túnel / Hosting / Proxy]` -> `Backend / API ([COMPLETAR: Tecnología y versión])` -> `SGBD ([COMPLETAR: Motor y versión])`.
-* ![Diagrama de Arquitectura](docs/img/parcial-2/arquitectura.png)
+* ![Diagrama de Arquitectura](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Arquitectura de despliegue indicando componentes, versiones, red privada del SGBD e ingreso de tráfico desde Internet.
 
 ### 3. Capturas de Operación (Segundo Parcial)
-* ![Apertura Página Pública](docs/img/parcial-2/01-app-entrada.png)
+* ![Apertura Página Pública](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Vista inicial de la aplicación accedida desde Internet.
-* ![Registro Completado](docs/img/parcial-2/02-app-registro.png)
+* ![Registro Completado](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Confirmación en interfaz web tras enviar un registro de prueba.
-* ![Conexión Backend-SGBD](docs/img/parcial-2/03-backend-sgbd.png)
+* ![Conexión Backend-SGBD](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Evidencia de conexión activa entre el backend y el gestor de base de datos.
-* ![Consulta SELECT por clave](docs/img/parcial-2/04-select-registro.png)
+* ![Consulta SELECT por clave](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Consulta `SELECT` comprobando el almacenamiento del registro de prueba por su clave primaria.
 
 ### 4. Normalización (3FN / FNBC) y Álgebra Relacional (Prácticas 6, 7 y 8)
@@ -77,7 +77,7 @@ El **Transformador** actúa como entidad central que conecta la infraestructura 
     JOIN transformador t ON r.id_transformador = t.id_transformador
     WHERE r.estatus = 'ABIERTO';
     ```
-  * ![Comparación RelaX y SQL](docs/img/parcial-2/05-relax-sql.png)
+  * ![Comparación RelaX y SQL](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
     * *Pie de figura:* Ejecución y equivalencia de resultados entre RelaX y SQL.
 
 ---
@@ -93,15 +93,15 @@ El **Transformador** actúa como entidad central que conecta la infraestructura 
   4. Iniciar el servidor backend y abrir la aplicación web.
 
 ### 2. Capturas de la Versión Final Funcionando (5 Capturas)
-* ![Acceso público final](docs/img/parcial-3/01-inicio.png)
+* ![Acceso público final](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Acceso público desde Internet a la versión final del sistema.
-* ![Operación principal - Alertas/Reportes](docs/img/parcial-3/02-operacion.png)
+* ![Operación principal - Alertas/Reportes](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Monitoreo de carga de transformadores y generación de alerta preventiva/reporte.
-* ![Datos persistidos en BD](docs/img/parcial-3/03-consulta.png)
+* ![Datos persistidos en BD](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Consulta en el SGBD mostrando los registros y órdenes de trabajo almacenadas.
-* ![Asignación de cuadrilla y SLA](docs/img/parcial-3/04-cuadrillas.png)
+* ![Asignación de cuadrilla y SLA](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Flujo de atención de orden de trabajo y auditoría de cumplimiento de SLA.
-* ![Validación / Vista analítica](docs/img/parcial-3/05-validacion.png)
+* ![Validación / Vista analítica](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
   * *Pie de figura:* Consulta de vista operativa (`v_orden_tiempos`) o validación de restricciones de integridad.
 
 ### 3. Modelos Finales y Prácticas Aplicables

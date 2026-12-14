@@ -47,7 +47,7 @@ Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 | [![Entry screen of the public application](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)<br>Entry screen of the public application | [![Updated manuscript](../Ekaizen/propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png)](01-articulo-actualizado-sismos.png)<br>Updated manuscript |
 | [![Test record submitted through the public application](../Ekaizen/propio/docs/img/parcial-2/test_app.png)](../Ekaizen/propio/docs/img/parcial-2/test_app.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](../Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png)](../Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png)<br>Clone on @AndriuxGzX PC |
 | [![Backend connection to the DBMS](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](../Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png)](../Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png)<br>Relational algebra query and result |
-| [![SELECT shows the same test record](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
+| [![SELECT shows the same test record](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)<br>SELECT for the same test record | ![Relational model or normalization analysis](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Relational model or normalization analysis |
 
 ## Partial 3
 
@@ -66,7 +66,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
+![Original project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Video%20not%20submitted&color=6E7781&style=for-the-badge)
 
 [Watch the original project demo on YouTube](https://youtu.be/A8mDS2NndLQ)
 
@@ -85,7 +85,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/A8mDS2NndLQ)
+[![Assigned project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Watch%20the%20demo&color=B42339&style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/A8mDS2NndLQ)
 
 [Watch the assigned project demo on YouTube](https://youtu.be/A8mDS2NndLQ)
 
@@ -93,10 +93,10 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
-| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | |
-| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
-| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | |
-| [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
+| ![Final public application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Public entry screen | ![Result of an implemented improvement](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
+| ![Registration in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Successful registration | |
+| ![Query result in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Query result | |
+| ![Report in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Report | |
+| ![Validation in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Validation with test data | |
 
 <!-- Use five different features or states that show your final public application working. Repeat the assigned project entry for every implemented improvement. -->

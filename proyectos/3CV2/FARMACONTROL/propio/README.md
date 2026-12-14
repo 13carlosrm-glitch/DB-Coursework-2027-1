@@ -29,10 +29,10 @@ Team pull request: PENDIENTE (open it from the fork to `main`). Each student pas
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram | [![Title and authors of the original article](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Original article with title, authors, and DOI or source |
-| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Original repository and downloaded revision |
-| [![Complete relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Downloaded folder |
-| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Source, data, or schema in the repository or article |
+| [![ER diagram](docs/img/parcial-1/Modelo-ER.png)](docs/img/parcial-1/Modelo-ER.png)<br>ER diagram | [![Title and authors of the original article](../principal/docs/img/parcial-1/articulo-original.png)](../principal/docs/img/parcial-1/articulo-original.png)<br>Original article with title, authors, and DOI or source |
+| [![EER diagram](docs/img/parcial-1/Modelo-EER.png)](docs/img/parcial-1/Modelo-EER.png)<br>EER diagram | [![Original repository and revision](../principal/docs/img/parcial-1/repositorio-antiguo.png)](../principal/docs/img/parcial-1/repositorio-antiguo.png)<br>Original repository and downloaded revision |
+| [![Complete relational model](docs/img/parcial-1/Modelo-relacional.png)](docs/img/parcial-1/Modelo-relacional.png)<br>Complete relational model | [![Downloaded local project folder](../principal/docs/img/parcial-1/repositorio-descargado.png)](../principal/docs/img/parcial-1/repositorio-descargado.png)<br>Downloaded folder |
+| [![Public landing page](docs/img/parcial-1/landing-page.png)](docs/img/parcial-1/landing-page.png)<br>Public landing page | [![Source, data, or schema](../principal/docs/img/parcial-1/consulta-bdconectada.png)](../principal/docs/img/parcial-1/consulta-bdconectada.png)<br>Source, data, or schema in the repository or article |
 
 ## Partial 2
 
@@ -45,12 +45,12 @@ Team pull request: PENDIENTE (open it from the fork to `main`). Each student pas
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
-| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](principal/docs/img/parcial-2/clon-AngelaItzelRoldan.png)](principal/docs/img/parcial-2/clon-AngelaItzelRoldan.png)<br>Clone on AngelaItzelRoldan's PC |
-| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result |
-| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
-| | [![Repository cloned by ValeAR1](principal/docs/img/parcial-2/clon-ValeAR1.png)](principal/docs/img/parcial-2/clon-ValeAR1.png)<br>Clone on ValeAR1's PC |
-| | [![Repository cloned by DAVID_GITHUB_USER](principal/docs/img/parcial-2/clon-DAVID_GITHUB_USER.png)](principal/docs/img/parcial-2/clon-DAVID_GITHUB_USER.png)<br>Clone on DAVID_GITHUB_USER's PC |
+| [![Entry screen of the public application](docs/img/parcial-2/app-publica-inio.png)](docs/img/parcial-2/app-publica-inio.png)<br>Entry screen of the public application | [![Updated manuscript](../principal/docs/img/parcial-2/manuscrito-actualizado.png)](../principal/docs/img/parcial-2/manuscrito-actualizado.png)<br>Updated manuscript |
+| [![Test record submitted through the public application](docs/img/parcial-2/Registro-formulario.png)](docs/img/parcial-2/Registro-formulario.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](../principal/docs/img/parcial-2/angelica-clon.jpeg)](../principal/docs/img/parcial-2/angelica-clon.jpeg)<br>Clone on AngelaItzelRoldan's PC |
+| [![Backend connection to the DBMS](docs/img/parcial-2/conexion-backend-bd.png)](docs/img/parcial-2/conexion-backend-bd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](../principal/docs/img/parcial-2/consulta-01.png)](../principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result |
+| [![SELECT shows the same test record](docs/img/parcial-2/prueba-registro.png)](docs/img/parcial-2/prueba-registro.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](../principal/docs/img/parcial-2/modelo-normalizacion.png)](../principal/docs/img/parcial-2/modelo-normalizacion.png)<br>Relational model or normalization analysis |
+| | [![Repository cloned by ValeAR1](../principal/docs/img/parcial-2/valeria-clon.png)](../principal/docs/img/parcial-2/valeria-clon.png)<br>Clone on ValeAR1's PC |
+| | ![Repository cloned by DAVID_GITHUB_USER](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Clone on DAVID_GITHUB_USER's PC |
 
 ## Partial 3
 
@@ -71,7 +71,7 @@ A pharmacy management system with a FastAPI backend, a web interface and a Postg
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](#pending-items)
+![Original project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Video%20not%20submitted&color=6E7781&style=for-the-badge)
 
 [Watch the original project demo on YouTube](#pending-items)
 
@@ -90,7 +90,7 @@ Assigned project: the water consumption data warehouse for Mexico City (upstream
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](#pending-items)
+![Assigned project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Video%20not%20submitted&color=6E7781&style=for-the-badge)
 
 [Watch the assigned project demo on YouTube](#pending-items)
 
@@ -98,11 +98,11 @@ Assigned project: the water consumption data warehouse for Mexico City (upstream
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Improvement 1 · Consumption lookup and history per neighborhood · [Before-and-after verification](#pending-items) |
-| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | |
-| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | [![Improvement 2](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Improvement 2 · Filters by season and climatic period |
-| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | [![Improvement 3](principal/docs/img/parcial-3/mejora-03.png)](principal/docs/img/parcial-3/mejora-03.png)<br>Improvement 3 · Consumption comparison between boroughs |
-| [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
+| ![Final public application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Public entry screen | [![Result of an implemented improvement](../principal/docs/img/parcial-3/imagen-prueba1-despues.png)](../principal/docs/img/parcial-3/imagen-prueba1-despues.png)<br>Improvement 1 · Consumption lookup and history per neighborhood · [Before-and-after verification](#pending-items) |
+| ![Registration in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Successful registration | |
+| [![Query result in the final application](docs/img/parcial-3/consulta-optimizada-explain.png)](docs/img/parcial-3/consulta-optimizada-explain.png)<br>Query result | [![Improvement 2](../principal/docs/img/parcial-3/imagen-prueba2-despues.png)](../principal/docs/img/parcial-3/imagen-prueba2-despues.png)<br>Improvement 2 · Filters by season and climatic period |
+| ![Report in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Report | [![Improvement 3](../principal/docs/img/parcial-3/imagen-prueba3-despues.png)](../principal/docs/img/parcial-3/imagen-prueba3-despues.png)<br>Improvement 3 · Consumption comparison between boroughs |
+| [![Validation in the final application](docs/img/parcial-3/validacion-errores-api.png)](docs/img/parcial-3/validacion-errores-api.png)<br>Validation with test data | |
 
 ## Pending items
 

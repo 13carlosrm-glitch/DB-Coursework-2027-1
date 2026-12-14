@@ -32,10 +32,10 @@ python -m http.server 8000   # from the repository root; open http://localhost:8
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors, and DOI if available, or the publication source |
-| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Project location and the commit or tag downloaded |
-| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files on the computer |
-| [Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Where the repository or article shows or describes the data and database |
+| [Original article](docs/img/parcial-1/articulo-original.png) | Title, authors, and DOI if available, or the publication source |
+| [Original repository and revision](docs/img/parcial-1/repositorio-antiguo.png) | Project location and the commit or tag downloaded |
+| [Downloaded folder](docs/img/parcial-1/repositorio-descargado.png) | Project files on the computer |
+| [Source, data, or schema](docs/img/parcial-1/consulta-bdconectada.png) | Where the repository or article shows or describes the data and database |
 
 ## Partial 2
 
@@ -67,10 +67,10 @@ Status: of these three proposals, only proposal 2 (consumption history per neigh
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Identity and version of the manuscript used |
-| [Repository cloned by AngelaItzelRoldan](docs/img/parcial-2/clon-AngelaItzelRoldan.png) | Repository cloned on this team member's own computer |
+| [Updated article](docs/img/parcial-2/manuscrito-actualizado.png) | Identity and version of the manuscript used |
+| [Repository cloned by AngelaItzelRoldan](docs/img/parcial-2/angelica-clon.jpeg) | Repository cloned on this team member's own computer |
 | [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | Executed expression and its result |
-| [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | Project schema or analysis of the normal forms |
+| [Relational model or normalization](docs/img/parcial-2/modelo-normalizacion.png) | Project schema or analysis of the normal forms |
 
 One clone screenshot per team member (`clon-AngelaItzelRoldan.png`, `clon-ValeAR1.png`, `clon-DAVID_GITHUB_USER.png`) and screenshots of the relational algebra queries and their results.
 
@@ -87,29 +87,29 @@ Combinable filters (year, bimester, borough, neighborhood, development index, re
 
 | Before | After |
 | --- | --- |
-| ![Before improvement 1](docs/img/parcial-3/mejora-01-antes.png) | ![After improvement 1](docs/img/parcial-3/mejora-01-despues.png) |
+| ![Before improvement 1](docs/img/parcial-3/imagen-prueba1-antes.png) | ![After improvement 1](docs/img/parcial-3/imagen-prueba1-despues.png) |
 
 #### Improvement 2 · Filters by season and climatic period
 Two filters computed from the reading month: season (spring, summer, autumn, winter) and climatic period (dry, rainy, transition). Test: spring + dry period updates the table with the matching records. Seasons in `mapa.html` use the date: spring from 20 March to 20 June, summer from 21 June to 22 September, autumn from 23 September to 20 December, winter otherwise. Climatic periods use the month: dry from November to April, rainy from June to September, transition in May and October. `ijcopi/mapa-zm.js` applies the same climatic periods but assigns seasons by whole months (winter December to February, spring March to May, summer June to August, autumn September to November).
 
 | Before | After |
 | --- | --- |
-| ![Before improvement 2](docs/img/parcial-3/mejora-02-antes.png) | ![After improvement 2](docs/img/parcial-3/mejora-02-despues.png) |
+| ![Before improvement 2](docs/img/parcial-3/imagen-prueba2yprueba3-antes.png) | ![After improvement 2](docs/img/parcial-3/imagen-prueba2-despues.png) |
 
 #### Improvement 3 · Consumption comparison between boroughs
 Comparison table that groups the filtered records by borough, adds up their consumption, sorts from highest to lowest and assigns a ranking position. Test: winter, all climatic periods, top 5 are Cuauhtémoc, Miguel Hidalgo, Benito Juárez, Gustavo A. Madero and Álvaro Obregón (the SQL check on the warehouse gives the same order; the data only has the February reading, 28 February 2019, which is winter under both season rules).
 
 | Before | After |
 | --- | --- |
-| ![Before improvement 3](docs/img/parcial-3/mejora-03-antes.png) | ![After improvement 3](docs/img/parcial-3/mejora-03-despues.png) |
+| ![Before improvement 3](docs/img/parcial-3/imagen-prueba2yprueba3-antes.png) | ![After improvement 3](docs/img/parcial-3/imagen-prueba3-despues.png) |
 
 ### Evidence for Partial 3
 
 | Proposed improvement | Implementation | Screenshot | Verification |
 | --- | --- | --- | --- |
-| Improvement 1: Consumption lookup and history per neighborhood · [Issue #2](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/2) | [Pull request or commit](#pending-items) | [Result](docs/img/parcial-3/mejora-01.png) | [Before-and-after test](#pending-items) |
-| Improvement 2: Filters by season and climatic period · [Issue #3](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/3) | [Pull request or commit](#pending-items) | [Result](docs/img/parcial-3/mejora-02.png) | [Before-and-after test](#pending-items) |
-| Improvement 3: Consumption comparison between boroughs · [Issue #4](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/4) | [Pull request or commit](#pending-items) | [Result](docs/img/parcial-3/mejora-03.png) | [Before-and-after test](#pending-items) |
+| Improvement 1: Consumption lookup and history per neighborhood · [Issue #2](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/2) | [Pull request or commit](#pending-items) | [Result](docs/img/parcial-3/imagen-prueba1-despues.png) | [Before-and-after test](#pending-items) |
+| Improvement 2: Filters by season and climatic period · [Issue #3](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/3) | [Pull request or commit](#pending-items) | [Result](docs/img/parcial-3/imagen-prueba2-despues.png) | [Before-and-after test](#pending-items) |
+| Improvement 3: Consumption comparison between boroughs · [Issue #4](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/4) | [Pull request or commit](#pending-items) | [Result](docs/img/parcial-3/imagen-prueba3-despues.png) | [Before-and-after test](#pending-items) |
 
 Include at least one screenshot per implemented improvement. Describe what it shows and link reproducible evidence for the before-and-after comparison.
 

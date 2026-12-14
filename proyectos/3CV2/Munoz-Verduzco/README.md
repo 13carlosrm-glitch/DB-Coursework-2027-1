@@ -74,7 +74,7 @@ Clinic management system (agenda, pets, owners, veterinarians, treatments) built
  
 #### Demo video
  
-[![Original project demo video thumbnail](propio/docs/imgParcial3/miniatura-video.png)](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final)
+[![Original project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Watch%20the%20demo&color=B42339&style=for-the-badge&logo=youtube&logoColor=white)](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final)
  
 [Download the demo video](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) · [YouTube](https://youtu.be/0ROnm81CHyc) · original project from 0:00
  
@@ -93,7 +93,7 @@ A browser-based observatory that compares earthquake sequences across four North
  
 #### Demo video
  
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final)
+[![Assigned project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Watch%20the%20demo&color=B42339&style=for-the-badge&logo=youtube&logoColor=white)](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final)
  
 [Download the demo video](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) · [YouTube from 13:00](https://youtu.be/0ROnm81CHyc?t=780) · assigned project from 13:00
  
@@ -102,10 +102,10 @@ A browser-based observatory that compares earthquake sequences across four North
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
 | [![Final public application](propio/docs/imgParcial3/01-inicio.png)](propio/docs/imgParcial3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement 1 · [Before-and-after verification](principal/README.md#partial-3) |
-| [![Registration in the final application](propio/docs/imgParcial3/02-registro.png)](propio/docs/imgParcial3/02-registro.png)<br>Successful registration | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Implemented improvement 2 · [Before-and-after verification](principal/README.md#partial-3) |
+| ![Registration in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Successful registration | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Implemented improvement 2 · [Before-and-after verification](principal/README.md#partial-3) |
 | [![Query result in the final application](propio/docs/imgParcial3/03-consulta.png)](propio/docs/imgParcial3/03-consulta.png)<br>Query result | |
-| [![Report in the final application](propio/docs/imgParcial3/04-reporte.png)](propio/docs/imgParcial3/04-reporte.png)<br>Report | |
-| [![Validation in the final application](propio/docs/imgParcial3/05-validacion.png)](propio/docs/imgParcial3/05-validacion.png)<br>Validation with test data | |
+| ![Report in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Report | |
+| ![Validation in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Validation with test data | |
  
 ---
  
