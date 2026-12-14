@@ -1,78 +1,103 @@
-# Original project · PROJECT_NAME
+# Custom Project — Auto Insurance Management System (`SegurosAuto-ESCOM`)
 
-<!-- Replace the placeholder links and paths with your team's work. -->
+- **Group:** `3CV2`
+- **Team:** `SegurosAuto-ESCOM`
+- **Members:**
+  - Ávalos Hernández Joshua Jasiel (`JoshuaAvalos06`)
+  - Bravo Mina Liam Valapai (`l14mbr4v0`)
+  - Navarro Domínguez Antonio (`A7LAS-1`)
+- **Database Domain:** Transactional relational database for managing auto insurance clients, policies, coverages, vehicles (automobiles and motorcycles), traffic accidents, authorized repair shops, claims, and claim disbursements.
 
-## Run and verify
-
-- **Tested environment.** Specify the DBMS and version, app stack, ports and prerequisites.
-- **Setup.** Paste the exact commands to start the system, apply migrations, load test data, and run the checks. Link a sample configuration file with placeholders.
-- **Submitted revision.** Link the [source tree at the submitted commit or tag](ORIGINAL_SOURCE_TREE_URL).
-- **Public demo.** Link the [public application](ORIGINAL_APP_URL) and [GitHub Pages](ORIGINAL_PAGES_URL). Identify the functions available in each and explain how to verify that the online database saved a test record.
-
-<p>
-  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
-  <a href="../README.md"><img alt="Back to the portfolio" src="https://img.shields.io/badge/Portfolio-116466?style=for-the-badge"></a>
-</p>
+---
 
 ## Partial 1
 
-- **Project idea.** Describe the problem, who it affects, and what your team proposes.
-- **Models.** Link the [ER diagram](ER_DIAGRAM_URL), [EER diagram](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL), including its tables, keys, and constraints. Explain how you preserved each generalization or specialization, including completeness and disjointness. Include the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script you ran](P1_SCHEMA_URL).
-- **Published landing page.** Link the [landing page on GitHub Pages](P1_LANDING_URL) and the [source tree at the revision submitted for this partial](P1_SOURCE_TREE_URL).
+*(Section reserved for Partial 1 deliverables: domain selection, EER model, relational conversion, initial DDL, and landing page evidence).*
 
-### Evidence for Partial 1
-
-| Screenshot | What it verifies |
-| --- | --- |
-| [ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships, and cardinalities in the domain |
-| [EER diagram](docs/img/parcial-1/02-eer.png) | Extended model elements and constraints |
-| [Relational model](docs/img/parcial-1/03-relacional.png) | Tables, keys, and correspondence with the EER model |
-| [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
+---
 
 ## Partial 2
 
-- **Public application connected to the DBMS.** Link the [application for this partial](P2_APP_URL). From outside your local network, verify the path from the form through the backend or API to the DBMS. Submit a test record and verify it by its key.
-- **Architecture.** Link the [diagram of the actual deployment](P2_ARCHITECTURE_URL). Identify technologies, hosts, and any containers. Show how users reach the application over the Internet, including any public hosting, tunnel, domain or DNS, or port forwarding you used. The DBMS can remain on a private network.
-- **Schema.** Link the [updated relational diagram](P2_RELATIONAL_DIAGRAM_URL), [migrations and test data](P2_MIGRATIONS_URL), and [normalization and integrity rationale](P2_DESIGN_EVIDENCE_URL). Identify the tables and keys used during registration.
-- **Verification.** Link the [verification SQL](P2_REGISTRATION_QUERY_URL). Match the key or identifiable test value submitted in the application with the result of the SELECT query.
+### 1. Public Web Application & Source Repository
 
-### Evidence for Partial 2
+- **Public Web Application URL:** https://a7las-1.github.io/SEGUNDA_ENTREGA_PROYECTO/
+- **Project Implementation Repository:** https://github.com/A7LAS-1/SEGUNDA_ENTREGA_PROYECTO
 
-| Screenshot | What it verifies |
-| --- | --- |
-| [Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Entry screen with the public URL visible |
-| [Registration flow](docs/img/parcial-2/02-app-registro.png) | Submitted test record and its identifier |
-| [Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Working connection with credentials, connection strings, and other secrets out of view |
-| [SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | Stored key and fields match the submitted record |
+### 2. Real Deployment Architecture
 
-Attach the [architecture diagram](P2_ARCHITECTURE_URL) separately from these four screenshots.
+The system operates across four decoupled layers from the external client browser down to the PostgreSQL 16 database instance:
 
-## Partial 3
+1. **Frontend (`index.html` — Alpine.js):** Static web interface hosted publicly on **GitHub Pages** (`https://a7las-1.github.io/SEGUNDA_ENTREGA_PROYECTO/`), providing forms for registering clients, policies, vehicles, and claims.
+2. **Public Ingress (`Cloudflare Tunnel`):** `cloudflared` exposes the local API port (`http://localhost:8000`) over HTTPS (`trycloudflare.com`) so external users outside the local network can submit transactions.
+3. **Backend / REST API (`BACKEND/main.py` — FastAPI):** Python FastAPI service running inside Docker container `api-seguros` (`port 8000:8000`), validating domain constraints and executing SQL transactions.
+4. **Database Management System (`PostgreSQL 16` — `seguros_db`):** Relational database running inside Docker container `postgres` (`port 5432:5432`), initialized with `esquema.sql`, domain constraints (`001-dominios.sql`), referential integrity (`002-referencias.sql`), and normalized to BCNF via `004-normalizacion.sql`.
 
-- **Finished application.** Link the [final public application](ORIGINAL_APP_URL) and the [submitted revision](ORIGINAL_SOURCE_TREE_URL). Describe what the final version does and how it demonstrates the requirements of the first two partials.
-- **Reproduction.** Link the [final model and scripts](FINAL_SCHEMA_URL), the [applicable queries and tests](PRACTICES_9_12_URL), and any [automated checks](CHECKS_URL). Include applicable work through Practice 11 or 12, depending on the group. Explain how to use test data to reproduce a valid registration and the rejection of an invalid operation.
-- **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
-- **Demo.** Link the [complete project demo on YouTube](ORIGINAL_YOUTUBE_URL). Aim for up to 15 minutes. If one video covers both projects, link to the timestamp where the original project's demo starts.
-- **Completed extras.** Where applicable, link the [SQL injection lab report](ORIGINAL_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ORIGINAL_DATA_CUBE_URL).
+**End-to-End Request Flow:**  
+`External Browser → GitHub Pages (Alpine.js Frontend) → Cloudflare Tunnel (HTTPS) → FastAPI Backend (Docker :8000) → PostgreSQL 16 seguros_db (Docker :5432)`
 
-### Evidence for Partial 3
+- **Architecture Documentation:** [`docs/arquitectura.md`](docs/arquitectura.md)
+- **Architecture Diagram:**
 
-Include five distinct screenshots of the working final application. Replace the examples with views or results from your own project.
+![Deployment Architecture Diagram](docs/img/parcial-2/diagrama-arquitectura.png)
 
-| Screenshot | What it verifies |
-| --- | --- |
-| [Public entry screen](docs/img/parcial-3/01-inicio.png) | Access to the final system |
-| [Registration](docs/img/parcial-3/02-registro.png) | Successful submission |
-| [Query](docs/img/parcial-3/03-consulta.png) | Result that answers a question from the domain |
-| [Report](docs/img/parcial-3/04-reporte.png) | Summary presented to the user |
-| [Validation](docs/img/parcial-3/05-validacion.png) | A rule verified with test data |
+### 3. Normalization & Referential Integrity Summary
 
-## Contributions and credits
+- **Design Evidence & Proofs:** [`docs/normalizacion.md`](docs/normalizacion.md)
+- **Normalization Migration Script:** [`docs/004-normalizacion.sql`](docs/004-normalizacion.sql)
+- **Referential Integrity Matrix:** [`docs/referencias.md`](docs/referencias.md)
 
-| Team member | Contribution | Evidence |
-| --- | --- | --- |
-| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
+From business rules, the functional dependency set $F$, attribute closures ($X^+$), and minimum cover $F_c$ were derived across the initial 15 tables:
 
-Credit data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.
+- **`CLIENTE` Decomposition (2FN → BCNF):** Eliminated the transitive dependency $\text{ID\_CLIENTE} \to \text{codigo\_postal} \to \text{ciudad}$ by extracting `CODIGO_POSTAL(codigo_postal, ciudad)`.
+- **`VEHICULO` Decomposition (2FN → BCNF):** Eliminated the transitive dependency $\text{MATRICULA} \to \text{modelo} \to \text{marca}$ by extracting `CATALOGO_MODELO(modelo, marca)`.
+- **Result:** All **17 resulting tables** satisfy **3FN and BCNF** with verified lossless-join ($\text{CODIGO\_POSTAL} \cap \text{CLIENTE} = \{\text{codigo\_postal}\} \to \text{CODIGO\_POSTAL}$ and $\text{CATALOGO\_MODELO} \cap \text{VEHICULO} = \{\text{modelo}\} \to \text{CATALOGO\_MODELO}$) and dependency preservation properties, alongside 14 foreign keys enforcing `ON DELETE RESTRICT / CASCADE` and `ON UPDATE CASCADE`.
+
+### 4. Relational Algebra vs. SQL Verification (`RelaX` & `PostgreSQL 16`)
+
+- **Complete Relational Algebra Suite (13 domain queries):** [`docs/algebra.md`](docs/algebra.md)
+
+**Sample Query — Natural Join Reconstructing Client City after BCNF Decomposition (Query 08):**
+- **Business Question:** What is the ID, full name, postal code, and city of residence of each registered client?
+- **Relational Algebra (`RelaX`):**
+  ```text
+  π ID_CLIENTE, nombre, codigo_postal, ciudad (CLIENTE ⋈ CODIGO_POSTAL)
+  ```
+- **Equivalent SQL (`PostgreSQL 16`):**
+  ```sql
+  SELECT DISTINCT "ID_CLIENTE", "nombre", "codigo_postal", "ciudad"
+  FROM "CLIENTE"
+  NATURAL JOIN "CODIGO_POSTAL";
+  ```
+
+### 5. Public Registration & Database Verification
+
+A live end-to-end test record was submitted from an external browser through the public web application (`https://a7las-1.github.io/SEGUNDA_ENTREGA_PROYECTO/`):
+
+- **Submitted Test Data:**
+  - `ID_CLIENTE`: `2026`
+  - `rfc`: `PWCZ950522XWA`
+  - `nombre`: `Zoe Pwain Castellanos.`
+  - `codigo_postal`: `55000` (`ciudad`: `Estado de México`)
+  - `calle`: `Av. Paseo de los Fresnos`, `numero_exterior`: `412`, `colonia`: `Jardines del Valle`
+  - `telefono`: `5543233121` | `NUM_POLIZA`: `POL-2026-3303`
+- **Primary Key Verification Query (`pgAdmin 4` / `PostgreSQL 16`):**
+  ```sql
+  SELECT * FROM "CLIENTE" WHERE "ID_CLIENTE" = 2026;
+  ```
+
+### 6. Visual Evidence
+
+#### Public Application Entry Screen (`01-app-entrada.png`)
+![Public Application Entry Screen](docs/img/parcial-2/01-app-entrada.png)
+
+#### Live Public Registration Submission (`02-app-registro.png`)
+![Live Public Registration Submission](docs/img/parcial-2/02-app-registro.png)
+
+#### Backend & DBMS Active Containers (`03-backend-sgbd.png`)
+![Backend and DBMS Active Containers](docs/img/parcial-2/03-backend-sgbd.png)
+
+#### Database `SELECT` Verification by Primary Key (`04-select-registro.png`)
+![Database SELECT Verification](docs/img/parcial-2/04-select-registro.png)
+
+#### Public Ingress via Cloudflare Tunnel (`05-tunel-cloudflare.png`)
+![Cloudflare Tunnel Active Connection](docs/img/parcial-2/05-tunel-cloudflare.png)
