@@ -10,7 +10,7 @@ Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-| Ramirez Rodriguez Andres · 2026630109 | [@AndresGzX](https://github.com/AndresGzX) | Original project: Frontend aportations, backend infrastructure development, Supabase integration and applying the migrations (Partials 1–3) |
+| Ramirez Rodriguez Andres · 2026630109 | [@AndresGzX](https://github.com/AndresGzX) | Original project: Frontend aportations, backend infrastructure development, Supabase integration and applying the migrations (Partials 1–3), aportations to documentation and presentations for both projects |
 | Alvarez Cariño Jonathan Xavier · 2024300053 | [@Xavxd](https://github.com/Xavxd) | Original project: Seven SQL migrations (organization dashboard, 01 identity to 06 API, building the architecture of the project eKaizen, web design development and documentation of both projects for the partials 1 to 3|
 
 **Team pull request:** the URL is added here once the pull request is open. Each student pastes it in their own Classroom submission.
