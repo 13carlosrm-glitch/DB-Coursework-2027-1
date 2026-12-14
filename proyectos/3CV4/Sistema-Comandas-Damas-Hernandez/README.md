@@ -55,7 +55,7 @@ Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 
 ## Partial 3
 
-Each complete project gets its own YouTube demo of up to 15 minutes. *The videos are coming soon.*
+Each complete project gets its own YouTube demo of up to 15 minutes: [original project demo](https://youtu.be/Tbbw1C0w1AY). The assigned project's video is *coming soon*.
 
 ### Original project · Sistema de Comandas Profesional
 
@@ -66,6 +66,7 @@ The finished system covers a whole night at an event hall: waiters take orders p
   <a href="https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca14d8380a4c86a4452a5096daa922a9ab85"><img alt="Database source at the submitted revision" src="https://img.shields.io/badge/Database%20source-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://github.com/Actronix09/Sistema-de-Comandas/tree/98ea7b471b092b65741006a5ac61916f399ea08e"><img alt="Application source at the submitted revision" src="https://img.shields.io/badge/App%20source-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://actronix09.github.io/Sistema-de-Comandas/"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
+  <a href="https://youtu.be/Tbbw1C0w1AY"><img alt="Watch the demo on YouTube" src="https://img.shields.io/badge/Demo%20video-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](propio/README.md#contributions-and-credits) · [GitHub Pages](https://actronix09.github.io/BD-Sistema-de-Comandas/)
