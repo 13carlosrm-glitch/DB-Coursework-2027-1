@@ -1,13 +1,45 @@
-# Assigned project · PROJECT_NAME
-
-<!-- Replace the placeholder links and paths with your team's work.. -->
+# Assigned project · Ekaizen
 
 ## Run and verify
 
-- **Tested environment.** Specify the DBMS and version, app stack, ports and prerequisites.
-- **Setup.** Paste the exact commands to start the assigned system, apply any new migrations, load test data, and verify the improvements. Link a sample configuration file with placeholders.
-- **Submitted revision.** Link the [fork at the submitted commit or tag](ASSIGNED_SOURCE_TREE_URL) and identify the upstream revision.
-- **Public demo.** Link [GitHub Pages](ASSIGNED_PAGES_URL) and specify how to reproduce features that need the DBMS or backend.
+- *Tested environment.*
+  - Database and authentication: online Supabase project (PostgreSQL + Supabase Auth, with RLS), set up on Windows. The open-api Edge Function (Deno/TypeScript) serves the open API.
+  - Frontend: Ubuntu <version>, static files (HTML5, CSS3, vanilla JavaScript, Supabase JS SDK v2 loaded from jsDelivr), served with Python 3 on port 8000. No build step.
+  - Local testing in Docker containers: <briefly describe, or remove this line if it does not apply>.
+  - Prerequisites: Git, Python 3, a modern browser, a Supabase project with an email provider configured, and an Internet connection. Camera scanning (BarcodeDetector) requires HTTPS or localhost.
+
+- *Setup.*
+
+  bash
+  git clone https://github.com/Xavxd/eKaizen.git
+  cd eKaizen
+  
+
+  1. In Supabase, open the SQL Editor and run the files in supabase/migrations/ *in order* (20261210000000_organization_dashboard.sql, then ..0100_01_identidad.sql through ..0600_06_api.sql).
+  2. Edit frontend/assets/js/supabase-client.js with the project URL and the publishable key (or anon key). Never use the service_role key.
+  3. In Supabase Auth, add http://localhost:8000 and the GitHub Pages URL to the allowed redirect URLs.
+  4. Serve the site from the repository root (do not open it with file://):
+
+     bash
+     python3 -m http.server 8000
+     
+
+     Open <http://localhost:8000/>.
+  5. Deploy the open API: supabase functions deploy open-api.
+
+  Sample configuration file: With SUPABASE_URL = "https://<project-ref>.supabase.co" and SUPABASE_KEY = "<publishable_key>".
+
+- *Submitted revision.* [Source tree at the submitted commit or tag](https://github.com/Xavxd/eKaizen/tree/main).
+
+- *Public demo.*
+  - [Public application](https://xavxd.github.io/eKaizen/): member registration and organization request, login, personal dashboard (activity codes, points, rewards, redemptions) and organization dashboard (profile, campaigns, rewards, staff, verifications).
+  - [GitHub Pages](https://xavxd.github.io/eKaizen/index.html): publishes the static frontend files, connected to the online Supabase database.
+  - *How to verify that the online database saved a test record:*
+    1. On the public page, note the "Registered new heroes" counter.
+    2. Register a test member at register.html and confirm the email.
+    3. Reload the page: the counter (contar_heroes, which counts rows in usuario) increases by 1.
+    4. In Supabase: Authentication → Users shows the email, and in the SQL Editor SELECT * FROM usuario ORDER BY 1 DESC LIMIT 1; returns the new row.
+    5. Open API: curl -H "x-api-key: <key>" https://<project-ref>.supabase.co/functions/v1/open-api/impact returns data.
 
 <p>
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
