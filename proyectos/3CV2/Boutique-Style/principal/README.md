@@ -38,6 +38,20 @@
 - **Relational algebra and SQL.** Link the [three queries from the backend or documentation](P2_ALGEBRA_SQL_URL). Provide the question, algebraic expression, operator tree, runnable SQL, and results from the database you set up.
 - **Relational model or normalization.** Link the [relational model or normalization analysis](P2_MODEL_OR_NORMALIZATION_URL). If you document the warehouse's normalization, identify the normal form of each dimension, the transitive dependencies it retains, and how those dependencies support analysis.
 - **Proposed improvements.** Link the [issues for the proposed improvements](P2_PROPOSALS_URL). For each, describe the limitation, proposed change, and how you would verify it.
+* **Propuesta 1 — Filtro Geográfico Interactivo y Radio de Afectación (`#2`):**
+    * **Limitación:** No es posible consultar sismos ocurridos dentro de un radio en kilómetros desde una coordenada o dentro de un polígono municipal; las consultas actuales se limitan a rangos planos de texto o fechas sin aprovechar la extensión PostGIS activa.
+    * **Cambio planteado:** Incorporar el atributo espacial `geom GEOMETRY(Point, 4326)` en `dim_sismos` y agregar un control circular/de coordenadas en el mapa web respaldado por funciones espaciales de PostGIS como `ST_DWithin` y `ST_DistanceSphere`.
+    * **Prueba de comprobación:** Seleccionar un punto o coordenada en el mapa con un radio definido (por ejemplo, 50 km) y verificar que la consulta espacial devuelva únicamente los sismos dentro de esa distancia y coincida con el cálculo en PostGIS.
+
+  * **Propuesta 2 — Módulo de Gestión y Monitoreo de Estado de Estaciones Sismológicas (`#3`):**
+    * **Limitación:** Falta visibilidad sobre si las estaciones de monitoreo del SSN están activas, en mantenimiento o con fallas de transmisión, lo cual afecta la confianza en los datos recopilados.
+    * **Cambio planteado:** Crear la entidad `estaciones` (`id_estacion`, `nombre`, `codigo`, `latitud`, `longitud`, `estado_operativo`, `ultima_conexion`), relacionarla de `1` a `N` con `dim_sismos` mediante la llave foránea `id_estacion` y habilitar una vista/CRUD de estaciones con indicadores de estado e historial de eventos.
+    * **Prueba de comprobación:** Registrar o actualizar el `estado_operativo` y `ultima_conexion` de una estación, asociar eventos sísmicos mediante `id_estacion` y comprobar en la vista de estaciones y mediante consulta relacional que se reflejen su estado y sus eventos vinculados.
+
+  * **Propuesta 3 — Generador de Reportes de Sismicidad Exportables (PDF / CSV) (`#4`):**
+    * **Limitación:** Los datos filtrados en pantalla no se pueden descargar directamente para análisis estadístico externo (Python, R, Excel) ni para reportes institucionales.
+    * **Cambio planteado:** Agregar un filtro por rango de fechas y magnitudes con botón de exportación que genere archivos CSV (datos crudos) o PDF (resumen gráfico con histogramas de magnitud y mapas de distribución), junto con una bitácora `reportes_generados` (`id_reporte`, `id_usuario`, `fecha_generacion`, `parametros_filtro`, `formato`).
+    * **Prueba de comprobación:** Aplicar un filtro de fechas y magnitudes, ejecutar la exportación en CSV y en PDF, verificar que el archivo descargado contenga los registros/resumen correspondientes al filtro y confirmar que se inserte el registro de descarga en `reportes_generados`.
 
 ### Evidence for Partial 2
 
