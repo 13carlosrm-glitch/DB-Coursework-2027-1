@@ -1,4 +1,4 @@
-# Database projects · TEAM_NAME
+# Database projects · Ekaizen
 
 Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 
@@ -11,7 +11,7 @@ Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
 | Ramirez Rodriguez Andres · 2026630109 | [@AndresGzX](https://github.com/AndresGzX) | Original project: Frontend, Supabase integration and applying the migrations (Partials 1–3) |
-| Alvarez Cariño Jonathan Xavier · 2026630008 | [@Xavxd](https://github.com/Xavxd) | Original project: Seven SQL migrations (organization dashboard, 01 identity to 06 API |
+| Alvarez Cariño Jonathan Xavier · 2024300053 | [@Xavxd](https://github.com/Xavxd) | Original project: Seven SQL migrations (organization dashboard, 01 identity to 06 API |
 
 **Team pull request:** the URL is added here once the pull request is open. Each student pastes it in their own Classroom submission.
 [database repository README](https://github.com/Xavxd/eKaizen/blob/main/README.md).
@@ -21,8 +21,8 @@ Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · PROJECT_NAME](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · PROJECT_NAME](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+| [Original project · Ekaizen](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Sismos](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
 
 ### Gallery · Partial 1
 
