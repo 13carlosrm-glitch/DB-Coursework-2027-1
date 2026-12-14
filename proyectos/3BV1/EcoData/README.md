@@ -68,7 +68,7 @@ EcoData stores and compares the environmental impact of everyday products (mater
 
 ### Assigned project · Municipal Public Works DWH
 
-The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded generator) and three analytic queries are compared with the article. Details and improvements in the [project page](principal/README.md#partial-3).
+The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded generator) and three analytic queries are compared with the article. Improvement #6 (evidence integrity with SHA-256 hash, missing/altered/orphan file detection) is implemented in the fork with a before/after test. Details in the [project page](principal/README.md#partial-3).
 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>

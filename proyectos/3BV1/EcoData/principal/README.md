@@ -62,7 +62,7 @@ Each issue states the limitation, the proposed change and the test:
 - [#5 Visual verification of progress through photographs](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/issues/5)
 - [#6 Integrity control and recovery of digital evidence](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/issues/6)
 
-Status in Partial 3: these three proposals are documented but not yet implemented in the warehouse. The improvement implemented and verified in this delivery is the reproducible build described below.
+Status in Partial 3: #6 is implemented and tested in the fork (see below). #3 and #5 remain documented proposals.
 
 ## Partial 3
 
@@ -75,3 +75,29 @@ docker compose --profile almacen up --abort-on-container-exit --exit-code-from a
 ```
 
 Output: [`evidencias/3.4-almacen.txt`](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/practica9-12/evidencias/3.4-almacen.txt).
+
+### Improvement implemented: #6 evidence integrity with hash
+
+**Limitation.** Photos and PDFs live in object storage (Cloudflare R2) while their references live in `public.imagenes_informe`; the two writes are not one transaction. The original schema stores no hash, status or verification history, so a missing, altered, half-uploaded or orphan file cannot be detected from the database.
+
+**Change.** [`db/mejoras/integridad-evidencias/`](https://github.com/lisie02/publicmunicipalworks_dwh/tree/TestDefinitivo/db/mejoras/integridad-evidencias) in the fork adds:
+
+- `hash_sha256`, `estado_verificacion` and `fecha_verificacion` to `imagenes_informe`;
+- `inventario_almacenamiento` (bucket listing: path, hash, size) and `verificacion_evidencia` (history with verifier from `personal`, both hashes and suggested action);
+- `warehouse.verificar_evidencias()`, which classifies every file as verified, missing, altered, incomplete or orphan;
+- `warehouse.v_alertas_evidencia`, which names the work, report and file of each problem.
+
+**Before and after.** The test seeds 5 report photos and a bucket listing with 4 known problems.
+
+| | Before (original schema) | After (with the improvement) |
+| --- | --- | --- |
+| Control columns in `imagenes_informe` | none | hash, status, date |
+| Verification objects | 0 | 3 |
+| Problems detected | 0 of 4 | 4 of 4, with work, report and file |
+| Verification history | none | 6 rows with verifier and action |
+
+The script ends with an automatic check that fails if the counts differ. Output: [`evidencia_prueba.txt`](https://github.com/lisie02/publicmunicipalworks_dwh/tree/TestDefinitivo/db/mejoras/integridad-evidencias/evidencia_prueba.txt).
+
+| ![](docs/img/parcial-3/mejora-01.png)<br>Test run: alerts and final check after applying improvement #6 |
+| --- |
+
