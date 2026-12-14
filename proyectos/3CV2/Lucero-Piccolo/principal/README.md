@@ -66,7 +66,7 @@ Include one clone screenshot per team member and screenshots of the relational a
 
 | Proposed improvement | Implementation | Screenshot | Verification |
 | --- | --- | --- | --- |
-| [Issue from Partial 2](https://github.com/LuceroPenaPiccoloAmendola/2-EntregaProyecto/blob/main/SegundaParte_ProyectoAsignado.md) | [Pull request or commit](IMPROVEMENT_CHANGE_URL) | [Result of the improvement](docs/img/parcial-3/mejora-01.png) | [Test with before-and-after results](IMPROVEMENT_TEST_URL) |
+| [Issue from Partial 2](https://github.com/LuceroPenaPiccoloAmendola/2-EntregaProyecto/blob/main/SegundaParte_ProyectoAsignado.md) | [Pull request or commit](https://github.com/LuceroPenaPiccoloAmendola/2-EntregaProyecto/commit/899b59310f21ef8dea1a40bf5980d93386499af1) | [Result of the improvement](docs/img/parcial-3/Mejora1.jpeg) | [Test with before-and-after results](docs/Comparativa.md) |
 
 Include at least one screenshot per implemented improvement. Describe what it shows and link reproducible evidence for the before-and-after comparison.
 
@@ -76,6 +76,7 @@ Include at least one screenshot per implemented improvement. Describe what it sh
 
 | Team member | Contribution | Evidence |
 | --- | --- | --- |
-| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
+| Lucero Peña Daniel Eduardo | CONTRIBUCION_DANIEL | [Commits or pull requests](CONTRIBUTIONS_URL_DANIEL) |
+| Piccolo Amendola Fiorella Karina del Carmen | CONTRIBUCION_FIORELLA | [Commits or pull requests](CONTRIBUTIONS_URL_FIORELLA) |
 
 Credit the original team, data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.
