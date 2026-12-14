@@ -77,5 +77,5 @@ Include five distinct screenshots of the working final application. Replace the 
 | --- | --- | --- |
 | ALONSO PEÑA VALERIA ELIDE (`ValeAlonso-star`) | Parcial 1 (landing page y estructura del repositorio), Parcial 2 (despliegue y pruebas de persistencia en `public.cliente_3fn`), Parcial 3 (flujo CRUD, pruebas funcionales e integración de evidencias) | [Commits](https://github.com/ValeAlonso-star/DB-Coursework-2027-1/commits/entrega-3CV2-Boutique-Style?author=ValeAlonso-star) |
 | PEREZ MATEOS EVELYN YAMILET (`EvelynPerez08`) | Parcial 1 (diagramas ER, EER y modelo relacional), Parcial 2 y Parcial 3 (arquitectura, migraciones y pruebas de backend/BD) | [Commits](https://github.com/ValeAlonso-star/DB-Coursework-2027-1/commits/entrega-3CV2-Boutique-Style?author=EvelynPerez08) |
-| GONZALES MARTINEZ IRVIN ('irvinho-21') | Parcial 1, Parcial 2 y Parcial 3 (apoyo en desarrollo, pruebas y validación del sistema Boutique Style) | [Commits](https://github.com/ValeAlonso-star/DB-Coursework-2027-1/commits/entrega-3CV2-Boutique-Style) |
+| GONZALES MARTINEZ IRVIN  | Parcial 1, Parcial 2 y Parcial 3 (apoyo en desarrollo, pruebas y validación del sistema Boutique Style) | [Commits](https://github.com/ValeAlonso-star/DB-Coursework-2027-1/commits/entrega-3CV2-Boutique-Style) |
 
