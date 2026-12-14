@@ -175,3 +175,6 @@ The following repository resources provide supporting evidence of the project's 
 - [Database migrations](https://github.com/Francesbran23/proyecto_condominios/tree/main/database/migrations)
 - [Practices 9, 10, and 11](https://github.com/Francesbran23/proyecto_condominios/blob/main/practica_9_10_11.md)
 - [Normalization and integrity report](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md)
+
+****
+The other activities were carried out between the three members; however, after some small problems with 2 emails from 2 members, they were uploaded by the member Carapia.
