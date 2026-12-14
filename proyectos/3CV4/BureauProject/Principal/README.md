@@ -113,9 +113,12 @@ The project is maintained as a fork of the original repository. The exact upstre
 
 The original public demonstration is available through GitHub Pages:
 
-[PublicMunicipalWorks_DWH – Live Demo](https://gabrielhuav.github.io/PublicMunicipalWorks_DWH/)
+[PublicMunicipalWorks_DWH – Live Demo](https://francesbran23.github.io/PublicMunicipalWorks_DWH/)
 
-[Smart Map – Geospatial Viewer](https://gabrielhuav.github.io/PublicMunicipalWorks_DWH/mapa/)
+[Smart Map – Geospatial Viewer](https://francesbran23.github.io/PublicMunicipalWorks_DWH/mapa)
+
+[Implementations](https://francesbran23.github.io/PublicMunicipalWorks_DWH/reportes.html)
+
 
 The published demonstration is static. It uses synthetic data stored in the visitor's browser and does not connect to the Flask API or PostgreSQL database.
 
