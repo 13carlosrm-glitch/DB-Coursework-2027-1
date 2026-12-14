@@ -17,25 +17,26 @@ Repository revision, downloaded project setup, and dimensional warehouse tables.
 
 Original Paper: [["Territorial Information Retrieval from Heterogeneous Open Data through the Construction of a Data Warehouse for Water Management in Mexico City"]](./Paper_38_1.pdf)
 
-Evidence: [Partial 1 PDF](proyectos/3CV2/ecotrace/principal/principal/parcial-1/Parcial-1-Proyecto-asignado-Agua-CDMX.pdf)
-
+Evidence: [Partial 1 PDF](./principal/Parcial-1-Proyecto-asignado-Agua-CDMX.pdf)
 ## Partial 2
 
 Updated manuscript, local repository clones, relational algebra queries in RelaX and SQL, normalization analysis, and proposed improvements.
+Evidence: [Partial 2 PDF](./principal/Parcial-2-Proyecto-asignado-Agua-CDMX.pdf)
 
-Evidence: [Partial 2 PDF](./parcial-2/Parcial-2-Proyecto-asignado-Agua-CDMX.pdf)
 
 ## Partial 3
 
 Implemented improvements, verification results, and deployment links.
 
-Evidence: [Partial 3 PDF](./parcial-3/Parcial-3-Proyecto-asignado-Agua-CDMX.pdf)
+Evidence: [Partial 3 PDF](./principal/Parcial-3-Proyecto-asignado-Agua-CDMX.pdf)
 
-## Additional activities Documentation
 
-- [Client-server architecture](./extras/Arquitectura_Cliente_Servidor.pdf)
-- [Data cube Warehouse CDMX](./extras/Cubo_Datos_Warehouse.pdf)
-- [SQL injection](./extras/SQL_Injection.pdf)
+- ## Additional activities Documentation
+
+- [Client-server architecture](./principal/extras/Arquitectura%20Cliente%20Servidor.pdf)
+- [Data cube Warehouse CDMX](./principal/extras/Cubo%20Datos%20Warehouse.pdf)
+- [SQL injection](./principal/extras/SQL%20Injection.pdf)
+  
 
 ## Contributions and credits
 - **Sánchez Rodríguez Santiago** ([@tiagosanchezrod-ux](https://github.com/tiagosanchezrod-ux)): assigned project analysis, documentation and normalization. Additional activies.
