@@ -64,10 +64,9 @@ The three queries (A: rows per catalog, B: mww magnitude statistics, C: members 
 
     | Query | Rows | Before (ms) | After (ms) | Speed-up | Plan before | Plan after |
     | --- | --- | --- | --- | --- | --- | --- |
-    | Example "Summarize mww magnitudes" | 1 | 33.64 | 0.59 | 57x | `SCAN records USING INDEX records_catalogue` | `SEARCH records USING INDEX records_mag_type (mag_type=?)` |
-    | Strong and shallow (mag >= 6, depth < 30 km) | 194 | 26.68 | 0.80 | 33x | `SCAN records` | `SEARCH records USING INDEX records_mag (mag>?)` |
-    | Join with catalogs (mag >= 6) | 450 | 27.60 | 0.93 | 30x | `SCAN r` | `SEARCH r USING INDEX records_mag (mag>?)` |
-
+    | Example "Summarize mww magnitudes" | 1 | 34.52 | 0.63 | 55x | `SCAN records USING INDEX records_catalogue` | `SEARCH records USING INDEX records_mag_type (mag_type=?)` |
+    | Strong and shallow (mag >= 6, depth < 30 km) | 194 | 25.84 | 0.89 | 29x | `SCAN records` | `SEARCH records USING INDEX records_mag (mag>?)` |
+    | Join with catalogs (mag >= 6) | 450 | 28.55 | 1.15 | 25x | `SCAN r` | `SEARCH r USING INDEX records_mag (mag>?)` |
     The cost is about 0.4 s more when the tables are built, once per selection.
   - Improvement 2: Chromium, default selection of all catalogues (287,936 records), same query (`COUNT(*)` and `AVG(mag)` for `mww`, identical answer in every run). "Worker import" is the time to have the tables ready; "Ready" also includes sending the rows to the worker, which did not change.
 
