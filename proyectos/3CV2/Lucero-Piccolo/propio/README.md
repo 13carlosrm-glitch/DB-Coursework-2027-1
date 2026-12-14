@@ -72,6 +72,8 @@ Include five distinct screenshots of the working final application. Replace the 
 | [Report](docs/img/parcial-3/resumen.JPG) | Summary presented to the user |
 | [Validation](docs/img/parcial-3/05-validacion.png) | A rule verified with test data |
 
+It is important to mention that this page is not open to the general public; access is strictly restricted to administrators and employees. For this demonstration, I logged in as an administrator using the following account: fpiccolo2207@gmail.com, FP2207
+
 ## Contributions and credits
 
 | Team member | Contribution | Evidence |
