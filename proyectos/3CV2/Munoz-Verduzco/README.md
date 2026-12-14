@@ -66,16 +66,16 @@ Clinic management system (agenda, pets, owners, veterinarians, treatments) built
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/jcmj3256-collab/DB-Coursework-2027-1/tree/main/proyectos/3CV2/Munoz-Verduzco/propio/app"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://grimace-platypus-stegosaur.ngrok-free.dev"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
-  <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="https://youtu.be/0ROnm81CHyc"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](propio/README.md#contributions-and-credits) · [GitHub Pages](https://jcmj3256-collab.github.io/Practica_2/)
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/imgParcial3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
+[![Original project demo video thumbnail](propio/docs/imgParcial3/miniatura-video.png)](https://youtu.be/0ROnm81CHyc)
 
-[Watch the original project demo on YouTube](ORIGINAL_YOUTUBE_URL)
+[Watch the original project demo on YouTube](https://youtu.be/0ROnm81CHyc)
 
 ### Assigned project · Seismic Data Geosciences
 
@@ -84,16 +84,16 @@ A browser-based observatory that compares earthquake sequences across four North
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/FERVERDZ18/Seismic_Data_Geosciences/tree/v1.0-mejoras-parcial3"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="https://youtu.be/0ROnm81CHyc?t=780"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](principal/README.md#contributions-and-credits)
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](ASSIGNED_YOUTUBE_URL)
+[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/0ROnm81CHyc?t=780)
 
-[Watch the assigned project demo on YouTube](ASSIGNED_YOUTUBE_URL)
+[Watch the assigned project demo on YouTube](https://youtu.be/0ROnm81CHyc?t=780)
 
 ### Gallery · Partial 3
 
