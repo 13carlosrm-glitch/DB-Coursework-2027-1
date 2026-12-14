@@ -52,6 +52,28 @@ Developed by **INOVA Software** for the Database Systems course (ESCOM-IPN, 2020
   <a href="../README.md"><img alt="Back to portfolio" src="https://img.shields.io/badge/Portfolio-116466?style=for-the-badge"></a>
 </p>
 
+
+## Project Images
+
+The following images are stored in the repository under [`docs/img`](docs/img):
+
+### Database diagram
+![Database diagram](docs/img/propio_databse.png)
+
+### ER diagram
+![ER diagram](docs/img/propio_diagrama_err.png)
+
+### Relational diagram
+![Relational diagram](docs/img/propio_diagrama_relacional.png)
+
+### Landing page
+![Project landing page](docs/img/propio_landing_page.png)
+
+### Database SELECT evidence
+![Database SELECT query](docs/img/propio_select_database.png)
+
+---
+
 ## Midterm 1
 
 - **Project concept.**
@@ -127,6 +149,11 @@ The [architecture diagram](https://github.com/Francesbran23/proyecto_condominios
 | Carapia | [TO CONFIRM WITH THE TEAM: describe the specific design, database, frontend, backend, documentation, or testing tasks completed by this member, and identify the midterm(s).] | [Add the member's commits, pull requests, files, diagrams, or other verifiable work.] |
 | Yerai | [TO CONFIRM WITH THE TEAM: describe the specific design, database, frontend, backend, documentation, or testing tasks completed by this member, and identify the midterm(s).] | [Add the member's commits, pull requests, files, diagrams, or other verifiable work.] |
 | Taylin | [TO CONFIRM WITH THE TEAM: describe the specific design, database, frontend, backend, documentation, or testing tasks completed by this member, and identify the midterm(s).] | [Add the member's commits, pull requests, files, diagrams, or other verifiable work.] |
+
+**Collaboration and evidence note.** The public Git history may not show every task completed by every team member. Work carried out outside GitHub should be identified transparently and supported, where possible, with the corresponding files, diagrams, messages, screenshots, or submission records. If email access or communication problems genuinely affected the team's coordination or the preservation of evidence, describe that circumstance briefly and accurately; do not present it as a technical explanation for missing commits or attribute undocumented work to a specific person.
+
+Credits: [TO COMPLETE: identify any external data sources, reused code, and applicable licenses]. [TO COMPLETE: disclose the use of generative AI tools, if applicable.]
+
 
 **Collaboration and evidence note.** The public Git history may not show every task completed by every team member. Work carried out outside GitHub should be identified transparently and supported, where possible, with the corresponding files, diagrams, messages, screenshots, or submission records. If email access or communication problems genuinely affected the team's coordination or the preservation of evidence, describe that circumstance briefly and accurately; do not present it as a technical explanation for missing commits or attribute undocumented work to a specific person.
 
