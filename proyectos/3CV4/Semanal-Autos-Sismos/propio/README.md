@@ -88,7 +88,12 @@ En RelaX se evaluó `π vin, marca, nombre (σ vin = 'TEST0000000000001' (vehicu
 | --- | --- |
 | [![Portada de Autos con el dominio público](docs/img/parcial-3/01-acceso.png)](docs/img/parcial-3/01-acceso.png) | [![Confirmación del alta del cliente 6](docs/img/parcial-3/02-alta.png)](docs/img/parcial-3/02-alta.png) |
 
-La aplicación devolvió el código **6** y el correo ficticio `demo186047@ejemplo.test`. Faltan la consulta independiente en Neon, el catálogo filtrado y la validación del registro duplicado.
+La aplicación devolvió el código **6** y el correo ficticio `demo186047@ejemplo.test`. Una consulta posterior a `/api/clientes/6` recuperó el mismo código, correo y teléfono.
+
+| Consulta del cliente por la API | Catálogo filtrado | Validación del alta |
+| --- | --- | --- |
+| [![Respuesta JSON del cliente 6](docs/img/parcial-3/03-consulta.png)](docs/img/parcial-3/03-consulta.png) | [![Cinco Nissan sin contrato vigente](docs/img/parcial-3/04-catalogo.png)](docs/img/parcial-3/04-catalogo.png) | [![Rechazo del registro repetido](docs/img/parcial-3/05-validacion.png)](docs/img/parcial-3/05-validacion.png) |
+| La consulta devuelve el registro guardado. | El filtro muestra cinco Nissan sin contrato vigente entre 240 vehículos. | Al reenviar el formulario, la aplicación informa que la CURP o el correo ya existen. |
 
 ### Procedimientos y pruebas de laboratorio
 
