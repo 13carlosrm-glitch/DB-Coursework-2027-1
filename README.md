@@ -1,104 +1,107 @@
-# DB-Coursework-2027-1
+# Database projects · SegurosAuto ESCOM
 
-<a href="https://github.com/gabrielhuav"><img src="https://avatars.githubusercontent.com/u/71236850?v=4&amp;s=160" width="84" height="84" alt="GitHub profile photo of Gabriel Hurtado Avilés" loading="lazy"></a>
-
-**Course directed by [M. en C. Gabriel Hurtado Avilés](https://github.com/gabrielhuav)** · IPN · ESCOM
-
-<a href="README.es.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Espa%C3%B1ol&amp;color=6F1D46&amp;style=for-the-badge" alt="Español" loading="lazy"></a>
-
-Student project portfolio for **Databases**, semester **2027-1**, for Computer Systems Engineering (ISC) and Artificial Intelligence Engineering (IIA).
+Semester 2027-1 · 3CV2 · IPN · ESCOM
 
 <p align="center">
-  <a href="PROJECT_3.md"><img src="https://img.shields.io/badge/Project%203-Instructions-6F1D46?style=for-the-badge" alt="Read the Project 3 instructions"></a>
-  <a href="docs/bdProyectoParcial3ISC_IIA_2027-1.docx"><img src="https://img.shields.io/badge/Word-Spanish-116466?style=for-the-badge" alt="Open the Spanish instructions in Word"></a>
-  <a href="plantillas/README.md"><img src="https://img.shields.io/badge/README-Portfolio%20template-6F1D46?style=for-the-badge&amp;logo=github" alt="Open the portfolio template"></a>
-  <a href="https://github.com/gabrielhuav/MobileApp-Coursework-2027-1"><img src="https://img.shields.io/badge/Portfolio-Android%20example-116466?style=for-the-badge&amp;logo=android" alt="See the Android course portfolio example"></a>
+  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
 </p>
 
-## Submit your projects
+Format reference · [Android coursework repository](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1) · [Android project README example](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/blob/main/plantillas/README_PROYECTO.md)
 
-1. **Fork** this repository and create your team's submission branch.
-2. Copy `plantillas/` to `proyectos/<group>/<team>/`. Complete the [portfolio README](plantillas/README.md), the [original project page](plantillas/propio/README.md), and the [assigned project page](plantillas/principal/README.md).
-3. Include **both projects** across all three assessment periods. Link your screenshots, runnable code or exact revisions, and YouTube demos.
-4. Open **one pull request per team** from the fork to `main`. Write the title and description in English. **Every student must submit the pull request URL in their own Classroom assignment.** Team members can use the same URL.
-5. Address review feedback in the submission branch. Once the pull request is merged, check that both project pages and their evidence open from `main`.
-
-## Screenshots by assessment period
-
-| Period | Original project | Assigned project |
+| Team member | GitHub | Contribution |
 | --- | --- | --- |
-| 1 | **4 screenshots.** ER, EER, relational model, and public landing page. | **4 screenshots.** Original article, repository and revision, downloaded project, and a view of its data or schema. |
-| 2 | **4 screenshots.** Two of the public application, one of the database connection, and one of the SQL query for the same record. Attach the deployment architecture diagram separately. | Updated manuscript, one local clone screenshot per team member, relational algebra queries and results, and the relational model or normalization analysis. |
-| 3 | **5 distinct screenshots** of the finished application in use. | At least one screenshot per implemented improvement and verifiable before-and-after results. |
+| Ávalos Hernández Joshua Jasiel | [@JoshuaAvalos06](https://github.com/JoshuaAvalos06) | Relational schema, stored procedures, triggers, roles & permissions, portability analysis, and claims/payments module |
+| Bravo Mina Liam Valapai | [@l14mbr4v0](https://github.com/l14mbr4v0) | EER modeling, BCNF normalization, relational algebra queries in RelaX, and policy-coverage integrity rules |
+| Navarro Domínguez Antonio | [@A7LAS-1](https://github.com/A7LAS-1) | FastAPI REST backend, PostgreSQL Docker orchestration, Cloudflare Tunnel deployment, frontend UI, and seismic warehouse ETL improvements |
 
-Use test data and keep sensitive information out of screenshots. If you revised the EER or relational model, include the final version that matches the implementation. Link applicable practice work through Practice 11 or 12, depending on your group, and any additional activities you completed.
+[Team pull request](https://github.com/gabrielhuav/DB-Coursework-2027-1/pulls). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
-## Demo videos
+## Partial 1
 
-Show both complete projects on YouTube. Use one video or two, aiming for **up to 15 minutes per project**. For a single video, link each project's start time.
+| Project | Evidence |
+| --- | --- |
+| [Original project · SegurosAuto ESCOM](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Seismic Data Warehouse (DWSismos)](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
 
-Use the [Native Mobile Application Development portfolio](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1) as a reference for project pages, linked screenshots, video thumbnails, and navigation buttons.
+### Gallery · Partial 1
 
-## Semester portfolio
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram | [![Title and authors of the original article](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Original article with title, authors, and DOI or source |
+| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Original repository and downloaded revision |
+| [![Complete relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Downloaded folder |
+| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Source, data, or schema in the repository or article |
 
-Open the submission to find both project pages, live site links, and screenshots. Select an image to open it at full size.
+## Partial 2
 
-<details>
-<summary><b>3CV4 · Actronix09 / Samuel-Hdzx07</b> · Sistema de Comandas Profesional · Sismos y fuentes alternas</summary>
+| Project | Evidence |
+| --- | --- |
+| [Original project · SegurosAuto ESCOM](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](propio/docs/img/parcial-2/arquitectura.png) |
+| [Assigned project · Seismic Data Warehouse (DWSismos)](principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
 
-<p align="center">
-  <a href="https://github.com/Actronix09"><img src="https://img.shields.io/static/v1?label=&amp;message=Actronix09&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Actronix09" loading="lazy"></a>
-  <a href="https://github.com/Samuel-Hdzx07"><img src="https://img.shields.io/static/v1?label=&amp;message=Samuel-Hdzx07&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Samuel-Hdzx07" loading="lazy"></a>
-  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/1"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%231&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #1" loading="lazy"></a>
-</p>
+### Gallery · Partial 2
 
-### Sistema de Comandas Profesional
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
+| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by JoshuaAvalos06](principal/docs/img/parcial-2/clon-JoshuaAvalos06.png)](principal/docs/img/parcial-2/clon-JoshuaAvalos06.png)<br>Clone on JoshuaAvalos06's PC |
+| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Repository cloned by A7LAS-1](principal/docs/img/parcial-2/clon-A7LAS-1.png)](principal/docs/img/parcial-2/clon-A7LAS-1.png)<br>Clone on A7LAS-1's PC |
+| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Repository cloned by l14mbr4v0](principal/docs/img/parcial-2/clon-l14mbr4v0.png)](principal/docs/img/parcial-2/clon-l14mbr4v0.png)<br>Clone on l14mbr4v0's PC |
+| | [![Relational algebra query 1](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query 1 and result |
+| | [![Relational algebra query 2](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png)<br>Relational algebra query 2 and result |
+| | [![Relational algebra query 3](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png)<br>Relational algebra query 3 and result |
+| | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Dimensional warehouse normalization analysis |
 
-Original project. An order management system for event halls. It records table orders, coordinates kitchen and bar preparation, and tracks accounts at checkout. It uses PostgreSQL, a C server, and a Qt/WebAssembly client.
+## Partial 3
+
+Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
+
+### Original project · SegurosAuto ESCOM
+
+**SegurosAuto ESCOM** (`seguros_db`) is a full-stack auto insurance management web platform built with Alpine.js, FastAPI, and PostgreSQL 16. It supports transactional registration and querying of clients, policies, coverages, vehicle specializations (`AUTOMOVIL` and `MOTOCICLETA`), accidents, claims, and payments, enforced by custom domains, referential actions, BCNF normalization, triggers, stored procedures, and role-based access control.
 
 <p>
-  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
-  <a href="https://github.com/Actronix09/Sistema-de-Comandas/tree/98ea7b471b092b65741006a5ac61916f399ea08e"><img src="https://img.shields.io/static/v1?label=&amp;message=Application%20source&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Application source" loading="lazy"></a>
-  <a href="https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca14d8380a4c86a4452a5096daa922a9ab85"><img src="https://img.shields.io/static/v1?label=&amp;message=Schema%20and%20migrations&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Schema and migrations" loading="lazy"></a>
-  <a href="https://actronix09.github.io/Sistema-de-Comandas/"><img src="https://img.shields.io/static/v1?label=&amp;message=Public%20application&amp;color=116466&amp;style=for-the-badge" alt="Public application" loading="lazy"></a>
+  <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
+  <a href="https://github.com/A7LAS-1/SEGUNDA_ENTREGA_PROYECTO"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&logo=github"></a>
+  <a href="https://a7las-1.github.io/SEGUNDA_ENTREGA_PROYECTO/"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
+  <a href="#demo-video"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
 
-<p align="center">
-  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/02-cocina.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/02-cocina.png" width="720" alt="Kitchen order board" loading="lazy"></a><br>
-  <sub>Kitchen order board</sub>
-</p>
+[Team contributions](propio/README.md#contributions-and-credits) · [GitHub Pages](https://a7las-1.github.io/SEGUNDA_ENTREGA_PROYECTO/)
 
-<p align="center">
-  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/04-caja.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/04-caja.png" width="720" alt="Open accounts at checkout" loading="lazy"></a><br>
-  <sub>Open accounts at checkout</sub>
-</p>
+#### Demo video
 
-### Sismos y fuentes alternas
+[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](#demo-video)
 
-Assigned project. The team extended the earthquake warehouse by cross-matching records from the SSN and USGS ComCat catalogues. It also integrated SACMEX water reports and SHCP public works records into their respective warehouses.
+*YouTube demo link will be updated upon final recording upload.*
+
+### Assigned project · Seismic Data Warehouse (DWSismos)
+
+**DWSismos** is an analytical star-schema data warehouse integrating historical seismic records from Mexico's National Seismological Service (SSN) and USGS ComCat with regional socioeconomic indicators. Our team evaluated its dimensional normalization, executed relational algebra and SQL queries, and implemented two ETL improvements: a staging validation gate with physical `CHECK` and referential orphan checks, and batch lineage metadata (`etl_batch_control`) to reproduce cutoff thresholds (M >= 4.0 vs M >= 4.5).
 
 <p>
-  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
-  <a href="https://github.com/Actronix09/fuentes-alternas/tree/55ba6aec3f0779d03185d4b89f0b429c825a5c97"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
-  <a href="https://actronix09.github.io/fuentes-alternas/"><img src="https://img.shields.io/static/v1?label=&amp;message=Published%20dashboards&amp;color=116466&amp;style=for-the-badge" alt="Published dashboards" loading="lazy"></a>
+  <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
+  <a href="https://github.com/A7LAS-1/SEGUNDA_ENTREGA_PROYECTO/tree/main/practica4/proyecto-asignado"><img alt="Assigned project source at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/gabrielhuav/Seismic_Data_Geosciences"><img alt="Open the upstream seismic repository" src="https://img.shields.io/badge/Upstream%20Repo-116466?style=for-the-badge"></a>
+  <a href="#demo-video-1"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
 
-<p align="center">
-  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-01-sismos-fechas.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-01-sismos-fechas.png" width="720" alt="Earthquake cross-match with the original and corrected dates" loading="lazy"></a><br>
-  <sub>Earthquake cross-match with the original and corrected dates</sub>
-</p>
+[Team contributions](principal/README.md#contributions-and-credits)
 
-<p align="center">
-  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-02-agua-despues.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-02-agua-despues.png" width="720" alt="Water consumption reports dashboard for Mexico City" loading="lazy"></a><br>
-  <sub>Water consumption reports dashboard for Mexico City</sub>
-</p>
+#### Demo video
 
-<p align="center">
-  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-despues.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-despues.png" width="720" alt="Public works dashboard with SHCP records" loading="lazy"></a><br>
-  <sub>Public works dashboard with SHCP records</sub>
-</p>
+[![Assigned project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](#demo-video-1)
 
-_The team portfolio lists the YouTube demos as pending._
+*YouTube demo link will be updated upon final recording upload.*
 
-</details>
+### Gallery · Partial 3
+
+| Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
+| --- | --- |
+| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Improvement 1: Staging validation gate](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Improvement 1 · Staging `CHECK` & orphan audit gate |
+| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful client & policy registration | [![Improvement 2: ETL batch lineage control](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Improvement 2 · Batch lineage (`etl_batch_control`) for M >= 4.0 vs 4.5 |
+| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Active records query result | |
+| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Claims & payment registration view | |
+| [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Domain & referential rule validation | |
