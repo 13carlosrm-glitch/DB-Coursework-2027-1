@@ -90,7 +90,7 @@ The assigned project implements a containerized PostgreSQL Data Warehouse based 
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](<ASSIGNED_YOUTUBE_URL>)
+[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/H-3kx6mvEEE)
 
 [Watch the assigned project demo on YouTube](<ASSIGNED_YOUTUBE_URL>)
 
