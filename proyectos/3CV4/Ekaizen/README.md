@@ -55,8 +55,6 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ### Original project · PROJECT_NAME
 
-<!-- Explain what the finished application does and what the team contributed. -->
-
 <p>
   <a href="../Ekaizen/propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
@@ -64,15 +62,15 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
-[Team contributions](ORIGINAL_CONTRIBUTIONS_URL) · [GitHub Pages](ORIGINAL_PAGES_URL)
+[Team contributions](principal/README.md#contributions-and-credits) · [GitHub Pages](https://xavxd.github.io/eKaizen/)
 
 #### Demo video
 
 [![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
 
-[Watch the original project demo on YouTube](ORIGINAL_YOUTUBE_URL)
+[Watch the original project demo on YouTube](https://youtu.be/A8mDS2NndLQ)
 
-### Assigned project · PROJECT_NAME
+### Assigned project · Sismos
 
 <!-- Explain what the assigned project does and which improvements the team implemented. -->
 
@@ -83,13 +81,13 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   <a href="ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
-[Team contributions](ASSIGNED_CONTRIBUTIONS_URL)
+[Team contributions](principal/README.md#contributions-and-credits)
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](ASSIGNED_YOUTUBE_URL)
+[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/A8mDS2NndLQ)
 
-[Watch the assigned project demo on YouTube](ASSIGNED_YOUTUBE_URL)
+[Watch the assigned project demo on YouTube](https://youtu.be/A8mDS2NndLQ)
 
 ### Gallery · Partial 3
 
