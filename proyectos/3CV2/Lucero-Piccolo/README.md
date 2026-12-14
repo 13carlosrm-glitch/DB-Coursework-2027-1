@@ -15,7 +15,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
 | Fiorella Karina del Carmen Piccolo Amendola | [@Fkpiccolo22](https://github.com/Fkpiccolo22) | EER & relational models, Supermarket DB build, data warehouse (DW), assigned project proposal, local DB cloning, and improvement proposals |
-| Daniel Eduardo Lucero Peña | [@LuceroPenaPiccoloAmendola](https://github.com/LuceroPenaPiccoloAmendola) | CONTRIBUTION |
+| Daniel Eduardo Lucero Peña | [@LuceroPenaPiccoloAmendola](https://github.com/LuceroPenaPiccoloAmendola) | ER Model, Website development and database connection, develop of the asggined project and respective proposals |
 
 [Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
@@ -23,8 +23,8 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · PROJECT_NAME](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · PROJECT_NAME](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+| [Original project · SuperMarket](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Agua_CDMX](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
 
 ### Gallery · Partial 1
 
@@ -40,8 +40,18 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · PROJECT_NAME](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](P2_ARCHITECTURE_URL) |
-| [Assigned project · PROJECT_NAME](principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+| [Original project · SuperMarket](propio/README.md#partial-2) | https://luceropenapiccoloamendola.github.io/LandingPage/
+
+backend connection to the DBMS:
+![Updated manuscript](propio/docs/img/Parcial2/DB_Connection.jpeg)
+
+SQL result for the same test record:
+![Updated manuscript](propio/docs/img/Parcial2/SQL_Web.jpeg)
+![Updated manuscript](propio/docs/img/Parcial2/SQL_DB.jpeg)
+
+
+ [Deployment architecture diagram](propio/docs/img/Parcial2/Arquitecture_Diagram.jpeg) |
+| [Assigned project · Agua_CDMX](principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
 
 ### Gallery · Partial 2
 
