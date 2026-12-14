@@ -45,11 +45,11 @@ In our EER diagram, `Persona` is specialized into `Cliente`, `Empleado`, and `Pr
 | Screenshot | What it verifies |
 | --- | --- |
 | [Public application entry screen](docs/img/Parcial2/01-app-entrada.jpeg) | Entry screen with the public URL visible |
-| [Registration flow](docs/img/parcial-2/02-app-registro.png) | Submitted test record and its identifier |
-| [Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Working connection with credentials, connection strings, and other secrets out of view |
-| [SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | Stored key and fields match the submitted record |
+| [Registration flow](docs/img/Parcial2/SQL_Web.jpeg) | Submitted test record and its identifier |
+| [Backend connection to the DBMS](docs/img/Parcial2/DB_Connection.jpeg) | Working connection with credentials, connection strings, and other secrets out of view |
+| [SELECT for the same record](docs/img/Parcial2/SQL_DB.jpeg) | Stored key and fields match the submitted record |
 
-Attach the [architecture diagram](P2_ARCHITECTURE_URL) separately from these four screenshots.
+Attach the [architecture diagram](docs/img/Parcial2/Arquitecture_Diagram.jpeg) separately from these four screenshots.
 
 ## Partial 3
 
