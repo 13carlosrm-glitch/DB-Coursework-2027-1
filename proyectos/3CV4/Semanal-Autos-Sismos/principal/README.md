@@ -45,7 +45,9 @@ python -m http.server 8787 --bind 127.0.0.1 --directory system/dist
 
 Abrir `http://localhost:8787/` con el servidor activo. [Montaje ya documentado](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/561333f96fb610c0465d79973fed89e3e1a94e6b/practica6-8/sismos/evidencias/29-sismos-observatorio-local.png) · [Datos de la revisión](https://github.com/Danonnninoooo/Seismic_Data_Geosciences/tree/61bdf734d72bef9e43b2efb8d6c7c472b3b6576f/system/dist/sequences/data)
 
-**Clon local.** El equipo trabajó con una sola computadora. La captura del clon de Daniel Patiño Farias está pendiente.
+**Clon local de Daniel Patiño Farias.** El equipo trabajó en la computadora de Daniel. En VS Code se ve la carpeta `system/dist`. La terminal identifica el repositorio de origen y muestra la revisión `61bdf73`.
+
+[![Clon del observatorio en la computadora de Daniel](docs/img/parcial-2/clon-Danonnninoooo.png)](docs/img/parcial-2/clon-Danonnninoooo.png)
 
 ### Tres consultas en SQLite y RelaX
 

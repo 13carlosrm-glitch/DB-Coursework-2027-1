@@ -56,6 +56,6 @@
 
 ## Demostraciones y entrega
 
-Autos incluye las cinco capturas de la aplicación publicada. Quedan por incorporar el clon local de Daniel y la grabación. El equipo entregará el enlace de un único pull request del curso.
+Autos incluye las cinco capturas de la aplicación publicada. La [captura del clon local de Daniel](principal/README.md#ejecución-y-clones) documenta la revisión utilizada. Queda por incorporar la grabación. El equipo entregará el enlace de un único pull request del curso.
 
 Se utilizó IA generativa como apoyo para revisar el código, organizar la documentación y preparar las pruebas de las mejoras. Las fichas distinguen los datos de prueba, los resultados del equipo y los hallazgos de los autores.
