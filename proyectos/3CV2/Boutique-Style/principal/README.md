@@ -39,7 +39,7 @@
 - **Relational model or normalization.** Link the [relational model or normalization analysis](P2_MODEL_OR_NORMALIZATION_URL). If you document the warehouse's normalization, identify the normal form of each dimension, the transitive dependencies it retains, and how those dependencies support analysis.
 - **Proposed improvements.** Link the [issues for the proposed improvements](P2_PROPOSALS_URL). For each, describe the limitation, proposed change, and how you would verify it.
 * **Propuestas ALONSO PEÑA VALERIA ELIDE (`#2`):**
-* **Propuesta 1 — Filtro Geográfico Interactivo y Radio de Afectación (`#2`):**
+ * **Propuesta 1 — Filtro Geográfico Interactivo y Radio de Afectación (`#2`):**
     * **Limitación:** No es posible consultar sismos ocurridos dentro de un radio en kilómetros desde una coordenada o dentro de un polígono municipal; las consultas actuales se limitan a rangos planos de texto o fechas sin aprovechar la extensión PostGIS activa.
     * **Cambio planteado:** Incorporar el atributo espacial `geom GEOMETRY(Point, 4326)` en `dim_sismos` y agregar un control circular/de coordenadas en el mapa web respaldado por funciones espaciales de PostGIS como `ST_DWithin` y `ST_DistanceSphere`.
     * **Prueba de comprobación:** Seleccionar un punto o coordenada en el mapa con un radio definido (por ejemplo, 50 km) y verificar que la consulta espacial devuelva únicamente los sismos dentro de esa distancia y coincida con el cálculo en PostGIS.
