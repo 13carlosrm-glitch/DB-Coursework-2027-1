@@ -20,6 +20,9 @@ Both projects were developed and documented throughout the three course partials
 | Carapia | [@Francesbran23](https://github.com/Francesbran23) | System foundation, database design, relational structure, and financial and operational dashboard development. |
 | Taylin | [@taylinjimenez69-rgb](https://github.com/taylinjimenez69-rgb) | Report testing, normalization documentation, citizen participation improvements, and system verification. |
 | Yerai | [@ruizyeraai-CD](https://github.com/ruizyeraai-CD)| Practices 9–11, deployment and service integration, financial analysis, and anomaly detection. |
+
+
+
 **Team:** INOVA Software  
 **Group:** 3CV4  
 **Institution:** Escuela Superior de Cómputo – IPN  
@@ -67,8 +70,8 @@ The first partial focused on identifying the original and assigned projects, und
 
 | Project | Documentation and evidence |
 |---|---|
-| [Personal Project – Bureau-Manager](propio/README.md#midterm-1) | Project concept, problem statement, EER diagram, relational model, database structure, and public landing page. |
-| [Assigned Project – PublicMunicipalWorks_DWH](principal/README.md#partial-1) | Original research article, source repository, downloaded project, dimensional model, and database architecture. |
+| [Personal Project – Bureau-Manager](https://github.com/Francesbran23/proyecto_condominios) | Project concept, problem statement, EER diagram, relational model, database structure, and public landing page. |
+| [Assigned Project – PublicMunicipalWorks_DWH](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/tree/main) | Original research article, source repository, downloaded project, dimensional model, and database architecture. |
 
 ## Personal Project – Bureau-Manager
 
@@ -96,7 +99,7 @@ The database design includes:
 | Relational model | Tables, primary keys, foreign keys, and relationships. |
 | Public landing page | Published project overview. |
 
-**Project documentation:** [Bureau-Manager – Partial 1](propio/README.md#midterm-1)
+**Project documentation:** [Bureau-Manager – Partial 1](https://github.com/Francesbran23/DB-Coursework-2027-1/blob/entrega/proyectos/3CV4/BureauProject/Propio/README.md)
 
 ## Assigned Project – PublicMunicipalWorks_DWH
 
@@ -135,14 +138,6 @@ The project includes:
 | Downloaded project | Documents the local project files. |
 | Warehouse architecture | Shows the operational and analytical database structure. |
 
-**Project documentation:** [PublicMunicipalWorks_DWH – Partial 1](principal/README.md#partial-1)
+**Project documentation:** [PublicMunicipalWorks_DWH – Partial 1](https://github.com/Francesbran23/DB-Coursework-2027-1/tree/entrega/proyectos/3CV4/BureauProject/Principal)
 
-## Gallery – Partial 1
 
-The following gallery follows the evidence organization specified for both projects.
-
-| Personal Project – Bureau-Manager | Assigned Project – PublicMunicipalWorks_DWH |
-|---|---|
-| ![ER diagram](propio/docs/img/parcial-1/01-er.png) | ![Original article](principal/docs/img/parcial-1/01-articulo-original.png) |
-| ER diagram | Original research article |
-| ![EER diagram](propio/docs/img/parcial-1/02-eer.png) |
