@@ -84,7 +84,6 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 ### Assigned project · PROJECT_NAME
 
 <!-- Explain what the assigned project does and which improvements the team implemented. -->
-
 <p>
   <a href="principal/README.md#partial-3">
     <img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge">
@@ -95,10 +94,17 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   <a href="ASSIGNED_PAGES_URL">
     <img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white">
   </a>
-  <a href="ASSIGNED_YOUTUBE_URL">
+  <a href="https://youtu.be/aZWA_gxk1y4">
     <img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
   </a>
 </p>
+
+
+### Qué se ajustó en el botón de YouTube
+* **Enlace (`href`):** Se colocó `[https://youtu.be/aZWA_gxk1y4](https://youtu.be/aZWA_gxk1y4)` para que al hacer clic abra directamente el video[cite: 5].
+* **Imagen (`src`):** Se dejó la URL de `img.shields.io` con color rojo (`FF0000`), estilo `for-the-badge` y logo de YouTube en blanco, evitando que se rompa la imagen.
+
+Solo te faltaría reemplazar `ASSIGNED_SOURCE_TREE_URL` y `ASSIGNED_PAGES_URL` por sus enlaces definitivos cuando actualices el archivo[cite: 5]. ¿Quieres que revisemos algún otro bloque de enlaces de tu repositorio?
 
 
 ### Detalles del ajuste
