@@ -41,9 +41,8 @@ linked to Spotify, and register with a standard or premium account. Premium uses
     members, who browse the catalogue, watch content and publish reviews.
   - *Scope:* the requirements come from an interview with the club's administrator, covering users,
     catalogue, activity, dependencies and reports. The platform does not stream commercial films.
-- **Models.** [ER diagram](docs/img/parcial-1/01-er.png) · [EER diagram](docs/img/parcial-1/EER.jpeg.) ·
-  [Relational model](docs/img/parcial-1/modelo-relacional.jpeg) 
-  · [schema script](sql/schema.sql).  
+- **Models.** ![ER diagram](docs/img/parcial-1/01-er.png) · ![EER diagram](docs/img/parcial-1/EER.jpeg) ·
+  ![Relational model](docs/img/parcial-1/modelo-relacional.jpeg) · [schema script](sql/schema.sql).
 
 **EER → relational mapping.**
 
@@ -80,10 +79,10 @@ linked to Spotify, and register with a standard or premium account. Premium uses
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships and cardinalities |
-| [EER diagram](docs/img/parcial-1/EER.jpeg) | Specializations (d, p) of users and productions |
-| [Relational model](docs/img/parcial-1/modelo-relacional.jpeg) | 11 tables with keys and foreign keys |
-| [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published page at monse-teran.github.io/PRACTICA-1_BASE-DE-DATOS |
+| ![ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships and cardinalities |
+| ![EER diagram](docs/img/parcial-1/EER.jpeg) | Specializations (d, p) of users and productions |
+| ![Relational model](docs/img/parcial-1/modelo-relacional.jpeg) | 11 tables with keys and foreign keys |
+| ![Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published page at [monse-teran.github.io/PRACTICA-1_BASE-DE-DATOS](https://monse-teran.github.io/PRACTICA-1_BASE-DE-DATOS/) |
 
 ## Partial 2
 
@@ -92,7 +91,7 @@ linked to Spotify, and register with a standard or premium account. Premium uses
   (password hashed with bcrypt). Premium accounts continue to `/pago`, which inserts into `pagos`.
   [Catalogue](https://lumina-omega-lemon.vercel.app/catalogo) reads `producciones`, `playlists`,
   `playlist_cancion` and `canciones`.
-- **Architecture.** [Deployment diagram](docs/arquitectura.png) ([SVG](docs/arquitectura.svg),
+- **Architecture.** ![Deployment diagram](docs/arquitectura.png) ([SVG](docs/arquitectura.svg),
   [Mermaid source](docs/arquitectura.mmd)). The browser reaches `lumina-omega-lemon.vercel.app` over
   HTTPS. Vercel provides DNS, TLS and the entry point, and runs Laravel 12 on PHP 8.3, which connects
   to PostgreSQL in Neon through `pdo_pgsql` over TLS. Credentials are Vercel environment variables and
@@ -107,12 +106,12 @@ linked to Spotify, and register with a standard or premium account. Premium uses
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Catalogue with the public URL visible |
-| [Registration flow](docs/img/parcial-2/02-app-registro.png) | Test user submitted and success message |
-| [Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Neon dashboard or Vercel logs, with credentials hidden |
-| [SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | `usuarios` row with the same e-mail and `id` |
+| ![Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Catalogue with the public URL visible |
+| ![Registration flow](docs/img/parcial-2/02-app-registro.png) | Test user submitted and success message |
+| ![Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Neon dashboard or Vercel logs, with credentials hidden |
+| ![SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | `usuarios` row with the same e-mail and `id` |
 
-[Architecture diagram](docs/arquitectura.png) (attached separately).
+![Architecture diagram](docs/arquitectura.png) (attached separately).
 
 ## Partial 3
 
@@ -126,7 +125,7 @@ linked to Spotify, and register with a standard or premium account. Premium uses
   - *Rejected operation:* register the same e-mail again. Laravel rejects it with `unique:usuarios,correo`,
     and the database also rejects it with `usuarios_correo_key` (query 6).
 - **Final models.** The deployed schema matches the Partial 1 relational model: 11 tables, same columns
-  and keys ([relational model](docs/img/parcial-1/03-relacional.png), [DDL](sql/schema.sql)). The two
+  and keys ([relational model](docs/img/parcial-1/modelo-relacional.jpeg), [DDL](sql/schema.sql)). The two
   differences from the EER, the total production hierarchy and the unenforced (0,1) playlist, are
   documented above.
 - **Demo.** [YouTube demo](ORIGINAL_YOUTUBE_URL).
@@ -135,11 +134,11 @@ linked to Spotify, and register with a standard or premium account. Premium uses
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Public entry screen](docs/img/parcial-3/01-inicio.png) | Catalogue of films and series at the public URL |
-| [Registration](docs/img/parcial-3/02-registro.png) | Standard account created successfully |
-| [Premium payment](docs/img/parcial-3/03-pago.png) | Simulated payment and premium welcome message |
-| [Soundtrack playlist](docs/img/parcial-3/04-playlist.png) | Songs in order, with Spotify links (playlist_cancion ⋈ canciones) |
-| [Validation](docs/img/parcial-3/05-validacion.png) | Duplicate e-mail rejected |
+| ![Public entry screen](docs/img/parcial-3/01-inicio.png) | Catalogue of films and series at the public URL |
+| ![Registration](docs/img/parcial-3/02-registro.png) | Standard account created successfully |
+| ![Premium payment](docs/img/parcial-3/03-pago.png) | Simulated payment and premium welcome message |
+| ![Soundtrack playlist](docs/img/parcial-3/04-playlist.png) | Songs in order, with Spotify links (playlist_cancion ⋈ canciones) |
+| ![Validation](docs/img/parcial-3/05-validacion.png) | Duplicate e-mail rejected |
 
 ## Contributions and credits
 
@@ -154,4 +153,3 @@ was not secure. `bootstrap/app.php` now trusts the proxy headers, and production
 
 Credits: Laravel (MIT), Bootstrap (MIT), SweetAlert2 (MIT). Film posters and song links belong to their
 owners and are used for academic, non-commercial purposes.
-
