@@ -64,6 +64,8 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 **Note on Final Models (Point 4):** The ER and EER models were not modified (*No se corrigieron los modelos ER-EER*); the relational model matches the executed DDL and BCNF normalization (`17 tables`).
 
+**Applicable Practices (Point 5):** Integrated block **Practices 9–12** (including Practice 12: triggers, stored procedures, permissions, and CI/CD) is linked in [`propio/README.md#point-5--applicable-practices-practices-912`](propio/README.md#point-5--applicable-practices-practices-912) and implemented in [`practica9-12/`](https://github.com/A7LAS-1/SEGUNDA_ENTREGA_PROYECTO/tree/cb11ea9/practica9-12).
+
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/A7LAS-1/SEGUNDA_ENTREGA_PROYECTO"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
