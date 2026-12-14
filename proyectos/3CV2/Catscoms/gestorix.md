@@ -21,19 +21,19 @@
   - [Documentación del modelo EER (`ejercicio4-modelo-eer.md`)](https://github.com/pablo140706/Catscoms/blob/practica2/proyecto-propio/ejercicio4-modelo-eer.md)
 - **Conversión al modelo relacional:** Documentada con diagramas Mermaid, cardinalidades, acciones referenciales (`CASCADE`, `SET NULL`, `NO ACTION`) y restricciones de dominio en [`docs/diagrama-er.md`](https://github.com/pablo140706/Gestorix-Web/blob/main/docs/diagrama-er.md).
   - **Entidades y claves:** 26 tablas normalizadas en [`sql/00-tablas.sql`](https://github.com/pablo140706/Gestorix-Web/blob/main/sql/00-tablas.sql) más la vista `avance_status`.
-  - **Reglas de generalización/especialización y subtipos:** En el diagrama EER se definió la jerarquía **`Materia` → `ISA (d, t)`** (**disjunta y total**) con los subtipos `MateriaObligatoria` (`tiene_recurse`, `semestre_fijo`) y `MateriaOptativa` (`slot`, `FK rama_id`). En el DDL final de PostgreSQL ([`sql/00-tablas.sql`](https://github.com/pablo140706/Gestorix-Web/blob/main/sql/00-tablas.sql)) esta jerarquía total y disjunta se implementó mediante tabla única con discriminador (`materia.tipo CHAR(3) NOT NULL CHECK (tipo IN ('OBL', 'OPT'))` y `semestre SMALLINT NOT NULL CHECK (semestre BETWEEN 1 AND 8)`), evitando nulos innecesarios y garantizando que cada materia pertenezca exactamente a un subtipo, mientras que la relación hacia las especializaciones/ramas optativas se normalizó en `ruta_optativa` y `ruta_materia` (`REFERENCES ruta_optativa`, `REFERENCES materia`).
+  - **Reglas de generalización/especialización y subtipos:** En el diagrama EER ([`02-eer.png`](./capturas/gestorix/parcial-1/02-eer.png)) se definió la jerarquía **`MATERIA` → `ISA (d, t)`** (**disjunta y total**) con los subtipos `MATERIA_OBLIGATORIA` (`sin_clase`, `orden`) y `MATERIA_OPTATIVA` (`nombre_en`, `se_ofrece`, relacionada con `RUTA_OPTATIVA` en `Agrupa`). En el DDL final de PostgreSQL ([`sql/00-tablas.sql`](https://github.com/pablo140706/Gestorix-Web/blob/main/sql/00-tablas.sql)) esta jerarquía total y disjunta se implementó mediante tabla única con discriminador (`materia.tipo CHAR(3) NOT NULL CHECK (tipo IN ('OBL', 'OPT'))` y `semestre SMALLINT NOT NULL CHECK (semestre BETWEEN 1 AND 8)`), evitando nulos innecesarios y garantizando que cada materia pertenezca exactamente a un subtipo, mientras que las ramas optativas se normalizaron en `ruta_optativa` y `ruta_materia` (`REFERENCES ruta_optativa`, `REFERENCES materia`). Asimismo, las entidades débiles (`SESION`, `RUBRICA`, `ALIAS_CAMBIO`) preservan su clave parcial y dependencia existencial mediante llaves primarias compuestas y `ON DELETE CASCADE`.
   - **DDL completo:** [`sql/00-tablas.sql`](https://github.com/pablo140706/Gestorix-Web/blob/main/sql/00-tablas.sql) + [`migraciones/`](https://github.com/pablo140706/Gestorix-Web/tree/main/migraciones).
 
 ### 3. Landing page
 - **URL pública:** <https://pablo140706.github.io/gestorix-estatico/> *(o enlace de la landing publicada en el 1.er parcial)*
 
 ### 4. Capturas del primer parcial
-| Qué comprueba | Archivo |
-|---|---|
-| Modelo Entidad-Relación (ER / Chen) | [01-er.png](./capturas/gestorix/parcial-1/01-er.png) |
-| Modelo Entidad-Relación Extendido (EER) | [02-eer.png](./capturas/gestorix/parcial-1/02-eer.png) |
-| Modelo Relacional | [03-relacional.jpg](./capturas/gestorix/parcial-1/03-relacional.jpg) |
-| Landing page en URL pública | [04-landing-publica.png](./capturas/gestorix/parcial-1/04-landing-publica.png) |
+| Qué comprueba | Archivo (vista legible) | Editable |
+|---|---|---|
+| Modelo Entidad-Relación (ER · notación Peter Chen) | [01-er.png](./capturas/gestorix/parcial-1/01-er.png) | [01-er.svg](./modelos/01-er.svg) |
+| Modelo Entidad-Relación Extendido (EER · notación Peter Chen, `ISA (d, t)`) | [02-eer.png](./capturas/gestorix/parcial-1/02-eer.png) | [02-eer.svg](./modelos/02-eer.svg) |
+| Modelo Relacional final (26 tablas + vista `avance_status`) | [03-relacional.png](./capturas/gestorix/parcial-1/03-relacional.png) | [03-relacional.svg](./modelos/03-relacional.svg) |
+| Landing page en URL pública | [04-landing-publica.png](./capturas/gestorix/parcial-1/04-landing-publica.png) | — |
 
 ---
 
@@ -88,6 +88,10 @@
 | 6 | Calendario oficial del IPN y agenda de recordatorios | ![Calendario](./capturas/gestorix/parcial-3/06-calendario.png) |
 
 ### 3. Modelos finales, prácticas y actividades adicionales
+- **Modelos finales corregidos (legibles y editables, alineados al DDL de 26 tablas):**
+  - ER en notación Peter Chen: [01-er.png](./capturas/gestorix/parcial-1/01-er.png) · Editable: [01-er.svg](./modelos/01-er.svg)
+  - EER en notación Peter Chen (`ISA (d, t)` y entidades débiles): [02-eer.png](./capturas/gestorix/parcial-1/02-eer.png) · Editable: [02-eer.svg](./modelos/02-eer.svg)
+  - Modelo Relacional (26 tablas + `avance_status`): [03-relacional.png](./capturas/gestorix/parcial-1/03-relacional.png) · Editable: [03-relacional.svg](./modelos/03-relacional.svg)
 - **Esquema y DDL final sincronizado:** [`sql/00-tablas.sql`](https://github.com/pablo140706/Gestorix-Web/blob/main/sql/00-tablas.sql) + script consolidado [`sql/init-nube.sql`](https://github.com/pablo140706/Gestorix-Web/blob/main/sql/init-nube.sql) (incluye las 11 migraciones de `migraciones/` hasta `2026-11-26-respuestas.sql`).
 - **Prácticas aplicables (2–12) en `pablo140706/Catscoms`:**
   - [Práctica 2 (Modelo ER / EER)](https://github.com/pablo140706/Catscoms/tree/practica2/)
