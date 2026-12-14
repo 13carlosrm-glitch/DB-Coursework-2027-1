@@ -36,14 +36,14 @@ Sample configuration file with environment variables/placeholders: [`entorno/com
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships, and cardinalities in the automotive warehouse domain |
-| [EER diagram](docs/img/parcial-1/02-eer.png) | Extended model elements (weak entities, specialization hierarchies, min/max cardinalities) |
-| [Relational model](docs/img/parcial-1/03-relacional.png) | Tables, primary/foreign keys, and correspondence with the EER model |
-| [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory web page |
+| ![ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships, and cardinalities in the automotive warehouse domain |
+| ![EER diagram](docs/img/parcial-1/02-eer.png) | Extended model elements (weak entities, specialization hierarchies, min/max cardinalities) |
+| ![Relational model](docs/img/parcial-1/03-relacional.png) | Tables, primary/foreign keys, and correspondence with the EER model |
+| ![Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory web page |
 
 ## Partial 2
 
-- **Public application connected to the DBMS.** Link the [application for this partial]([PUBLIC_TUNNEL_URL]). From outside the local network, HTTP requests travel from the public browser form through the public tunnel to the FastAPI REST backend (`piston_api`) and persist into PostgreSQL 16 (`almacen_piston`). Submit a test record and verify it by its primary key.
+- **Public application connected to the DBMS.**  From outside the local network, HTTP requests travel from the public browser form through the public tunnel to the FastAPI REST backend (`piston_api`) and persist into PostgreSQL 16 (`almacen_piston`). Submit a test record and verify it by its primary key.
 - **Architecture.** Link the [diagram of the actual deployment](docs/diagramas/arquitectura.png). External users reach the application over the Internet through a public tunnel pointing to the Nginx/static web container (`piston_web`, port `8080`) and Python 3.11 FastAPI backend (`piston_api`, port `8000`). The API communicates over the internal Docker Compose bridge network with PostgreSQL 16 (`piston_postgres`, internal port `5432`, host port `5433`), keeping the DBMS isolated from direct public Internet access.
 - **Schema.** Link the [updated relational diagram](docs/img/parcial-1/03-relacional.png), [migrations and test data](https://github.com/Kazuto834/BD-Practica-4a12/tree/main/practica4/migraciones), and [normalization and integrity rationale](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica6-8/normalizacion.md) (functional dependencies $F$, minimal cover, candidate keys, 3FN/BCNF lossless-join verification, and RelaX vs. SQL validation in [`algebra.md`](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica6-8/algebra.md)). Registration transactions write to `PRODUCTO`, `INVENTARIO_FISICO`, `ORDEN_SALIDA`, and `DETALLE_ORDEN` using their primary and foreign keys.
 - **Verification.** Link the [verification SQL](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica5/sql/transacciones-y-dml.sql). Submitting a test record in the web form generates a row whose key and attributes match the `SELECT` query output in PostgreSQL 16.
@@ -52,10 +52,10 @@ Sample configuration file with environment variables/placeholders: [`entorno/com
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Entry screen with the public URL and PostgreSQL connection indicator visible |
-| [Registration flow](docs/img/parcial-2/02-app-registro.png) | Submitted test record and its generated identifier |
-| [Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Working FastAPI/Docker connection with credentials, connection strings, and secrets out of view |
-| [SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | Stored key and fields in PostgreSQL match the submitted record |
+| ![Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Entry screen with the public URL and PostgreSQL connection indicator visible |
+| ![Registration flow](docs/img/parcial-2/02-app-registro.png) | Submitted test record and its generated identifier |
+| ![Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Working FastAPI/Docker connection with credentials, connection strings, and secrets out of view |
+| ![SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | Stored key and fields in PostgreSQL match the submitted record |
 
 Attach the [architecture diagram](docs/diagramas/arquitectura.png) separately from these four screenshots.
 
@@ -71,19 +71,19 @@ Attach the [architecture diagram](docs/diagramas/arquitectura.png) separately fr
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Public entry screen](docs/img/parcial-3/01-inicio.png) | Public access to the final system connected to PostgreSQL 16 |
-| [Registration](docs/img/parcial-3/02-registro.png) | Successful registration of a product / outbound dispatch order |
-| [Query](docs/img/parcial-3/03-consulta.png) | Inventory availability and order lookup answering a warehouse domain question |
-| [Report](docs/img/parcial-3/04-reporte.png) | Inventory and movement summary presented to the user |
-| [Validation](docs/img/parcial-3/05-validacion.png) | Trigger rejection when attempting to dispatch more units than available in stock |
+| ![Public entry screen](docs/img/parcial-3/01-inicio.png) | Public access to the final system connected to PostgreSQL 16 |
+| ![Registration](docs/img/parcial-3/02-registro.png) | Successful registration of a product / outbound dispatch order |
+| ![Query](docs/img/parcial-3/03-consulta.png) | Inventory availability and order lookup answering a warehouse domain question |
+| ![Report](docs/img/parcial-3/04-reporte.png) | Inventory and movement summary presented to the user |
+| ![Validation](docs/img/parcial-3/05-validacion.png) | Trigger rejection when attempting to dispatch more units than available in stock |
 
 ## Contributions and credits
 
 | Team member | Contribution | Evidence |
 | --- | --- | --- |
 | Garcia Castillo Mario (`2025630545`) | Partials 1–3: Docker & FastAPI web architecture, ER/EER modeling, 3FN normalization, bulk ETL loader, `trg_validar_stock_detalle_orden` | [Commits](https://github.com/Kazuto834/BD-Practica-4a12/commits?author=Kazuto834) |
-| González Martínez Danaet Montserrath (`2025630554`) | Partials 1–3: Extended requirements, Crow's Feet EER, relational algebra & calculus, stored procedures, `trg_validar_stock_despacho` | [Commits](https://github.com/Kazuto834/BD-Practica-4a12/commits?author=[DANAET_GITHUB_USER]) |
-| Islas Ramirez Diego (`2025630905`) | Partials 1–3: Data dictionary, domain & referential integrity constraints, correlated SQL queries, RBAC `SECURITY DEFINER` permissions | [Commits](https://github.com/Kazuto834/BD-Practica-4a12/commits?author=[DIEGO_GITHUB_USER]) |
+| González Martínez Danaet Montserrath (`2025630554`) | Partials 1–3: Extended requirements, Crow's Feet EER, relational algebra & calculus, stored procedures, `trg_validar_stock_despacho` | [Commits](https://github.com/Kazuto834/BD-Practica-4a12/commits?author=Ouh-danikalol) |
+| Islas Ramirez Diego (`2025630905`) | Partials 1–3: Data dictionary, domain & referential integrity constraints, correlated SQL queries, RBAC `SECURITY DEFINER` permissions | [Commits](https://github.com/Kazuto834/BD-Practica-4a12/commits?author=DiegoIslasRamirez) |
 
 - **Data sources and licenses.** All datasets, APA 7th edition citations, licenses, and data-cleaning rules are documented in [`practica4/fuente.md`](https://github.com/Kazuto834/BD-Practica-4a12/blob/main/practica4/fuente.md).
 - **Generative AI disclosure.** Generative AI coding assistants were used to help scaffold the FastAPI endpoints, the static-fallback frontend client (`db-client.js`), and SQL verification scripts. All generated code and SQL statements were reviewed, adapted, and tested against PostgreSQL 16 by the team members.

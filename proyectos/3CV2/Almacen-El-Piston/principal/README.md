@@ -40,10 +40,10 @@ lakehouse/-venv/Scripts/python lakehouse/etl/ejecutar.py
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors, and Springer publication source |
-| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Upstream repository location and downloaded commit `59a0f9d` |
-| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files cloned on the team's local machine |
-| [Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Star-schema DDL and data definitions matching the article |
+| ![Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors, and Springer publication source |
+| ![Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Upstream repository location and downloaded commit `59a0f9d` |
+| ![Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files cloned on the team's local machine |
+| ![Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Star-schema DDL and data definitions matching the article |
 
 ## Partial 2
 
@@ -62,7 +62,7 @@ lakehouse/-venv/Scripts/python lakehouse/etl/ejecutar.py
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Identity and version of the extended IJCOPI manuscript used |
+| ![Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Identity and version of the extended IJCOPI manuscript used |
 | [Repository cloned by Kazuto834](docs/img/parcial-2/clon-Kazuto834.png) | Repository cloned on Mario Garcia Castillo's computer |
 | [Repository cloned by [DANAET_GITHUB_USER]](docs/img/parcial-2/clon-[DANAET_GITHUB_USER].png) | Repository cloned on Danaet Montserrath González Martínez's computer |
 | [Repository cloned by [DIEGO_GITHUB_USER]](docs/img/parcial-2/clon-[DIEGO_GITHUB_USER].png) | Repository cloned on Diego Islas Ramirez's computer |

@@ -70,9 +70,9 @@ Web-based Warehouse and Automotive Distribution Center Management System (**"El 
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)]([COMPLETAR_URL_YOUTUBE_PROPIO])
+[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/Yqqzslec6c0)
 
-[Watch the original project demo on YouTube]([COMPLETAR_URL_YOUTUBE_PROPIO]) *(Timestamp: `00:00` – `15:00`)*
+[Watch the original project demo on YouTube](https://youtu.be/Yqqzslec6c0) *(Timestamp: `00:00` – `43:20`)*
 
 ### Assigned project · Municipal Public Works DWH
 
@@ -86,9 +86,9 @@ Geospatial dimensional data warehouse for monitoring municipal public works (`Pu
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)]([COMPLETAR_URL_YOUTUBE_ASIGNADO])
+[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)]([\[COMPLETAR_URL_YOUTUBE_ASIGNADO\]](https://youtu.be/Yqqzslec6c0))
 
-[Watch the assigned project demo on YouTube]([COMPLETAR_URL_YOUTUBE_ASIGNADO]) *(Timestamp: `15:00` – `30:00`)*
+[Watch the assigned project demo on YouTube](https://youtu.be/Yqqzslec6c0) *(Timestamp: `43:20` – `1:15:18`)*
 
 ### Gallery · Partial 3
 
