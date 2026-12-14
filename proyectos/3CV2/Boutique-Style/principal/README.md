@@ -53,6 +53,20 @@
     * **Limitación:** Los datos filtrados en pantalla no se pueden descargar directamente para análisis estadístico externo (Python, R, Excel) ni para reportes institucionales.
     * **Cambio planteado:** Agregar un filtro por rango de fechas y magnitudes con botón de exportación que genere archivos CSV (datos crudos) o PDF (resumen gráfico con histogramas de magnitud y mapas de distribución), junto con una bitácora `reportes_generados` (`id_reporte`, `id_usuario`, `fecha_generacion`, `parametros_filtro`, `formato`).
     * **Prueba de comprobación:** Aplicar un filtro de fechas y magnitudes, ejecutar la exportación en CSV y en PDF, verificar que el archivo descargado contenga los registros/resumen correspondientes al filtro y confirmar que se inserte el registro de descarga en `reportes_generados`.
+   
+    * **Propuesta 1- Sistema de Alertas de Daños y Reportes Ciudadanos en Tiempo Real:**
+    * **Problema que atiende:** Tras un sismo, el almacén de datos actual descarta los reportes intermedios y las observaciones comunitarias, perdiendo trazabilidad sobre los daños.
+    * **Cambios en el modelo de datos:** Nueva Entidad: Reporte_Ciudadano (id_reporte_ciudadano [PK], fecha_hora, nivel_severidad, descripcion, fotografia_url).
+Relaciones: Sismo (1) tiene (N) Reporte_Ciudadano. Ubicación_Geográfica (1) se asocia a (N) Reporte_Ciudadano.
+**Modificación en entidad existente:** Se agregan los atributos nivel_revision y estado_validacion a la entidad débil Reporte_Sísmico para validar los reportes de campo frente a los boletines oficiales.
+    * **Propuesta 2- Módulo de Auditoría Instrumental y Calidad de Monitoreo por Estación**
+    * **Problema que atiende:** Falta de trazabilidad técnica sobre qué estaciones registraron un sismo y con qué calidad/salud instrumental lo hicieron, al estar esta información abstraída.
+    * **Cambios en el modelo de datos** Nueva Relación N:M (Entidad Intermedia): Registro_Lectura (id_estacion [FK], id_sismo [FK], tiempo_llegada_p, tiempo_llegada_s, amplitud_maxima, margen_error). Relación: Ubicación_Geográfica (1) a Estación_Sismológica (N).
+    * **En qué se apoya:** En la ausencia de una tabla explícita para Estación_Sismológica en el esquema publicado, lo que condensa las mediciones de la red en un único valor.
+    * **Propuesta 3- Clasificación y Análisis de Sismos Inducidos y Antrópicos**
+    * **Problema que atiende:** La jerarquía actual solo contempla causas tectónicas y volcánicas, excluyendo sismos por actividad humana (minería, fracking o colapsos).
+    * **Cambios en el modelo de datos:** Modificación de Restricción: La completitud en la jerarquía de Sismo pasa de Parcial (p) a Total (t).Nueva Subclase Disjunta: Sismo_Inducido (id_sismo [PK, FK], actividad_asociada, empresa_responsable, profundidad_inyeccion_m). Atributos Modificados: Se agregan atributos específicos para esta subclase en la estructura de disyunción (d).
+    * **En qué se apoya:** En la justificación del modelo EER sobre la completitud parcial (p) dada la presencia de sismos inducidos sin tipificar.
 
 ### Evidence for Partial 2
 
