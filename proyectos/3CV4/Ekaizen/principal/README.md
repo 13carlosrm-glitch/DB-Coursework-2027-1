@@ -1,58 +1,43 @@
-# Assigned project · Ekaizen
+## Assigned project · Seismic Data Visualization System
 
-## Run and verify
+### Run and verify
 
-- *Tested environment.*
-  - Database and authentication: online Supabase project (PostgreSQL + Supabase Auth, with RLS), set up on Windows. The open-api Edge Function (Deno/TypeScript) serves the open API.
-  - Frontend: Ubuntu <version>, static files (HTML5, CSS3, vanilla JavaScript, Supabase JS SDK v2 loaded from jsDelivr), served with Python 3 on port 8000. No build step.
-  - Local testing in Docker containers: <briefly describe, or remove this line if it does not apply>.
-  - Prerequisites: Git, Python 3, a modern browser, a Supabase project with an email provider configured, and an Internet connection. Camera scanning (BarcodeDetector) requires HTTPS or localhost.
+- *Tested environment.* <OS and version>, Docker <version> and Docker Compose <version>, PostgreSQL <version> (container), PHP <version> (web container). Web application at port 80, database at port <5432> (internal to the Docker network). Prerequisites: Git, Docker and Docker Compose.
 
 - *Setup.*
 
   bash
-  git clone https://github.com/Xavxd/eKaizen.git
-  cd eKaizen
+  git clone https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X.git
+  cd Seismic-Data-Visualization-System-A-X
+  docker-compose up -d          # builds and starts the PHP and PostgreSQL containers
+  docker-compose ps             # both services must be "Up"
+  docker exec -it <db_container> psql -U <user> -d <database>
   
 
-  1. In Supabase, open the SQL Editor and run the files in supabase/migrations/ *in order* (20261210000000_organization_dashboard.sql, then ..0100_01_identidad.sql through ..0600_06_api.sql).
-  2. Edit frontend/assets/js/supabase-client.js with the project URL and the publishable key (or anon key). Never use the service_role key.
-  3. In Supabase Auth, add http://localhost:8000 and the GitHub Pages URL to the allowed redirect URLs.
-  4. Serve the site from the repository root (do not open it with file://):
+  Migrations and test data: <SQL scripts or import step that load the SSN / INEGI data>. Sample configuration file: [docker-compose.yml](https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X/blob/main/Dockerfile) with placeholders (POSTGRES_USER=<user>, POSTGRES_PASSWORD=<password>, POSTGRES_DB=<database>). Local check: open <http://localhost/vista.html>.
 
-     bash
-     python3 -m http.server 8000
-     
-
-     Open <http://localhost:8000/>.
-  5. Deploy the open API: supabase functions deploy open-api.
-
-  Sample configuration file: With SUPABASE_URL = "https://<project-ref>.supabase.co" and SUPABASE_KEY = "<publishable_key>".
-
-- *Submitted revision.* [Source tree at the submitted commit or tag](https://github.com/Xavxd/eKaizen/tree/main).
+- *Submitted revision.* [Source tree at the submitted commit or tag](https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X.git).
 
 - *Public demo.*
-  - [Public application](https://xavxd.github.io/eKaizen/): member registration and organization request, login, personal dashboard (activity codes, points, rewards, redemptions) and organization dashboard (profile, campaigns, rewards, staff, verifications).
-  - [GitHub Pages](https://xavxd.github.io/eKaizen/index.html): publishes the static frontend files, connected to the online Supabase database.
-  - *How to verify that the online database saved a test record:*
-    1. On the public page, note the "Registered new heroes" counter.
-    2. Register a test member at register.html and confirm the email.
-    3. Reload the page: the counter (contar_heroes, which counts rows in usuario) increases by 1.
-    4. In Supabase: Authentication → Users shows the email, and in the SQL Editor SELECT * FROM usuario ORDER BY 1 DESC LIMIT 1; returns the new row.
-    5. Open API: curl -H "x-api-key: <key>" https://<project-ref>.supabase.co/functions/v1/open-api/impact returns data.
+  - [Public application](https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X/blob/main/screenshots/1.png), exposed through <hosting / tunnel / domain>. Functions available: <seismic map and charts, filters, SSN/INEGI queries>.
+  - GitHub Pages: not applicable, because the application needs PHP and PostgreSQL (server-side).
+  - How to verify that the online database saved a test record: 1) from a network outside the local one, submit the test record in <form / page> with the identifiable value <test_value>; 2) run SELECT * FROM <table> WHERE <column> = '<test_value>'; in the database container; 3) confirm the new row appears.
 
-<p>
-  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
-  <a href="../README.md"><img alt="Back to the portfolio" src="https://img.shields.io/badge/Portfolio-116466?style=for-the-badge"></a>
-</p>
+### Partial 1
 
-## Partial 1
+- *Download.* [Original repository](https://github.com/gabrielhuav/Seismic-Data-Visualization-System), [commit or tag downloaded](https://github.com/gabrielhuav/Seismic-Data-Visualization-System/commits/main) and [our fork](https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X).
 
-- **Download.** Link the [original repository](https://github.com/Xavxd/eKaizen/tree/main) and the [commit or tag you downloaded](https://github.com/Xavxd/eKaizen/commits/main). Link your [fork](https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X/tree/main) if you used one.
-- **Original reading.** Link the [original article](P1_ARTICLE_URL). Identify its title, authors, and DOI or publication source, cite it in APA 7, and explain the problem, data, model, and result your team identified.
-- **Reconstructed model.** Link the [EER domain model and its correspondence with the published schema](https://github.com/Xavxd/eKaizen/blob/main/docs/eer_proyecto_propio-1.png) if you documented them in the practices.
+- *Original reading.* [Original article](https://azcatl.azc.uam.mx/index.php/azcatl/article/view/75).
+  - Title: Cuando México tiembla: la historia contada por los datos.
+  - Authors: José Manuel Villa Vargas, Gabriel Hurtado Avilés and José Antonio Climent Hernández.
+  - Source: AZCATL Revista de Divulgación en Ciencias, Ingeniería e Innovación, 4(6), 28–33, March 2026. DOI: [10.24275/AZC2026E1004](https://doi.org/10.24275/AZC2026E1004).
+  - APA 7: Villa Vargas, J. M., Hurtado Avilés, G., & Climent Hernández, J. A. (2026). Cuando México tiembla: la historia contada por los datos. AZCATL Revista de Divulgación en Ciencias, Ingeniería e Innovación, 4(6), 28–33. https://doi.org/10.24275/AZC2026E1004
+  - Problem: seismic information from the Servicio Sismológico Nacional (SSN) is valuable but too technical to be easily understood.
+  - Data: SSN seismic records, plus INEGI demographic and economic data.
+  - Model: <describe the data model / schema the article presents (PostgreSQL tables)>.
+  - Result: an open-technology system, freely available, that turns seismic data into visual representations and relates them with INEGI data for broader analysis.
+
+- *Reconstructed model.* [EER domain model](<link>) and [its correspondence with the published schema](<link>).
 
 ### Evidence for Partial 1
 
@@ -63,49 +48,74 @@
 | [Downloaded folder](../propio/docs/img/parcial-1/folder_propio.png) | Project files on the computer |
 | [Source, data, or schema](../propio/docs/img/parcial-1/data_sismic.png) | Where the repository or article shows or describes the data and database |
 
-## Partial 2
+### Partial 2
 
-- **Updated article.** Link the [updated manuscript](https://azcatl.azc.uam.mx/index.php/azcatl/article/view/75) and cite the version you used in APA 7. Link the corresponding code and data revision. Compare the problem, data, method, and result with the reading from Partial 1.
-- **Local clones.** Each team member clones the repository on their own computer and provides a screenshot identified with their GitHub username.
-[screenshot 1 ](../propio/docs/img/parcial-2/sismic_a.png)
-[screenshot 2 ](../propio/docs/img/parcial-2/sismic_x.jpeg)
-- **Relational algebra and SQL.** Link the [three queries from the backend or documentation](https://github.com/Xavxd/eKaizen/blob/main/docs/ficha-modelos.md). Provide the question, algebraic expression, operator tree, runnable SQL, and results from the database you set up.
-- **Relational model or normalization.** Link the [relational model or normalization analysis](https://github.com/Xavxd/eKaizen/blob/main/docs/ficha-modelos.md). If you document the warehouse's normalization, identify the normal form of each dimension, the transitive dependencies it retains, and how those dependencies support analysis.
-- **Proposed improvements.** Link the [issues for the proposed improvements](https://github.com/AndresGzX/PortafolioDelEquipoAX/tree/main/practica2/Ejercicio6_Propuesta_De_Mejora). For each, describe the limitation, proposed change, and how you would verify it.
+- *Updated article.* [Updated manuscript](https://azcatl.azc.uam.mx/index.php/azcatl/article/view/75): <APA 7 citation of the version used>. Comparison with the Partial 1 reading:
 
-### Evidence for Partial 2
+  | | Partial 1 reading | Updated version |
+  |---|---|---|
+  | Problem | <...> | <...> |
+  | Data | <...> | <...> |
+  | Method | <...> | <...> |
+  | Result | <...> | <...> |
 
-| Screenshot | What it verifies |
-| --- | --- |
-| [Updated article](../propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png) | Identity and version of the manuscript used |
-| [Repository cloned by @AndresGzX](../propio/docs/img/parcial-2/clone_repo_a.jpeg) | Repository cloned on this team member's own computer |
-| [Relational algebra query and result](../propio/docs/img/parcial-2/algebra_relacional.png) | Executed expression and its result |
-| [Relational model or normalization](../propio/docs/img/parcial-2/algebra_relacional.png) | Project schema or analysis of the normal forms |
+- *Local clones.* Each team member cloned the repository on their own computer:
+  - Alvarez Cariño Jonathan Xavier, @Xavxd <username>: [screenshot](../propio/docs/img/parcial-2/clone_x.png).
+  - Ramírez Rodríguez Andrés, GitHub @AndresGzX <username>: [screenshot](../propio/docs/img/parcial-2/clone_repo_a.jpeg).
 
-Include one clone screenshot per team member and screenshots of the relational algebra queries and their results.
+- *Relational algebra and SQL.* [Three queries from the backend or documentation](<link>). Replace the illustrative questions below with the real ones.
 
-## Partial 3
+  | # | Question | Relational algebra | Operator tree | SQL | Result |
+  |---|---|---|---|---|---|
+  | 1 | Earthquakes with magnitude ≥ 6 | π<sub>fecha, magnitud, lugar</sub>(σ<sub>magnitud ≥ 6</sub>(<sismo>)) | π ← σ ← <sismo> | SELECT ... WHERE magnitud >= 6; | <rows / screenshot> |
+  | 2 | Earthquakes per state | γ<sub>estado; COUNT(\*)</sub>(<sismo>) | γ ← <sismo> | SELECT estado, COUNT(*) ... GROUP BY estado; | <...> |
+  | 3 | Earthquakes with each state's INEGI population | <sismo> ⋈ <inegi> | ⋈ ← (<sismo>, <inegi>) | SELECT ... JOIN ... ON ...; | <...> |
 
-- **Implementation.** Build on the proposals from Partial 2. For each improvement, link the issue, the pull request or commit that implements it, and the evidence used to verify the change.
-- **Verification.** Use comparable data and criteria. Record the steps and results before and after the change. Link the scripts and any configuration adjustments needed to reproduce the results.
-- **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
-- **Demo.** Link the [submitted revision](ASSIGNED_SOURCE_TREE_URL), the [complete project demo on YouTube](ASSIGNED_YOUTUBE_URL), and any [applicable analytical queries](ANALYTICAL_QUERIES_URL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
-- **Completed extras.** Where applicable, link the [SQL injection lab report](ASSIGNED_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ASSIGNED_DATA_CUBE_URL).
+- *Relational model or normalization.* [Relational model or normalization analysis](<link>). For each dimension of the warehouse (<dim_1>, <dim_2>, <dim_3>): normal form <1NF/2NF/3NF>, transitive dependencies it retains (<e.g. clave_estado → nombre_estado>), and how they support analysis (<e.g. grouping by state without joins>).
 
-### Evidence for Partial 3
+### Partial 3
+### Partial 3
+
+- *Implementation.* Built on the proposals from Partial 2. For each improvement:
+
+  | Improvement | Issue | Pull request / commit | Evidence |
+  |---|---|---|---|
+  | <improvement 1> | [#1](<link>) | [PR / commit](<link>) | [Evidence](<link>) |
+  | <improvement 2> | [#2](<link>) | [PR / commit](<link>) | [Evidence](<link>) |
+
+- *Verification.* Each change was checked with comparable data and criteria: same dataset (<SSN / INEGI subset, date range>), same queries and same environment (Docker Compose, PostgreSQL <version>). Steps and results before and after the change:
+
+  | Improvement | Criterion | Before | After |
+  |---|---|---|---|
+  | <improvement 1> | <e.g. query time, rows returned, error handled> | <value> | <value> |
+  | <improvement 2> | <...> | <value> | <value> |
+
+  Scripts and configuration adjustments needed to reproduce the results: [<scripts>](<link>), <configuration changes, e.g. docker-compose.yml, seed data>.
+
+- *Final models.* Editable: [EER](<link>) and [relational model](<link>). Exported: [EER](<link>) and [relational model](<link>). Mapping to the implemented schema: <entity → table>. <Describe what changed in the design after the improvements, or state "the design did not change">.
+
+- *Demo.* [Submitted revision](https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X/tree/<commit_or_tag>), [complete project demo on YouTube](<youtube_link>) (about <mm> min; if one video covers both projects, the assigned project's demo starts at [<mm:ss>](<youtube_link>&t=<seconds>s)) and [analytical queries](<link>) that compare results with the article or dashboard: <what is compared and the outcome>. Work through Practice <11 or 12>: [<link>](<link>).
+
+- *Completed extras.* <SQL injection lab report (link, evidence free of sensitive data) or "not applicable"> and <data cube evidence (link) or "not applicable">.
+
+*Evidence for Partial 3*
 
 | Proposed improvement | Implementation | Screenshot | Verification |
-| --- | --- | --- | --- |
-| [Issue from Partial 2](IMPROVEMENT_ISSUE_URL) | [Pull request or commit](IMPROVEMENT_CHANGE_URL) | [Result of the improvement](docs/img/parcial-3/mejora-01.png) | [Test with before-and-after results](IMPROVEMENT_TEST_URL) |
+|---|---|---|---|
+| [Issue from Partial 2](<link>) | [Pull request or commit](<link>) | [Result of the improvement](<link>) | [Test with before-and-after results](<link>) |
 
-Include at least one screenshot per implemented improvement. Describe what it shows and link reproducible evidence for the before-and-after comparison.
+Each screenshot shows <what it shows>; the before-and-after comparison is reproducible with <scripts / steps>.
 
-[Automated checks](CHECKS_URL), when available.
+[Automated checks](<link>): <describe, or "none configured">.
 
 ## Contributions and credits
 
 | Team member | Contribution | Evidence |
-| --- | --- | --- |
-| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
+|---|---|---|
+| Alvarez Cariño Jonathan Xavier | Cloned the repository and documented the project in detail (Partials 1 and 2); tested each section of the project (Partials 2 and 3); implemented additional data in the project (Partial 3). | [Commits or pull requests](https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X) |
+| Ramírez Rodríguez Andrés | Cloned the repository and documented the project in detail (Partials 1 and 2); tested each section of the project (Partials 2 and 3); implemented additional data in the project (Partial 3). | [Commits or pull requests](https://github.com/AndresGzX/Seismic-Data-Visualization-System) |
 
-Credit the original team, data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.
+*Credits*
+- Original team and project: [gabrielhuav/Seismic-Data-Visualization-System](https://github.com/gabrielhuav/Seismic-Data-Visualization-System) (MIT License). Article: Villa Vargas, J. M., Hurtado Avilés, G., & Climent Hernández, J. A. (2026). Cuando México tiembla: la historia contada por los datos. AZCATL Revista de Divulgación en Ciencias, Ingeniería e Innovación, 4(6), 28–33. https://doi.org/10.24275/AZC2026E1004
+- Data sources: Servicio Sismológico Nacional (SSN) and Instituto Nacional de Estadística y Geografía (INEGI), used under their respective terms of use: <link to terms/licenses>.
+- Reused code and licenses: <libraries, e.g. map or chart libraries, with license>.

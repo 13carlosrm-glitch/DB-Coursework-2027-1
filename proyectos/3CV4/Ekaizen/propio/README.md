@@ -1,13 +1,45 @@
-# Original project · PROJECT_NAME
-
-<!-- Replace the placeholder links and paths with your team's work. -->
+# Assigned project · Ekaizen
 
 ## Run and verify
 
-- **Tested environment.** Specify the DBMS and version, app stack, ports and prerequisites.
-- **Setup.** Paste the exact commands to start the system, apply migrations, load test data, and run the checks. Link a sample configuration file with placeholders.
-- **Submitted revision.** Link the [source tree at the submitted commit or tag](ORIGINAL_SOURCE_TREE_URL).
-- **Public demo.** Link the [public application](ORIGINAL_APP_URL) and [GitHub Pages](ORIGINAL_PAGES_URL). Identify the functions available in each and explain how to verify that the online database saved a test record.
+- *Tested environment.*
+  - Database and authentication: online Supabase project (PostgreSQL + Supabase Auth, with RLS), set up on Windows. The open-api Edge Function (Deno/TypeScript) serves the open API.
+  - Frontend: Ubuntu <version>, static files (HTML5, CSS3, vanilla JavaScript, Supabase JS SDK v2 loaded from jsDelivr), served with Python 3 on port 8000. No build step.
+  - Local testing in Docker containers: <briefly describe, or remove this line if it does not apply>.
+  - Prerequisites: Git, Python 3, a modern browser, a Supabase project with an email provider configured, and an Internet connection. Camera scanning (BarcodeDetector) requires HTTPS or localhost.
+
+- *Setup.*
+
+  bash
+  git clone https://github.com/Xavxd/eKaizen.git
+  cd eKaizen
+  
+
+  1. In Supabase, open the SQL Editor and run the files in supabase/migrations/ *in order* (20261210000000_organization_dashboard.sql, then ..0100_01_identidad.sql through ..0600_06_api.sql).
+  2. Edit frontend/assets/js/supabase-client.js with the project URL and the publishable key (or anon key). Never use the service_role key.
+  3. In Supabase Auth, add http://localhost:8000 and the GitHub Pages URL to the allowed redirect URLs.
+  4. Serve the site from the repository root (do not open it with file://):
+
+     bash
+     python3 -m http.server 8000
+     
+
+     Open <http://localhost:8000/>.
+  5. Deploy the open API: supabase functions deploy open-api.
+
+  Sample configuration file: With SUPABASE_URL = "https://<project-ref>.supabase.co" and SUPABASE_KEY = "<publishable_key>".
+
+- *Submitted revision.* [Source tree at the submitted commit or tag](https://github.com/Xavxd/eKaizen/tree/main).
+
+- *Public demo.*
+  - [Public application](https://xavxd.github.io/eKaizen/): member registration and organization request, login, personal dashboard (activity codes, points, rewards, redemptions) and organization dashboard (profile, campaigns, rewards, staff, verifications).
+  - [GitHub Pages](https://xavxd.github.io/eKaizen/index.html): publishes the static frontend files, connected to the online Supabase database.
+  - *How to verify that the online database saved a test record:*
+    1. On the public page, note the "Registered new heroes" counter.
+    2. Register a test member at register.html and confirm the email.
+    3. Reload the page: the counter (contar_heroes, which counts rows in usuario) increases by 1.
+    4. In Supabase: Authentication → Users shows the email, and in the SQL Editor SELECT * FROM usuario ORDER BY 1 DESC LIMIT 1; returns the new row.
+    5. Open API: curl -H "x-api-key: <key>" https://<project-ref>.supabase.co/functions/v1/open-api/impact returns data.
 
 <p>
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
@@ -18,195 +50,64 @@
 
 ## Partial 1
 
-**eKaizen · Diseño de datos**
-
-Esta ficha presenta los modelos que describen la información y las relaciones de la plataforma
-eKaizen. El modelo entidad-relación muestra los conceptos del dominio; el modelo relacional
-organiza esos datos en tablas relacionadas.
-
-**Convenciones:** PK = clave primaria · FK = clave foránea
-
-## 1. Modelo entidad-relación extendido (EER)
-
-Representa entidades, atributos, relaciones y cardinalidades del sistema, incluyendo usuarios,
-organizaciones, acciones sostenibles, movilidad, puntos y recompensas.
-
-[Abrir PDF](./eer_proyecto_propio-1.pdf) ·
-[Descargar PNG](./eer_proyecto_propio-1.png)
-
-[![Diagrama entidad-relación extendido de eKaizen con entidades, atributos y relaciones.](./eer_proyecto_propio-1.png)](./eer_proyecto_propio-1.png)
-
-*Figura 1. EER de eKaizen: muestra las entidades, atributos, relaciones y cardinalidades principales del sistema.*
-
-## 2. Modelo relacional
-
-Muestra las tablas, sus campos y las claves primarias y foráneas que implementan la estructura de
-datos de eKaizen.
-
-[Abrir PDF](./Modelo_Relacional_Proyecto_Propio-1.pdf) ·
-[Descargar PNG](./Modelo_Relacional_Proyecto_Propio-1.png)
-
-[![Diagrama relacional de eKaizen con tablas y conexiones entre claves.](./Modelo_Relacional_Proyecto_Propio-1.png)](./Modelo_Relacional_Proyecto_Propio-1.png)
-
-*Figura 2. Modelo relacional de eKaizen: muestra las tablas, sus campos y las claves que conectan los datos.*
-
-## 3. DDL y correspondencia con el EER
-
-El DDL ejecutable de PostgreSQL está organizado en las migraciones. Se enlaza la fuente canónica
-en vez de copiarla aquí, para evitar mantener dos versiones del esquema.
-
-Para consultar el SQL fuera de esta ficha, usa el [DDL consolidado de referencia](./ddl-modelos.sql).
-Es una copia generada de las migraciones, no debe ejecutarse directamente; la fuente canónica sigue
-siendo `supabase/migrations/`.
-
-| Elementos del EER | Tablas del esquema actual | DDL |
-| --- | --- | --- |
-| ACTOR y USUARIOS | `actor`, `usuario` | [Identidad](../supabase/migrations/20261213000100_01_identidad.sql) |
-| ORGANIZACION y sus subtipos (municipio, reciclaje, financiera, transporte, comercio, ONG/universidad) | `organizacion`, `municipio`, `empresa_reciclaje`, `institucion_financiera`, `empresa_transporte`, `comercio`, `ong_universidad` | [Identidad](../supabase/migrations/20261213000100_01_identidad.sql) |
-| DISPOSITIVOS | `dispositivo` | [Identidad](../supabase/migrations/20261213000100_01_identidad.sql) |
-| TIPO_ACCION, CAMPAÑA, REGLA_RECOMPENSA y ACCION_SOSTENIBLE con sus subtipos | `tipo_accion`, `campana`, `regla_recompensa`, `accion_sostenible`, `accion_reciclaje`, `accion_campana`, `accion_movilidad`, `codigo_actividad` | [Acciones](../supabase/migrations/20261213000200_02_acciones.sql) |
-| TRANSACCION_PUNTOS, GANANCIA, GASTO, AJUSTE, RECOMPENSA y CANJE | `transaccion_puntos`, `ganancia`, `gasto`, `ajuste`, `recompensa`, `canje` | [Puntos](../supabase/migrations/20261213000300_03_puntos.sql) |
-| ECOCARD, VIAJE y TRAMO_VIAJE | `ecocard`, `viaje`, `tramo_viaje` | [Transporte](../supabase/migrations/20261213000400_04_transporte.sql) |
-| MONEDERO, MOVIMIENTO_SALDO, RECARGA, PAGO y REEMBOLSO | `monedero`, `movimiento_saldo`, `recarga`, `pago`, `reembolso` | [Monedero](../supabase/migrations/20261213000500_05_monedero.sql) |
-| API_CREDENCIAL y sus permisos | `api_credencial`, `api_credencial_permiso` | [API y bitácora](../supabase/migrations/20261213000600_06_api.sql) |
-
-Las relaciones se implementan principalmente con claves foráneas, claves primarias compuestas,
-restricciones `CHECK`, índices únicos y funciones o triggers. La correspondencia es conceptual:
-los nombres y la normalización del esquema actual no siempre son idénticos a los del diagrama.
-
-### Relaciones rastreables
-
-| Relación en el EER | Implementación en el DDL |
-| --- | --- |
-| USUARIOS usa DISPOSITIVOS | `dispositivo.usuario_id` referencia `usuario.actor_id`. |
-| USUARIOS hace TRANSACCION_PUNTOS | `transaccion_puntos.usuario_id` referencia `usuario.actor_id`. |
-| USUARIOS tiene MONEDERO | `monedero.usuario_id` referencia `usuario.actor_id` y es `UNIQUE` (1:1). |
-| USUARIOS tiene ECOCARD | `ecocard.usuario_id` referencia `usuario.actor_id`. |
-| USUARIOS realiza ACCION_SOSTENIBLE | `accion_sostenible.usuario_id` referencia `usuario.actor_id`. |
-| ORGANIZACION lanza CAMPAÑA y ofrece RECOMPENSA | `campana.organizacion_id` y `recompensa.organizacion_id` referencian `organizacion.actor_id`. |
-| ORGANIZACION define REGLA_RECOMPENSA | `regla_recompensa.organizacion_id` y `campana_id` conectan la regla con su ámbito. |
-| USUARIOS canjea RECOMPENSA | `canje.usuario_id` y `canje.recompensa_id` representan el canje. |
-| ORGANIZACION opera TRAMO_VIAJE | `tramo_viaje.empresa_transporte_id` referencia `empresa_transporte.organizacion_id`. |
-| ECOCARD registra VIAJE y VIAJE genera ACCION_MOVILIDAD | `viaje.ecocard_id` y `accion_movilidad.viaje_id` implementan esos enlaces. |
-| MONEDERO realiza MOVIMIENTO_SALDO y este registra RECARGA, PAGO o REEMBOLSO | `movimiento_saldo.monedero_id` y las PK/FK de cada subtipo implementan los enlaces. |
-| ORGANIZACION tiene API_CREDENCIAL y esta agrupa permisos | `api_credencial.organizacion_id` y `api_credencial_permiso.credencial_id`. |
-| ACTOR audita eventos | `bitacora_evento.actor_id` guarda el actor del evento; no existe una FK polimórfica al registro auditado. |
-
-Esta tabla rastrea las relaciones principales; falta cotejar una por una las cardinalidades y
-restricciones de todas las líneas del diagrama. Diferencias de cardinalidad detectadas en las
-generalizaciones se detallan abajo.
-
-### Diferencias de atributos y representación
-
-- `ACCION_RECICLAJE.punto_acopio` aparece en el EER, pero no existe en `accion_reciclaje`.
-- `TRAMO_VIAJE.tarifa` y `es_trasbordo` aparecen en el EER y no están en `tramo_viaje`. El EER
-  también coloca `modo_transporte` en el tramo; el DDL lo guarda en `empresa_transporte`, por lo que
-  no representa el modo por tramo.
-- El EER muestra dos subtipos de `ECOCARD` con el mismo rótulo (`ECOCARD_DIGITAL`); el DDL actual
-  solo tiene `ecocard`, sin tablas de subtipo. Hay que corregir/confirmar el nombre de esos subtipos.
-- `API_CREDENCIAL.permisos` se representa como una relación normalizada en `api_credencial_permiso`,
-  no como una columna de texto en `api_credencial`.
-- El atributo compuesto/agrupado de fechas de CAMPAÑA se almacena como `fecha_inicio` y `fecha_fin`.
-
-Por estas diferencias, la correspondencia no es todavía una certificación de cobertura exacta:
-quedan por validar todas las relaciones, atributos y cardinalidades restantes contra el EER.
-
-## 4. Generalizaciones: notación y garantías
-
-En el diagrama, `d` indica especialización disjunta, `o` indica solapada, una línea doble indica
-especialización total y una línea sencilla indica parcial. La columna de garantía distingue lo que
-el diagrama plantea de lo que efectivamente impone el DDL:
-
-| Generalización | Regla indicada por el EER | Garantía en el DDL actual |
-| --- | --- | --- |
-| `ACTOR` (marcado con `U`) | Es una categoría/unión; no usa la notación `d`/`o` de las especializaciones. | `actor.actor_tipo` restringe el tipo a usuario u organización, y triggers validan el tipo al insertar/actualizar `usuario` u `organizacion`. No hay un constraint diferido que garantice que cada fila de `actor` tenga una fila hija correspondiente; además, el DDL modela `actor` como supertipo, no como categoría de unión. |
-| `ORGANIZACION` → sus seis subtipos | Solapada (`o`) y parcial (línea sencilla). | **No coincide:** el DDL la hace disjunta y total. `organizacion.tipo`, los `CHECK` de cada subtipo y sus FK compuestas impiden subtipos de tipo distinto; `verificar_organizacion_total` y los constraint triggers diferidos exigen que exista un subtipo. |
-| `ACCION_SOSTENIBLE` → reciclaje, campaña y movilidad | Disjunta (`d`) y total (línea doble). | Las tablas de subtipo tienen PK/FK a `accion_sostenible`, pero no hay una restricción global que impida que una acción aparezca en varios subtipos o que exija exactamente uno. Los flujos RPC crean el subtipo correspondiente; eso no equivale a una garantía para cualquier escritura SQL. |
-| `TRANSACCION_PUNTOS` → ganancia, gasto y ajuste | Disjunta (`d`) y total (línea doble). | Cada subtipo referencia la transacción con su PK, y triggers diferidos validan el signo de ganancia y gasto. No hay una restricción que exija un subtipo por transacción ni que evite que una transacción figure en varios subtipos. |
-| `ECOCARD` → subtipos dibujados | Disjunta (`d`) y total (línea doble). | No hay tablas de subtipo en el DDL actual; solo existe `ecocard`. El diagrama también repite el nombre `ECOCARD_DIGITAL`, así que hay que aclarar los nombres antes de cerrar esta correspondencia. |
-| `MOVIMIENTO_SALDO` → recarga, pago y reembolso | Disjunta (`d`) y total (línea doble). | Cada tabla de subtipo tiene PK/FK a `movimiento_saldo`, y el reembolso referencia un pago; no hay una restricción global que exija exactamente un subtipo por movimiento. Las RPC crean los movimientos según su operación. |
-
-Por tanto, el DDL actual sí documenta e impone algunas reglas, pero no todas las reglas de
-generalización dibujadas. Las diferencias se señalan en vez de atribuir al esquema garantías que
-no tiene; para cerrar el punto, habría que decidir si se corrige el EER o si se modifica el DDL.
-
-## 5. Capturas de la interfaz
-
-### Página principal
-
-![Página principal pública de eKaizen.](./web_eKaizen.png)
-
-*Figura 3. Landing de eKaizen: presenta la página pública, la propuesta de valor y las opciones de acceso y registro.*
-
-### Inicio de sesión
-
-![Ventana de inicio de sesión de eKaizen.](./loginsc.png)
-
-*Figura 4. Inicio de sesión de eKaizen: muestra el formulario para ingresar con correo y contraseña.*
-
-### Panel de usuario
-
-![Dashboard de usuario con EcoPoints, recompensas y opciones para obtener puntos.](./UI.png)
-
-*Figura 5. Panel de usuario de eKaizen: muestra el saldo de EcoPoints, las recompensas y las opciones para obtener puntos.*
-
-### Panel de organización
-
-![Dashboard de organización con indicadores, actividades y herramientas de gestión.](./UIorg.png)
-
-*Figura 6. Panel de organización de eKaizen: muestra indicadores e interfaces de gestión para la organización.*
+- **Download.** Link the [original repository](https://github.com/Xavxd/eKaizen/tree/main) and the [commit or tag you downloaded](https://github.com/Xavxd/eKaizen/commits/main). Link your [fork](https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X/tree/main) if you used one.
+- **Original reading.** Link the [original article](P1_ARTICLE_URL). Identify its title, authors, and DOI or publication source, cite it in APA 7, and explain the problem, data, model, and result your team identified.
+- **Reconstructed model.** Link the [EER domain model and its correspondence with the published schema](https://github.com/Xavxd/eKaizen/blob/main/docs/eer_proyecto_propio-1.png) if you documented them in the practices.
 
 ### Evidence for Partial 1
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships, and cardinalities in the domain |
-| [EER diagram](docs/img/parcial-1/02-eer.png) | Extended model elements and constraints |
-| [Relational model](docs/img/parcial-1/03-relacional.png) | Tables, keys, and correspondence with the EER model |
-| [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
+| [Original article](../propio/docs/img/parcial-1/01-articulo-original.png) | Title, authors, and DOI if available, or the publication source |
+| [Original repository and revision](../propio/docs/img/parcial-1/revision_propio.jpeg) | Project location and the commit or tag downloaded |
+| [Downloaded folder](../propio/docs/img/parcial-1/folder_propio.png) | Project files on the computer |
+| [Source, data, or schema](../propio/docs/img/parcial-1/data_sismic.png) | Where the repository or article shows or describes the data and database |
 
 ## Partial 2
 
-- **Public application connected to the DBMS.** Link the [application for this partial](P2_APP_URL). From outside your local network, verify the path from the form through the backend or API to the DBMS. Submit a test record and verify it by its key.
-- **Architecture.** Link the [diagram of the actual deployment](P2_ARCHITECTURE_URL). Identify technologies, hosts, and any containers. Show how users reach the application over the Internet, including any public hosting, tunnel, domain or DNS, or port forwarding you used. The DBMS can remain on a private network.
-- **Schema.** Link the [updated relational diagram](P2_RELATIONAL_DIAGRAM_URL), [migrations and test data](P2_MIGRATIONS_URL), and [normalization and integrity rationale](P2_DESIGN_EVIDENCE_URL). Identify the tables and keys used during registration.
-- **Verification.** Link the [verification SQL](P2_REGISTRATION_QUERY_URL). Match the key or identifiable test value submitted in the application with the result of the SELECT query.
+- **Updated article.** Link the [updated manuscript](https://azcatl.azc.uam.mx/index.php/azcatl/article/view/75) and cite the version you used in APA 7. Link the corresponding code and data revision. Compare the problem, data, method, and result with the reading from Partial 1.
+- **Local clones.** Each team member clones the repository on their own computer and provides a screenshot identified with their GitHub username.
+[screenshot 1 ](../propio/docs/img/parcial-2/sismic_a.png)
+[screenshot 2 ](../propio/docs/img/parcial-2/sismic_x.jpeg)
+- **Relational algebra and SQL.** Link the [three queries from the backend or documentation](https://github.com/Xavxd/eKaizen/blob/main/docs/ficha-modelos.md). Provide the question, algebraic expression, operator tree, runnable SQL, and results from the database you set up.
+- **Relational model or normalization.** Link the [relational model or normalization analysis](https://github.com/Xavxd/eKaizen/blob/main/docs/ficha-modelos.md). If you document the warehouse's normalization, identify the normal form of each dimension, the transitive dependencies it retains, and how those dependencies support analysis.
+- **Proposed improvements.** Link the [issues for the proposed improvements](https://github.com/AndresGzX/PortafolioDelEquipoAX/tree/main/practica2/Ejercicio6_Propuesta_De_Mejora). For each, describe the limitation, proposed change, and how you would verify it.
 
 ### Evidence for Partial 2
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Entry screen with the public URL visible |
-| [Registration flow](docs/img/parcial-2/02-app-registro.png) | Submitted test record and its identifier |
-| [Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Working connection with credentials, connection strings, and other secrets out of view |
-| [SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | Stored key and fields match the submitted record |
+| [Updated article](../propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png) | Identity and version of the manuscript used |
+| [Repository cloned by @AndresGzX](../propio/docs/img/parcial-2/clone_repo_a.jpeg) | Repository cloned on this team member's own computer |
+| [Relational algebra query and result](../propio/docs/img/parcial-2/algebra_relacional.png) | Executed expression and its result |
+| [Relational model or normalization](../propio/docs/img/parcial-2/algebra_relacional.png) | Project schema or analysis of the normal forms |
 
-Attach the [architecture diagram](P2_ARCHITECTURE_URL) separately from these four screenshots.
+Include one clone screenshot per team member and screenshots of the relational algebra queries and their results.
 
 ## Partial 3
 
-- **Finished application.** Link the [final public application](ORIGINAL_APP_URL) and the [submitted revision](ORIGINAL_SOURCE_TREE_URL). Describe what the final version does and how it demonstrates the requirements of the first two partials.
-- **Reproduction.** Link the [final model and scripts](FINAL_SCHEMA_URL), the [applicable queries and tests](PRACTICES_9_12_URL), and any [automated checks](CHECKS_URL). Include applicable work through Practice 11 or 12, depending on the group. Explain how to use test data to reproduce a valid registration and the rejection of an invalid operation.
-- **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
-- **Demo.** Link the [complete project demo on YouTube](ORIGINAL_YOUTUBE_URL). Aim for up to 15 minutes. If one video covers both projects, link to the timestamp where the original project's demo starts.
-- **Completed extras.** Where applicable, link the [SQL injection lab report](ORIGINAL_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ORIGINAL_DATA_CUBE_URL).
+- **Implementation.** Build on the proposals from Partial 2. For each improvement, link the issue, the pull request or commit that implements it, and the evidence used to verify the change.
+- **Verification.** Use comparable data and criteria. Record the steps and results before and after the change. Link the scripts and any configuration adjustments needed to reproduce the results.
+- **Final models.** If the design changed, link both the [editable](https://github.com/Xavxd/eKaizen/blob/main/docs/eer_proyecto_propio-1.png) and [exported](https://github.com/Xavxd/eKaizen/blob/main/docs/eer_proyecto_propio-1.pdf) versions of the final EER and relational models. Explain how they map to the [implemented schema](https://github.com/Xavxd/eKaizen/blob/main/README.md).
+- **Demo.** Link the [submitted revision](https://github.com/Xavxd/eKaizen), the [complete project demo on YouTube](https://youtu.be/A8mDS2NndLQ), that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
 
 ### Evidence for Partial 3
 
-Include five distinct screenshots of the working final application. Replace the examples with views or results from your own project.
+| Proposed improvement | Implementation | Screenshot | Verification |
+| --- | --- | --- | --- |
+| [Issue from Partial 2](IMPROVEMENT_ISSUE_URL) | [Pull request or commit](IMPROVEMENT_CHANGE_URL) | [Result of the improvement](docs/img/parcial-3/mejora-01.png) | [Test with before-and-after results](IMPROVEMENT_TEST_URL) |
 
-| Screenshot | What it verifies |
-| --- | --- |
-| [Public entry screen](docs/img/parcial-3/01-inicio.png) | Access to the final system |
-| [Registration](docs/img/parcial-3/02-registro.png) | Successful submission |
-| [Query](docs/img/parcial-3/03-consulta.png) | Result that answers a question from the domain |
-| [Report](docs/img/parcial-3/04-reporte.png) | Summary presented to the user |
-| [Validation](docs/img/parcial-3/05-validacion.png) | A rule verified with test data |
+Include at least one screenshot per implemented improvement. Describe what it shows and link reproducible evidence for the before-and-after comparison.
+
+[Automated checks](CHECKS_URL), when available.
 
 ## Contributions and credits
 
 | Team member | Contribution | Evidence |
-| --- | --- | --- |
-| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
+|---|---|---|
+| Alvarez Cariño Jonathan Xavier | Frontend: designed and built the web interface with HTML and CSS (public page, registration, member dashboard and organization dashboard); implemented the client logic in JavaScript (login and navigation, registration, session management, dashboards); connected the frontend to Supabase (Auth and RPC calls through the Supabase JS SDK), handling the JSON requests and responses; tested queries and data with psql. Partials 1, 2 and 3. | [Commits or pull requests](https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X/commits/main) |
+| Ramírez Rodríguez Andrés | Backend: designed and implemented the Supabase/PostgreSQL database from the relational model (versioned migrations, RPC functions, Row Level Security), configured Supabase Auth and built the open API (Edge Function open-api). Partials 1, 2 and 3. | [Commits or pull requests](https://github.com/AndresGzX/Seismic-Data-Visualization-System/commits/main) |
 
-Credit data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.
+*Credits*
+
+- Technologies: Supabase (Auth, PostgreSQL, Edge Functions), Supabase JavaScript SDK v2 (MIT), qrcode-generator (MIT), normalize.css (MIT), GitHub Pages. <Add any other library or asset reused, with its license.>
