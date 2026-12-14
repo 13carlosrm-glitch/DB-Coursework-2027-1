@@ -58,11 +58,11 @@ proposed improvements on that repository.
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors and DOI or source |
-| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Repository and downloaded commit |
-| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files on our computer |
-| [Data and schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Repository SQL scripts loaded into PostgreSQL: `\dt`, `\d dim_sismos` and row counts (319,592 earthquakes, 196,576 facts) |
-| [Published landing page](docs/img/parcial-1/landing-almacen-sismos.png) | Our GitHub Pages presentation of the warehouse |
+| ![Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors and DOI or source |
+| ![Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Repository and downloaded commit |
+| ![Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files on our computer |
+| ![Data and schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Repository SQL scripts loaded into PostgreSQL: `\dt`, `\d dim_sismos` and row counts (319,592 earthquakes, 196,576 facts) |
+| ![Published landing page](docs/img/parcial-1/landing-almacen-sismos.png) | Our GitHub Pages presentation of the warehouse |
 
 ## Partial 2
 
@@ -127,14 +127,14 @@ proposed improvements on that repository.
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Updated manuscript](docs/img/parcial-2/01-articulo-actualizado.png) | Title and version (R3) of the manuscript |
-| [Clone · Monse-Teran](docs/img/parcial-2/Evidencia-Monse.png) | Repository cloned on López Terán Monserrat's computer |
-| [Clone · GITHUB_USER_JENNIFER](docs/img/parcial-2/Evidencia-Jennifer.png) | Repository cloned on Mata López Jennifer's computer |
-| [Clone · GITHUB_USER_JESUS](docs/img/parcial-2/Evidencia-Jesus.png) | Repository cloned on Ramos Padrón Jesús Emmanuel's computer |
-| [Query 1 in RelaX](docs/img/parcial-2/consulta-01.png) | Expression, operator tree and result |
-| [Query 2 in RelaX](docs/img/parcial-2/consulta-02.png) | Expression, operator tree and result on 10 real records (6 match); the full run returns [159 rows](sql/results/consulta-02.csv) |
-| [Query 3 in RelaX](docs/img/parcial-2/consulta-03.png) | Selection pushed below the join, and result |
-| [Normalization analysis](docs/img/parcial-2/modelo-o-normalizacion.png) | Normal forms of the dimensions |
+| ![Updated manuscript](docs/img/parcial-2/01-articulo-actualizado.png) | Title and version (R3) of the manuscript |
+| ![Clone · Monse-Teran](docs/img/parcial-2/Evidencia-Monse.png) | Repository cloned on López Terán Monserrat's computer |
+| ![Clone · GITHUB_USER_JENNIFER](docs/img/parcial-2/Evidencia-Jennifer.png) | Repository cloned on Mata López Jennifer's computer |
+| ![Clone · GITHUB_USER_JESUS](docs/img/parcial-2/Evidencia-Jesus.png) | Repository cloned on Ramos Padrón Jesús Emmanuel's computer |
+| ![Query 1 in RelaX](docs/img/parcial-2/consulta-01.png) | Expression, operator tree and result |
+| ![Query 2 in RelaX](docs/img/parcial-2/consulta-02.png) | Expression, operator tree and result on 10 real records (6 match); the full run returns [159 rows](sql/results/consulta-02.csv) |
+| ![Query 3 in RelaX](docs/img/parcial-2/consulta-03.png) | Selection pushed below the join, and result |
+| ![Normalization analysis](docs/img/parcial-2/modelo-o-normalizacion.png) | Normal forms of the dimensions |
 
 ## Partial 3
 
@@ -155,7 +155,7 @@ Table 2). Native Mw types are kept as reported. Values outside a relation's rang
 extrapolated, and types with no relation stay unconverted and flagged.
 
 | Source (M ≥ 4.5) | Converted / native Mw / no type | Families before → after | Roles changed |
-| --- | --- | ---: | ---: |
+| --- | ---: | ---: | ---: |
 | SSN Mexico | 0 / 0 / 1,780 | 135 → 135 | 0 |
 | USGS Mexico region | 878 / 378 / 0 | 103 → 104 | 24 |
 | USGS Alaska | 263 / 292 / 0 | 35 → 36 | 14 |
@@ -181,10 +181,10 @@ not a new calibration.
 
 | Proposed improvement | Implementation | Screenshot | Verification |
 | --- | --- | --- | --- |
-| 1 · Mw standardization | [`magnitude-standardization.js`](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/system/dist/sequences/magnitude-standardization.js) · [commit](COMMIT_MEJORA_1_URL) | [Improvement 1 running](docs/img/parcial-3/mejora-01.png) | [Test](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/tests/test_magnitude_standardization.cjs) · [before/after](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/outputs/mejoras/evidence_4_5.json) |
-| 2 · 3D KD-tree | [`nearest-parent.js`](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/system/dist/sequences/nearest-parent.js) · [commit](COMMIT_MEJORA_2_URL) | [Improvement 2 running](docs/img/parcial-3/mejora-02.png) | [Test](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/tests/test_sequence_hypocentral.cjs) · [before/after](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/outputs/mejoras/evidence_4_5.json) |
+| 1 · Mw standardization | [`magnitude-standardization.js`](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/system/dist/sequences/magnitude-standardization.js) · [commit](COMMIT_MEJORA_1_URL) | ![Improvement 1 running](docs/img/parcial-3/mejora-01.png) | [Test](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/tests/test_magnitude_standardization.cjs) · [before/after](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/outputs/mejoras/evidence_4_5.json) |
+| 2 · 3D KD-tree | [`nearest-parent.js`](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/system/dist/sequences/nearest-parent.js) · [commit](COMMIT_MEJORA_2_URL) | ![Improvement 2 running](docs/img/parcial-3/mejora-02.png) | [Test](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/tests/test_sequence_hypocentral.cjs) · [before/after](https://github.com/FORK_OWNER/Seismic_Data_Geosciences/blob/p3-mejoras/outputs/mejoras/evidence_4_5.json) |
 
-[Full before/after page](docs/img/parcial-3/mejoras-antes-despues.png)
+![Full before/after page](docs/img/parcial-3/mejoras-antes-despues.png)
 
 ## Contributions and credits
 
