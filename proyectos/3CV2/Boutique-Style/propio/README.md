@@ -51,11 +51,11 @@ Attach the [architecture diagram](P2_ARCHITECTURE_URL) separately from these fou
 
 ## Partial 3
 
-- **Finished application.** Link the [final public application](ORIGINAL_APP_URL) and the [submitted revision](ORIGINAL_SOURCE_TREE_URL). Describe what the final version does and how it demonstrates the requirements of the first two partials.
-- **Reproduction.** Link the [final model and scripts](FINAL_SCHEMA_URL), the [applicable queries and tests](PRACTICES_9_12_URL), and any [automated checks](CHECKS_URL). Include applicable work through Practice 11 or 12, depending on the group. Explain how to use test data to reproduce a valid registration and the rejection of an invalid operation.
-- **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
-- **Demo.** Link the [complete project demo on YouTube](ORIGINAL_YOUTUBE_URL). Aim for up to 15 minutes. If one video covers both projects, link to the timestamp where the original project's demo starts.
-- **Completed extras.** Where applicable, link the [SQL injection lab report](ORIGINAL_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ORIGINAL_DATA_CUBE_URL).
+- **Finished application.** Versión final de **Boutique Style** accesible mediante túnel público ([https://concave-citable-catwalk.ngrok-free.dev](https://concave-citable-catwalk.ngrok-free.dev)) y conectada a la base de datos relacional en PostgreSQL (`practica1`). Mantiene el catálogo/operación de la tienda y el registro y consulta de clientes de los parciales anteriores, verificando persistencia en tablas como `public.cliente_3fn`.
+- **Reproduction.** Clonar el repositorio y cambiar a la rama `entrega-3CV2-Boutique-Style`. Configurar las variables de entorno necesarias para la aplicación y PostgreSQL (sin incluir contraseñas ni tokens en el repositorio), levantar los servicios o contenedores correspondientes, aplicar el esquema/migraciones y datos de prueba, y exponer la aplicación si se requiere acceso externo. Para reproducir una operación válida, envía un registro completo desde el formulario correspondiente y comprueba que se guarda en la base de datos; para verificar el rechazo de una operación inválida, intenta enviar datos incompletos o duplicados/inválidos según las restricciones del sistema y confirma que la aplicación o el SGBD lo rechazan.
+- **Final models.** Se conserva la correspondencia con el modelo relacional y el esquema implementado en PostgreSQL; el cierre final del diagrama de arquitectura corresponde a Yasuri junto con la actualización de enlaces del modelo final cuando aplique.
+- **Demo.** Pendiente de enlazar el video de demostración en YouTube (`ORIGINAL_YOUTUBE_URL`) una vez publicado.
+- **Completed extras.** Enlazar aquí las evidencias adicionales cuando correspondan (`ORIGINAL_SQL_INJECTION_LAB_URL` / `ORIGINAL_DATA_CUBE_URL`), cuidando que no contengan datos sensibles.
 
 ### Evidence for Partial 3
 

@@ -56,14 +56,14 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
-### Original project · PROJECT_NAME
+### Original project · Boutique Style
 
-<!-- Explain what the finished application does and what the team contributed. -->
+Versión final de **Boutique Style** publicada mediante túnel público (`https://concave-citable-catwalk.ngrok-free.dev`) conectada a la base de datos relacional para gestionar operaciones como el registro de clientes y consulta/persistencia de datos. En el equipo, Valeria Alonso trabajó en la aplicación web conectada a la base de datos y las capturas de operación/validación, y Yasuri apoya en el cierre final del diagrama de arquitectura.
 
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="ORIGINAL_APP_URL"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
+  <a href="https://concave-citable-catwalk.ngrok-free.dev"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
   <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 

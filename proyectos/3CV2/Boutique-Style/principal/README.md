@@ -56,14 +56,13 @@
 
 ### Evidence for Partial 2
 
-| Screenshot | What it verifies |
-| --- | --- |
-| [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Identity and version of the manuscript used |
-| [Repository cloned by GITHUB_USER](docs/img/parcial-2/clon-GITHUB_USER.png) | Repository cloned on this team member's own computer |
-| [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | Executed expression and its result |
-| [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | Project schema or analysis of the normal forms |
-
-Include one clone screenshot per team member and screenshots of the relational algebra queries and their results.
+| Evidencia | Captura | Qué comprueba (pie de foto) |
+| --- | --- | --- |
+| Clonación del repositorio | ![Clonación del repositorio](docs/img/parcial-2/clon-ValeAlonso-star.png) | Comprueba la clonación local del repositorio `Seismic-Data-Visualization-System` en VS Code realizada por `ValeAlonso-star`. |
+| Consulta 1 (Álgebra relacional) | ![Consulta 1](docs/img/parcial-2/consulta-01.png) | Comprueba la ejecución y resultado en `datawarehouse` de la consulta sobre zonas con más de 50,000 habitantes (`dim_zonas`). |
+| Consulta 2 (Álgebra relacional) | ![Consulta 2](docs/img/parcial-2/consulta-02.png) | Comprueba la ejecución y resultado en `datawarehouse` de la producción bruta total por entidad (`dim_economia`). |
+| Consulta 3 (Álgebra relacional) | ![Consulta 3](docs/img/parcial-2/consulta-03.png) | Comprueba la ejecución y resultado en `datawarehouse` de la población afectada acumulada por entidad (`fact_impacto_sismos_imputed` y `dim_zonas`). |
+| Modelo / Normalización | ![Modelo del proyecto asignado](docs/img/parcial-2/modelo-o-normalizacion.png) | Comprueba el esquema entidad-relación extendido del proyecto asignado de Sismos. |
 
 ## Partial 3
 
