@@ -1,49 +1,49 @@
 # Database projects · Munoz-Verduzco
-
+ 
 Semester 2027-1 · Group 3CV2 · IPN · ESCOM
-
+ 
 <p align="center">
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
   <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
   <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
 </p>
-
+ 
 Format reference · [Android coursework repository](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1) · [Android project README example](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/blob/main/plantillas/README_PROYECTO.md)
-
+ 
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
 | Fernando García Verduzco | [@FERVERDZ18](https://github.com/FERVERDZ18) | Practices 11-12 (triggers, stored procedures, queries), assigned project work, individual file |
 | José Carlos Muñoz Jaimes | [@jcmj3256-collab](https://github.com/jcmj3256-collab) | Practices 6-10 (normalization, relational algebra, relational calculus), CI workflow, public deployment (Docker + ngrok), assigned project database download |
-
+ 
 [Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
-
+ 
 Team repository (full course history): [jcmj3256-collab/Practica_2](https://github.com/jcmj3256-collab/Practica_2)
-
+ 
 ## Partial 1
-
+ 
 | Project | Evidence |
 | --- | --- |
 | [Original project · Veterinary Clinic](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
 | [Assigned project · Seismic Data Geosciences](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
-
+ 
 ### Gallery · Partial 1
-
+ 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
 | [![ER diagram](propio/docs/img/parcial-1/ModeloER.png)](propio/docs/img/parcial-1/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Original article with title, authors, and DOI or source |
 | [![EER diagram](propio/docs/img/parcial-1/Modelo_EER.png)](propio/docs/img/parcial-1/Modelo_EER.png)<br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Original repository and downloaded revision |
 | [![Complete relational model](propio/docs/img/parcial-1/Modelo_Relacional.png)](propio/docs/img/parcial-1/Modelo_Relacional.png)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Downloaded folder |
 | [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Source, data, or schema in the repository or article |
-
+ 
 ## Partial 2
-
+ 
 | Project | Evidence |
 | --- | --- |
 | [Original project · Veterinary Clinic](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](propio/docs/arquitectura.png) |
 | [Assigned project · Seismic Data Geosciences](principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
-
+ 
 ### Gallery · Partial 2
-
+ 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
 | [![Entry screen of the public application](propio/docs/imgParcial2/01-app-entrada.jpeg)](propio/docs/imgParcial2/01-app-entrada.jpeg)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
@@ -53,50 +53,52 @@ Team repository (full course history): [jcmj3256-collab/Practica_2](https://gith
 | | [![Relational algebra query B](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png)<br>Relational algebra query B and result |
 | | [![Relational algebra query C](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png)<br>Relational algebra query C and result |
 | | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
-
+ 
 ## Partial 3
-
-Both projects are shown in one shared YouTube demo. Each project's button and thumbnail link to the timestamp where its demo starts.
-
+ 
+Both projects are shown in one shared demo video, attached as a [GitHub release](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) (`video1125744666.mp4`, 52 MB) and also on [YouTube](https://youtu.be/0ROnm81CHyc), which removed it by mistake while an appeal is pending. The original project starts at 0:00 and the assigned project at 13:00.
+ 
 ### Original project · Veterinary Clinic
-
+ 
 Clinic management system (agenda, pets, owners, veterinarians, treatments) built with PHP 8.3 + Apache and PostgreSQL 17, run with Docker Compose and published through an ngrok tunnel. The final version manages the daily agenda, owners, pets, veterinarians and treatments, rejects double-booking a veterinarian at the same date and time, and connects to the database with a least-privilege role and parameterized queries; an SQL injection lab compares it with a deliberately vulnerable search.
-
+ 
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/jcmj3256-collab/DB-Coursework-2027-1/tree/main/proyectos/3CV2/Munoz-Verduzco/propio/app"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://grimace-platypus-stegosaur.ngrok-free.dev"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
+  <a href="https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final"><img alt="Download the demo video (original project starts at 0:00)" src="https://img.shields.io/badge/Demo%20video-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://youtu.be/0ROnm81CHyc"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
-
+ 
 [Team contributions](propio/README.md#contributions-and-credits) · [GitHub Pages](https://jcmj3256-collab.github.io/Practica_2/)
-
+ 
 #### Demo video
-
-[![Original project demo video thumbnail](propio/docs/imgParcial3/miniatura-video.png)](https://youtu.be/0ROnm81CHyc)
-
-[Watch the original project demo on YouTube](https://youtu.be/0ROnm81CHyc)
-
+ 
+[![Original project demo video thumbnail](propio/docs/imgParcial3/miniatura-video.png)](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final)
+ 
+[Download the demo video](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) · [YouTube](https://youtu.be/0ROnm81CHyc) · original project from 0:00
+ 
 ### Assigned project · Seismic Data Geosciences
-
+ 
 A browser-based observatory that compares earthquake sequences across four North American catalogues (287,936 source records) with an in-browser SQLite explorer. We implemented the two improvements proposed in Partial 2, indexes on `mag_type` and `(catalogue_id, year)` and the metadata quality view `vw_calidad_catalogos`, and, as additional work, query plans, a before-and-after benchmark and an IndexedDB cache.
-
+ 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/FERVERDZ18/Seismic_Data_Geosciences/tree/v1.0-mejoras-parcial3"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final"><img alt="Download the demo video (assigned project starts at 13:00)" src="https://img.shields.io/badge/Demo%20video%20from%2013%3A00-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://youtu.be/0ROnm81CHyc?t=780"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
-
+ 
 [Team contributions](principal/README.md#contributions-and-credits)
-
+ 
 #### Demo video
-
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/0ROnm81CHyc?t=780)
-
-[Watch the assigned project demo on YouTube](https://youtu.be/0ROnm81CHyc?t=780)
-
+ 
+[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final)
+ 
+[Download the demo video](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) · [YouTube from 13:00](https://youtu.be/0ROnm81CHyc?t=780) · assigned project from 13:00
+ 
 ### Gallery · Partial 3
-
+ 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
 | [![Final public application](propio/docs/imgParcial3/01-inicio.png)](propio/docs/imgParcial3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement 1 · [Before-and-after verification](principal/README.md#partial-3) |
@@ -104,5 +106,6 @@ A browser-based observatory that compares earthquake sequences across four North
 | [![Query result in the final application](propio/docs/imgParcial3/03-consulta.png)](propio/docs/imgParcial3/03-consulta.png)<br>Query result | |
 | [![Report in the final application](propio/docs/imgParcial3/04-reporte.png)](propio/docs/imgParcial3/04-reporte.png)<br>Report | |
 | [![Validation in the final application](propio/docs/imgParcial3/05-validacion.png)](propio/docs/imgParcial3/05-validacion.png)<br>Validation with test data | |
-
+ 
 ---
+ 
