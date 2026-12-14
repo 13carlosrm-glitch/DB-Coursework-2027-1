@@ -63,8 +63,8 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="ORIGINAL_APP_URL"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
+  <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://github.com/LuceroPenaPiccoloAmendola/LandingPage"></a>
+  <a href="ORIGINAL_APP_URL"><img alt="Open the public application" src="https://luceropenapiccoloamendola.github.io/LandingPage/"></a>
   <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
@@ -72,7 +72,6 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
 
 [Watch the original project demo on YouTube](ORIGINAL_YOUTUBE_URL)
 
