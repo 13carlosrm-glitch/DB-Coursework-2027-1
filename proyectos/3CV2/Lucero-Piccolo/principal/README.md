@@ -18,7 +18,11 @@
 
 ## Partial 1
 
+<<<<<<< HEAD
 - **Download.** Link the [original repository](https://github.com/gabrielhuav/Data_Warehouse_static) and the [commit or tag you downloaded](https://github.com/LuceroPenaPiccoloAmendola/Data_Warehouse_static/tags). Link your [fork](https://github.com/LuceroPenaPiccoloAmendola/Data_Warehouse_static) if you used one.
+=======
+- **Download.** Link the [original repository](https://github.com/gabrielhuav/Data_Warehouse_static) and the [commit or tag you downloaded](UPSTREAM_REVISION_URL). Link your [fork](FORK_URL) if you used one.
+>>>>>>> df0b589b87479fc257ba520c726ab507b0f17745
 - **Original reading.** Link the [original article](https://drive.google.com/drive/folders/1RLz5NjNSt2c0lkzcqEa5C5PJ8cML2wi7). Identify its title, authors, and DOI or publication source, cite it in APA 7, and explain the problem, data, model, and result your team identified.
 - **Reconstructed model.** Link the [EER domain model and its correspondence with the published schema](docs/img/parcial-1/EER_Model.jpeg) if you documented them in the practices.
 
@@ -37,7 +41,7 @@
 - **Local clones.** Each team member clones the repository on their own computer and provides a screenshot identified with their GitHub username.
 - **Relational algebra and SQL.** Link the [three queries from the backend or documentation](P2_ALGEBRA_SQL_URL). Provide the question, algebraic expression, operator tree, runnable SQL, and results from the database you set up.
 - **Relational model or normalization.** Link the [relational model or normalization analysis](P2_MODEL_OR_NORMALIZATION_URL). If you document the warehouse's normalization, identify the normal form of each dimension, the transitive dependencies it retains, and how those dependencies support analysis.
-- **Proposed improvements.** Link the [issues for the proposed improvements](P2_PROPOSALS_URL). For each, describe the limitation, proposed change, and how you would verify it.
+- **Proposed improvements.** Link the [issues for the proposed improvements](docs/propuestas.md). For each, describe the limitation, proposed change, and how you would verify it.
 
 ### Evidence for Partial 2
 
