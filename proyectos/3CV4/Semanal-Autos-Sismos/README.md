@@ -54,8 +54,8 @@
 
 [Ver implementación de las mejoras de Sismos](https://github.com/Danonnninoooo/DB-Coursework-2027-1/commit/afa47a97ad92da18afdc90f26f71acedbc9ef1b2)
 
-## Demostraciones y entrega
+## Entrega
 
-Autos incluye las cinco capturas de la aplicación publicada. La [captura del clon local de Daniel](principal/README.md#ejecución-y-clones) documenta la revisión utilizada. Queda por incorporar la grabación. El equipo entregará el enlace de un único pull request del curso.
+[Pull request del equipo · #24](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/24) · [Cinco capturas de Autos](propio/README.md#parcial-3) · [Clon local de Daniel](principal/README.md#ejecución-y-clones)
 
-Se utilizó IA generativa como apoyo para revisar el código, organizar la documentación y preparar las pruebas de las mejoras. Las fichas distinguen los datos de prueba, los resultados del equipo y los hallazgos de los autores.
+Video de demostración pendiente.
