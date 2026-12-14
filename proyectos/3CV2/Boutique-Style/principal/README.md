@@ -7,7 +7,7 @@
 - **Tested environment.** Specify the DBMS and version, app stack, ports and prerequisites.
 - **Setup.** Paste the exact commands to start the assigned system, apply any new migrations, load test data, and verify the improvements. Link a sample configuration file with placeholders.
 - **Submitted revision.** Link the [fork at the submitted commit or tag](ASSIGNED_SOURCE_TREE_URL) and identify the upstream revision.
-- **Public demo.** Link [GitHub Pages](ASSIGNED_PAGES_URL) and specify how to reproduce features that need the DBMS or backend.
+- **Demo.** Link the [submitted revision](ASSIGNED_SOURCE_TREE_URL), the [complete project demo on YouTube](https://youtu.be/dvEIrd6KniU), and any [applicable analytical queries](ANALYTICAL_QUERIES_URL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
 
 <p>
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
