@@ -65,8 +65,8 @@ EcoTrace E-Waste tracks electronic waste from reception at the scale through com
 [Team contributions](propio/README.md#contributions-and-credits) · [GitHub Pages](https://tiagosanchezrod-ux.github.io/2da-Entrega-de-Proyectos/)
 
 ### Assigned project · Agua CDMX
+Data Warehouse de Consumo de Agua de la CDMX. Documentation and evidence for the assigned project. [partials 1-3 evidence and extras](./principal/README.md).
 
-Data Warehouse de Consumo de Agua de la CDMX. Documentation and evidence for the assigned project are being integrated into this portfolio.
 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
