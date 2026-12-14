@@ -12,8 +12,8 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-| Fernando García Verduzco | [@FERVERDZ18](https://github.com/FERVERDZ18) | TODO_CONFIRM: Practices 11-12 (triggers, stored procedures, queries), assigned project work, individual file |
-| José Carlos Muñoz Jaimes | [@jcmj3256-collab](https://github.com/jcmj3256-collab) | TODO_CONFIRM: Practices 6-10 (normalization, relational algebra, relational calculus), CI workflow, public deployment (Docker + ngrok), assigned project database download |
+| Fernando García Verduzco | [@FERVERDZ18](https://github.com/FERVERDZ18) | Practices 11-12 (triggers, stored procedures, queries), assigned project work, individual file |
+| José Carlos Muñoz Jaimes | [@jcmj3256-collab](https://github.com/jcmj3256-collab) | Practices 6-10 (normalization, relational algebra, relational calculus), CI workflow, public deployment (Docker + ngrok), assigned project database download |
 
 [Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
@@ -46,49 +46,48 @@ Team repository (full course history): [jcmj3256-collab/Practica_2](https://gith
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
-| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by jcmj3256-collab](principal/docs/img/parcial-2/clon-jcmj3256-collab.png)](principal/docs/img/parcial-2/clon-jcmj3256-collab.png)<br>Clone on jcmj3256-collab's PC |
-| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Repository cloned by FERVERDZ18](principal/docs/img/parcial-2/clon-FERVERDZ18.png)](principal/docs/img/parcial-2/clon-FERVERDZ18.png)<br>Clone on FERVERDZ18's PC |
-| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Relational algebra query A](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query A and result |
+| [![Entry screen of the public application](propio/docs/imgParcial2/01-app-entrada.jpeg)](propio/docs/imgParcial2/01-app-entrada.jpeg)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
+| [![Test record submitted through the public application](propio/docs/imgParcial2/02-app-registro.jpeg)](propio/docs/imgParcial2/02-app-registro.jpeg)<br>Test record submitted through the public application | [![Repository cloned by jcmj3256-collab](principal/docs/img/parcial-2/clon-jcmj3256-collab.png)](principal/docs/img/parcial-2/clon-jcmj3256-collab.png)<br>Clone on jcmj3256-collab's PC |
+| [![Backend connection to the DBMS](propio/docs/imgParcial2/03-backend-sgbd.png)](propio/docs/imgParcial2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Repository cloned by FERVERDZ18](principal/docs/img/parcial-2/clon-FERVERDZ18.png)](principal/docs/img/parcial-2/clon-FERVERDZ18.png)<br>Clone on FERVERDZ18's PC |
+| [![SELECT shows the same test record](propio/docs/imgParcial2/04-select-registro.png)](propio/docs/imgParcial2/04-select-registro.png)<br>SELECT for the same test record | [![Relational algebra query A](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query A and result |
 | | [![Relational algebra query B](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png)<br>Relational algebra query B and result |
 | | [![Relational algebra query C](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png)<br>Relational algebra query C and result |
 | | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
 
 ## Partial 3
 
-Both projects are shown in a YouTube demo (TODO: video layout, one shared video or two). For a shared video, each project's button and thumbnail link to the timestamp where its demo starts.
+Both projects are shown in one shared YouTube demo. Each project's button and thumbnail link to the timestamp where its demo starts.
 
 ### Original project · Veterinary Clinic
 
-Clinic management system (agenda, pets, owners, veterinarians, treatments) built with PHP 8.3 + Apache and PostgreSQL 17, run with Docker Compose and published through an ngrok tunnel. TODO_CONFIRM: describe the final features and what each member contributed.
+Clinic management system (agenda, pets, owners, veterinarians, treatments) built with PHP 8.3 + Apache and PostgreSQL 17, run with Docker Compose and published through an ngrok tunnel. The final version manages the daily agenda, owners, pets, veterinarians and treatments, rejects double-booking a veterinarian at the same date and time, and connects to the database with a least-privilege role and parameterized queries; an SQL injection lab compares it with a deliberately vulnerable search.
 
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://github.com/jcmj3256-collab/DB-Coursework-2027-1/tree/main/proyectos/3CV2/Munoz-Verduzco/propio/app"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://grimace-platypus-stegosaur.ngrok-free.dev"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
   <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
-[Team contributions](ORIGINAL_CONTRIBUTIONS_URL) · [GitHub Pages](https://jcmj3256-collab.github.io/Practica_2/)
+[Team contributions](propio/README.md#contributions-and-credits) · [GitHub Pages](https://jcmj3256-collab.github.io/Practica_2/)
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
+[![Original project demo video thumbnail](propio/docs/imgParcial3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
 
 [Watch the original project demo on YouTube](ORIGINAL_YOUTUBE_URL)
 
 ### Assigned project · Seismic Data Geosciences
 
-TODO_CONFIRM: explain what the assigned project does and which improvements the team implemented.
+A browser-based observatory that compares earthquake sequences across four North American catalogues (287,936 source records) with an in-browser SQLite explorer. We implemented the two improvements proposed in Partial 2, indexes on `mag_type` and `(catalogue_id, year)` and the metadata quality view `vw_calidad_catalogos`, and, as additional work, query plans, a before-and-after benchmark and an IndexedDB cache.
 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ASSIGNED_SOURCE_TREE_URL"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="ASSIGNED_PAGES_URL"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
+  <a href="https://github.com/FERVERDZ18/Seismic_Data_Geosciences/tree/v1.0-mejoras-parcial3"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
-[Team contributions](ASSIGNED_CONTRIBUTIONS_URL)
+[Team contributions](principal/README.md#contributions-and-credits)
 
 #### Demo video
 
@@ -100,10 +99,10 @@ TODO_CONFIRM: explain what the assigned project does and which improvements the 
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement 1 · [Before-and-after verification](principal/README.md#partial-3) |
-| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Implemented improvement 2 · [Before-and-after verification](principal/README.md#partial-3) |
-| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
-| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | |
-| [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
+| [![Final public application](propio/docs/imgParcial3/01-inicio.png)](propio/docs/imgParcial3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement 1 · [Before-and-after verification](principal/README.md#partial-3) |
+| [![Registration in the final application](propio/docs/imgParcial3/02-registro.png)](propio/docs/imgParcial3/02-registro.png)<br>Successful registration | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Implemented improvement 2 · [Before-and-after verification](principal/README.md#partial-3) |
+| [![Query result in the final application](propio/docs/imgParcial3/03-consulta.png)](propio/docs/imgParcial3/03-consulta.png)<br>Query result | |
+| [![Report in the final application](propio/docs/imgParcial3/04-reporte.png)](propio/docs/imgParcial3/04-reporte.png)<br>Report | |
+| [![Validation in the final application](propio/docs/imgParcial3/05-validacion.png)](propio/docs/imgParcial3/05-validacion.png)<br>Validation with test data | |
 
 ---
