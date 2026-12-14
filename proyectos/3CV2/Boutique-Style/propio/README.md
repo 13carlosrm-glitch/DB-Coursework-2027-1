@@ -19,7 +19,7 @@
 ## Partial 1
 
 - **Project idea.** Describe the problem, who it affects, and what your team proposes.
-- **Models.** Link the [ER diagram](proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/diagrama-er.pngL), [EER diagram](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL), including its tables, keys, and constraints. Explain how you preserved each generalization or specialization, including completeness and disjointness. Include the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script you ran](P1_SCHEMA_URL).
+- **Models.** Link the [ER diagram](https://github.com/ValeAlonso-star/DB-Coursework-2027-1/blob/entrega-3CV2-Boutique-Style/proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/diagrama-er.png), [EER diagram](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL), including its tables, keys, and constraints. Explain how you preserved each generalization or specialization, including completeness and disjointness. Include the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script you ran](P1_SCHEMA_URL).
 - **Published landing page.** Link the [landing page on GitHub Pages](https://valealonso-star.github.io/practica1-bd/) and the [source tree at the revision submitted for this partial](https://github.com/ValeAlonso-star/practica1-bd/tree/practica31). Identifies **Boutique Style** and the problem of inventory and stock control for garments and accessories, while providing access to the repository (`https://github.com/ValeAlonso-star/practica1-bd`) and the ER, EER, and relational model diagrams in branches `practica2` and `practica3`.
 
 ### Evidence for Partial 1
