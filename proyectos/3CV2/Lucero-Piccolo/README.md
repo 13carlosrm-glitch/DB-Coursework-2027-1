@@ -62,10 +62,18 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 <!-- Explain what the finished application does and what the team contributed. -->
 
 <p>
-  <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://github.com/LuceroPenaPiccoloAmendola/LandingPage"></a>
-  <a href="ORIGINAL_APP_URL"><img alt="Open the public application" src="https://luceropenapiccoloamendola.github.io/LandingPage/"></a>
-  <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://youtu.be/a6F-JCisVsM"></a>
+  <a href="propio/README.md#partial-3">
+    <img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge">
+  </a>
+  <a href="https://github.com/LuceroPenaPiccoloAmendola/LandingPage">
+    <img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/GitHub%20Repo-181717?style=for-the-badge&logo=github">
+  </a>
+  <a href="https://luceropenapiccoloamendola.github.io/LandingPage/">
+    <img alt="Open the public application" src="https://img.shields.io/badge/Live%20Demo-2ea44f?style=for-the-badge">
+  </a>
+  <a href="https://youtu.be/a6F-JCisVsM">
+    <img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
+  </a>
 </p>
 
 [Team contributions](ORIGINAL_CONTRIBUTIONS_URL) · [GitHub Pages](ORIGINAL_PAGES_URL)
