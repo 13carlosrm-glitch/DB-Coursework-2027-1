@@ -26,7 +26,7 @@
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors, and DOI if available, or the publication source |
+| [Original article](docs/img/parcial-1/articulo.jpg) | Title, authors, and DOI if available, or the publication source |
 | [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Project location and the commit or tag downloaded |
 | [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files on the computer |
 | [Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Where the repository or article shows or describes the data and database |
