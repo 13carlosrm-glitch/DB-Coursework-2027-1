@@ -2,7 +2,7 @@
 
 Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 
-`PARTIAL 1` `PARTIAL 2` `PARTIAL 3`
+[PARTIAL 1](#partial-1) · [PARTIAL 2](#partial-2) · [PARTIAL 3](#partial-3)
 
 | Team member | GitHub | Contribution |
 | :--- | :--- | :--- |
@@ -58,7 +58,7 @@ Each complete project gets its own YouTube demo of up to 15 minutes. *The videos
 
 The finished system covers elementary school management workflows across roles and portals, connected to PostgreSQL and published on the web with a static GitHub Pages frontend and a Flask/Gunicorn API on Render (alongside local Docker Compose support). Database rules, schemas, migrations, views, triggers, procedures, and queries are documented and verified in the project repository.
 
-`PROJECT DETAILS` `DATABASE SOURCE` `APP SOURCE` `PUBLIC APPLICATION`
+[PROJECT DETAILS](./propio/README.md) · [DATABASE SOURCE](https://github.com/SebasTMC/Proyecto_BD_Parcial2/tree/practica9-12/practica9-12) · [APP SOURCE](https://github.com/SebasTMC/Proyecto_BD_Parcial2) · [PUBLIC APPLICATION](https://sebastmc.github.io/Primer-Entrega-de-Proyecto/)
 
 [Team contributions](./propio/README.md) · [GitHub Pages](https://sebastmc.github.io/Primer-Entrega-de-Proyecto/)
 
@@ -66,7 +66,7 @@ The finished system covers elementary school management workflows across roles a
 
 We documented and reviewed the assigned seismic warehouse and partial deliverables across Partials 1, 2, and 3, covering the updated manuscript/repository review, relational algebra and normalization, analytical queries, and implemented improvements verified against the warehouse data.
 
-`PROJECT DETAILS` `REPOSITORY` `GITHUB PAGES`
+[PROJECT DETAILS](./principal/README.md) · [REPOSITORY](https://github.com/SebasTMC/Data_Warehouse_static) · [GITHUB PAGES](https://sebastmc.github.io/Data_Warehouse_static/)
 
 [Team contributions](./principal/README.md)
 
