@@ -105,10 +105,10 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
-| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | |
-| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
-| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | |
-| [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
+| [![Final public application](propio/docs/img/parcial-3/entrada.JPG)](propio/docs/img/parcial-3/entrada.JPG)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
+| [![Registration in the final application](propio/docs/img/parcial-3/registro.JPG)](propio/docs/img/parcial-3/registro.JPG)<br>Successful registration | |
+| [![Query result in the final application](propio/docs/img/parcial-3/consulta.JPG)](propio/docs/img/parcial-3/consulta.JPG)<br>Query result | |
+| [![Report in the final application](propio/docs/img/parcial-3/resumen.JPG)](propio/docs/img/parcial-3/resumen.JPG)<br>Report | |
+| [![Validation in the final application](propio/docs/img/parcial-3/validacion.JPG)](propio/docs/img/parcial-3/validacion.JPG)<br>Validation with test data | |
 
 <!-- Use five different features or states that show your final public application working. Repeat the assigned project entry for every implemented improvement. -->
