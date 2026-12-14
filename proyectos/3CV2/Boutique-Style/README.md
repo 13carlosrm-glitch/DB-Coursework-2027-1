@@ -69,7 +69,7 @@ Versión final de **Boutique Style** publicada mediante túnel público (`https:
 
 [Team contributions](ORIGINAL_CONTRIBUTIONS_URL) · [GitHub Pages](ORIGINAL_PAGES_URL)
 
-#### Demo video
+#### Demovideo
 
 [![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
 
