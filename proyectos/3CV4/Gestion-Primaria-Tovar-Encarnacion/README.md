@@ -61,8 +61,8 @@ Each complete project gets its own YouTube demo of up to 15 minutes. *The videos
 The finished system covers elementary school management workflows across roles and portals, connected to PostgreSQL and published on the web with a static GitHub Pages frontend and a Flask/Gunicorn API on Render (alongside local Docker Compose support). Database rules, schemas, migrations, views, triggers, procedures, and queries are documented and verified in the project repository.
 
 [![PROJECT DETAILS](https://img.shields.io/badge/PROJECT%20DETAILS-7A1C4B?style=for-the-badge)](./propio/README.md)
-[![DATABASE SOURCE](https://img.shields.io/badge/DATABASE%20SOURCE-155E75?style=for-the-badge&logo=github)](https://github.com/SebasTMC/Proyecto_BD_Parcial2/tree/practica9-12/practica9-12)
-[![APP SOURCE](https://img.shields.io/badge/APP%20SOURCE-155E75?style=for-the-badge&logo=github)](https://github.com/SebasTMC/Proyecto_BD_Parcial2/tree/practica9-12)
+[![DATABASE SOURCE](https://img.shields.io/badge/DATABASE%20SOURCE-155E75?style=for-the-badge&logo=github)](./propio/README.md)
+[![APP SOURCE](https://img.shields.io/badge/APP%20SOURCE-155E75?style=for-the-badge&logo=github)](https://sebastmc.github.io/Primer-Entrega-de-Proyecto/)
 [![PUBLIC APPLICATION](https://img.shields.io/badge/PUBLIC%20APPLICATION-0F766E?style=for-the-badge)](https://sebastmc.github.io/Primer-Entrega-de-Proyecto/)
 
 [Team contributions](./propio/README.md) · [GitHub Pages](https://sebastmc.github.io/Primer-Entrega-de-Proyecto/)
