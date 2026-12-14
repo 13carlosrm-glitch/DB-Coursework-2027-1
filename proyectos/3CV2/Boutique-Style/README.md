@@ -56,7 +56,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
-### Original project · PROJECT_NAME
+### Original project · Boutique Style
 
 <!-- Explain what the finished application does and what the team contributed. -->
 
