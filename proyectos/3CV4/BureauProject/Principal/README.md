@@ -1,78 +1,472 @@
+# Assigned Project · PublicMunicipalWorks_DWH
 
-# Assigned project · PublicMunicipalWorks_DWH
+A dimensional data warehouse for geospatial monitoring, financial analysis, and citizen participation in municipal public works.
 
-<!-- Replace the placeholder links and paths with your team's work. -->
+This project is based on the original [PublicMunicipalWorks_DWH repository](https://github.com/gabrielhuav/PublicMunicipalWorks_DWH), maintained as a fork for the Database Course (2027-1), 3CV4.
+
+---
 
 ## Run and verify
 
-- **Tested environment.** Specify the DBMS and version (e.g., MySQL/PostgreSQL/SQL Server and its version), the ETL and app stack, ports, and prerequisites needed to load and query the PublicMunicipalWorks_DWH data warehouse.
-- **Setup.** Paste the exact commands to start the DBMS, create the warehouse schema (fact and dimension tables), apply any new migrations, run the ETL or load the test data, and verify the improvements. Link a [sample configuration file](SAMPLE_CONFIG_URL) with placeholders (host, port, user, password, database name) and no real credentials.
-- **Submitted revision.** Link the [fork at the submitted commit or tag](ASSIGNED_SOURCE_TREE_URL) and identify the upstream revision of PublicMunicipalWorks_DWH.
-- **Public demo.** Link [GitHub Pages](ASSIGNED_PAGES_URL) and specify how to reproduce features that need the DBMS or backend (ETL, analytical queries, dashboards).
+### Tested environment
 
-<p>
-  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
-  <a href="../README.md"><img alt="Back to the portfolio" src="https://img.shields.io/badge/Portfolio-116466?style=for-the-badge"></a>
-</p>
+| Component | Technology |
+|---|---|
+| Database | PostgreSQL 16 |
+| Backend | Python, Flask, REST API |
+| Frontend | HTML, CSS, JavaScript |
+| Web server | Nginx |
+| Containerization | Docker and Docker Compose |
+| Database administration | pgAdmin 4 |
+| Data warehouse | PostgreSQL dimensional model |
+| Public demonstration | GitHub Pages |
+
+The warehouse contains 10 dimensions, 2 fact tables, 12 triggers, and 6 analytical views.
+
+### Setup
+
+**Requirements:**
+- Docker Desktop with Linux containers.
+- Git.
+- A web browser.
+- Python 3 for optional evaluation scripts.
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Francesbran23/PublicMunicipalWorks_DWH.git
+
+cd PublicMunicipalWorks_DWH
+```
+
+Start the complete local environment:
+
+```bash
+docker compose -f docker/compose.yml up -d --build
+```
+
+Load demonstration accounts and synthetic data:
+
+```bash
+docker compose -f docker/compose.yml --profile tools run --rm seed
+```
+
+The database schema, warehouse tables, functions, triggers, and migrations are initialized automatically when PostgreSQL creates its volume for the first time.
+
+**Available services:**
+
+| Service | Address |
+|---|---|
+| Local application | http://localhost:8085 |
+| Flask API | http://localhost:5000 |
+| PostgreSQL | localhost:55432 |
+| pgAdmin 4 | http://localhost:5050 |
+
+Verify the API and database connection:
+
+```bash
+curl http://localhost:5000/api/health
+```
+
+To stop the environment:
+
+```bash
+docker compose -f docker/compose.yml down
+```
+
+The local demonstration uses synthetic data and development credentials. Do not use these credentials in production.
+
+### Additional verification scripts
+
+Verify the synthetic dataset:
+
+```bash
+python scripts/generate_synthetic_data.py --verificar
+```
+
+Verify slowly changing dimensions:
+
+```bash
+python scripts/verificar_scd.py
+```
+
+Run the anomaly detection evaluation:
+
+```bash
+pip install numpy scikit-learn
+
+python scripts/evaluacion/generar_dataset_obras.py
+
+python scripts/evaluacion/eval_deteccion_v2.py
+```
+
+### Submitted revision
+
+- **Team fork:** [Francesbran23/PublicMunicipalWorks_DWH](https://github.com/Francesbran23/PublicMunicipalWorks_DWH)
+- **Submitted branch:** [TestDefinitivo](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/tree/TestDefinitivo)
+- **Original repository:** [gabrielhuav/PublicMunicipalWorks_DWH](https://github.com/gabrielhuav/PublicMunicipalWorks_DWH)
+- **Original project history:** [Upstream commit history](https://github.com/gabrielhuav/PublicMunicipalWorks_DWH/commits/main/)
+
+The project is maintained as a fork of the original repository. The exact upstream commit used as the initial download should be identified from the team's Git history.
+
+### Public demonstration
+
+The original public demonstration is available through GitHub Pages:
+
+[PublicMunicipalWorks_DWH – Live Demo](https://gabrielhuav.github.io/PublicMunicipalWorks_DWH/)
+
+[Smart Map – Geospatial Viewer](https://gabrielhuav.github.io/PublicMunicipalWorks_DWH/mapa/)
+
+The published demonstration is static. It uses synthetic data stored in the visitor's browser and does not connect to the Flask API or PostgreSQL database.
+
+For backend functionality, analytical queries, database operations, and the implemented improvements, use the local Docker environment described above.
+
+---
 
 ## Partial 1
 
-- **Download.** Link the [original PublicMunicipalWorks_DWH repository](UPSTREAM_URL) and the [commit or tag you downloaded](UPSTREAM_REVISION_URL). Link your [fork](FORK_URL) if you used one.
-- **Original reading.** Link the [original article](P1_ARTICLE_URL) on the public municipal works data warehouse. Identify its title, authors, and DOI or publication source, cite it in APA 7, and explain the problem (e.g., analysis of municipal public works), data (sources and granularity), model (data warehouse design), and result your team identified.
-- **Reconstructed model.** Link the [EER domain model and its correspondence with the published schema](P1_EER_MAPPING_URL) if you documented them in the practices.
+### Original project and research
+
+**Original repository:**
+
+[PublicMunicipalWorks_DWH – GitHub](https://github.com/gabrielhuav/PublicMunicipalWorks_DWH)
+
+**Team repository:**
+
+[PublicMunicipalWorks_DWH – Team Fork](https://github.com/Francesbran23/PublicMunicipalWorks_DWH)
+
+**Original research article:**
+
+*A Dimensional Data Warehouse for Geospatial Monitoring of Municipal Public Works, with an Evolution Path Toward a Lakehouse Architecture.*
+
+Authors:
+- Uriel González Casiano.
+- Marco Tulio Maldonado Mejía.
+- Gabriel Hurtado Avilés (corresponding author).
+
+Institution: Escuela Superior de Cómputo, Instituto Politécnico Nacional.
+
+Publication: ICOKG 2026.
+
+The final manuscript is available in the repository:
+
+[Paper – PDF](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/paper/Paper_37_1.pdf)
+
+**APA 7 reference:**
+
+González Casiano, U., Maldonado Mejía, M. T., & Hurtado Avilés, G. (2026). *A dimensional data warehouse for geospatial monitoring of municipal public works, with an evolution path toward a lakehouse architecture*. ICOKG 2026.
+
+### Project problem
+
+The project addresses the need to monitor municipal public works through a centralized analytical system.
+
+Traditional operational databases store information about projects, budgets, contractors, personnel, progress reports, and citizen participation. However, analyzing these records together can be difficult.
+
+The proposed solution uses a dimensional data warehouse to integrate operational information and support geographical, financial, and administrative analysis.
+
+### Data and warehouse design
+
+The project uses a synthetic dataset representing municipal public works in Temascaltepec, State of Mexico.
+
+The reference dataset includes:
+
+- 1,247 public works.
+- 55 communities.
+- 165 regions.
+- 29,928 monthly work records.
+- 2,341 citizens.
+- 2,156 citizen proposals.
+- 8,723 votes.
+- A synthetic total budget of MXN $127.4 million.
+
+The dimensional model contains:
+
+- 10 dimensions.
+- 2 fact tables.
+- Slowly Changing Dimensions (SCD) Types 0, 1, and 2.
+- 6 analytical views.
+- 12 database triggers.
+
+The two fact tables are:
+
+1. `fact_obra_mensual`: stores monthly information about public works.
+2. `fact_eventos_auditoria`: records audit events and operational activities.
+
+The warehouse supports historical analysis, budget monitoring, anomaly detection, and geographical reporting.
+
+### Reconstructed model
+
+The database separates the operational schema (`public`) from the analytical warehouse schema (`warehouse`).
+
+The original SQL implementation can be found in:
+
+- [Operational database and warehouse files](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/tree/TestDefinitivo/db)
+- [Warehouse architecture](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/tree/TestDefinitivo/db/arquitectura)
 
 ### Evidence for Partial 1
 
-| Screenshot | What it verifies |
-| --- | --- |
-| [Original article](docs/img/parcial-1/01-articulo-original.png) | Title, authors, and DOI if available, or the publication source |
-| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Project location and the commit or tag downloaded |
-| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files on the computer |
-| [Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Where the repository or article shows or describes the data and the warehouse schema |
+The screenshots are stored in the course portfolio's assigned-project image directory.
+
+| Evidence | Description |
+|---|---|
+| Original article | Identifies the research manuscript, authors, and publication. |
+| Original repository and revision | Shows the source repository and its version history. |
+| Downloaded project | Shows the downloaded project files. |
+| Data and warehouse schema | Shows the database structure and dimensional model. |
+
+[Open Partial 1 screenshots](https://github.com/Francesbran23/DB-Coursework-2027-1/tree/entrega/proyectos/3CV4/BureauProject/docs/img)
+
+---
 
 ## Partial 2
 
-- **Updated article.** Link the [updated manuscript](P2_ARTICLE_URL) and cite the version you used in APA 7. Link the corresponding code and data revision. Compare the problem, data, method, and result with the reading from Partial 1.
-- **Local clones.** Each team member clones the repository on their own computer and provides a screenshot identified with their GitHub username.
-- **Relational algebra and SQL.** Link the [three queries from the backend or documentation](P2_ALGEBRA_SQL_URL). Provide the question, algebraic expression, operator tree, runnable SQL, and results from the database you set up.
-- **Relational model or normalization.** Link the [relational model or normalization analysis](P2_MODEL_OR_NORMALIZATION_URL). Since this project is a warehouse, identify the normal form of each dimension, the transitive dependencies it retains (e.g., hierarchies such as neighborhood → borough → municipality), and how those dependencies support analysis.
-- **Proposed improvements.** Link the [issues for the proposed improvements](P2_PROPOSALS_URL). For each, describe the limitation, proposed change, and how you would verify it.
+### Updated research and implementation
+
+The project continues to use the original ICOKG 2026 research manuscript.
+
+The team examined the warehouse architecture, its operational database, and the proposed improvements to the monitoring and analytical processes.
+
+The main technical components are PostgreSQL, Flask, Docker Compose, and the web interface.
+
+### Local repository clones
+
+Each team member must provide evidence of cloning the repository on their own computer.
+
+Team members:
+
+- Carapia.
+- Taylin.
+- Yerai.
+
+[Repository and branch](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/tree/TestDefinitivo)
+
+### Relational algebra and SQL
+
+Three analytical queries were selected to demonstrate the warehouse's capabilities.
+
+| Query | Purpose | Main operation |
+|---|---|---|
+| Public works with delays | Identify delayed projects and their characteristics. | Selection and projection |
+| Citizen participation by region and year | Analyze proposals and participation across geographical areas. | Join and aggregation |
+| Budget execution by funding source | Compare assigned budgets, expenditures, and remaining balances. | Join and aggregation |
+
+Each query is documented with its corresponding question, relational algebra expression, operator tree, SQL statement, and database results.
+
+[Second partial documentation](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/entrega_segundoparcial.md)
+
+### Relational model and normalization
+
+The warehouse follows a dimensional design.
+
+The dimensions use different Slowly Changing Dimension strategies:
+
+| SCD Type | Number of dimensions | Purpose |
+|---|---:|---|
+| Type 0 | 2 | Preserve attributes without historical changes. |
+| Type 1 | 3 | Overwrite previous values. |
+| Type 2 | 5 | Preserve historical versions of records. |
+
+The model separates operational information from analytical facts, allowing historical comparisons without losing relevant changes in dimensions.
+
+### Proposed improvements
+
+The team documented and developed improvements in the following areas:
+
+1. Physical and financial monitoring dashboards.
+2. Geographical visualization of public works.
+3. PDF and spreadsheet-compatible report exports.
+4. Citizen feedback and observation tracking.
+5. Role-based access and activity monitoring.
+6. Budget versus actual expenditure analysis.
+7. Regional and date-based filters.
+8. Detection of delayed works and financial anomalies.
+
+Some improvements are partially implemented or still require additional validation. Their current status is documented in the individual implementation reports.
 
 ### Evidence for Partial 2
 
-| Screenshot | What it verifies |
-| --- | --- |
-| [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Identity and version of the manuscript used |
-| [Repository cloned by GITHUB_USER](docs/img/parcial-2/clon-GITHUB_USER.png) | Repository cloned on this team member's own computer |
-| [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | Executed expression and its result |
-| [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | Project schema or analysis of the normal forms |
+| Evidence | Description |
+|---|---|
+| Updated research article | Shows the manuscript used for the project. |
+| Local repository clones | Shows the repository cloned by each team member. |
+| Relational algebra queries | Shows the analytical expressions and results. |
+| Relational model and normalization | Shows the warehouse structure and dimensional analysis. |
 
-Include one clone screenshot per team member and screenshots of the relational algebra queries and their results.
+[Open assigned-project screenshots](https://github.com/Francesbran23/DB-Coursework-2027-1/tree/entrega/proyectos/3CV4/BureauProject/docs/img)
+
+---
 
 ## Partial 3
 
-- **Implementation.** Build on the proposals from Partial 2. For each improvement, link the issue, the pull request or commit that implements it, and the evidence used to verify the change.
-- **Verification.** Use comparable data and criteria. Record the steps and results before and after the change. Link the scripts and any configuration adjustments needed to reproduce the results.
-- **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
-- **Demo.** Link the [submitted revision](ASSIGNED_SOURCE_TREE_URL), the [complete project demo on YouTube](ASSIGNED_YOUTUBE_URL), and any [applicable analytical queries](ANALYTICAL_QUERIES_URL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the PublicMunicipalWorks_DWH demo starts.
-- **Completed extras.** Where applicable, link the [SQL injection lab report](ASSIGNED_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ASSIGNED_DATA_CUBE_URL).
+### Implemented improvements
+
+The third partial focuses on implementing and verifying the improvements proposed during Partial 2.
+
+The team worked on the operational interface, financial monitoring, citizen participation, analytical queries, and reporting functionality.
+
+#### 1. Carapia – Dashboards and reporting
+
+Implementation report:
+
+[CARAPIA_MEJORAS_IMPLEMENTADAS.md](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/CARAPIA_MEJORAS_IMPLEMENTADAS.md)
+
+Main contributions:
+
+- Developed an operational dashboard for physical and financial progress.
+- Added indicators for active, completed, and delayed public works.
+- Integrated assigned budgets, accumulated costs, and remaining balances.
+- Added budget summaries by geographical region.
+- Implemented CSV exports for analytical reports.
+- Added browser-based printing to save reports as PDF.
+- Worked on the geographical visualization of public works.
+
+The dashboard is available through `reportes.html` in the local environment.
+
+**Current limitations:** PDF and Excel files are not generated directly by the server. The PDF option uses the browser's printing functionality, while the spreadsheet-compatible export uses CSV.
+
+#### 2. Taylin – Citizen participation and system monitoring
+
+Implementation report:
+
+[TAYLIN_MEJORAS_IMPLEMENTADAS.md](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/TAYLIN_MEJORAS_IMPLEMENTADAS.md)
+
+Main contributions:
+
+- Added citizen observations associated with individual public works.
+- Implemented observation categories and status tracking.
+- Added responses from authorized personnel.
+- Integrated observation history for authenticated citizens.
+- Worked on role-based authorization and access control.
+- Reviewed audit events and historical traceability.
+- Contributed to database indexing and performance monitoring.
+
+The new observation functionality includes:
+
+- `POST /api/observaciones`
+- `GET /api/observaciones/mis`
+- `GET /api/observaciones`
+- `PATCH /api/observaciones/<id>/seguimiento`
+
+**Current limitations:** Complete logging of successful and failed logins, sensitive queries, and every user activity remains pending.
+
+#### 3. Yerai – Financial analysis and anomaly detection
+
+Implementation report:
+
+[YERAI_MEJORAS_IMPLEMENTADAS.md](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/YERAI_MEJORAS_IMPLEMENTADAS.md)
+
+Main contributions:
+
+- Implemented budget-versus-expenditure monitoring.
+- Integrated financial information into the warehouse and operational dashboard.
+- Added filters for geographical region and public work status.
+- Implemented filtering by project stage, funding source, and date range.
+- Worked on analytical endpoints for delayed works.
+- Integrated the presentation of financial and operational anomalies.
+- Used warehouse views to identify potential deviations.
+
+The analytical endpoints include:
+
+- `/api/public/obras`
+- `/api/analitica/obras-retraso`
+- `/api/analitica/anomalias`
+
+The warehouse includes three anomaly detection rules:
+
+- C1: Significant cost deviation.
+- C2: Delays exceeding 120 days.
+- C3: Low physical progress combined with high budget execution.
+
+**Current limitations:** The dashboard displays detected anomalies, but automatic notifications are not implemented. The regional filters also do not yet update the map markers.
+
+### Verification
+
+The project can be verified using the local Docker environment.
+
+Relevant checks include:
+
+```bash
+curl http://localhost:5000/api/health
+```
+
+```bash
+python scripts/generate_synthetic_data.py --verificar
+```
+
+```bash
+python scripts/verificar_scd.py
+```
+
+The repository also includes scripts for performance measurements and anomaly detection evaluation.
+
+### Final models
+
+The implemented dimensional model is documented in:
+
+- [Warehouse SQL schema](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/db/arquitectura/ESQUEMA%20DEL%20DATA%20WAREHOUSE.sql)
+- [Database functions and triggers](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/db/arquitectura/FUNCIONES%20Y%20TRIGGERS.sql)
+
+The final model should correspond to the implemented PostgreSQL schema.
+
+### Demo
+
+- [Team repository – TestDefinitivo](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/tree/TestDefinitivo)
+- [Public application demonstration](https://gabrielhuav.github.io/PublicMunicipalWorks_DWH/)
+- [Smart Map](https://gabrielhuav.github.io/PublicMunicipalWorks_DWH/mapa/)
+
+The complete team video demonstration should be added here when published:
+
+**YouTube demonstration:** Pending link.
+
+The video should explain the system architecture, database, warehouse, implemented improvements, and verification process.
+
+### Additional activities
+
+Additional activities, such as the SQL injection laboratory and data cube implementation, should be linked here if completed and supported by evidence.
 
 ### Evidence for Partial 3
 
-| Proposed improvement | Implementation | Screenshot | Verification |
-| --- | --- | --- | --- |
-| [Issue from Partial 2](IMPROVEMENT_ISSUE_URL) | [Pull request or commit](IMPROVEMENT_CHANGE_URL) | [Result of the improvement](docs/img/parcial-3/mejora-01.png) | [Test with before-and-after results](IMPROVEMENT_TEST_URL) |
+| Improvement | Implementation evidence | Verification |
+|---|---|---|
+| Financial and physical dashboard | [Carapia's report](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/CARAPIA_MEJORAS_IMPLEMENTADAS.md) | Dashboard and analytical results |
+| Citizen observations and tracking | [Taylin's report](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/TAYLIN_MEJORAS_IMPLEMENTADAS.md) | Observation registration and status |
+| Budget analysis and filters | [Yerai's report](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/YERAI_MEJORAS_IMPLEMENTADAS.md) | Filtered results and anomaly detection |
 
-Include at least one screenshot per implemented improvement. Describe what it shows and link reproducible evidence for the before-and-after comparison.
+[Open Partial 3 screenshots](https://github.com/Francesbran23/DB-Coursework-2027-1/tree/entrega/proyectos/3CV4/BureauProject/docs/img)
 
-[Automated checks](CHECKS_URL), when available.
+---
 
 ## Contributions and credits
 
-| Team member | Contribution | Evidence |
-| --- | --- | --- |
-| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
+| Team member | Contributions | Evidence |
+|---|---|---|
+| Carapia | Operational dashboard, financial and physical progress indicators, report exports, and geographical visualization improvements. | [Implementation report](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/CARAPIA_MEJORAS_IMPLEMENTADAS.md) |
+| Taylin | Citizen observations, feedback tracking, role-based access improvements, and performance monitoring. | [Implementation report](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/TAYLIN_MEJORAS_IMPLEMENTADAS.md) |
+| Yerai | Budget-versus-expenditure monitoring, regional and date filters, and anomaly detection integration. | [Implementation report](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/YERAI_MEJORAS_IMPLEMENTADAS.md) |
 
-Credit the original PublicMunicipalWorks_DWH team, data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.
+### Credits
+
+The original project and research were developed by:
+
+- Uriel González Casiano.
+- Marco Tulio Maldonado Mejía.
+- Gabriel Hurtado Avilés.
+
+Institution: Escuela Superior de Cómputo, Instituto Politécnico Nacional.
+
+The project is based on the original [PublicMunicipalWorks_DWH repository](https://github.com/gabrielhuav/PublicMunicipalWorks_DWH).
+
+Additional credit is given to the original software authors, the OpenStreetMap project, and the other data and software sources documented in the repository.
+
+The project is distributed under the [MIT License](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/LICENSE.md).
+
+### Generative AI disclosure
+
+Generative AI tools were used as assistance during documentation preparation and organization. The implementation, database configuration, testing, and verification should be attributed to the team members responsible for each contribution.
+
+---
+
+**Course:** Database Course 2027-1  
+**Group:** 3CV4  
+**Project:** PublicMunicipalWorks_DWH  
+**Repository:** [Francesbran23/PublicMunicipalWorks_DWH](https://github.com/Francesbran23/PublicMunicipalWorks_DWH)
