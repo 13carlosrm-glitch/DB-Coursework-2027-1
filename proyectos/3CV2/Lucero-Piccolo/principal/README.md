@@ -18,18 +18,18 @@
 
 ## Partial 1
 
-- **Download.** Link the [original repository](UPSTREAM_URL) and the [commit or tag you downloaded](UPSTREAM_REVISION_URL). Link your [fork](FORK_URL) if you used one.
+- **Download.** Link the [original repository](https://github.com/gabrielhuav/Data_Warehouse_static) and the [commit or tag you downloaded](https://github.com/LuceroPenaPiccoloAmendola/Data_Warehouse_static/tags). Link your [fork](https://github.com/LuceroPenaPiccoloAmendola/Data_Warehouse_static) if you used one.
 - **Original reading.** Link the [original article](https://drive.google.com/drive/folders/1RLz5NjNSt2c0lkzcqEa5C5PJ8cML2wi7). Identify its title, authors, and DOI or publication source, cite it in APA 7, and explain the problem, data, model, and result your team identified.
-- **Reconstructed model.** Link the [EER domain model and its correspondence with the published schema](P1_EER_MAPPING_URL) if you documented them in the practices.
+- **Reconstructed model.** Link the [EER domain model and its correspondence with the published schema](docs/img/parcial-1/EER_Model.jpeg) if you documented them in the practices.
 
 ### Evidence for Partial 1
 
 | Screenshot | What it verifies |
 | --- | --- |
 | [Original article](docs/img/parcial-1/articulo.jpg) | Title, authors, and DOI if available, or the publication source |
-| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Project location and the commit or tag downloaded |
-| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Project files on the computer |
-| [Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Where the repository or article shows or describes the data and database |
+| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.jpeg) | Project location and the commit or tag downloaded |
+| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.jpeg) | Project files on the computer |
+| [Source, data, or schema](docs/img/parcial-2/modelo-o-normalizacion.jpeg) | Where the repository or article shows or describes the data and database |
 
 ## Partial 2
 
