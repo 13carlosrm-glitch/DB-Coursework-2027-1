@@ -56,21 +56,40 @@ The three queries (A: rows per catalog, B: mww magnitude statistics, C: members 
 
 ## Partial 3
 
-- **Implementation.** Build on the proposals from Partial 2. For each improvement, link the issue, the pull request or commit that implements it, and the evidence used to verify the change.
-- **Verification.** Use comparable data and criteria. Record the steps and results before and after the change. Link the scripts and any configuration adjustments needed to reproduce the results.
-- **Final models.** If the design changed, link both the [editable](TODO_REMOVE_IF_UNCHANGED) and [exported](TODO_REMOVE_IF_UNCHANGED) versions of the final EER and relational models. Explain how they map to the [implemented schema](TODO_REMOVE_IF_UNCHANGED).
-- **Demo.** Link the [submitted revision](TODO_FORK_AT_COMMIT_URL), the [complete project demo on YouTube](TODO_YOUTUBE_URL), and any [applicable analytical queries](TODO_OPTIONAL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
-- **Completed extras.** Where applicable, link the [SQL injection lab report](TODO_REMOVE_IF_NOT_DONE) with lab evidence free of sensitive data, and the [data cube evidence](TODO_REMOVE_IF_NOT_DONE).
+- **Implementation.** Both improvements change the in-browser SQL explorer of Seismic_Data_Geosciences, starting from upstream revision `61bdf73`. Each one is a separate commit in our [fork](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences).
+  1. **Indexes and query plans** ([issue](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences/issues/1), [commit](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences/commit/7fbbe896f3ceedb82f540850ae2d00124e192cf2)). The SQLite snapshot only indexed `catalogue_id` and `year`, so queries that filter by `mag_type` (including the built-in "Summarize mww magnitudes" example) or by `mag` scanned every record. We added indexes on `records(mag_type)`, `records(mag)` and `exact_membership(representative_key, group_key)`, and the explorer now accepts the read-only `EXPLAIN QUERY PLAN` prefix so users can see whether a query scans or uses an index. A new example, "Show the query plan (indexes)", demonstrates it.
+  2. **Browser cache of the built snapshot** ([issue](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences/issues/2), [commit](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences/commit/9020ce2de828c317e3a86b56d9d8f4b8f14464b5)). The page rebuilt the whole SQLite database every time it was opened. The worker now stores the finished database in IndexedDB, keyed by a SHA-256 of the selection evidence the page already produces (source-file hashes, filters, geography, grouping and ordered event identifiers). Before reuse, the cached file must match the selection's row counts, the expected indexes and a spread sample of 64 rows; any mismatch or storage error falls back to a normal rebuild. At most two snapshots are kept, and the panel reports whether the tables were built or opened from the cache.
+- **Verification.**
+  - Improvement 1: `node scripts/benchmark_sql_indexes.cjs` loads the three packaged catalogues into the same engine (sql.js) and runs each query with and without the new indexes. It stops if the results differ. Median of 25 runs, 262,942 records:
+
+    | Query | Rows | Before (ms) | After (ms) | Speed-up | Plan before | Plan after |
+    | --- | --- | --- | --- | --- | --- | --- |
+    | Example "Summarize mww magnitudes" | 1 | 33.64 | 0.59 | 57x | `SCAN records USING INDEX records_catalogue` | `SEARCH records USING INDEX records_mag_type (mag_type=?)` |
+    | Strong and shallow (mag >= 6, depth < 30 km) | 194 | 26.68 | 0.80 | 33x | `SCAN records` | `SEARCH records USING INDEX records_mag (mag>?)` |
+    | Join with catalogs (mag >= 6) | 450 | 27.60 | 0.93 | 30x | `SCAN r` | `SEARCH r USING INDEX records_mag (mag>?)` |
+
+    The cost is about 0.4 s more when the tables are built, once per selection.
+  - Improvement 2: Chromium, default selection of all catalogues (287,936 records), same query (`COUNT(*)` and `AVG(mag)` for `mww`, identical answer in every run). "Worker import" is the time to have the tables ready; "Ready" also includes sending the rows to the worker, which did not change.
+
+    | Version | Visit | Cache | Worker import (ms) | Ready (ms) |
+    | --- | --- | --- | --- | --- |
+    | Upstream `61bdf73` | 1st / 2nd / 3rd | none | 2,404 / 2,395 / 2,148 | 4,038 / 4,136 / 3,798 |
+    | With improvements | 1st | miss, saved | 3,140 | 4,577 |
+    | With improvements | 2nd / 3rd (after reload) | hit | 819 / 837 | 2,381 / 2,569 |
+
+    Reopening a selection is about 2.8 times faster in the worker and about 1.6 times faster end to end. The first visit is about 0.5 s slower, because it also builds the indexes, computes the key and saves the file (about 142 MB in the browser's storage).
+  - Tests: `tests/test_sql_explorer.cjs` adds checks that the indexes are used, that `EXPLAIN` cannot modify data or run a second statement, that the cache key ignores volatile fields but changes with the selection, and that a cached file reopens read-only with the same answers and is rejected when the rows differ. All 31 JavaScript test files of the project pass after each commit.
+- **Final models.** The data model did not change; only indexes were added to the in-browser database.
+- **Demo.** [Submitted revision](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences/commit/9020ce2de828c317e3a86b56d9d8f4b8f14464b5), [complete project demo on YouTube](TODO_YOUTUBE_URL). If one video covers both projects, link to the timestamp where the assigned project's demo starts.
 
 ### Evidence for Partial 3
 
 | Proposed improvement | Implementation | Screenshot | Verification |
 | --- | --- | --- | --- |
-| [Issue from Partial 2](TODO_ISSUE_URL) | [Pull request or commit](TODO_COMMIT_URL) | [Result of the improvement](docs/img/parcial-3/mejora-01.png) | [Test with before-and-after results](TODO_TEST_URL) |
+| [1 · Indexes and query plans](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences/issues/1) | [Commit](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences/commit/7fbbe896f3ceedb82f540850ae2d00124e192cf2) | [Query plan using the new index](docs/img/parcial-3/mejora-01.png) | [Before-and-after benchmark](docs/img/parcial-3/mejora-01-benchmark.png) · [script](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences/blob/9020ce2de828c317e3a86b56d9d8f4b8f14464b5/scripts/benchmark_sql_indexes.cjs) |
+| [2 · Browser cache of the SQL snapshot](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences/issues/2) | [Commit](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences/commit/9020ce2de828c317e3a86b56d9d8f4b8f14464b5) | [Tables opened from the cache](docs/img/parcial-3/mejora-02-cache.png) | [First visit, tables built and saved](docs/img/parcial-3/mejora-02-primera-vez.png) · [tests](https://github.com/jcmj3256-collab/Seismic_Data_Geosciences/blob/9020ce2de828c317e3a86b56d9d8f4b8f14464b5/tests/test_sql_explorer.cjs) |
 
-Include at least one screenshot per implemented improvement. Describe what it shows and link reproducible evidence for the before-and-after comparison.
-
-[Automated checks](TODO_OPTIONAL_CHECKS_URL), when available.
+Each screenshot shows the improvement in use; the tables above hold the reproducible before-and-after results, and the benchmark script and tests are linked in the last column.
 
 ## Contributions and credits
 
