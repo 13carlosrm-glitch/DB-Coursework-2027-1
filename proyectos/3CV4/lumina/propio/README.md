@@ -107,7 +107,7 @@ linked to Spotify, and register with a standard or premium account. Premium uses
 | Screenshot | What it verifies |
 | --- | --- |
 | ![Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Catalogue with the public URL visible |
-| ![Registration flow](docs/img/parcial-2/02-app-registro.png) | Test user submitted and success message |
+| ![Registration flow](docs/img/parcial-2/registro.png) | Test user submitted and success message |
 | ![Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Neon dashboard or Vercel logs, with credentials hidden |
 | ![SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | `usuarios` row with the same e-mail and `id` |
 
@@ -128,14 +128,14 @@ linked to Spotify, and register with a standard or premium account. Premium uses
   and keys ([relational model](docs/img/parcial-1/modelo-relacional.jpeg), [DDL](sql/schema.sql)). The two
   differences from the EER, the total production hierarchy and the unenforced (0,1) playlist, are
   documented above.
-- **Demo.** [YouTube demo](ORIGINAL_YOUTUBE_URL).
+- **Demo.** [YouTube demo](https://youtu.be/PqaGBIFP4hE).
 
 ### Evidence for Partial 3
 
 | Screenshot | What it verifies |
 | --- | --- |
 | ![Public entry screen](docs/img/parcial-3/01-inicio.png) | Catalogue of films and series at the public URL |
-| ![Registration](docs/img/parcial-3/02-registro.png) | Standard account created successfully |
+| ![Registration](docs/img/parcial-3/registro.png) | Standard account created successfully |
 | ![Premium payment](docs/img/parcial-3/03-pago.png) | Simulated payment and premium welcome message |
 | ![Soundtrack playlist](docs/img/parcial-3/04-playlist.png) | Songs in order, with Spotify links (playlist_cancion ⋈ canciones) |
 | ![Validation](docs/img/parcial-3/05-validacion.png) | Duplicate e-mail rejected |
