@@ -66,9 +66,9 @@
 
 ## Partial 3
 
-- **Implementation.** Build on the proposals from Partial 2. For each improvement, link the issue, the pull request or commit that implements it, and the evidence used to verify the change.
-- **Verification.** Use comparable data and criteria. Record the steps and results before and after the change. Link the scripts and any configuration adjustments needed to reproduce the results.
-- **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
+- **Implementation.** Se implementó el índice B-Tree `idx_fact_sismos_pob_desc` sobre la columna `poblacion_afectada DESC` en la tabla `fact_impacto_sismos_imputed` dentro del almacén sísmico (`Seismic-Data-Visualization-System`), actualizando estadísticas con `ANALYZE fact_impacto_sismos_imputed;`. Reemplaza los marcadores de issue, commit/PR y enlace de prueba con los URLs definitivos de tu repositorio.
+- **Verification.** Se ejecutó la misma consulta (`SELECT id_sismo, id_zonas, id_tiempo, poblacion_afectada, impacto_economico FROM fact_impacto_sismos_imputed WHERE poblacion_afectada > 5000000 ORDER BY poblacion_afectada DESC;`) con `EXPLAIN ANALYZE` antes y después de crear el índice (`12,654` filas devueltas). El plan pasó de `Seq Scan` (`cost=5314.28..5344.85`, `Execution Time: 7.091 ms`) a `Bitmap Heap Scan` / `Bitmap Index Scan` sobre `idx_fact_sismos_pob_desc` (`cost=3197.20..3229.03`, `Execution Time: 4.886 ms`).
+- **Final models.** Si el diseño cambió, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
 - **Demo.** Link the [submitted revision](ASSIGNED_SOURCE_TREE_URL), the [complete project demo on YouTube](ASSIGNED_YOUTUBE_URL), and any [applicable analytical queries](ANALYTICAL_QUERIES_URL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
 - **Completed extras.** Where applicable, link the [SQL injection lab report](ASSIGNED_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ASSIGNED_DATA_CUBE_URL).
 
@@ -76,11 +76,7 @@
 
 | Proposed improvement | Implementation | Screenshot | Verification |
 | --- | --- | --- | --- |
-| [Issue from Partial 2](IMPROVEMENT_ISSUE_URL) | [Pull request or commit](IMPROVEMENT_CHANGE_URL) | [Result of the improvement](docs/img/parcial-3/mejora-01.png) | [Test with before-and-after results](IMPROVEMENT_TEST_URL) |
-
-Include at least one screenshot per implemented improvement. Describe what it shows and link reproducible evidence for the before-and-after comparison.
-
-[Automated checks](CHECKS_URL), when available.
+| Índice en `poblacion_afectada DESC` (`fact_impacto_sismos_imputed`) ([Issue](IMPROVEMENT_ISSUE_URL)) | [Commit o PR](IMPROVEMENT_CHANGE_URL) | ![Antes del índice](docs/img/parcial-3/mejora-01-antes.png) ![Después del índice](docs/img/parcial-3/mejora-01-despues.png) | `EXPLAIN ANALYZE`: pasa de `Seq Scan` (`7.091 ms`, costo `5314.28..5344.85`) a `Bitmap Heap Scan` / `Bitmap Index Scan` (`4.886 ms`, costo `3197.20..3229.03`) ([Prueba](IMPROVEMENT_TEST_URL)) |
 
 ## Contributions and credits
 
