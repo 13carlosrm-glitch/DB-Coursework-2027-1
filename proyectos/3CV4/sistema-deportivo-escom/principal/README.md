@@ -50,8 +50,8 @@
 | --- | --- |
 | [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | TODO: add |
 | [Clone by alexcor7](docs/img/parcial-2/clon-alexcor7.png) | TODO: add |
-| [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | TODO: add (RelaX) |
-| [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | TODO: add |
+| [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | RelaX: selection + projection of ISC students with average >= 8.5 (4 rows) |
+| [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | EER diagram of the assigned project (SISMO, TIEMPO, ENTIDAD_FEDERATIVA, IMPACTO_SISMICO, PERFIL_ECONOMICO) |
 
 ## Partial 3
 

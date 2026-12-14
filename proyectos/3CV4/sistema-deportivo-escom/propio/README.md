@@ -31,7 +31,7 @@
 | Screenshot | What it verifies |
 | --- | --- |
 | [ER diagram](docs/img/parcial-1/01-er.png) | TODO: add (export from your diagram tool) |
-| [EER diagram](docs/img/parcial-1/02-eer.png) | TODO: add |
+| [EER diagram](docs/img/parcial-1/02-eer.png) | EER in Chen notation, with the PERSONAL_DEPORTIVO specialization into GESTOR_DEPORTIVO / ENTRENADOR |
 | [Relational model](docs/img/parcial-1/03-relacional.png) | Tables, keys and correspondence with the EER model |
 | [Public landing page](docs/img/parcial-1/04-landing-publica.png) | TODO: add |
 
