@@ -39,8 +39,8 @@
 
 - **Updated article.** Link the [updated manuscript](https://github.com/gabrielhuav/PublicMunicipalWorks_IJCOPI/blob/main/paper/ijcopi/Paper37_IJCOPI_v1_extendida.docx) and cite the version you used in APA 7. Link the corresponding code and data revision. Compare the problem, data, method, and result with the reading from Partial 1.
 - **Local clones.** Each team member clones the repository on their own computer and provides a screenshot identified with their GitHub username.
-- **Relational algebra and SQL.** Link the [three queries from the backend or documentation](P2_ALGEBRA_SQL_URL). Provide the question, algebraic expression, operator tree, runnable SQL, and results from the database you set up.
-- **Relational model or normalization.** Link the [relational model or normalization analysis](P2_MODEL_OR_NORMALIZATION_URL). If you document the warehouse's normalization, identify the normal form of each dimension, the transitive dependencies it retains, and how those dependencies support analysis.
+- **Relational algebra and SQL.** Link the [three queries from the backend or documentation](http://github.com/Fkpiccolo22/practica_6_7_8/blob/main/parte%202/2.3.md). Provide the question, algebraic expression, operator tree, runnable SQL, and results from the database you set up.
+- **Relational model or normalization.** Link the [relational model or normalization analysis](docs/NormalizacionAgua.md). If you document the warehouse's normalization, identify the normal form of each dimension, the transitive dependencies it retains, and how those dependencies support analysis.
 - **Proposed improvements.** Link the [issues for the proposed improvements](docs/propuestas.md). For each, describe the limitation, proposed change, and how you would verify it.
 
 ### Evidence for Partial 2
