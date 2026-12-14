@@ -18,15 +18,13 @@ Both projects were developed and documented throughout the three course partials
 | Team member | GitHub | Contribution |
 |---|---|---|
 | Carapia | [@Francesbran23](https://github.com/Francesbran23) | System foundation, database design, relational structure, and financial and operational dashboard development. |
-| Taylin | GitHub account pending | Report testing, normalization documentation, citizen participation improvements, and system verification. |
-| Yerai | GitHub account pending | Practices 9–11, deployment and service integration, financial analysis, and anomaly detection. |
-
+| Taylin | [@taylinjimenez69-rgb](https://github.com/taylinjimenez69-rgb) | Report testing, normalization documentation, citizen participation improvements, and system verification. |
+| Yerai | [@ruizyeraai-CD](https://github.com/ruizyeraai-CD)| Practices 9–11, deployment and service integration, financial analysis, and anomaly detection. |
 **Team:** INOVA Software  
 **Group:** 3CV4  
 **Institution:** Escuela Superior de Cómputo – IPN  
 **Semester:** 2027-1
 
-[Team pull request](TEAM_PR_URL) — Pending link. Each team member must submit the same pull request URL through their respective Classroom assignment.
 
 ---
 
