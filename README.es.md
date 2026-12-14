@@ -1174,6 +1174,7 @@ Proyecto asignado. El proyecto de datos sísmicos en dos versiones: el mapa orig
   <a href="https://github.com/Samuel-Hdzx07"><img src="https://img.shields.io/static/v1?label=&amp;message=Samuel-Hdzx07&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Samuel-Hdzx07" loading="lazy"></a>
   <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/1"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%231&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #1" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/29"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2329&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #29" loading="lazy"></a>
 </p>
 
 ### Sistema de Comandas Profesional
@@ -1185,6 +1186,7 @@ Proyecto propio. Sistema de comandas para salones de eventos. Registra pedidos p
   <a href="https://github.com/Actronix09/Sistema-de-Comandas/tree/98ea7b471b092b65741006a5ac61916f399ea08e"><img src="https://img.shields.io/static/v1?label=&amp;message=C%C3%B3digo%20de%20la%20aplicaci%C3%B3n&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Código de la aplicación" loading="lazy"></a>
   <a href="https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca14d8380a4c86a4452a5096daa922a9ab85"><img src="https://img.shields.io/static/v1?label=&amp;message=Esquema%20y%20migraciones&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Esquema y migraciones" loading="lazy"></a>
   <a href="https://actronix09.github.io/Sistema-de-Comandas/"><img src="https://img.shields.io/static/v1?label=&amp;message=Aplicaci%C3%B3n%20p%C3%BAblica&amp;color=116466&amp;style=for-the-badge" alt="Aplicación pública" loading="lazy"></a>
+  <a href="https://youtu.be/Tbbw1C0w1AY"><img src="https://img.shields.io/static/v1?label=&amp;message=Demo%20en%20YouTube&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Demo en YouTube" loading="lazy"></a>
 </p>
 
 <p align="center">
@@ -1222,7 +1224,7 @@ Proyecto asignado. El equipo amplió el almacén de sismos con un cruce de catá
   <sub>Tablero de obras públicas con registros de la SHCP</sub>
 </p>
 
-_Los videos de YouTube figuran como pendientes en el portafolio del equipo._
+_El video de YouTube del proyecto asignado figura como pendiente en el portafolio del equipo._
 
 </details>
 

@@ -1174,6 +1174,7 @@ Assigned project. The seismic data project in two versions: the original PHP/Pos
   <a href="https://github.com/Samuel-Hdzx07"><img src="https://img.shields.io/static/v1?label=&amp;message=Samuel-Hdzx07&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Samuel-Hdzx07" loading="lazy"></a>
   <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/1"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%231&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #1" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/29"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2329&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #29" loading="lazy"></a>
 </p>
 
 ### Sistema de Comandas Profesional
@@ -1185,6 +1186,7 @@ Original project. An order management system for event halls. It records table o
   <a href="https://github.com/Actronix09/Sistema-de-Comandas/tree/98ea7b471b092b65741006a5ac61916f399ea08e"><img src="https://img.shields.io/static/v1?label=&amp;message=Application%20source&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Application source" loading="lazy"></a>
   <a href="https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca14d8380a4c86a4452a5096daa922a9ab85"><img src="https://img.shields.io/static/v1?label=&amp;message=Schema%20and%20migrations&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Schema and migrations" loading="lazy"></a>
   <a href="https://actronix09.github.io/Sistema-de-Comandas/"><img src="https://img.shields.io/static/v1?label=&amp;message=Public%20application&amp;color=116466&amp;style=for-the-badge" alt="Public application" loading="lazy"></a>
+  <a href="https://youtu.be/Tbbw1C0w1AY"><img src="https://img.shields.io/static/v1?label=&amp;message=YouTube%20demo&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube demo" loading="lazy"></a>
 </p>
 
 <p align="center">
@@ -1222,7 +1224,7 @@ Assigned project. The team extended the earthquake warehouse by cross-matching r
   <sub>Public works dashboard with SHCP records</sub>
 </p>
 
-_The team portfolio lists the YouTube demos as pending._
+_The team portfolio lists the assigned project's YouTube demo as pending._
 
 </details>
 
