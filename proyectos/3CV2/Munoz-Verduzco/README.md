@@ -15,7 +15,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Fernando García Verduzco | [@FERVERDZ18](https://github.com/FERVERDZ18) | Practices 11-12 (triggers, stored procedures, queries), assigned project work, individual file |
 | José Carlos Muñoz Jaimes | [@jcmj3256-collab](https://github.com/jcmj3256-collab) | Practices 6-10 (normalization, relational algebra, relational calculus), CI workflow, public deployment (Docker + ngrok), assigned project database download |
  
-[Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
+[Team pull request](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/18). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
  
 Team repository (full course history): [jcmj3256-collab/Practica_2](https://github.com/jcmj3256-collab/Practica_2)
  
