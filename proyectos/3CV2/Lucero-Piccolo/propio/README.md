@@ -38,7 +38,7 @@ In our EER diagram, `Persona` is specialized into `Cliente`, `Empleado`, and `Pr
 - **Public application connected to the DBMS.** Link the [application for this partial](https://luceropenapiccoloamendola.github.io/LandingPage/). From outside your local network, verify the path from the form through the backend or API to the DBMS. Submit a test record and verify it by its key.
 The credentials you should use are: email: fpiccolo2207@gmail.com, password: FP2207
 - **Architecture.** Link the [diagram of the actual deployment](docs/img/Parcial2/Arquitecture_Diagram.jpeg). Identify technologies, hosts, and any containers. Show how users reach the application over the Internet, including any public hosting, tunnel, domain or DNS, or port forwarding you used. The DBMS can remain on a private network.
-- **Schema.** Link the [updated relational diagram](docs/img/parcial-1/relacional.jpg), [migrations and test data](P2_MIGRATIONS_URL), and [normalization and integrity rationale](P2_DESIGN_EVIDENCE_URL). Identify the tables and keys used during registration.
+- **Schema.** Link the [updated relational diagram](docs/img/parcial-1/relacional.jpg), [migrations and test data](docs/migracion.sql), and [normalization and integrity rationale](P2_DESIGN_EVIDENCE_URL). Identify the tables and keys used during registration.
 - **Verification.** Link the [verification SQL](docs/img/Parcial2/SQL_DB.jpeg). Match the key or identifiable test value submitted in the application with the result of the SELECT query.
 
 ### Evidence for Partial 2
