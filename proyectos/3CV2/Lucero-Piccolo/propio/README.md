@@ -66,10 +66,10 @@ Include five distinct screenshots of the working final application. Replace the 
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Public entry screen](docs/img/parcial-3/01-inicio.png) | Access to the final system |
-| [Registration](docs/img/parcial-3/02-registro.png) | Successful submission |
-| [Query](docs/img/parcial-3/03-consulta.png) | Result that answers a question from the domain |
-| [Report](docs/img/parcial-3/04-reporte.png) | Summary presented to the user |
+| [Public entry screen](docs/img/parcial-3/entrada.JPG) | Access to the final system |
+| [Registration](docs/img/parcial-3/registro.JPG) | Successful submission |
+| [Query](docs/img/parcial-3/consulta.JPG) | Result that answers a question from the domain |
+| [Report](docs/img/parcial-3/resumen.JPG) | Summary presented to the user |
 | [Validation](docs/img/parcial-3/05-validacion.png) | A rule verified with test data |
 
 ## Contributions and credits
