@@ -86,11 +86,26 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 <!-- Explain what the assigned project does and which improvements the team implemented. -->
 
 <p>
-  <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ASSIGNED_SOURCE_TREE_URL"><img alt="Assigned project fork at the submitted revision" src="https://github.com/LuceroPenaPiccoloAmendola/Data_Warehouse_static"></a>
-  <a href="ASSIGNED_PAGES_URL"><img alt="Open the assigned project in GitHub Pages" src="https://gabrielhuav.github.io/Data_Warehouse_static/"></a>
-  <a href="ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="principal/README.md#partial-3">
+    <img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge">
+  </a>
+  <a href="ASSIGNED_SOURCE_TREE_URL">
+    <img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/GitHub%20Fork-181717?style=for-the-badge&logo=github">
+  </a>
+  <a href="ASSIGNED_PAGES_URL">
+    <img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white">
+  </a>
+  <a href="ASSIGNED_YOUTUBE_URL">
+    <img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
+  </a>
 </p>
+```[cite: 4]
+
+### Detalles del ajuste
+* Se reemplazaron los enlaces directos a GitHub y GitHub Pages en los `src` de las imágenes intermedias por URLs de `img.shields.io`, manteniendo intactos tus `href` (`ASSIGNED_SOURCE_TREE_URL` y `ASSIGNED_PAGES_URL`)[cite: 3, 4].
+* En el badge de YouTube se cambió el color hexadecimal de `116466` a `FF0000` y se añadió `logoColor=white` para que resalte en rojo[cite: 3, 4].
+
+Recuerda sustituir `ASSIGNED_SOURCE_TREE_URL`, `ASSIGNED_PAGES_URL` y `ASSIGNED_YOUTUBE_URL` por las URLs correspondientes cuando publiques el archivo[cite: 4].
 
 
 #### Demo video
