@@ -13,8 +13,8 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-| Morales Gonzales Emmanuel · 2025630602 | [@EMMAUELMG15](https://github.com/EMMAUELMG15) | Original project: EER modeling and queries. Assigned project: article reading, normalization analysis, improvement proposals and implementation.|
-| Romero Sayún Jonathan · 2025630298 | [@romerosj26](https://github.com/romerosj26) | Original project: database design and models, backend and web application, deployment on Render and Neon, practices 4 to 12. Assigned project: relational algebra queries and a local clone |
+| Morales González Emmanuel · 2025630602 | [@EMMAUELMG15](https://github.com/EMMAUELMG15) | Original project: EER modeling and queries. Assigned project: three improvement proposals for Partial 2, one of them implemented in Partial 3, fork and revision setup, relational algebra queries, normalization analysis, and a clone of the repository. |
+| Romero Sayún Jonathan · 2025630298 | [@romerosj26](https://github.com/romerosj26) | Original project: database design and models, backend and web application, deployment on Render and Neon, relational algebra queries, normalization analysis, practices 4 to 12. Assigned project: fork and revision setup, article reading and comparison of versions,  three improvement proposals, implementation and verification of both improvements, final models, analytical queries and GitHub Pages. |
 
 [Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
@@ -43,61 +43,63 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 ### Gallery · Partial 2
 
-| Original project · 4 captures | Assigned project |
+| Original project · 4 captures | Assigned project · 5 captures |
 | --- | --- |
 | [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
-| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](principal/docs/img/parcial-2/clon-l14mbr4v0.png)](principal/docs/img/parcial-2/clon-l14mbr4v0.png)<br>Clone on @l14mbr4v0's PC |
-| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result |
-| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
+| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by @romerosj26](principal/docs/img/parcial-2/clon-romerosj26.png)](principal/docs/img/parcial-2/clon-romerosj26.png)<br>Clone on @romerosj26's PC |
+| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra queries with their results](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra queries and results |
+| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Dependency checks for the normalization analysis |
 
 
 ## Partial 3
 
-Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
+Each project has its own demo on YouTube, within 15 minutes.
 
 ### Original project · Car Dealership Sales and Rental System
 
+A FastAPI backend and web application over PostgreSQL, with a local container for development and a Neon database in the cloud, deployed on Render. The submitted revision is commit `5edfd34`.
 
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://github.com/romerosj26/Proyecto-BDD/tree/5edfd34"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://concesionaria-ipn.onrender.com"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
-  <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="https://youtu.be/ZFG6hP2Cnfc"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
-[Team contributions](propio/README.md#team-contributions) · [GitHub Pages](ORIGINAL_PAGES_URL)
+[Team contributions](propio/README.md#contributions-and-credits) · [GitHub Pages](https://romerosj26.github.io/Proyecto-BDD/)
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
+[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/ZFG6hP2Cnfc)
 
-[Watch the original project demo on YouTube](ORIGINAL_YOUTUBE_URL)
+[Watch the original project demo on YouTube](https://youtu.be/ZFG6hP2Cnfc)
 
 ### Assigned project · Mexico City Water Consumption Data Warehouse
 
+Static dashboard and PostgreSQL data warehouse in Docker, with two improvements implemented on our fork: registration and review of atypical zones, and consumption stratified by usage type, both shown in the public dashboard.
 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ASSIGNED_SOURCE_TREE_URL"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="ASSIGNED_PAGES_URL"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
-  <a href="ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="https://github.com/romerosj26/Data_Warehouse_static/tree/a562b6098da5d362913fa135b54b528eab96066c"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://romerosj26.github.io/Data_Warehouse_static/"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
+  <a href="https://youtu.be/eBteSox7LZI"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
-[Team contributions](principal/README.md#team-contributions)
+[Team contributions](principal/README.md#contributions-and-credits)
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](ASSIGNED_YOUTUBE_URL)
-
-[Watch the assigned project demo on YouTube](ASSIGNED_YOUTUBE_URL)
-
+[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/eBteSox7LZI)
+ 
+[Watch the assigned project demo on YouTube](https://youtu.be/eBteSox7LZI)
+ 
 ### Gallery · Partial 3
-
-| Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
+ 
+| Original project · 5 distinct captures | Assigned project · 4 captures |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
-| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | |
-| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
-| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | |
+| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Atypical alerts and review flow](principal/docs/img/parcial-3/mejora-alertas.png)](principal/docs/img/parcial-3/mejora-alertas.png)<br>Atypical alerts and their review in the public dashboard · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora1_despues.txt)|
+| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | [![Atypical alerts and review flow](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Atypical alerts and review flow in the database · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora1_despues.txt) |
+| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | [![Consumption by usage type](principal/docs/img/parcial-3/mejora-tipo.png)](principal/docs/img/parcial-3/mejora-tipo.png)<br>Consumption by usage type in the public dashboard · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora2_despues.txt) |
+| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | [![Consumption by usage type](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Consumption by usage type in the database · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora2_despues.txt) |
 | [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
 
