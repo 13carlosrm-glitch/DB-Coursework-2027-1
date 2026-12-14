@@ -14,8 +14,8 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-| Fiorella Karina del Carmen Piccolo Amendola | [@Fkpiccolo22](https://github.com/GITHUB_USER) | CONTRIBUTION |
-| Daniel Eduardo Lucero Peña | [@LuceroPenaPiccoloAmendola](https://github.com/GITHUB_USER) | CONTRIBUTION |
+| Fiorella Karina del Carmen Piccolo Amendola | [@Fkpiccolo22](https://github.com/Fkpiccolo22) | EER & relational models, Supermarket DB build, data warehouse (DW), assigned project proposal, local DB cloning, and improvement proposals |
+| Daniel Eduardo Lucero Peña | [@LuceroPenaPiccoloAmendola](https://github.com/LuceroPenaPiccoloAmendola) | CONTRIBUTION |
 
 [Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
@@ -57,7 +57,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
-### Original project · PROJECT_NAME
+### Original project · SUPERMERCADO
 
 <!-- Explain what the finished application does and what the team contributed. -->
 
