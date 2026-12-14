@@ -1,6 +1,6 @@
-# Database projects · TEAM_NAME
+# Database projects · Lucero-Piccolo
 
-Semester 2027-1 · GROUP · IPN · ESCOM
+Semester 2027-1 · 3CV2 · IPN · ESCOM
 
 <!-- Copy this file and both project folders to proyectos/GROUP/TEAM_NAME/. Replace the placeholders with your team's links and media. -->
 
@@ -14,7 +14,8 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-| FULL_NAME | [@GITHUB_USER](https://github.com/GITHUB_USER) | CONTRIBUTION |
+| Fiorella Karina del Carmen Piccolo Amendola | [@Fkpiccolo22](https://github.com/GITHUB_USER) | CONTRIBUTION |
+| Daniel Eduardo Lucero Peña | [@LuceroPenaPiccoloAmendola](https://github.com/GITHUB_USER) | CONTRIBUTION |
 
 [Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
