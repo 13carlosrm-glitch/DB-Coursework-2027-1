@@ -33,9 +33,9 @@ Evidence: [Partial 3 PDF](./principal/Parcial-3-Proyecto-asignado-Agua-CDMX.pdf)
 
 - ## Additional activities Documentation
 
-- [Client-server architecture](./principal/extras/Arquitectura%20Cliente%20Servidor.pdf)
-- [Data cube Warehouse CDMX](./principal/extras/Cubo%20Datos%20Warehouse.pdf)
-- [SQL injection](./principal/extras/SQL%20Injection.pdf)
+- [Client-server architecture](./principal/extras/Arquitectura_Cliente_Servidor.pdf)
+- [Data cube Warehouse CDMX](./principal/extras/Cubo_Datos_Warehouse.pdf)
+- [SQL injection](./principal/extras/SQL_Injection.pdf)
   
 
 ## Contributions and credits
