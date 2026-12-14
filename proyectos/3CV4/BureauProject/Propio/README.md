@@ -58,19 +58,19 @@ Developed by **INOVA Software** for the Database Systems course (ESCOM-IPN, 2020
 The following images are stored in the repository under [`docs/img`](docs/img):
 
 ### Database diagram
-![Database diagram](docs/img/propio_databse.png)
+![Database diagram](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_databse.png)
 
 ### ER diagram
-![ER diagram](docs/img/propio_diagrama_err.png)
+![ER diagram](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_diagrama_err.png)
 
 ### Relational diagram
-![Relational diagram](docs/img/propio_diagrama_relacional.png)
+![Relational diagram](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_diagrama_relacional.png)
 
 ### Landing page
-![Project landing page](docs/img/propio_landing_page.png)
+![Project landing page](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_landing_page.png)
 
 ### Database SELECT evidence
-![Database SELECT query](docs/img/propio_select_database.png)
+![Database SELECT query](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_select_database.png)
 
 ---
 
@@ -101,10 +101,10 @@ The following images are stored in the repository under [`docs/img`](docs/img):
 
 | Screenshot | What it verifies |
 | --- | --- |
-| ![ER diagram](docs/img/parcial-1/01-er.png) | Domain entities, relationships, and cardinalities |
-| ![EER diagram](docs/img/parcial-1/02-eer.png) | Extended model elements and constraints |
-| ![Relational model](docs/img/parcial-1/03-relacional.png) | Tables, keys, and correspondence with the EER model |
-| ![Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
+| ![ER diagram](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-1/01-er.png) | Domain entities, relationships, and cardinalities |
+| ![EER diagram](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-1/02-eer.png) | Extended model elements and constraints |
+| ![Relational model](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-1/03-relacional.png) | Tables, keys, and correspondence with the EER model |
+| ![Public landing page](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
 
 ## Midterm 2
 
@@ -117,10 +117,10 @@ The following images are stored in the repository under [`docs/img`](docs/img):
 
 | Screenshot | What it verifies |
 | --- | --- |
-| ![Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Login screen with the public URL visible |
-| ![Registration flow](docs/img/parcial-2/02-app-registro.png) | Test registration submitted and “Registration successful” message displayed |
-| ![Backend-to-DBMS connection](docs/img/parcial-2/03-backend-sgbd.png) | Tables visible in the Neon console, with no credentials or connection strings exposed |
-| ![SELECT query for the same record](docs/img/parcial-2/04-select-registro.png) | The key and stored fields match the submitted information |
+| ![Public application entry screen](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-2/01-app-entrada.png) | Login screen with the public URL visible |
+| ![Registration flow](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-2/02-app-registro.png) | Test registration submitted and “Registration successful” message displayed |
+| ![Backend-to-DBMS connection](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-2/03-backend-sgbd.png) | Tables visible in the Neon console, with no credentials or connection strings exposed |
+| ![SELECT query for the same record](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-2/04-select-registro.png) | The key and stored fields match the submitted information |
 
 The [architecture diagram](https://github.com/Francesbran23/proyecto_condominios) is attached separately from these four screenshots.
 
@@ -136,11 +136,11 @@ The [architecture diagram](https://github.com/Francesbran23/proyecto_condominios
 
 | Screenshot | What it verifies |
 | --- | --- |
-| ![Public entry screen](docs/img/parcial-3/01-inicio.png) | Access to the final system (Bureau-Manager login screen) |
-| ![Registration](docs/img/parcial-3/02-registro.png) | Successful submission of a record |
-| ![Lookup](docs/img/parcial-3/03-consulta.png) | Receipt list with filters by tenant, date, and category |
-| ![Report](docs/img/parcial-3/04-reporte.png) | “Payment Receipt” showing the fee breakdown and total amount due |
-| ![Validation](docs/img/parcial-3/05-validacion.png) | [TO COMPLETE: a rule verified using test data. Suggestion: PDF download with a private copy in Neon Storage, or rejection of an invalid operation] |
+| ![Public entry screen](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-3/01-inicio.png) | Access to the final system (Bureau-Manager login screen) |
+| ![Registration](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-3/02-registro.png) | Successful submission of a record |
+| ![Lookup](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-3/03-consulta.png) | Receipt list with filters by tenant, date, and category |
+| ![Report](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-3/04-reporte.png) | “Payment Receipt” showing the fee breakdown and total amount due |
+| ![Validation](https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/parcial-3/05-validacion.png) | [TO COMPLETE: a rule verified using test data. Suggestion: PDF download with a private copy in Neon Storage, or rejection of an invalid operation] |
 
 ## Contributions and Credits
 
@@ -156,5 +156,8 @@ Credits: [TO COMPLETE: identify any external data sources, reused code, and appl
 
 
 **Collaboration and evidence note.** The public Git history may not show every task completed by every team member. Work carried out outside GitHub should be identified transparently and supported, where possible, with the corresponding files, diagrams, messages, screenshots, or submission records. If email access or communication problems genuinely affected the team's coordination or the preservation of evidence, describe that circumstance briefly and accurately; do not present it as a technical explanation for missing commits or attribute undocumented work to a specific person.
+
+Credits: [TO COMPLETE: identify any external data sources, reused code, and applicable licenses]. [TO COMPLETE: disclose the use of generative AI tools, if applicable.]
+screenshots, or submission records. If email access or communication problems genuinely affected the team's coordination or the preservation of evidence, describe that circumstance briefly and accurately; do not present it as a technical explanation for missing commits or attribute undocumented work to a specific person.
 
 Credits: [TO COMPLETE: identify any external data sources, reused code, and applicable licenses]. [TO COMPLETE: disclose the use of generative AI tools, if applicable.]
