@@ -7,12 +7,29 @@ Developed by **INOVA Software** for the Database Systems course (ESCOM-IPN, 2020
 
 ## Running and verification
 
-- **Tested environment.** Main database hosted on **PostgreSQL (Neon)**; an equivalent version is maintained in **MySQL 8.0**. Web application deployed on **Vercel**. [TO COMPLETE: PostgreSQL version, backend/frontend stack, ports, and prerequisites.]
-- **Installation.** [TO COMPLETE: exact commands to clone the repository, install dependencies, apply the schema/migrations, load test data, and run the application.] Example configuration file with fictional values, such as `.env.example`:
+- **Tested environment.** PostgreSQL hosted on **Neon**, an **Express/Node.js** backend deployed on **Render**, and a **React 18** frontend deployed on **Vercel**. The project also uses **Neon Object Storage** for private PDF files, **Neon Realtime**, **Resend** for transactional email, and JWT-based authentication.
+- **Requirements.** Node.js 18 or 24, an accessible Neon PostgreSQL database, and the environment variables described below. A Resend account and verified sender domain are needed to test email delivery.
+- **Installation.** Clone the repository and install the frontend and backend dependencies:
 
-  ```env
-  DATABASE_URL=postgresql://USERNAME:PASSWORD/HOST/DATABASE
+  ```bash
+  git clone https://github.com/Francesbran23/proyecto_condominios.git
+  cd proyecto_condominios
+  npm ci
+  npm --prefix back ci
   ```
+
+  Configure the environment variables in `.env.local` at the project root and/or `back/.env`. At minimum, the backend needs `DATABASE_URL`, `AUTH_JWT_SECRET`, `FRONTEND_URL`, `RESEND_API_KEY`, and `RESEND_FROM`. Do not commit real credentials or secrets. An example template is available at `back/.env.example`.
+
+  Apply the database schema and start the application:
+
+  ```bash
+  npm --prefix back run db:migrate
+  npm start
+  ```
+
+  The development launcher starts React at `http://localhost:3000` and Express at `http://localhost:4001`. To run them separately, use `npm --prefix back start` and `npm run client`.
+
+  The migration command reads `DATABASE_URL` from the environment, the root `.env.local`, or `back/.env`, and applies `database/neon-schema.sql`. A local PostgreSQL installation is not required when using the hosted Neon database.
 
 - **Submitted revision.** [Source code at the submitted commit or tag](https://github.com/Francesbran23/proyecto_condominios) [TO COMPLETE: exact commit or tag link].
 - **Public demo.**
@@ -70,7 +87,7 @@ Developed by **INOVA Software** for the Database Systems course (ESCOM-IPN, 2020
 ## Midterm 2
 
 - **Public application connected to the DBMS.** [Midterm application](https://proyecto-condominios-g2jf.vercel.app/). It was accessed from a mobile phone using **mobile data** (outside the local network). The test condominium **“Mendivil”** was submitted through *New Condominium Registration*. The application confirmed the operation with “Registration successful,” and the record was verified in Neon using its natural key (`id_condominio = 9`, `direccion_condominio = Mar estrecho num 22`).
-- **Architecture.** [Actual deployment diagram](https://github.com/Francesbran23/proyecto_condominios) (in the repository README). Flow: browser → website on Vercel → backend/API → PostgreSQL on Neon. [TO COMPLETE: technologies, hosts, and containers, if any.]
+- **Architecture.** The deployed architecture is: browser → **React 18 frontend on Vercel** → **Express API on Render** → **PostgreSQL on Neon**. The backend handles authentication and CRUD operations, generates PDF receipts with PDF-Lib, stores private files in Neon Object Storage, uses Neon Realtime for live receipt queries, and sends transactional messages through Resend. The repository README contains the deployment and sequence diagrams.
 - **Schema.** [Updated relational diagram](P2_RELATIONAL_DIAGRAM_URL), [migrations and test data](P2_MIGRATIONS_URL), and [normalization and integrity justification](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md) (dependencies, candidate keys, 3NF justification, BCNF verification, and a comparative query in RelaX and SQL). The table used for registration is `condominio`, with key `id_condominio`.
 - **Verification.** [Verification SQL](P2_REGISTRATION_QUERY_URL): the query `SELECT ... WHERE nombre_condominio = 'Mendivil'` returns the row `9 | Mendivil | Mar estrecho num 22`, matching the information entered in the application.
 
@@ -88,7 +105,7 @@ The [architecture diagram](https://github.com/Francesbran23/proyecto_condominios
 ## Midterm 3
 
 - **Completed application.** [Final public application](https://proyecto-condominios-g2jf.vercel.app/) and [submitted revision](https://github.com/Francesbran23/proyecto_condominios). The main operations were tested over the Internet against the database: sign-in, receipt lookup and filtering, PDF receipt downloads, and private storage of a copy in **Neon Storage**. Password recovery is also included. This covers the data registration requirements from Midterm 2 and the model from Midterm 1 (hierarchy, tenants, receipts, and fee breakdown).
-- **Reproduction.** [Final model and scripts](FINAL_SCHEMA_URL), [applicable queries and tests (Practices 9, 10, and 11)](https://github.com/Francesbran23/proyecto_condominios/blob/main/practica_9_10_11.md), and [automated checks](CHECKS_URL) [TO COMPLETE: links]. [TO COMPLETE: steps to reproduce a valid record and the rejection of an invalid operation using test data, for example, a fee with a negative amount or an incorrectly formatted email.]
+- **Reproduction.** The main PostgreSQL schema is in [`database/neon-schema.sql`](https://github.com/Francesbran23/proyecto_condominios/blob/main/database/neon-schema.sql), and the migration command is `npm --prefix back run db:migrate`. The project also includes [queries and exercises for Practices 9, 10, and 11](https://github.com/Francesbran23/proyecto_condominios/blob/main/practica_9_10_11.md) and the [normalization and integrity report](https://github.com/Francesbran23/proyecto_condominios/blob/main/practicanomal.md). To reproduce the application locally, follow the installation steps above, configure valid environment variables, apply the schema, and run `npm start`. [TO COMPLETE: attach or identify the exact test data and screenshots/logs showing one successful operation and one rejected invalid operation.]
 - **Final models.** The models were corrected and updated in their [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions [TO COMPLETE: links]. [TO COMPLETE: explain how they correspond to the implemented schema.]
 - **Demo.** [Full YouTube demo](ORIGINAL_YOUTUBE_URL) [TO COMPLETE: link; maximum 15 minutes]. If a single video covers both projects, link to the timestamp where this project begins.
 - **Additional completed work.** [TO COMPLETE, if applicable: SQL injection lab report and data cube evidence.]
@@ -107,8 +124,10 @@ The [architecture diagram](https://github.com/Francesbran23/proyecto_condominios
 
 | Team member | Contribution | Evidence |
 | --- | --- | --- |
-| Carapia | [TO COMPLETE: contribution and midterm] | [Commits or pull requests](CONTRIBUTIONS_URL) |
-| Yerai | [TO COMPLETE: contribution and midterm] | [Commits or pull requests](CONTRIBUTIONS_URL) |
-| Taylin | [TO COMPLETE: contribution and midterm] | [Commits or pull requests](CONTRIBUTIONS_URL) |
+| Carapia | [TO CONFIRM WITH THE TEAM: describe the specific design, database, frontend, backend, documentation, or testing tasks completed by this member, and identify the midterm(s).] | [Add the member's commits, pull requests, files, diagrams, or other verifiable work.] |
+| Yerai | [TO CONFIRM WITH THE TEAM: describe the specific design, database, frontend, backend, documentation, or testing tasks completed by this member, and identify the midterm(s).] | [Add the member's commits, pull requests, files, diagrams, or other verifiable work.] |
+| Taylin | [TO CONFIRM WITH THE TEAM: describe the specific design, database, frontend, backend, documentation, or testing tasks completed by this member, and identify the midterm(s).] | [Add the member's commits, pull requests, files, diagrams, or other verifiable work.] |
 
-Credits: [TO COMPLETE: data sources, reused code, and licenses]. [TO COMPLETE: disclose the use of generative AI tools, if applicable.]
+**Collaboration and evidence note.** The public Git history may not show every task completed by every team member. Work carried out outside GitHub should be identified transparently and supported, where possible, with the corresponding files, diagrams, messages, screenshots, or submission records. If email access or communication problems genuinely affected the team's coordination or the preservation of evidence, describe that circumstance briefly and accurately; do not present it as a technical explanation for missing commits or attribute undocumented work to a specific person.
+
+Credits: [TO COMPLETE: identify any external data sources, reused code, and applicable licenses]. [TO COMPLETE: disclose the use of generative AI tools, if applicable.]
