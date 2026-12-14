@@ -61,13 +61,14 @@ Attach the [architecture diagram](P2_ARCHITECTURE_URL) separately from these fou
 
 Include five distinct screenshots of the working final application. Replace the examples with views or results from your own project.
 
+
 | Screenshot | What it verifies |
 | --- | --- |
-| [Public entry screen](docs/img/parcial-3/01-inicio.png) | Access to the final system |
-| [Registration](docs/img/parcial-3/02-registro.png) | Successful submission |
-| [Query](docs/img/parcial-3/03-consulta.png) | Result that answers a question from the domain |
-| [Report](docs/img/parcial-3/04-reporte.png) | Summary presented to the user |
-| [Validation](docs/img/parcial-3/05-validacion.png) | A rule verified with test data |
+| [Public entry screen](docs/img/parcial-3/01-inicio.png) | Acceso público a la vista inicial de Boutique Style |
+| [Registration](docs/img/parcial-3/02-registro.png) | Formulario de registro con datos de prueba en la operación principal |
+| [Query](docs/img/parcial-3/03-consulta.png) | Confirmación del registro guardado (ID 12) en el sistema |
+| [Report](docs/img/parcial-3/04-reporte.png) | Vista de colecciones y categorías de la tienda |
+| [Validation](docs/img/parcial-3/05-validacion.png) | Validación de campo obligatorio vacío al intentar guardar |
 
 ## Contributions and credits
 
