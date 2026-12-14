@@ -11,8 +11,8 @@ Semester 2027-1 · 3CV2 · IPN · ESCOM
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
 | Garcia Castillo Mario (2025630545) | [@Kazuto834](https://github.com/Kazuto834) | Full-stack web app & Docker deployment, ER modeling, triggers, and DWH improvement |
-| González Martínez Danaet Montserrath (2025630554) | [@Ouh-danikalol](https://github.com/[COMPLETAR_USER_DANAET]) | EER modeling, Extended requirements, Crow's Feet EER, relational algebra, stored procedures, and DWH improvement |
-| Islas Ramirez Diego (2025630905) | [@DiegoIslasRamirez](https://github.com/[COMPLETAR_USER_DIEGO]) | Data dictionary, domain/referential constraints, relational calculus, RBAC permissions, and DWH improvement |
+| González Martínez Danaet Montserrath (2025630554) | [@Ouh-danikalol](https://github.com/Ouh-danikalol) | EER modeling, Extended requirements, Crow's Feet EER, relational algebra, stored procedures, and DWH improvement |
+| Islas Ramirez Diego (2025630905) | [@DiegoIslasRamirez](https://github.com/DiegoIslasRamirez) | Data dictionary, domain/referential constraints, relational calculus, RBAC permissions, and DWH improvement |
 
 [Team pull request](). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
