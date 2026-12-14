@@ -88,9 +88,9 @@ Versión final de **Boutique Style** publicada mediante túnel público (`https:
 
 [Team contributions](ASSIGNED_CONTRIBUTIONS_URL)
 
-#### Demo video
+#### Demo
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/dvEIrd6KniU)
+[![Assigned project demo video thumbnail](https://img.youtube.com/vi/dvEIrd6KniU/hqdefault.jpg)](https://youtu.be/dvEIrd6KniU)
 
 [Watch the assigned project demo on YouTube](https://youtu.be/dvEIrd6KniU)
 
