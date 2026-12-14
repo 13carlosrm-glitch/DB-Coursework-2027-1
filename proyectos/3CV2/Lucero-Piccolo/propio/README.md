@@ -44,7 +44,7 @@ In our EER diagram, `Persona` is specialized into `Cliente`, `Empleado`, and `Pr
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Entry screen with the public URL visible |
+| [Public application entry screen](docs/img/parcial-2/01-app-entrada.jpeg) | Entry screen with the public URL visible |
 | [Registration flow](docs/img/parcial-2/02-app-registro.png) | Submitted test record and its identifier |
 | [Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Working connection with credentials, connection strings, and other secrets out of view |
 | [SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | Stored key and fields match the submitted record |
