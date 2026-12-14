@@ -59,6 +59,7 @@ Include one clone screenshot per team member and screenshots of the relational a
 - **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](docs/img/parcial-1/EER_Model.jpeg) versions of the final EER and relational models. Explain how they map to the [implemented schema](docs/img/parcial-1/EER_Model.jpeg).
 - **Demo.** Link the [complete project demo on YouTube](ASSIGNED_YOUTUBE_URL), and any [applicable analytical queries](https://github.com/LuceroPenaPiccoloAmendola/2-EntregaProyecto/blob/main/SegundaParte_ProyectoAsignado.md) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
 - **Completed extras.** Where applicable, link the [SQL injection lab report](ASSIGNED_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ASSIGNED_DATA_CUBE_URL).
+- We didn't do this section in class.
 
 
 ### Evidence for Partial 3
