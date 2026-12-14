@@ -38,7 +38,7 @@
 ## Partial 2
 
 - **Public application connected to the DBMS.** [Application of this partial](TODO_P2_APP_URL): form → PHP API on Render → PostgreSQL on Neon. A test record is submitted and verified by its key (boleta).
-- **Architecture.** [Deployment diagram](TODO_P2_ARCHITECTURE_URL): browser → HTTPS (Render, Docker with Apache+PHP) → SSL (Neon). The DBMS is not exposed to the browser.
+- **Architecture.** [Deployment diagram](docs/img/parcial-2/arquitectura-despliegue.png): browser → HTTPS (Render, Docker with Apache+PHP) → SSL (Neon). The DBMS is not exposed to the browser.
 - **Schema.** [Normalization and integrity rationale](https://github.com/alexcor7/bd-practica2/blob/v3-final/practica6-8/normalizacion.md), [migrations and test data](https://github.com/alexcor7/bd-practica2/tree/v3-final/practica6-8/migraciones), [integrity tests (Practice 5)](https://github.com/alexcor7/bd-practica2/blob/v3-final/practica5/integridad-almacen.md).
 - **Verification.** [Registration check](https://github.com/alexcor7/bd-practica2/blob/v3-final/app/pruebas/probar_app.py) (search for "registro") and the SELECT shown in the Neon SQL Editor.
 
@@ -51,7 +51,7 @@
 | [Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | TODO (credentials out of view) |
 | [SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | TODO |
 
-[Architecture diagram](TODO_P2_ARCHITECTURE_URL) is attached separately.
+[Architecture diagram](docs/img/parcial-2/arquitectura-despliegue.png) is attached separately.
 
 ## Partial 3
 

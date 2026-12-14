@@ -37,7 +37,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · ESCOM Deportes](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](TODO_P2_ARCHITECTURE_URL) |
+| [Original project · ESCOM Deportes](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](docs/img/parcial-2/arquitectura-despliegue.png) |
 | [Assigned project · Cuando México tiembla](principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, normalization analysis, and proposed improvements |
 
 ### Gallery · Partial 2
