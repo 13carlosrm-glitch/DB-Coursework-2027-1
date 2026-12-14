@@ -13,7 +13,28 @@
 
 ## Partial 1
 
-*(Section reserved for Partial 1 deliverables: local environment setup, conceptual EER reverse engineering, and initial schema enhancement proposals).*
+### 1. Original Article & Assigned Repository
+
+- **Original Article:** *Cuando México tiembla: la historia contada por los datos* — J. M. Villa Vargas, G. Hurtado Avilés, and J. A. Climent Hernández (UAM Azcapotzalco, [Azcatl](https://azcatl.azc.uam.mx/index.php/azcatl/article/view/75/110)).
+- **Reviewed Repository:** [`gabrielhuav/Seismic_Data_Geosciences`](https://github.com/gabrielhuav/Seismic_Data_Geosciences) (branch `principal`, commit `61bdf734d72bef9e43b2efb8d6c7c472b3b6576f`).
+
+### 2. Partial 1 Captures (Assigned Project)
+
+1. **Original article identification:**
+
+![Original article with title, authors, and source](docs/img/parcial-1/01-articulo-original.png)
+
+2. **Original repository and reviewed revision:**
+
+![Original repository and reviewed revision](docs/img/parcial-1/02-repositorio-revision.png)
+
+3. **Downloaded local project folder:**
+
+![Downloaded local project folder](docs/img/parcial-1/03-carpeta-descargada.png)
+
+4. **Source, data, or schema analysis:**
+
+![Source, data, or schema analysis](docs/img/parcial-1/04-fuente-datos-esquema.png)
 
 ---
 
