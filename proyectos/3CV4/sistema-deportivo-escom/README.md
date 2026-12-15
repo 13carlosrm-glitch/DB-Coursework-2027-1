@@ -13,7 +13,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Team member              | GitHub                                             | Contribution                                              |
 | ------------------------ | -------------------------------------------------- | --------------------------------------------------------- |
 | Hazel Alexis Cortés Rios - 2025300095| [@alexcor7](https://github.com/alexcor7)           | `Own Project`: interview, models, schema, migrations, landing page, practices, web development, corrections. <br>`Asigned Project`: aplies of improvements |
-| Luis Villanueva Morales  | [@luisvillamo13](https://github.com/luisvillamo13) | `Own Project`: verification of funcionality <br>`Asigned Project`: verification of funcionality                        |
+| Luis Villanueva Morales  -2024630016| [@luisvillamo13](https://github.com/luisvillamo13) | `Own Project`: verification of funcionality <br>`Asigned Project`: verification of funcionality                        |
 
 [Team pull request](TODO_TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
