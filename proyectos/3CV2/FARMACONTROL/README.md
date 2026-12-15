@@ -105,3 +105,5 @@ Supplementary technical evidence: [API validation](propio/docs/img/parcial-3/val
 ## Credits
 
 Application: [Practica2-Base-de-Datos](https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos). Assigned project: upstream [Data_Warehouse_IJCOPI](https://github.com/gabrielhuav/Data_Warehouse_IJCOPI), fork [ValeAR1/Data_Warehouse_IJCOPI](https://github.com/ValeAR1/Data_Warehouse_IJCOPI). Generative AI disclosure: Claude (Anthropic) and ChatGPT (OpenAI) were used to draft and organize this documentation; the team must verify the technical content and evidence. Claude was also used to draft the deployment diagram.
+
+GFD
