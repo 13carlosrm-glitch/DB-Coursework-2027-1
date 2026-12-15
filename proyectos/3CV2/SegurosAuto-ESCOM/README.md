@@ -50,7 +50,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query tree 1](principal/docs/img/parcial-2/dwsismos-arbol-1.png)](principal/docs/img/parcial-2/dwsismos-arbol-1.png)<br>Relational algebra query tree 1 and result |
 | [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Relational algebra query tree 2](principal/docs/img/parcial-2/dwsismos-arbol-2.png)](principal/docs/img/parcial-2/dwsismos-arbol-2.png)<br>Relational algebra query tree 2 and result |
 | | [![Relational algebra query tree 3](principal/docs/img/parcial-2/dwsismos-arbol-3.png)](principal/docs/img/parcial-2/dwsismos-arbol-3.png)<br>Relational algebra query tree 3 and result |
-| | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model and star-schema normalization analysis |
+| | [![Relational model or normalization analysis](principal/docs/img/parcial-2/dwsismos-local.png)](principal/docs/img/parcial-2/dwsismos-local.png)<br>Relational model and star-schema normalization analysis |
 
 ## Partial 3
 
@@ -75,7 +75,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/fSCwRJ1HeOA?si=i6O7TN6bKFEoPcJA)
+[![Original project demo video thumbnail](https://img.youtube.com/vi/fSCwRJ1HeOA/hqdefault.jpg)](https://youtu.be/fSCwRJ1HeOA?si=i6O7TN6bKFEoPcJA)
 
 [Watch the original project demo on YouTube](https://youtu.be/fSCwRJ1HeOA?si=i6O7TN6bKFEoPcJA)
 
@@ -99,7 +99,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/fSCwRJ1HeOA?t=660s)
+[![Assigned project demo video thumbnail](https://img.youtube.com/vi/fSCwRJ1HeOA/hqdefault.jpg)](https://youtu.be/fSCwRJ1HeOA?t=660s)
 
 [Watch the assigned project demo on YouTube (starts at 11:00)](https://youtu.be/fSCwRJ1HeOA?t=660s)
 

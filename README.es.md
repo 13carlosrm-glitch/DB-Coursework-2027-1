@@ -136,6 +136,8 @@ _El equipo no entregó capturas en este parcial._
   <a href="https://github.com/pepeluis280807-boop"><img src="https://img.shields.io/static/v1?label=&amp;message=pepeluis280807-boop&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="pepeluis280807-boop" loading="lazy"></a>
   <a href="proyectos/3BV1/HuellaRed/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/2"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%232&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #2" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/50"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2350&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #50" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/53"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2353&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #53" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · HuellaRed
@@ -609,13 +611,14 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
-<summary><b>3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola</b> · SuperMarket · Agua_CDMX (Data Warehouse Agua) · <i>8 capturas</i></summary>
+<summary><b>3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola</b> · SuperMarket · Consumo de agua en la CDMX (Data Warehouse Agua) · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Fkpiccolo22"><img src="https://img.shields.io/static/v1?label=&amp;message=Fkpiccolo22&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fkpiccolo22" loading="lazy"></a>
   <a href="https://github.com/LuceroPenaPiccoloAmendola"><img src="https://img.shields.io/static/v1?label=&amp;message=LuceroPenaPiccoloAmendola&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="LuceroPenaPiccoloAmendola" loading="lazy"></a>
   <a href="proyectos/3CV2/Lucero-Piccolo/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/17"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2317&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #17" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/54"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2354&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #54" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · SuperMarket
@@ -635,7 +638,7 @@ _El equipo no entregó capturas en este parcial._
 </tr>
 </table>
 
-#### Proyecto asignado · Agua_CDMX (Data Warehouse Agua)
+#### Proyecto asignado · Consumo de agua en la CDMX (Data Warehouse Agua)
 
 <p>
   <a href="proyectos/3CV2/Lucero-Piccolo/principal/README.md#partial-1"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
@@ -730,6 +733,55 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
+<summary><b>3CV2 · giovaniscoo / Yair07rm / emoctezumap</b> · PoliMercado · Seismic Data Visualization System · <i>8 capturas</i></summary>
+
+<p align="center">
+  <a href="https://github.com/giovaniscoo"><img src="https://img.shields.io/static/v1?label=&amp;message=giovaniscoo&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="giovaniscoo" loading="lazy"></a>
+  <a href="https://github.com/Yair07rm"><img src="https://img.shields.io/static/v1?label=&amp;message=Yair07rm&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Yair07rm" loading="lazy"></a>
+  <a href="https://github.com/emoctezumap"><img src="https://img.shields.io/static/v1?label=&amp;message=emoctezumap&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="emoctezumap" loading="lazy"></a>
+  <a href="proyectos/3CV2/polimercado/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/46"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2346&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #46" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/51"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2351&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #51" loading="lazy"></a>
+</p>
+
+#### Proyecto propio · PoliMercado
+
+<p>
+  <a href="proyectos/3CV2/polimercado/propio/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/ModeloER.png"><img src="proyectos/3CV2/polimercado/evidencias/ModeloER.png" width="260" alt="ER diagram" loading="lazy"></a><br><sub>ER diagram</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/ModeloEER.jpg"><img src="proyectos/3CV2/polimercado/evidencias/ModeloEER.jpg" width="260" alt="EER diagram" loading="lazy"></a><br><sub>EER diagram</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/ModeloRelacionalCompleto.png"><img src="proyectos/3CV2/polimercado/evidencias/ModeloRelacionalCompleto.png" width="260" alt="Complete relational model" loading="lazy"></a><br><sub>Complete relational model</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/landingPage.png"><img src="proyectos/3CV2/polimercado/evidencias/landingPage.png" width="260" alt="Public landing page" loading="lazy"></a><br><sub>Public landing page</sub></td>
+</tr>
+</table>
+
+#### Proyecto asignado · Seismic Data Visualization System
+
+<p>
+  <a href="proyectos/3CV2/polimercado/README.md#partial-1"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="https://github.com/giovaniscoo/Seismic-Data-Visualization-System"><img src="https://img.shields.io/static/v1?label=&amp;message=Fork%20del%20equipo&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fork del equipo" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/PrimerParfcial%281%29.png"><img src="proyectos/3CV2/polimercado/evidencias/PrimerParfcial%281%29.png" width="260" alt="Title and authors of the original article" loading="lazy"></a><br><sub>Title and authors of the original article</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/PrimerParcial2.jpeg"><img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial2.jpeg" width="260" alt="Original repository and revision" loading="lazy"></a><br><sub>Original repository and revision</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/PrimerParcial%283%29.jpeg"><img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial%283%29.jpeg" width="260" alt="Downloaded local project folder" loading="lazy"></a><br><sub>Downloaded local project folder</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/PrimerParcial%284%29.jpeg"><img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial%284%29.jpeg" width="260" alt="Source, data, or schema" loading="lazy"></a><br><sub>Source, data, or schema</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details>
 <summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>5 capturas</i></summary>
 
 <p align="center">
@@ -779,6 +831,8 @@ _El equipo no entregó capturas en este parcial._
   <a href="https://github.com/A7LAS-1"><img src="https://img.shields.io/static/v1?label=&amp;message=A7LAS-1&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="A7LAS-1" loading="lazy"></a>
   <a href="proyectos/3CV2/SegurosAuto-ESCOM/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/27"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2327&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #27" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/49"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2349&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #49" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/52"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2352&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #52" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · SegurosAuto-ESCOM (Auto Insurance Management System)
@@ -1040,6 +1094,7 @@ _El portafolio del equipo no documenta el proyecto asignado._
   <a href="https://github.com/Zuzuuuu2729"><img src="https://img.shields.io/static/v1?label=&amp;message=Zuzuuuu2729&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Zuzuuuu2729" loading="lazy"></a>
   <a href="proyectos/3CV4/Semanal-Autos-Sismos/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/24"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2324&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #24" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/48"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2348&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #48" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · Semanal Autos
@@ -1136,6 +1191,7 @@ _El portafolio del equipo no documenta el proyecto asignado._
   <a href="https://github.com/luisvillamo13"><img src="https://img.shields.io/static/v1?label=&amp;message=luisvillamo13&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="luisvillamo13" loading="lazy"></a>
   <a href="proyectos/3CV4/sistema-deportivo-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/39"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2339&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #39" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/47"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2347&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #47" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · ESCOM Deportes
@@ -1297,6 +1353,8 @@ _El equipo no entregó capturas en este parcial._
   <a href="https://github.com/pepeluis280807-boop"><img src="https://img.shields.io/static/v1?label=&amp;message=pepeluis280807-boop&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="pepeluis280807-boop" loading="lazy"></a>
   <a href="proyectos/3BV1/HuellaRed/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/2"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%232&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #2" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/50"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2350&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #50" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/53"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2353&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #53" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · HuellaRed
@@ -1822,13 +1880,14 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
-<summary><b>3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola</b> · SuperMarket · Agua_CDMX (Data Warehouse Agua) · <i>8 capturas</i></summary>
+<summary><b>3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola</b> · SuperMarket · Consumo de agua en la CDMX (Data Warehouse Agua) · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Fkpiccolo22"><img src="https://img.shields.io/static/v1?label=&amp;message=Fkpiccolo22&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fkpiccolo22" loading="lazy"></a>
   <a href="https://github.com/LuceroPenaPiccoloAmendola"><img src="https://img.shields.io/static/v1?label=&amp;message=LuceroPenaPiccoloAmendola&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="LuceroPenaPiccoloAmendola" loading="lazy"></a>
   <a href="proyectos/3CV2/Lucero-Piccolo/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/17"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2317&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #17" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/54"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2354&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #54" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · SuperMarket
@@ -1851,7 +1910,7 @@ _El equipo no entregó capturas en este parcial._
 </tr>
 </table>
 
-#### Proyecto asignado · Agua_CDMX (Data Warehouse Agua)
+#### Proyecto asignado · Consumo de agua en la CDMX (Data Warehouse Agua)
 
 <p>
   <a href="proyectos/3CV2/Lucero-Piccolo/principal/README.md#partial-2"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
@@ -1956,6 +2015,53 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
+<summary><b>3CV2 · giovaniscoo / Yair07rm / emoctezumap</b> · PoliMercado · Seismic Data Visualization System · <i>7 capturas</i></summary>
+
+<p align="center">
+  <a href="https://github.com/giovaniscoo"><img src="https://img.shields.io/static/v1?label=&amp;message=giovaniscoo&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="giovaniscoo" loading="lazy"></a>
+  <a href="https://github.com/Yair07rm"><img src="https://img.shields.io/static/v1?label=&amp;message=Yair07rm&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Yair07rm" loading="lazy"></a>
+  <a href="https://github.com/emoctezumap"><img src="https://img.shields.io/static/v1?label=&amp;message=emoctezumap&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="emoctezumap" loading="lazy"></a>
+  <a href="proyectos/3CV2/polimercado/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/46"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2346&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #46" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/51"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2351&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #51" loading="lazy"></a>
+</p>
+
+#### Proyecto propio · PoliMercado
+
+<p>
+  <a href="proyectos/3CV2/polimercado/propio/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="https://github.com/giovaniscoo/polimercado"><img src="https://img.shields.io/static/v1?label=&amp;message=C%C3%B3digo%20fuente&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Código fuente" loading="lazy"></a>
+  <a href="https://giovaniscoo.github.io/polimercado/"><img src="https://img.shields.io/static/v1?label=&amp;message=Aplicaci%C3%B3n%20p%C3%BAblica&amp;color=116466&amp;style=for-the-badge" alt="Aplicación pública" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/landingPage.png"><img src="proyectos/3CV2/polimercado/evidencias/landingPage.png" width="260" alt="Entry screen of the public application" loading="lazy"></a><br><sub>Entry screen of the public application</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/2Parcial/TestRecord.png"><img src="proyectos/3CV2/polimercado/evidencias/2Parcial/TestRecord.png" width="260" alt="Test record submitted through the public application" loading="lazy"></a><br><sub>Test record submitted through the public application</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/SegundoParcial.jpeg"><img src="proyectos/3CV2/polimercado/evidencias/SegundoParcial.jpeg" width="260" alt="Backend connection to the DBMS" loading="lazy"></a><br><sub>Backend connection to the DBMS</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/prueba_select.png"><img src="proyectos/3CV2/polimercado/evidencias/prueba_select.png" width="260" alt="SELECT shows the same test record" loading="lazy"></a><br><sub>SELECT shows the same test record</sub></td>
+</tr>
+</table>
+
+#### Proyecto asignado · Seismic Data Visualization System
+
+<p>
+  <a href="proyectos/3CV2/polimercado/README.md#partial-2"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial2.png"><img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial2.png" width="260" alt="Local repository clone" loading="lazy"></a><br><sub>Local repository clone</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial3.png"><img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial3.png" width="260" alt="Relational algebra query with its result" loading="lazy"></a><br><sub>Relational algebra query with its result</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial4.png"><img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial4.png" width="260" alt="Relational model or normalization analysis" loading="lazy"></a><br><sub>Relational model or normalization analysis</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details>
 <summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>3 capturas</i></summary>
 
 <p align="center">
@@ -1991,7 +2097,7 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
-<summary><b>3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1</b> · SegurosAuto-ESCOM (Auto Insurance Management System) · Seismic Data Warehouse (DWSismos) · <i>10 capturas</i></summary>
+<summary><b>3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1</b> · SegurosAuto-ESCOM (Auto Insurance Management System) · Seismic Data Warehouse (DWSismos) · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/JoshuaAvalos06"><img src="https://img.shields.io/static/v1?label=&amp;message=JoshuaAvalos06&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="JoshuaAvalos06" loading="lazy"></a>
@@ -1999,6 +2105,8 @@ _El equipo no entregó capturas en este parcial._
   <a href="https://github.com/A7LAS-1"><img src="https://img.shields.io/static/v1?label=&amp;message=A7LAS-1&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="A7LAS-1" loading="lazy"></a>
   <a href="proyectos/3CV2/SegurosAuto-ESCOM/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/27"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2327&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #27" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/49"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2349&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #49" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/52"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2352&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #52" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · SegurosAuto-ESCOM (Auto Insurance Management System)
@@ -2023,6 +2131,8 @@ _El equipo no entregó capturas en este parcial._
 </tr>
 </table>
 
+<sub><a href="proyectos/3CV2/SegurosAuto-ESCOM/propio/README.md">1 más en la página del proyecto</a></sub>
+
 #### Proyecto asignado · Seismic Data Warehouse (DWSismos)
 
 <p>
@@ -2038,6 +2148,7 @@ _El equipo no entregó capturas en este parcial._
 </tr>
 <tr>
 <td align="center" width="33%"><a href="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-3.png"><img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-3.png" width="260" alt="RelaX Query 3 - States Without Major Earthquakes" loading="lazy"></a><br><sub>RelaX Query 3 - States Without Major Earthquakes</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/01-articulo-actualizado.png"><img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/01-articulo-actualizado.png" width="260" alt="Updated manuscript" loading="lazy"></a><br><sub>Updated manuscript</sub></td>
 </tr>
 </table>
 
@@ -2275,6 +2386,7 @@ _El equipo no entregó capturas en este parcial._
   <a href="https://github.com/Zuzuuuu2729"><img src="https://img.shields.io/static/v1?label=&amp;message=Zuzuuuu2729&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Zuzuuuu2729" loading="lazy"></a>
   <a href="proyectos/3CV4/Semanal-Autos-Sismos/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/24"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2324&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #24" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/48"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2348&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #48" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · Semanal Autos
@@ -2387,6 +2499,7 @@ _El equipo no entregó capturas en este parcial._
   <a href="https://github.com/luisvillamo13"><img src="https://img.shields.io/static/v1?label=&amp;message=luisvillamo13&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="luisvillamo13" loading="lazy"></a>
   <a href="proyectos/3CV4/sistema-deportivo-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/39"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2339&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #39" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/47"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2347&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #47" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · ESCOM Deportes
@@ -2549,6 +2662,8 @@ _El equipo no entregó capturas en este parcial._
   <a href="https://github.com/pepeluis280807-boop"><img src="https://img.shields.io/static/v1?label=&amp;message=pepeluis280807-boop&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="pepeluis280807-boop" loading="lazy"></a>
   <a href="proyectos/3BV1/HuellaRed/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/2"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%232&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #2" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/50"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2350&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #50" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/53"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2353&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #53" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · HuellaRed
@@ -2558,6 +2673,7 @@ HuellaRed es un sistema para una red de rescate animal que sigue a cada animal d
 <p>
   <a href="proyectos/3BV1/HuellaRed/propio/README.md#partial-3"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
   <a href="https://gaelzamudio.github.io/practica-2-eer/"><img src="https://img.shields.io/static/v1?label=&amp;message=GitHub%20Pages&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Pages" loading="lazy"></a>
+  <a href="https://www.youtube.com/watch?v=54LdIGpRBtY"><img src="https://img.shields.io/static/v1?label=&amp;message=Video%20de%20demostraci%C3%B3n&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Video de demostración" loading="lazy"></a>
 </p>
 
 <table>
@@ -3067,13 +3183,14 @@ Almacén de datos del consumo de agua facturado en la Ciudad de México (70,886 
 </details>
 
 <details>
-<summary><b>3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola</b> · SuperMarket · Agua_CDMX (Data Warehouse Agua) · <i>6 capturas</i></summary>
+<summary><b>3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola</b> · SuperMarket · Consumo de agua en la CDMX (Data Warehouse Agua) · <i>6 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Fkpiccolo22"><img src="https://img.shields.io/static/v1?label=&amp;message=Fkpiccolo22&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fkpiccolo22" loading="lazy"></a>
   <a href="https://github.com/LuceroPenaPiccoloAmendola"><img src="https://img.shields.io/static/v1?label=&amp;message=LuceroPenaPiccoloAmendola&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="LuceroPenaPiccoloAmendola" loading="lazy"></a>
   <a href="proyectos/3CV2/Lucero-Piccolo/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/17"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2317&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #17" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/54"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2354&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #54" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · SuperMarket
@@ -3098,7 +3215,7 @@ Portal web de gestión y análisis para un supermercado, hecho con HTML, CSS, Ja
 </tr>
 </table>
 
-#### Proyecto asignado · Agua_CDMX (Data Warehouse Agua)
+#### Proyecto asignado · Consumo de agua en la CDMX (Data Warehouse Agua)
 
 Almacén de datos para analizar el consumo de agua por alcaldía en la Ciudad de México, con listas de valores atípicos y anomalías. El equipo analizó su normalización, propuso dos mejoras e implementó la primera en PostgreSQL: una tabla de cobertura e incidentes que separa los ceros estructurales o de cobertura del consumo atípico.
 
@@ -3195,6 +3312,49 @@ Observatorio en el navegador que compara secuencias de sismos en cuatro catálog
 </details>
 
 <details>
+<summary><b>3CV2 · giovaniscoo / Yair07rm / emoctezumap</b> · PoliMercado · Seismic Data Visualization System · <i>3 capturas</i></summary>
+
+<p align="center">
+  <a href="https://github.com/giovaniscoo"><img src="https://img.shields.io/static/v1?label=&amp;message=giovaniscoo&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="giovaniscoo" loading="lazy"></a>
+  <a href="https://github.com/Yair07rm"><img src="https://img.shields.io/static/v1?label=&amp;message=Yair07rm&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Yair07rm" loading="lazy"></a>
+  <a href="https://github.com/emoctezumap"><img src="https://img.shields.io/static/v1?label=&amp;message=emoctezumap&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="emoctezumap" loading="lazy"></a>
+  <a href="proyectos/3CV2/polimercado/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/46"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2346&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #46" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/51"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2351&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #51" loading="lazy"></a>
+</p>
+
+#### Proyecto propio · PoliMercado
+
+Mercado estudiantil para las 26 unidades académicas del IPN: publicaciones filtradas por escuela o categoría, transacciones y contacto directo con el vendedor, sobre una base PostgreSQL normalizada en Supabase.
+
+<p>
+  <a href="proyectos/3CV2/polimercado/propio/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="https://giovaniscoo.github.io/polimercado/"><img src="https://img.shields.io/static/v1?label=&amp;message=Aplicaci%C3%B3n%20p%C3%BAblica&amp;color=116466&amp;style=for-the-badge" alt="Aplicación pública" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/prueba_2.png"><img src="proyectos/3CV2/polimercado/evidencias/prueba_2.png" width="260" alt="Final public application" loading="lazy"></a><br><sub>Final public application</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/prueba_3.png"><img src="proyectos/3CV2/polimercado/evidencias/prueba_3.png" width="260" alt="Query result in the final application" loading="lazy"></a><br><sub>Query result in the final application</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/polimercado/evidencias/prueba_4.png"><img src="proyectos/3CV2/polimercado/evidencias/prueba_4.png" width="260" alt="Report in the final application" loading="lazy"></a><br><sub>Report in the final application</sub></td>
+</tr>
+</table>
+
+#### Proyecto asignado · Seismic Data Visualization System
+
+Almacén de datos PostgreSQL en contenedores, basado en el manuscrito actualizado de impacto sísmico, extendido con un registro estructurado de daños y las demás mejoras propuestas en el Parcial 2.
+
+<p>
+  <a href="proyectos/3CV2/polimercado/README.md#partial-3"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="https://www.youtube.com/watch?v=HOmBKGRZy5k"><img src="https://img.shields.io/static/v1?label=&amp;message=Video%20de%20demostraci%C3%B3n&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Video de demostración" loading="lazy"></a>
+  <a href="https://youtu.be/H-3kx6mvEEE"><img src="https://img.shields.io/static/v1?label=&amp;message=Segundo%20video%20de%20demostraci%C3%B3n&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Segundo video de demostración" loading="lazy"></a>
+</p>
+
+_El equipo no entregó capturas en este parcial._
+
+</details>
+
+<details>
 <summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>4 capturas</i></summary>
 
 <p align="center">
@@ -3236,7 +3396,7 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
-<summary><b>3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1</b> · SegurosAuto-ESCOM (Auto Insurance Management System) · Seismic Data Warehouse (DWSismos) · <i>5 capturas</i></summary>
+<summary><b>3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1</b> · SegurosAuto-ESCOM (Auto Insurance Management System) · Seismic Data Warehouse (DWSismos) · <i>10 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/JoshuaAvalos06"><img src="https://img.shields.io/static/v1?label=&amp;message=JoshuaAvalos06&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="JoshuaAvalos06" loading="lazy"></a>
@@ -3244,6 +3404,8 @@ _El equipo no entregó capturas en este parcial._
   <a href="https://github.com/A7LAS-1"><img src="https://img.shields.io/static/v1?label=&amp;message=A7LAS-1&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="A7LAS-1" loading="lazy"></a>
   <a href="proyectos/3CV2/SegurosAuto-ESCOM/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/27"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2327&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #27" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/49"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2349&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #49" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/52"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2352&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #52" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · SegurosAuto-ESCOM (Auto Insurance Management System)
@@ -3253,6 +3415,7 @@ Sistema de gestión de seguros de auto para clientes, pólizas, coberturas, veh�
 <p>
   <a href="proyectos/3CV2/SegurosAuto-ESCOM/propio/README.md#partial-3"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
   <a href="https://a7las-1.github.io/SEGUNDA_ENTREGA_PROYECTO/"><img src="https://img.shields.io/static/v1?label=&amp;message=Aplicaci%C3%B3n%20p%C3%BAblica%20%28GitHub%20Pages%29&amp;color=116466&amp;style=for-the-badge" alt="Aplicación pública (GitHub Pages)" loading="lazy"></a>
+  <a href="https://youtu.be/fSCwRJ1HeOA"><img src="https://img.shields.io/static/v1?label=&amp;message=Video%20de%20demostraci%C3%B3n&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Video de demostración" loading="lazy"></a>
 </p>
 
 <table>
@@ -3263,6 +3426,7 @@ Sistema de gestión de seguros de auto para clientes, pólizas, coberturas, veh�
 </tr>
 <tr>
 <td align="center" width="33%"><a href="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-3/03-cloudflared-tunnel.png"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-3/03-cloudflared-tunnel.png" width="260" alt="Terminal running cloudflared tunnel --url http://localhost:8000 establishing https://comparing-cheats-optimization-programme.trycloudflare.com with PASS connectivity pre-checks" loading="lazy"></a><br><sub>Terminal running cloudflared tunnel --url http://localhost:8000 establishing https://comparing-cheats-optimization-programme.trycloudflare.com with PASS connectivity pre-checks</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/equipo-seguros/propio/docs/img/parcial-3/06-adicionjoshua.png"><img src="proyectos/3CV2/equipo-seguros/propio/docs/img/parcial-3/06-adicionjoshua.png" width="260" alt="Aportación de Joshua a la aplicación" loading="lazy"></a><br><sub>Aportación de Joshua a la aplicación</sub></td>
 </tr>
 </table>
 
@@ -3276,7 +3440,13 @@ Almacén de datos en esquema estrella con los registros del Servicio Sismológic
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-01.png"><img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-01.png" width="260" alt="Result of an implemented improvement" loading="lazy"></a><br><sub>Result of an implemented improvement</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-01.png"><img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-01.png" width="260" alt="Improvement 01 - Staging validation gate" loading="lazy"></a><br><sub>Improvement 01 - Staging validation gate</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-02.png"><img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-02.png" width="260" alt="Improvement 02 - ETL batch lineage" loading="lazy"></a><br><sub>Improvement 02 - ETL batch lineage</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-03.png"><img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-03.png" width="260" alt="Improvement 03 - Referential integrity audit" loading="lazy"></a><br><sub>Improvement 03 - Referential integrity audit</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-04.png"><img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-04.png" width="260" alt="Improvement 04 - OLAP query optimization" loading="lazy"></a><br><sub>Improvement 04 - OLAP query optimization</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-05.png"><img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-05.png" width="260" alt="Improvement 05 - End-to-end verification" loading="lazy"></a><br><sub>Improvement 05 - End-to-end verification</sub></td>
 </tr>
 </table>
 
@@ -3535,6 +3705,7 @@ Observatorio en el navegador que compara secuencias sísmicas en cuatro catálog
   <a href="https://github.com/Zuzuuuu2729"><img src="https://img.shields.io/static/v1?label=&amp;message=Zuzuuuu2729&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Zuzuuuu2729" loading="lazy"></a>
   <a href="proyectos/3CV4/Semanal-Autos-Sismos/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/24"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2324&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #24" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/48"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2348&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #48" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · Semanal Autos
@@ -3648,6 +3819,7 @@ El equipo amplió el almacén de sismos con un cruce de catálogos del SSN y USG
   <a href="https://github.com/luisvillamo13"><img src="https://img.shields.io/static/v1?label=&amp;message=luisvillamo13&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="luisvillamo13" loading="lazy"></a>
   <a href="proyectos/3CV4/sistema-deportivo-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/39"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2339&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #39" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/47"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2347&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #47" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · ESCOM Deportes

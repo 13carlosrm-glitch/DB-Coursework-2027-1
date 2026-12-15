@@ -29,10 +29,10 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram | [![Title and authors of the original article](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Original article with title, authors, and DOI or source |
-| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Original repository and downloaded revision |
-| [![Complete relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Downloaded folder |
-| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Source, data, or schema in the repository or article |
+| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram | [![Title and authors of the original article](../SegurosAuto-ESCOM/principal/docs/img/parcial-1/01-articulo-original.png)](../SegurosAuto-ESCOM/principal/docs/img/parcial-1/01-articulo-original.png)<br>Original article with title, authors, and DOI or source |
+| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram | [![Original repository and revision](../SegurosAuto-ESCOM/principal/docs/img/parcial-1/02-repositorio-revision.png)](../SegurosAuto-ESCOM/principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Original repository and downloaded revision |
+| [![Complete relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Complete relational model | [![Downloaded local project folder](../SegurosAuto-ESCOM/principal/docs/img/parcial-1/03-carpeta-descargada.png)](../SegurosAuto-ESCOM/principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Downloaded folder |
+| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | [![Source, data, or schema](../SegurosAuto-ESCOM/principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](../SegurosAuto-ESCOM/principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Source, data, or schema in the repository or article |
 
 ## Partial 2
 
@@ -45,14 +45,14 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
-| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by JoshuaAvalos06](principal/docs/img/parcial-2/clon-JoshuaAvalos06.png)](principal/docs/img/parcial-2/clon-JoshuaAvalos06.png)<br>Clone on JoshuaAvalos06's PC |
-| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Repository cloned by A7LAS-1](principal/docs/img/parcial-2/clon-A7LAS-1.png)](principal/docs/img/parcial-2/clon-A7LAS-1.png)<br>Clone on A7LAS-1's PC |
-| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Repository cloned by l14mbr4v0](principal/docs/img/parcial-2/clon-l14mbr4v0.png)](principal/docs/img/parcial-2/clon-l14mbr4v0.png)<br>Clone on l14mbr4v0's PC |
-| | [![Relational algebra query 1](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query 1 and result |
-| | [![Relational algebra query 2](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png)<br>Relational algebra query 2 and result |
-| | [![Relational algebra query 3](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png)<br>Relational algebra query 3 and result |
-| | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Dimensional warehouse normalization analysis |
+| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](../SegurosAuto-ESCOM/principal/docs/img/parcial-2/01-articulo-actualizado.png)](../SegurosAuto-ESCOM/principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
+| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | ![Repository cloned by JoshuaAvalos06](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Clone on JoshuaAvalos06's PC |
+| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | ![Repository cloned by A7LAS-1](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Clone on A7LAS-1's PC |
+| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | ![Repository cloned by l14mbr4v0](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Clone on l14mbr4v0's PC |
+| | [![Relational algebra query 1](../SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-1.png)](../SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-1.png)<br>Relational algebra query 1 and result |
+| | [![Relational algebra query 2](../SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-2.png)](../SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-2.png)<br>Relational algebra query 2 and result |
+| | [![Relational algebra query 3](../SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-3.png)](../SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-3.png)<br>Relational algebra query 3 and result |
+| | [![Relational model or normalization analysis](../SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-local.png)](../SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-local.png)<br>Dimensional warehouse normalization analysis |
 
 ## Partial 3
 
@@ -73,7 +73,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](#demo-video)
+[![Original project demo video thumbnail](https://img.youtube.com/vi/fSCwRJ1HeOA/hqdefault.jpg)](#demo-video)
 
 *YouTube demo link will be updated upon final recording upload.*
 
@@ -92,7 +92,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](#demo-video-1)
+[![Assigned project demo video thumbnail](https://img.youtube.com/vi/fSCwRJ1HeOA/hqdefault.jpg)](#demo-video-1)
 
 *YouTube demo link will be updated upon final recording upload.*
 
@@ -100,8 +100,8 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Improvement 1: Staging validation gate](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Improvement 1 · Staging `CHECK` & orphan audit gate |
-| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful client & policy registration | [![Improvement 2: ETL batch lineage control](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Improvement 2 · Batch lineage (`etl_batch_control`) for M >= 4.0 vs 4.5 |
-| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Active records query result | |
-| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Claims & payment registration view | |
-| [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Domain & referential rule validation | |
+| ![Final public application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Public entry screen | [![Improvement 1: Staging validation gate](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Improvement 1 · Staging `CHECK` & orphan audit gate |
+| ![Registration in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Successful client & policy registration | [![Improvement 2: ETL batch lineage control](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Improvement 2 · Batch lineage (`etl_batch_control`) for M >= 4.0 vs 4.5 |
+| ![Query result in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Active records query result | |
+| ![Report in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Claims & payment registration view | |
+| ![Validation in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Domain & referential rule validation | |

@@ -16,7 +16,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Yair Tereso Ramirez | [@Yair07rm](https://github.com/yair07rm) | Relational schema transformation, DDL/DML scripts, relational algebra queries (Relax & PostgreSQL), and test validation |
 | Emiliano Moctezuma Pérez | [@emoctezumap](https://github.com/emoctezumap) | Technical documentation, APA 7 literature review (original and R3 manuscripts), functional testing, and portfolio integration |
 
-[Team pull request](<TEAM_PR_URL>). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
+[Team pull request](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/46). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
 ## Partial 1
 
@@ -29,10 +29,10 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| [![ER diagram](evidencias/ModeloER.png)](evidencias/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](evidencias/PrimerParfcial(1).png)](evidencias/PrimerParfcial(1).png)<br>Original article with title, authors, and DOI or source |
+| [![ER diagram](evidencias/ModeloER.png)](evidencias/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](evidencias/PrimerParfcial%281%29.png)](evidencias/PrimerParfcial%281%29.png)<br>Original article with title, authors, and DOI or source |
 | [![EER diagram](evidencias/ModeloEER.jpg)](evidencias/ModeloEER.jpg)<br>EER diagram | [![Original repository and revision](evidencias/PrimerParcial2.jpeg)](evidencias/PrimerParcial2.jpeg)<br>Original repository and downloaded revision |
-| [![Complete relational model](evidencias/ModeloRelacionalCompleto.png)](evidencias/ModeloRelacionalCompleto.png)<br>Complete relational model | [![Downloaded local project folder](evidencias/PrimerParcial(3).jpeg)](evidencias/PrimerParcial(3).jpeg)<br>Downloaded folder |
-| [![Public landing page](evidencias/landingPage.png)](evidencias/landingPage.png)<br>Public landing page | [![Source, data, or schema](evidencias/PrimerParcial(4).jpeg)](evidencias/PrimerParcial(4).jpeg)<br>Source, data, or schema in the repository or article |
+| [![Complete relational model](evidencias/ModeloRelacionalCompleto.png)](evidencias/ModeloRelacionalCompleto.png)<br>Complete relational model | [![Downloaded local project folder](evidencias/PrimerParcial%283%29.jpeg)](evidencias/PrimerParcial%283%29.jpeg)<br>Downloaded folder |
+| [![Public landing page](evidencias/landingPage.png)](evidencias/landingPage.png)<br>Public landing page | [![Source, data, or schema](evidencias/PrimerParcial%284%29.jpeg)](evidencias/PrimerParcial%284%29.jpeg)<br>Source, data, or schema in the repository or article |
 
 ## Partial 2
 
@@ -61,16 +61,13 @@ PoliMercado is a full-stack student marketplace web application built for the 26
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/giovaniscoo/polimercado"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://giovaniscoo.github.io/polimercado/"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
-  <a href="<ORIGINAL_YOUTUBE_URL>"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](https://github.com/giovaniscoo/polimercado/commits/main) · [GitHub Pages](https://giovaniscoo.github.io/polimercado/)
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](<ORIGINAL_YOUTUBE_URL>)
-
-[Watch the original project demo on YouTube](<ORIGINAL_YOUTUBE_URL>)
+![Video not submitted](https://img.shields.io/static/v1?label=&message=Video%20not%20submitted&color=6E7781&style=for-the-badge)
 
 ### Assigned project · Seismic Data Visualization System
 
@@ -80,14 +77,13 @@ The assigned project implements a containerized PostgreSQL Data Warehouse based 
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/giovaniscoo/Seismic-Data-Visualization-System"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://github.com/giovaniscoo/Seismic-Data-Visualization-System#readme"><img alt="Open the assigned project documentation" src="https://img.shields.io/badge/Repository%20Docs-116466?style=for-the-badge"></a>
-  <a href="<ASSIGNED_YOUTUBE_URL>"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](https://github.com/giovaniscoo/Seismic-Data-Visualization-System/commits/main)
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://www.youtube.com/watch?v=HOmBKGRZy5k)
+[![Assigned project demo video thumbnail](https://img.youtube.com/vi/HOmBKGRZy5k/hqdefault.jpg)](https://www.youtube.com/watch?v=HOmBKGRZy5k)
 
 [Watch the assigned project demo on YouTube](https://youtu.be/H-3kx6mvEEE)
 
