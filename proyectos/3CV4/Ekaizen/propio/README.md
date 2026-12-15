@@ -83,12 +83,38 @@
 | [Relational model or normalization](../propio/docs/img/parcial-2/algebra_relacional.png) | Project schema or analysis of the normal forms |
 
 Include one clone screenshot per team member and screenshots of the relational algebra queries and their results.
+### Aportaciones extras
+## Data Loading and Implementation
 
+To populate the *Municipal Public Works* Data Warehouse, I designed and implemented an automated loading pipeline in **Python**. Because no ready-to-use public dataset existed for this case study, I used the official portals of **Obra Pública Abierta (SHCP)** (Open Public Works) and the **Sistema de Recursos Federales Transferidos (SRFT)** (Federal Transferred Resources System), along with their data dictionaries, as references to define the variable structure, the catalogs, and realistic data ranges before generating the records.
+
+### Methodology and implementation steps:
+
+1. **Domain mapping and synthetic data design:**
+   * I analyzed the Data Warehouse's relational/dimensional schema and the official data dictionaries to identify the required entities, their data types, primary keys, foreign keys, and business rules.
+   * I implemented Python generator functions that build coherent synthetic records (catalogs, public works projects, amounts, dates, and relationships between entities), making sure the data made analytical sense for validating the project's queries and metrics.
+
+2. **Secure connection configuration:**
+   * I separated the access configuration from the program logic by using **environment variables** (for example, loaded from a local `.env` file excluded through `.gitignore`).
+   * This way, the database engine credentials, host, port, and database name are injected at runtime without exposing passwords or sensitive data in the GitHub repository.
+
+3. **Topological load ordering (referential integrity):**
+   * I structured the execution flow to strictly follow the model's dependency hierarchy: first the **parent tables / dimensions / catalogs** are populated, and once their identifiers are confirmed, the **child tables / fact tables** are loaded.
+   * This order avoids `FOREIGN KEY` conflicts and guarantees consistency across all entities from the start.
+
+4. **Bulk loading and transaction handling:**
+   * Instead of running individual row-by-row inserts, I grouped the records to perform **bulk loads**, reducing network latency and significantly speeding up the population time.
+   * I wrapped the whole process in a **single atomic transaction** (all-or-nothing): if any validation, data type, or constraint exception occurs during the process, an automatic `ROLLBACK` leaves the database untouched and prevents partial or corrupted loads. Only when all stages finish successfully is the transaction confirmed with `COMMIT`.
+
+5. **Idempotency and result verification:**
+   * I designed the script to be **repeatable** during the development and testing phases, allowing the load to be cleaned or re-run in a controlled way without creating inconsistent duplicates.
+   * When execution finishes, the program queries and prints the **row count** for each affected table to the console, enabling immediate auditing of the inserted records.
 ## Partial 3
 
 - **Implementation.** Build on the proposals from Partial 2. For each improvement, link the issue, the pull request or commit that implements it, and the evidence used to verify the change.
 - **Verification.** Use comparable data and criteria. Record the steps and results before and after the change. Link the scripts and any configuration adjustments needed to reproduce the results.
-- **Final models.** If the design changed, link both the [editable](https://github.com/Xavxd/eKaizen/blob/main/docs/eer_proyecto_propio-1.png) and [exported](https://github.com/Xavxd/eKaizen/blob/main/docs/eer_proyecto_propio-1.pdf) versions of the final EER and relational models. Explain how they map to the [implemented schema](https://github.com/Xavxd/eKaizen/blob/main/README.md).
+- **Final models.** If the design changed, link both the [editable](https://www.figma.com/design/dkmJCSqanfFfssOy4xwwuh/eer_proyecto_propio?node-id=4014-441&t=x37fLcEZ0iCjOzHH-1) and [exported](https://github.com/Xavxd/eKaizen/blob/main/docs/eer_proyecto_propio-1.pdf)
+[editable](https://www.figma.com/design/BwBdOap3Cgy6yMKsVQJygY/Modelo_Relacional_Proyecto_Propio?node-id=14-80&t=eYT1G9sHfRn3x088-1) and [exported](../propio/docs/img/parcial-3/relacional_propio.pdf) versions of the final EER and relational models. Explain how they map to the [implemented schema](https://github.com/Xavxd/eKaizen/blob/main/README.md).
 - **Demo.** Link the [submitted revision](https://github.com/Xavxd/eKaizen), the [complete project demo on YouTube](https://youtu.be/A8mDS2NndLQ), that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
 
 ### Evidence for Partial 3
