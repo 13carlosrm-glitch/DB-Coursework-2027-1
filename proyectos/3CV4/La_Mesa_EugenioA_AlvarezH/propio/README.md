@@ -57,14 +57,14 @@ The submitted reservation should appear in the query results with the correspond
   
   The employee specialization is represented through the `empleados` table and the subtype tables `chef`, `mesero` and `administrador`. Each subtype uses `id_empleado` as both its primary key and a foreign key to `empleados`. The database structure represents these subtype relationships, but does not enforce total participation or disjointness between the subtypes.
 
-  - [ER diagram](ER_DIAGRAM_URL)
-  - [EER diagram](EER_DIAGRAM_URL)
-  - [Complete relational model](P1_RELATIONAL_MODEL_URL)
-  - [Editable diagrams in DBML format](EDITABLE_MODELS_URL)
-  - [Schema script](P1_SCHEMA_URL)
+  - [ER diagram](https://github.com/Borshe10/Proyecto-la-mesa/tree/main/Practica-1.--Modelado-Entidad-Relacion)
+  - [EER diagram](https://github.com/Borshe10/Proyecto-la-mesa/tree/main/Pr-ctica-2--Modelo-Entidad-Relaci-n-Extendido)
+  - [Complete relational model](https://github.com/Borshe10/Proyecto-la-mesa/tree/main/Practica-3.--Transformacion)
+  - [Editable diagrams in DBML format](https://github.com/Borshe10/Proyecto-la-mesa/tree/main)
+  - [Schema script](https://github.com/Borshe10/Proyecto-la-mesa/tree/main)
 
-- **Published landing page.** [Landing page on GitHub Pages](P1_LANDING_URL). If the project was not published through GitHub Pages, indicate that the landing page is available through the Netlify deployment instead.
-- **Submitted revision.** [Source tree at the revision submitted for this partial](P1_SOURCE_TREE_URL).
+- **Published landing page.** [Landing page on GitHub Pages](https://chimerical-unicorn-dbf174.netlify.app/). If the project was not published through GitHub Pages, indicate that the landing page is available through the Netlify deployment instead.
+- **Submitted revision.** [Source tree at the revision submitted for this partial](https://github.com/Borshe10/Proyecto-la-mesa/tree/main).
 
 ### Evidence for Partial 1
 
