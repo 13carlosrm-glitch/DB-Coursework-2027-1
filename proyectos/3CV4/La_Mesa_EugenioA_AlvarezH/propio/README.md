@@ -14,7 +14,7 @@
   6. Open the public application and test the reservation, orders and administration sections with the corresponding credentials.
 - **Prerequisites.** A Supabase project with PostgreSQL, a web browser and a Netlify account. The application uses the Supabase JavaScript client to communicate with the database.
 - **Sample configuration.** `js/config.example.js` (create this file with placeholders, without real credentials).
-- **Submitted revision.** [Source tree at the submitted commit or tag](ORIGINAL_SOURCE_TREE_URL).
+- **Submitted revision.** [Source tree at the submitted commit or tag](https://github.com/EugenioArr/EA_Ari_Sebastian_proyecto_BD/tree/entrega/proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/LaMesa_Supabase).
 - **Public demo.** [Public application on Netlify](https://chimerical-unicorn-dbf174.netlify.app/). The application provides access to the restaurant's reservation, orders and administration modules. GitHub Pages is not used for this deployment.
 - **Database verification.** Register a test reservation through the public application. Then open the Supabase SQL Editor and execute:
 
@@ -89,9 +89,9 @@ The submitted reservation should appear in the query results with the correspond
   Netlify hosts the application files. Supabase hosts the database and provides the API used by the frontend. The application does not require a locally hosted database or port forwarding.
 
 - **Schema.** The database contains tables for customers, customer telephone numbers, employees, chefs, waiters, administrators, dishes, chef-dish assignments, tables, reservations, orders and order details.
-  - [Updated relational diagram](P2_RELATIONAL_DIAGRAM_URL)
-  - [Schema and migration scripts](P2_MIGRATIONS_URL)
-  - [Normalization and referential integrity evidence](P2_DESIGN_EVIDENCE_URL)
+  - [Updated relational diagram](https://github.com/EugenioArr/EA_Ari_Sebastian_proyecto_BD/blob/entrega/proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/02-eer.png)
+  - [Schema and migration scripts](https://github.com/EugenioArr/EA_Ari_Sebastian_proyecto_BD/tree/entrega/proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/LaMesa_Supabase)
+  - [Normalization and referential integrity evidence](https://github.com/EugenioArr/EA_Ari_Sebastian_proyecto_BD/tree/entrega/proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/LaMesa_Supabase)
 
 - **Verification.** The following query retrieves reservations and their corresponding customer names:
 
@@ -121,16 +121,15 @@ Attach the [architecture diagram](docs/img/parcial-2/05-arquitectura.png) separa
 
 - **Finished application.** [Final public application](https://chimerical-unicorn-dbf174.netlify.app/) and [submitted source tree](ORIGINAL_SOURCE_TREE_URL). The system centralizes restaurant operations, including reservations, orders, table management, dishes, customers and employees.
 - **Reproduction.** The database can be recreated using the SQL schema script. The application can then be configured with the Supabase project URL and public key and deployed through Netlify.
-  - [Final schema and scripts](FINAL_SCHEMA_URL)
+  - [Final schema and scripts](https://github.com/EugenioArr/EA_Ari_Sebastian_proyecto_BD/tree/entrega/proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/LaMesa_Supabase)
   - [Applicable queries and tests](https://github.com/Borshe10/Proyecto-la-mesa/tree/main/P9-12)
-  - [Automated checks](CHECKS_URL)
 
   To reproduce a valid reservation, register a customer and submit a reservation with an available table and valid date and time. To verify the result, execute the reservation SELECT query from Partial 2. For an invalid operation, test a reservation that violates one of the application's validation rules and document the result.
 
 - **Final models.** If the model changed during development, include both its editable and exported versions:
-  - [Final editable EER and relational models](FINAL_EDITABLE_MODELS_URL)
-  - [Final exported EER and relational models](FINAL_EXPORTED_MODELS_URL)
-  - [Implemented database schema](FINAL_SCHEMA_URL)
+  - [Final editable EER and relational models](https://github.com/EugenioArr/EA_Ari_Sebastian_proyecto_BD/tree/entrega/proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/modelos)
+  - [Final exported EER and relational models](https://github.com/EugenioArr/EA_Ari_Sebastian_proyecto_BD/tree/entrega/proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/modelos)
+  - [Implemented database schema](https://github.com/EugenioArr/EA_Ari_Sebastian_proyecto_BD/tree/entrega/proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/modelos)
 
 - **Demo.** [Complete project demo on YouTube](https://www.youtube.com/watch?v=4_AqvtXyFQg). Aim for a video of up to 15 minutes. If one video covers both projects, link to the timestamp where La Mesa's demonstration begins.
 - 
