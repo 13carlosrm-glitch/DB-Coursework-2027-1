@@ -34,10 +34,10 @@ python -m http.server 8000   # from the repository root; open http://localhost:8
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Original article](docs/img/parcial-1/articulo-original.png) | Title, authors, and DOI if available, or the publication source |
-| [Original repository and revision](docs/img/parcial-1/repositorio-antiguo.png) | Project location and the commit or tag downloaded |
-| [Downloaded folder](docs/img/parcial-1/repositorio-descargado.png) | Project files on the computer |
-| [Source, data, or schema](docs/img/parcial-1/consulta-bdconectada.png) | Where the repository or article shows or describes the data and database |
+| [<img src="docs/img/parcial-1/articulo-original.png" alt="Original article" width="360">](docs/img/parcial-1/articulo-original.png)<br>Original article | Title, authors, and DOI if available, or the publication source |
+| [<img src="docs/img/parcial-1/repositorio-antiguo.png" alt="Original repository and revision" width="360">](docs/img/parcial-1/repositorio-antiguo.png)<br>Original repository and revision | Project location and the commit or tag downloaded |
+| [<img src="docs/img/parcial-1/repositorio-descargado.png" alt="Downloaded folder" width="360">](docs/img/parcial-1/repositorio-descargado.png)<br>Downloaded folder | Project files on the computer |
+| [<img src="docs/img/parcial-1/consulta-bdconectada.png" alt="Source, data, or schema" width="360">](docs/img/parcial-1/consulta-bdconectada.png)<br>Source, data, or schema | Where the repository or article shows or describes the data and database |
 
 ## Partial 2
 
@@ -53,9 +53,9 @@ python -m http.server 8000   # from the repository root; open http://localhost:8
 | 1 | How many consumption measurements exist? | `γ count(id_fact) → registros (fact_consumo_agua)` | γ (aggregation) | `SELECT COUNT(*) AS registros FROM fact_consumo_agua;` | 70,886 |
 | 2 | What development levels exist? | `π id_indice_des, indice_des (dim_indice_des)` | π (projection) | `SELECT * FROM dim_indice_des;` | 4 rows: ALTO, BAJO, MEDIO, POPULAR |
 | 3 | How do water and climate vary by bimester? | `AB ⋈ CB`, with `AB = γ anio,bimestre; sum(consumo_total)→total_agua (A)` and `CB = γ anio,bimestre; avg, sum (extender(C))`, where `A` and `C` join each fact table with `dim_tiempo` | ⋈ (join) over two γ branches | [`03.sql`](https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos/blob/bde0e88e2b44e0a74b0c86c1dafe807b124f31c3/practica%206_8/consultas/agua/03.sql) | 3 rows (2019, bimesters 1–3); e.g. 2019-1: 37,663,466.692 total water, 15.5 mean temperature |
-| 4 | Which ALTO neighborhoods had a billed consumption above 30,000 m³ in bimester 2 of 2019? | `π alcaldia, colonia, consumo_total (σ anio = 2019 ∧ bimestre = 2 ∧ indice_des = 'ALTO' ∧ consumo_total > 30000 (((fact_consumo_agua ⨝ dim_tiempo) ⨝ dim_ubicacion) ⨝ dim_indice_des))` | σ (selection) over three joins | [`04.sql`](docs/consulta-04/README.md) | 15 rows ([details](docs/consulta-04/README.md)) |
+| 4 | Which ALTO neighborhoods had a billed consumption above 30,000 m³ in bimester 2 of 2019? | `π alcaldia, colonia, consumo_total (σ anio = 2019 ∧ bimestre = 2 ∧ indice_des = 'ALTO' ∧ consumo_total > 30000 (((fact_consumo_agua ⨝ dim_tiempo) ⨝ dim_ubicacion) ⨝ dim_indice_des))` | σ (selection) over three joins | SQL file pending | 15 rows |
 
-  Operator trees: [`almacen-y-formas-normales.md`](https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos/blob/bde0e88e2b44e0a74b0c86c1dafe807b124f31c3/practica%206_8/almacen-y-formas-normales.md). Query 4 was added to cover selection: it uses σ, π and joins, and its RelaX and SQL results match ([documentation](docs/consulta-04/README.md)).
+  Operator trees: [`almacen-y-formas-normales.md`](https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos/blob/bde0e88e2b44e0a74b0c86c1dafe807b124f31c3/practica%206_8/almacen-y-formas-normales.md). Query 4 was added to cover selection: it uses σ, π and joins, and its RelaX and SQL results match.
 - **Relational model or normalization.** [`almacen-y-formas-normales.md`](https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos/blob/bde0e88e2b44e0a74b0c86c1dafe807b124f31c3/practica%206_8/almacen-y-formas-normales.md): `dim_tiempo` is in 2FN (`mes → bimestre` is kept on purpose for filtering and grouping); `dim_ubicacion` is in BCNF under the ETL's territorial identity (the natural pair alcaldía and colonia has no UNIQUE in the DDL); `dim_indice_des` is in BCNF; `dim_ubicacion_adyacencia` is in BCNF for the directed pair, and its distance is materialized and must be regenerated if centroids move. Source for the warehouse: [`Data_Warehouse_static` at `b9366f0`](https://github.com/gabrielhuav/Data_Warehouse_static/tree/b9366f0014b5bfc401b927f318daaab6f4bc2163/warehouse). The schema was also loaded with a [repeatable script](https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos/blob/bde0e88e2b44e0a74b0c86c1dafe807b124f31c3/practica4/proyecto-asignado/carga-agua.md) (181 time rows, 1,553 locations, 70,886 consumption facts; 216 of 71,102 source rows rejected for empty colonia and alcaldía).
 - **Proposed improvements.** Proposals are summarized below. Issues for the implemented improvements: [#2](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/2), [#3](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/3), [#4](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/4).
 
@@ -72,12 +72,12 @@ Status: proposal 2 was implemented as improvement 1 and proposal 4 as improvemen
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Updated article](docs/img/parcial-2/manuscrito-actualizado.png) | Identity and version of the manuscript used |
-| [Repository cloned by AngelaItzelRoldan](docs/img/parcial-2/angelica-clon.jpeg) | Repository cloned on this team member's own computer |
-| [Repository cloned by ValeAR1](docs/img/parcial-2/valeria-clon.png) | Repository cloned on Valeria's computer |
-| TODO: clone screenshot from DaichiMercer | Repository cloned on David's computer |
-| [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | Executed expression and its result |
-| [Relational model or normalization](docs/img/parcial-2/modelo-normalizacion.png) | Project schema or analysis of the normal forms |
+| [<img src="docs/img/parcial-2/manuscrito-actualizado.png" alt="Updated article" width="360">](docs/img/parcial-2/manuscrito-actualizado.png)<br>Updated article | Identity and version of the manuscript used |
+| [<img src="docs/img/parcial-2/angelica-clon.jpeg" alt="Repository cloned by AngelaItzelRoldan" width="360">](docs/img/parcial-2/angelica-clon.jpeg)<br>Repository cloned by AngelaItzelRoldan | Repository cloned on this team member's own computer |
+| [<img src="docs/img/parcial-2/valeria-clon.png" alt="Repository cloned by ValeAR1" width="360">](docs/img/parcial-2/valeria-clon.png)<br>Repository cloned by ValeAR1 | Repository cloned on Valeria's computer |
+| [<img src="docs/img/parcial-2/clon-DaichiMercer.png" alt="Repository cloned by DaichiMercer" width="360">](docs/img/parcial-2/clon-DaichiMercer.png)<br>Repository cloned by DaichiMercer | Repository cloned on David's computer |
+| [<img src="docs/img/parcial-2/consulta-01.png" alt="Relational algebra query and result" width="360">](docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result | Executed expression and its result |
+| [<img src="docs/img/parcial-2/modelo-normalizacion.png" alt="Relational model or normalization" width="360">](docs/img/parcial-2/modelo-normalizacion.png)<br>Relational model or normalization | Project schema or analysis of the normal forms |
 
 Queries: [1](docs/img/parcial-2/consulta-01.png), [2](docs/img/parcial-2/consulta-02.png), [3](docs/img/parcial-2/consulta-03.png).
 
@@ -86,7 +86,7 @@ Queries: [1](docs/img/parcial-2/consulta-01.png), [2](docs/img/parcial-2/consult
 - **Implementation.** Three improvements to the query interface of the fork [`ValeAR1/Data_Warehouse_IJCOPI`](https://github.com/ValeAR1/Data_Warehouse_IJCOPI), merged in [pull request #1](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/pull/1) (`mejoras-finales`), merge commit [`6659d7f`](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/commit/6659d7f0b1b11db877a5aada318994e96549da29). Files changed: `panel.html`, `mapa.html`, `ijcopi/mapa-zm.html`, `ijcopi/mapa-zm.js`, `ijcopi/atipicos.html`, `ijcopi/atipicos.js`, `ijcopi/atipicos.css`, `ijcopi/zm.css`, `assets/i18n.js`. Issues: [#2](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/2), [#3](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/3), [#4](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/issues/4). No schema changes were needed.
 - **Verification.** Screenshots of the interface before and after each change are below. Reproducible SQL for the checks is in [`docs/verificacion-mejoras.sql`](docs/verificacion-mejoras.sql). The warehouse loads with the steps in *Run and verify*.
 - **Final models.** Unchanged: no new entities, tables or columns.
-- **Demo.** [Submitted revision](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/tree/6659d7f0b1b11db877a5aada318994e96549da29); Demo video: [Watch on YouTube](https://youtu.be/Csw7lIiGwYI). **TODO:** assigned-project start time and team’s published demo URL (if available). Analytical queries: [query 4](docs/consulta-04/README.md).
+- **Demo.** [Submitted revision](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/tree/6659d7f0b1b11db877a5aada318994e96549da29); Demo video: [Watch on YouTube](https://youtu.be/Csw7lIiGwYI). **TODO:** assigned-project start time and team’s published demo URL (if available).
 
 #### Improvement 1 · Consumption history per neighborhood
 The user selects a neighborhood and sees its consumption in chronological order, as a chart and a table.
@@ -133,7 +133,6 @@ Generative AI disclosure: Claude (Anthropic) and ChatGPT (OpenAI) were used to d
 
 ## Not included yet
 
-- A clone screenshot from David García (`docs/img/parcial-2/clon-DaichiMercer.png`).
 - The team should verify the actual query 4 RelaX/SQL results and add its screenshots.
 - Confirm video timestamps, proposal authors/implementation responsibilities, and applicable Practice 12/extra work.
 
