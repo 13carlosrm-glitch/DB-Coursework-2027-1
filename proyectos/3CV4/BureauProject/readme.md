@@ -46,13 +46,13 @@ Team pull requests: [#11](https://github.com/gabrielhuav/DB-Coursework-2027-1/pu
 
 ### Gallery · Partial 2
 
+
 <table>
-<tr><th>Original project · 4 captures</th><th>Assigned project · 5 captures</th></tr>
-<tr><td align="center" width="50%"><img src="docs/img/propio_web_inicio.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_csv.png" width="260" alt="Improvement: CSV export" loading="lazy"><br><sub>Improvement: CSV export</sub></td></tr>
-<tr><td align="center" width="50%"><img src="docs/img/propio_web_registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_vista.png" width="260" alt="Improvement: database view" loading="lazy"><br><sub>Improvement: database view</sub></td></tr>
-<tr><td align="center" width="50%"><img src="docs/img/propio_databse.png" width="260" alt="Backend-to-DBMS connection" loading="lazy"><br><sub>Backend-to-DBMS connection</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_filtro.png" width="260" alt="Improvement: filters" loading="lazy"><br><sub>Improvement: filters</sub></td></tr>
-<tr><td align="center" width="50%"><img src="docs/img/propio_select_database.png" width="260" alt="SELECT query for the same record" loading="lazy"><br><sub>SELECT query for the same record</sub></td><td align="center" width="50%"><img src="docs/img/implementacion_retrasos.png" width="260" alt="Improvement: delay analysis" loading="lazy"><br><sub>Improvement: delay analysis</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="docs/img/asignado_web_implementaciones.png" width="260" alt="Improvements in the web dashboard" loading="lazy"><br><sub>Improvements in the web dashboard</sub></td></tr>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 4 captures</th></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_inicio.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center" width="50%"><img src="docs/img/asignado_relacional.png" width="260" alt="Relational model of the warehouse" loading="lazy"><br><sub>Relational model of the warehouse</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td align="center" width="50%"><img src="docs/img/query1.jpeg" width="260" alt="Relational algebra query 1 with result" loading="lazy"><br><sub>Query 1</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_databse.png" width="260" alt="Backend-to-DBMS connection" loading="lazy"><br><sub>Backend-to-DBMS connection</sub></td><td align="center" width="50%"><img src="docs/img/query2.jpeg" width="260" alt="Relational algebra query 2 with result" loading="lazy"><br><sub>Query 2</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_select_database.png" width="260" alt="SELECT query for the same record" loading="lazy"><br><sub>SELECT query for the same record</sub></td><td align="center" width="50%"><img src="docs/img/query3.jpeg" width="260" alt="Relational algebra query 3 with result" loading="lazy"><br><sub>Query 3</sub></td></tr>
 </table>
 
 ## Partial 3
