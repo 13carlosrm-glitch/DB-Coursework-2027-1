@@ -34,6 +34,27 @@
 | [Semanal Autos](propio/README.md#parcial-1) | Cuatro vistas del diseño, transformación a tablas, restricciones y página pública. |
 | [Sismos](principal/README.md#parcial-1) | Artículo de AZCATL, revisión original, archivos descargados y esquema del almacén. |
 
+**Semanal Autos · 4 capturas**
+
+| [![ER original de la renta semanal](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png) | [![EER de la práctica 2](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png) |
+| --- | --- |
+| ER original de la renta semanal | EER de la práctica 2 |
+
+| [![Modelo relacional del primer parcial](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png) | [![Página de presentación en GitHub Pages](propio/docs/img/parcial-1/04-landing-publica.jpg)](propio/docs/img/parcial-1/04-landing-publica.jpg) |
+| --- | --- |
+| Modelo relacional del primer parcial | Página de presentación en GitHub Pages |
+
+
+**Sismos · 4 capturas**
+
+| [![Página de AZCATL con título, autores y DOI](principal/docs/img/parcial-1/01-articulo-original.jpg)](principal/docs/img/parcial-1/01-articulo-original.jpg) | [![Repositorio original del mapa en la revisión 8569667](principal/docs/img/parcial-1/02-repositorio-revision.jpg)](principal/docs/img/parcial-1/02-repositorio-revision.jpg) |
+| --- | --- |
+| Página de AZCATL con título, autores y DOI | Repositorio original del mapa en la revisión 8569667 |
+
+| [![Carpeta local de la descarga parcial de revisión](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png) | [![DDL de las cuatro dimensiones y la tabla de hechos](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png) |
+| --- | --- |
+| Carpeta local de la descarga parcial de revisión | DDL de las cuatro dimensiones y la tabla de hechos |
+
 [Presentación del primer parcial](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/561333f96fb610c0465d79973fed89e3e1a94e6b/exposicion/presentacion-del-proyecto.pdf) · [Fichas de lectura](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/561333f96fb610c0465d79973fed89e3e1a94e6b/exposicion/fichas-articulos.md) · [Código de la portada actualizada](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/0b43d2bb0ecef13d06dfe750626e1ce5e6f8c9bb/index.html)
 
 ## Parcial 2
@@ -43,12 +64,60 @@
 | [Semanal Autos](propio/README.md#parcial-2) | Alta de cliente, consulta de verificación, [arquitectura](propio/docs/arquitectura.png) y comparación de SQL con RelaX. |
 | [Sismos](principal/README.md#parcial-2) | Manuscrito R3, consultas, resultados de SQLite y RelaX, modelo de datos y propuestas de mejora. |
 
+**Semanal Autos · 4 capturas**
+
+| [![Inicio de la aplicación en Render](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png) | [![Respuesta del alta con el código de cliente](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png) |
+| --- | --- |
+| Inicio de la aplicación en Render | Respuesta del alta con el código de cliente |
+
+| [![Catálogo consultado desde PostgreSQL](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png) | [![Consulta de pgAdmin por correo de prueba](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png) |
+| --- | --- |
+| Catálogo consultado desde PostgreSQL | Consulta de pgAdmin por correo de prueba |
+
+
+**Sismos · 6 capturas**
+
+| [![Título y autores del manuscrito R3](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png) | [![Modelo de SQLite en el explorador de consultas](principal/docs/img/parcial-2/modelo-actual.png)](principal/docs/img/parcial-2/modelo-actual.png) |
+| --- | --- |
+| Título y autores del manuscrito R3 | Modelo de SQLite en el explorador de consultas |
+
+| [![Clon del observatorio en la computadora de Daniel](principal/docs/img/parcial-2/clon-Danonnninoooo.png)](principal/docs/img/parcial-2/clon-Danonnninoooo.png) | [![Selección y proyección ejecutadas en RelaX](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png) |
+| --- | --- |
+| Clon del observatorio en la computadora de Daniel | Selección y proyección ejecutadas en RelaX |
+
+| [![Reunión con catálogos en RelaX](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png) | [![Agrupación anual en RelaX](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png) |
+| --- | --- |
+| Reunión con catálogos en RelaX | Agrupación anual en RelaX |
+
+El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath.
+
 ## Parcial 3
 
 | Proyecto | Evidencias |
 | --- | --- |
 | [Semanal Autos](propio/README.md#parcial-3) | Procedimientos, transacciones, pruebas de integración y [modelo actualizado](propio/docs/modelo-fisico.png). |
 | [Sismos](principal/README.md#parcial-3) | Contraste del mapa con PostgreSQL y [dos mejoras locales para R3](principal/mejoras/README.md). |
+
+**Semanal Autos · 5 capturas**
+
+| [![Portada de Autos con el dominio público](propio/docs/img/parcial-3/01-acceso.png)](propio/docs/img/parcial-3/01-acceso.png) | [![Confirmación del alta del cliente 6](propio/docs/img/parcial-3/02-alta.png)](propio/docs/img/parcial-3/02-alta.png) |
+| --- | --- |
+| Portada de Autos con el dominio público | Confirmación del alta del cliente 6 |
+
+| [![Respuesta JSON del cliente 6](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png) | [![Cinco Nissan sin contrato vigente](propio/docs/img/parcial-3/04-catalogo.png)](propio/docs/img/parcial-3/04-catalogo.png) |
+| --- | --- |
+| Respuesta JSON del cliente 6 | Cinco Nissan sin contrato vigente |
+
+| [![Rechazo del registro repetido](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png) |
+| --- |
+| Rechazo del registro repetido |
+
+
+**Sismos · 2 capturas**
+
+| [![Informe ejecutado de revisión por distancia y estado](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png) | [![Informe de cobertura, exclusiones y acuerdos](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png) |
+| --- | --- |
+| Informe ejecutado de revisión por distancia y estado | Informe de cobertura, exclusiones y acuerdos |
 
 [Repositorio de prácticas](https://github.com/Danonnninoooo/practica-1-bases-de-datos/tree/561333f96fb610c0465d79973fed89e3e1a94e6b) · [Pruebas de integración](https://github.com/Danonnninoooo/practica-1-bases-de-datos/actions/runs/49226724559) · [Instrucciones del curso](https://github.com/gabrielhuav/DB-Coursework-2027-1/blob/main/PROJECT_3.md)
 
