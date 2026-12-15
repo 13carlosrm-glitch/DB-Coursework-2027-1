@@ -91,7 +91,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
+| [![Final public application](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | 
 | [![Registration in the final application](../Ekaizen/propio/docs/img/parcial-1/login_propio.png)](../Ekaizen/propio/docs/img/parcial-1/login_propio.png)<br>Successful registration | |
 | [![Query result in the final application](../Ekaizen/propio/docs/img/parcial-2/select_prueba.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
 | [![Report in the final application](../Ekaizen/propio/docs/img/parcial-3/registro_propio.png)](../Ekaizen/propio/docs/img/parcial-3/registro_propio.png)<br>Report | |
