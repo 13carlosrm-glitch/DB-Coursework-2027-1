@@ -72,7 +72,7 @@ The team designed the database structure, developed the relational model, implem
   <a href="https://youtu.be/4_AqvtXyFQg"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
 
-[GitHub Pages](ORIGINAL_PAGES_URL)
+[Original page](https://chimerical-unicorn-dbf174.netlify.app/)
 
 #### Demo video
 
@@ -94,7 +94,7 @@ The team documented the original project, analyzed its relational structure, dev
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="ASSIGNED_SOURCE_TREE_URL"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&logo=github"></a>
   <a href="ASSIGNED_PAGES_URL"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
-  <a href="ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
+  <a href="https://youtu.be/dpOcX7hT5RU"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
 
 [Team contributions](https://github.com/Borshe10/Proyecto-la-mesa/tree/main/P9-12)
