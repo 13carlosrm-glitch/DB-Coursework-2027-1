@@ -1,58 +1,107 @@
-# Query 4 · Selection over the water warehouse
+# Database projects · FARMACONTROL
 
-**Question.** Which neighborhood records of development level ALTO had a billed consumption above 30,000 m³ in bimester 2 of 2019?
+Semester 2027-1 · 3CV2 · IPN · ESCOM
 
-**Relational algebra** (RelaX syntax, file [`04-algebra.txt`](04-algebra.txt)):
+<p align="center">
+  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
+</p>
 
-```text
-π alcaldia, colonia, consumo_total (σ anio = 2019 and bimestre = 2 and indice_des = 'ALTO' and consumo_total > 30000 (((fact_consumo_agua ⨝ dim_tiempo) ⨝ dim_ubicacion) ⨝ dim_indice_des))
-```
 
-**Operator tree.** Root operator: π. Core operator: σ over three natural joins that follow the star schema (the fact table joins its three dimensions).
+Format reference: [Android coursework repository](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1) · [Project README example](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1/blob/main/plantillas/README_PROYECTO.md)
 
-```mermaid
-flowchart TD
-  P["π alcaldia, colonia, consumo_total"] --> S["σ anio=2019 ∧ bimestre=2 ∧ indice_des='ALTO' ∧ consumo_total>30000"]
-  S --> J3["⨝ (id_indice_des)"]
-  J3 --> J2["⨝ (id_ubicacion)"]
-  J3 --> D["dim_indice_des"]
-  J2 --> J1["⨝ (id_tiempo)"]
-  J2 --> U["dim_ubicacion"]
-  J1 --> F["fact_consumo_agua"]
-  J1 --> T["dim_tiempo"]
-```
+| Team member | GitHub | Contribution |
+| --- | --- | --- |
+| Valeria Altamirano | [@ValeAR1](https://github.com/ValeAR1) | Assigned-project setup and queries 17–19 |
+| David García | [@DaichiMercer](https://github.com/DaichiMercer) | Queries 14–16 |
+| Angela Roldán | [@AngelaItzelRoldan](https://github.com/AngelaItzelRoldan) | Queries 20–22 |
 
-**SQL** ([`04.sql`](04.sql)). `DISTINCT` matches the set semantics of relational algebra.
+Original team pull request: [#28](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/28). Each team member submits the applicable PR URL in Classroom. **Correction PR: TODO if required by the instructor.**
 
-```sql
-SELECT DISTINCT u.alcaldia, u.colonia, f.consumo_total
-FROM fact_consumo_agua f
-JOIN dim_tiempo t ON f.id_tiempo = t.id_tiempo
-JOIN dim_ubicacion u ON f.id_ubicacion = u.id_ubicacion
-JOIN dim_indice_des d ON f.id_indice_des = d.id_indice_des
-WHERE t.anio = 2019 AND t.bimestre = 2
-  AND d.indice_des = 'ALTO' AND f.consumo_total > 30000
-ORDER BY f.consumo_total DESC;
-```
+## Partial 1
 
-**Result** ([`04-sql.csv`](04-sql.csv)): 15 rows.
+| Project | Evidence |
+| --- | --- |
+| [Original project · FARMACONTROL](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Water consumption in Mexico City (Data Warehouse IJCOPI)](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
 
-| # | alcaldia | colonia | consumo_total (m³) |
-| --- | --- | --- | --- |
-| 1 | CUAJIMALPA DE MORELOS | PORTAL DEL SOL | 66,650.92 |
-| 2 | MIGUEL HIDALGO | GRANADA | 62,553.86 |
-| 3 | MIGUEL HIDALGO | CHAPULTEPEC POLANCO (POLANCO) | 60,509.68 |
-| 4 | MIGUEL HIDALGO | GRANADA | 48,680.57 |
-| 5 | CUAJIMALPA DE MORELOS | LAS TINAJAS | 45,814.32 |
-| 6 | CUAJIMALPA DE MORELOS | CORREDOR SANTA FE | 43,780.66 |
-| 7 | CUAJIMALPA DE MORELOS | LOMAS DE VISTA HERMOSA | 41,271.43 |
-| 8 | COYOACAN | JARDINES DEL PEDREGAL | 36,355.16 |
-| 9 | CUAJIMALPA DE MORELOS | CORREDOR SANTA FE | 33,835.98 |
-| 10 | CUAJIMALPA DE MORELOS | BOSQUES DE LAS LOMAS | 32,469.27 |
-| 11 | MIGUEL HIDALGO | ANZURES | 32,249.48 |
-| 12 | MIGUEL HIDALGO | BOSQUES DE LAS LOMAS | 32,218.63 |
-| 13 | ALVARO OBREGON | LA LOMA | 31,724.07 |
-| 14 | LA MAGDALENA CONTRERAS | SAN JERONIMO ACULCO - LIDICE (PBLO) | 31,014.41 |
-| 15 | CUAJIMALPA DE MORELOS | LOMAS DE VISTA HERMOSA | 30,175.19 |
+### Gallery · Partial 1
 
-**How it was checked.** PostgreSQL 16 was loaded with the fork's own `ddl/0_schema.sql` and `etl/*.sql` at commit `dd970dc`, whose `warehouse/` folder is unchanged in the submitted commit `6659d7f` (70,886 consumption facts, 4 development levels). The expression ran in the RelaX engine bundled in the team repository (`practica 6_8/relax/vendedor/relax.js`) over a group exported from that database ([`relax-grupo-agua.txt`](relax-grupo-agua.txt)). RelaX and SQL returned the same 15 rows. This check ran in a clean environment, not on a team member's computer: PENDIENTE, repeat it on your machine and add the RelaX and pgAdmin screenshots (`docs/img/parcial-2/consulta-04-relax.png` and `consulta-04-sql.png`).
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| [![ER diagram](propio/docs/img/parcial-1/Modelo-ER.png)](propio/docs/img/parcial-1/Modelo-ER.png)<br>ER diagram | [![Title and authors of the original article](principal/docs/img/parcial-1/articulo-original.png)](principal/docs/img/parcial-1/articulo-original.png)<br>Original article with title, authors, and DOI or source |
+| [![EER diagram](propio/docs/img/parcial-1/Modelo-EER.png)](propio/docs/img/parcial-1/Modelo-EER.png)<br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/repositorio-antiguo.png)](principal/docs/img/parcial-1/repositorio-antiguo.png)<br>Original repository and downloaded revision |
+| [![Complete relational model](propio/docs/img/parcial-1/Modelo-relacional.png)](propio/docs/img/parcial-1/Modelo-relacional.png)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/repositorio-descargado.png)](principal/docs/img/parcial-1/repositorio-descargado.png)<br>Downloaded folder |
+| [![Public landing page](propio/docs/img/parcial-1/landing-page.png)](propio/docs/img/parcial-1/landing-page.png)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-1/consulta-bdconectada.png)](principal/docs/img/parcial-1/consulta-bdconectada.png)<br>Source, data, or schema in the repository or article |
+
+## Partial 2
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · FARMACONTROL](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](propio/docs/img/parcial-2/arquitectura-despliegue.svg) |
+| [Assigned project · Water consumption in Mexico City (Data Warehouse IJCOPI)](principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+
+### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| [![Entry screen of the public application](propio/docs/img/parcial-2/app-publica-inio.png)](propio/docs/img/parcial-2/app-publica-inio.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/manuscrito-actualizado.png)](principal/docs/img/parcial-2/manuscrito-actualizado.png)<br>Updated manuscript |
+| [![Test record submitted through the public application](propio/docs/img/parcial-2/Registro-formulario.png)](propio/docs/img/parcial-2/Registro-formulario.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](principal/docs/img/parcial-2/angelica-clon.jpeg)](principal/docs/img/parcial-2/angelica-clon.jpeg)<br>Clone on a teammate's computer |
+| [![Backend connection to the DBMS](propio/docs/img/parcial-2/conexion-backend-bd.png)](propio/docs/img/parcial-2/conexion-backend-bd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result |
+| [![SELECT shows the same test record](propio/docs/img/parcial-2/prueba-registro.png)](propio/docs/img/parcial-2/prueba-registro.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-normalizacion.png)](principal/docs/img/parcial-2/modelo-normalizacion.png)<br>Relational model or normalization analysis |
+| | [![Repository cloned by ValeAR1](principal/docs/img/parcial-2/valeria-clon.png)](principal/docs/img/parcial-2/valeria-clon.png)<br>Clone on ValeAR1's PC |
+
+| | [![Relational algebra query 2 and result](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png)<br>Relational algebra query 2 and result |
+| | [![Relational algebra query 3 and result](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png)<br>Relational algebra query 3 and result |
+| | **TODO:** clone on DaichiMercer’s PC |
+
+## Partial 3
+
+Shared demo: [YouTube](https://youtu.be/Csw7lIiGwYI). **TODO:** confirm the start time of each project's demonstration.
+
+### Original project · FARMACONTROL
+
+A pharmacy management application with a FastAPI backend and PostgreSQL database. It manages products, categories, manufacturers, batches, purchases and sales.
+
+<p>
+  <a href="propio/README.md#partial-3"><img alt="Project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
+  <a href="https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos/tree/e2733ee36919c73205647807e5ecef973f0d787a"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://practica2-base-de-datos.onrender.com/"><img alt="Public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
+  <a href="https://youtu.be/Csw7lIiGwYI"><img alt="YouTube demo" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+</p>
+
+[Team contributions](https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos/commits/main) · Landing page: **TODO: public URL**.
+
+[![Demo video thumbnail](https://img.youtube.com/vi/Csw7lIiGwYI/hqdefault.jpg)](https://youtu.be/Csw7lIiGwYI)
+
+### Assigned project · Water consumption in Mexico City
+
+The assigned data warehouse includes three interface improvements: neighborhood consumption history, season and climatic-period filters, and borough comparisons.
+
+<p>
+  <a href="principal/README.md#partial-3"><img alt="Project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
+  <a href="https://github.com/ValeAR1/Data_Warehouse_IJCOPI/tree/6659d7f0b1b11db877a5aada318994e96549da29"><img alt="Fork" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
+  <a href="https://github.com/ValeAR1/Data_Warehouse_IJCOPI/pull/1"><img alt="Improvements PR" src="https://img.shields.io/badge/Improvements%20PR-116466?style=for-the-badge"></a>
+  <a href="https://youtu.be/Csw7lIiGwYI"><img alt="YouTube demo" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+</p>
+
+[Team contributions](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/commits/main) · Team GitHub Pages: **TODO: confirm URL or indicate local-only demo**.
+
+[![Demo video thumbnail](https://img.youtube.com/vi/Csw7lIiGwYI/hqdefault.jpg)](https://youtu.be/Csw7lIiGwYI)
+
+### Gallery · Partial 3
+
+| Original project · five distinct application captures | Assigned project · implemented improvements |
+| --- | --- |
+| [![Product catalog](propio/docs/img/parcial-3/app-mejoras-productos.png)](propio/docs/img/parcial-3/app-mejoras-productos.png)<br>Product catalog | [![Neighborhood consumption history](principal/docs/img/parcial-3/imagen-prueba1-despues.png)](principal/docs/img/parcial-3/imagen-prueba1-despues.png)<br>Neighborhood consumption history · [Before and after](principal/README.md#improvement-1--consumption-history-per-neighborhood) |
+| [![Batches and expiration dates](propio/docs/img/parcial-3/app-mejoras-lotes.png)](propio/docs/img/parcial-3/app-mejoras-lotes.png)<br>Batches and expiration dates | [![Season and climatic-period filters](principal/docs/img/parcial-3/imagen-prueba2-despues.png)](principal/docs/img/parcial-3/imagen-prueba2-despues.png)<br>Season and climatic-period filters · [Before and after](principal/README.md#improvement-2--filters-by-season-and-climatic-period) |
+| **TODO:** final public entry screen | [![Borough consumption comparison](principal/docs/img/parcial-3/imagen-prueba3-despues.png)](principal/docs/img/parcial-3/imagen-prueba3-despues.png)<br>Borough consumption comparison · [Before and after](principal/README.md#improvement-3--consumption-comparison-between-boroughs) |
+| **TODO:** successful test registration and persisted record | |
+| **TODO:** application validation or another distinct user-facing result | |
+
+Supplementary technical evidence: [API validation](propio/docs/img/parcial-3/validacion-errores-api.png), [indexes and view](propio/docs/img/parcial-3/esquema-mejoras-sql.png), [query plan](propio/docs/img/parcial-3/consulta-optimizada-explain.png).
+
+## Credits
+
+Application: [Practica2-Base-de-Datos](https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos). Assigned project: upstream [Data_Warehouse_IJCOPI](https://github.com/gabrielhuav/Data_Warehouse_IJCOPI), fork [ValeAR1/Data_Warehouse_IJCOPI](https://github.com/ValeAR1/Data_Warehouse_IJCOPI). Generative AI disclosure: Claude (Anthropic) and ChatGPT (OpenAI) were used to draft and organize this documentation; the team must verify the technical content and evidence. Claude was also used to draft the deployment diagram.
