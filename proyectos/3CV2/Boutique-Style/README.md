@@ -16,7 +16,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | --- | --- | --- |
 | Valeria Elide Alonso Peña | [@ValeAlonso-star](https://github.com/ValeAlonso-star) | Landing page del 1er parcial, aplicación web conectada a la BD y capturas de operación/validación, lectura del almacén sísmico, mejoras implementadas y video de demostración |
 
-[Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
+[Team pull request](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/21). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
 ## Partial 1
 
@@ -29,10 +29,10 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram | [![Title and authors of the original article](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Original article with title, authors, and DOI or source |
-| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Original repository and downloaded revision |
-| [![Complete relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Downloaded folder |
-| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Source, data, or schema in the repository or article |
+| [![ER diagram](propio/docs/img/parcial-1/diagrama-er.png)](propio/docs/img/parcial-1/diagrama-er.png)<br>ER diagram | [![Title and authors of the original article](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Original article with title, authors, and DOI or source |
+| [![EER diagram](propio/docs/img/parcial-1/diagrama-eer.png)](propio/docs/img/parcial-1/diagrama-eer.png)<br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.jpeg)](principal/docs/img/parcial-1/02-repositorio-revision.jpeg)<br>Original repository and downloaded revision |
+| [![Complete relational model](propio/docs/img/parcial-1/modelo-relacional.png)](propio/docs/img/parcial-1/modelo-relacional.png)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.jpeg)](principal/docs/img/parcial-1/03-carpeta-descargada.jpeg)<br>Downloaded folder |
+| [![Public landing page](propio/docs/img/parcial-1/landing-page.png)](propio/docs/img/parcial-1/landing-page.png)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.jpeg)](principal/docs/img/parcial-1/04-fuente-datos-esquema.jpeg)<br>Source, data, or schema in the repository or article |
 
 ## Partial 2
 
@@ -64,16 +64,16 @@ Versión final de **Boutique Style** publicada mediante túnel público (`https:
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://concave-citable-catwalk.ngrok-free.dev"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
-  <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+<a href="https://youtu.be/dvEIrd6KniU"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](ORIGINAL_CONTRIBUTIONS_URL) · [GitHub Pages](ORIGINAL_PAGES_URL)
 
-#### Demo video
+#### Demovideo
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
+[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/dvEIrd6KniU)
 
-[Watch the original project demo on YouTube](ORIGINAL_YOUTUBE_URL)
+[Watch the original project demo on YouTube](https://youtu.be/dvEIrd6KniU)
 
 ### Assigned project · PROJECT_NAME
 
@@ -83,16 +83,16 @@ Versión final de **Boutique Style** publicada mediante túnel público (`https:
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="ASSIGNED_SOURCE_TREE_URL"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="ASSIGNED_PAGES_URL"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
-  <a href="ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+<a href="https://youtu.be/dvEIrd6KniU"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](ASSIGNED_CONTRIBUTIONS_URL)
 
-#### Demo video
+#### Demo
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](ASSIGNED_YOUTUBE_URL)
+[![Assigned project demo video thumbnail](https://img.youtube.com/vi/dvEIrd6KniU/hqdefault.jpg)](https://youtu.be/dvEIrd6KniU)
 
-[Watch the assigned project demo on YouTube](ASSIGNED_YOUTUBE_URL)
+[Watch the assigned project demo on YouTube](https://youtu.be/dvEIrd6KniU)
 
 ### Gallery · Partial 3
 

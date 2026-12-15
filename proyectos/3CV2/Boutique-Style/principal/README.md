@@ -7,7 +7,7 @@
 - **Tested environment.** Specify the DBMS and version, app stack, ports and prerequisites.
 - **Setup.** Paste the exact commands to start the assigned system, apply any new migrations, load test data, and verify the improvements. Link a sample configuration file with placeholders.
 - **Submitted revision.** Link the [fork at the submitted commit or tag](ASSIGNED_SOURCE_TREE_URL) and identify the upstream revision.
-- **Public demo.** Link [GitHub Pages](ASSIGNED_PAGES_URL) and specify how to reproduce features that need the DBMS or backend.
+- **Demo.** Link the [submitted revision](ASSIGNED_SOURCE_TREE_URL), the [complete project demo on YouTube](https://youtu.be/dvEIrd6KniU), and any [applicable analytical queries](ANALYTICAL_QUERIES_URL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
 
 <p>
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
@@ -53,6 +53,49 @@
     * **Limitación:** Los datos filtrados en pantalla no se pueden descargar directamente para análisis estadístico externo (Python, R, Excel) ni para reportes institucionales.
     * **Cambio planteado:** Agregar un filtro por rango de fechas y magnitudes con botón de exportación que genere archivos CSV (datos crudos) o PDF (resumen gráfico con histogramas de magnitud y mapas de distribución), junto con una bitácora `reportes_generados` (`id_reporte`, `id_usuario`, `fecha_generacion`, `parametros_filtro`, `formato`).
     * **Prueba de comprobación:** Aplicar un filtro de fechas y magnitudes, ejecutar la exportación en CSV y en PDF, verificar que el archivo descargado contenga los registros/resumen correspondientes al filtro y confirmar que se inserte el registro de descarga en `reportes_generados`.
+ * **Propuestas PEREZ MATEOS EVELYN YAMILET** 
+    * **Propuesta 1- Sistema de Alertas de Daños y Reportes Ciudadanos en Tiempo Real:**
+    * **Problema que atiende:** Tras un sismo, el almacén de datos actual descarta los reportes intermedios y las observaciones comunitarias, perdiendo trazabilidad sobre los daños.
+    * **Cambios en el modelo de datos:** Nueva Entidad: Reporte_Ciudadano (id_reporte_ciudadano [PK], fecha_hora, nivel_severidad, descripcion, fotografia_url).
+Relaciones: Sismo (1) tiene (N) Reporte_Ciudadano. Ubicación_Geográfica (1) se asocia a (N) Reporte_Ciudadano.
+**Modificación en entidad existente:** Se agregan los atributos nivel_revision y estado_validacion a la entidad débil Reporte_Sísmico para validar los reportes de campo frente a los boletines oficiales.
+    * **Propuesta 2- Módulo de Auditoría Instrumental y Calidad de Monitoreo por Estación**
+    * **Problema que atiende:** Falta de trazabilidad técnica sobre qué estaciones registraron un sismo y con qué calidad/salud instrumental lo hicieron, al estar esta información abstraída.
+    * **Cambios en el modelo de datos** Nueva Relación N:M (Entidad Intermedia): Registro_Lectura (id_estacion [FK], id_sismo [FK], tiempo_llegada_p, tiempo_llegada_s, amplitud_maxima, margen_error). Relación: Ubicación_Geográfica (1) a Estación_Sismológica (N).
+    * **En qué se apoya:** En la ausencia de una tabla explícita para Estación_Sismológica en el esquema publicado, lo que condensa las mediciones de la red en un único valor.
+    * **Propuesta 3- Clasificación y Análisis de Sismos Inducidos y Antrópicos**
+    * **Problema que atiende:** La jerarquía actual solo contempla causas tectónicas y volcánicas, excluyendo sismos por actividad humana (minería, fracking o colapsos).
+    * **Cambios en el modelo de datos:** Modificación de Restricción: La completitud en la jerarquía de Sismo pasa de Parcial (p) a Total (t).Nueva Subclase Disjunta: Sismo_Inducido (id_sismo [PK, FK], actividad_asociada, empresa_responsable, profundidad_inyeccion_m). Atributos Modificados: Se agregan atributos específicos para esta subclase en la estructura de disyunción (d).
+    * **En qué se apoya:** En la justificación del modelo EER sobre la completitud parcial (p) dada la presencia de sismos inducidos sin tipificar.
+  
+### Propuestas de mejora — Martinez Gonzalez Irvin
+
+#### Propuesta 1. Módulo de Alertas en Tiempo Real y Notificaciones por Correo/Webhooks
+
+- **Limitación:** El sistema carece de un mecanismo de notificaciones automáticas ante eventos sísmicos de gran magnitud, obligando al usuario a consultar constantemente la aplicación.
+- **Cambio planteado:** Implementar un módulo de alertas que permita configurar un umbral de magnitud y un canal de notificación mediante correo electrónico o webhook.
+- **Cambios en el modelo de datos:** Crear la entidad `configuracion_alertas`, con los atributos `id_alerta`, `id_usuario`, `magnitud_minima`, `canal_notificacion` y `estado_activo`, estableciendo una relación de 1:N con la tabla de usuarios.
+- **Prueba de comprobación:** Registrar un evento sísmico que supere el umbral configurado y verificar que se genere la notificación correspondiente.
+- **Dificultad estimada:** Media.
+
+
+#### Propuesta 2. Tablero de Análisis Estadístico de Recurrencia y Tendencias Sísmicas
+
+- **Limitación:** El sistema carece de herramientas estadísticas avanzadas que permitan identificar patrones de actividad sísmica por meses o años.
+- **Cambio planteado:** Implementar un tablero con gráficas dinámicas de líneas y barras para analizar la frecuencia, recurrencia y tendencias de los eventos sísmicos.
+- **Cambios en el modelo de datos:** Crear una vista materializada en PostgreSQL denominada `vista_tendencias_anuales`, que almacene resultados agrupados por mes, año y rangos de magnitud, sin modificar las entidades principales.
+- **Prueba de comprobación:** Ejecutar consultas estadísticas sobre la vista materializada, comparar sus resultados con los registros originales y verificar el rendimiento de las consultas.
+- **Dificultad estimada:** Media.
+
+
+#### Propuesta 3. Módulo de Clasificación de Intensidad Mercalli y Estimación de Riesgo Estructural
+
+- **Limitación:** La magnitud de un sismo no proporciona por sí sola información suficiente sobre su intensidad percibida ni sobre sus posibles efectos en las construcciones.
+- **Cambio planteado:** Incorporar un clasificador de intensidad estimada basado en la escala de Mercalli Modificada, utilizando indicadores visuales de color verde, amarillo y rojo para representar posibles niveles de afectación.
+- **Cambios en el modelo de datos:** Agregar el atributo `intensidad_mercalli_estimada` de tipo VARCHAR y, en caso de no existir, `profundidad_km` de tipo INT dentro de la tabla `dim_sismos`.
+- **Prueba de comprobación:** Procesar eventos sísmicos con diferentes magnitudes y profundidades mediante un modelo de estimación adecuado y verificar que la clasificación corresponda con los criterios establecidos.
+- **Dificultad estimada originalmente:** baja
+
 
 ### Evidence for Partial 2
 
@@ -66,7 +109,7 @@
 
 ## Partial 3
 
-- **Implementation.** Se implementó el índice B-Tree `idx_fact_sismos_pob_desc` sobre la columna `poblacion_afectada DESC` en la tabla `fact_impacto_sismos_imputed` dentro del almacén sísmico (`Seismic-Data-Visualization-System`), actualizando estadísticas con `ANALYZE fact_impacto_sismos_imputed;`. Reemplaza los marcadores de issue, commit/PR y enlace de prueba con los URLs definitivos de tu repositorio.
+- **Implementation.** Se implementó el índice B-Tree `idx_fact_sismos_pob_desc` sobre la columna `poblacion_afectada DESC` en la tabla `fact_impacto_sismos_imputed` dentro del almacén sísmico (`Seismic-Data-Visualization-System`), actualizando estadísticas con `ANALYZE fact_impacto_sismos_imputed;`.
 - **Verification.** Se ejecutó la misma consulta (`SELECT id_sismo, id_zonas, id_tiempo, poblacion_afectada, impacto_economico FROM fact_impacto_sismos_imputed WHERE poblacion_afectada > 5000000 ORDER BY poblacion_afectada DESC;`) con `EXPLAIN ANALYZE` antes y después de crear el índice (`12,654` filas devueltas). El plan pasó de `Seq Scan` (`cost=5314.28..5344.85`, `Execution Time: 7.091 ms`) a `Bitmap Heap Scan` / `Bitmap Index Scan` sobre `idx_fact_sismos_pob_desc` (`cost=3197.20..3229.03`, `Execution Time: 4.886 ms`).
 - **Final models.** Si el diseño cambió, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
 - **Demo.** Link the [submitted revision](ASSIGNED_SOURCE_TREE_URL), the [complete project demo on YouTube](ASSIGNED_YOUTUBE_URL), and any [applicable analytical queries](ANALYTICAL_QUERIES_URL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.

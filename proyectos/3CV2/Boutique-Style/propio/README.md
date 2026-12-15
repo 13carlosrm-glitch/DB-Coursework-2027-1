@@ -7,7 +7,7 @@
 - **Tested environment.** Specify the DBMS and version, app stack, ports and prerequisites.
 - **Setup.** Paste the exact commands to start the system, apply migrations, load test data, and run the checks. Link a sample configuration file with placeholders.
 - **Submitted revision.** Link the [source tree at the submitted commit or tag](ORIGINAL_SOURCE_TREE_URL).
-- **Public demo.** Link the [public application](ORIGINAL_APP_URL) and [GitHub Pages](ORIGINAL_PAGES_URL). Identify the functions available in each and explain how to verify that the online database saved a test record.
+- **Demo.** Link the [submitted revision](ASSIGNED_SOURCE_TREE_URL), the [complete project demo on YouTube](https://youtu.be/dvEIrd6KniU), and any [applicable analytical queries](ANALYTICAL_QUERIES_URL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
 
 <p>
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
@@ -18,18 +18,19 @@
 
 ## Partial 1
 
-- **Project idea.** Describe the problem, who it affects, and what your team proposes.
-- **Models.** Link the [ER diagram](ER_DIAGRAM_URL), [EER diagram](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL), including its tables, keys, and constraints. Explain how you preserved each generalization or specialization, including completeness and disjointness. Include the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script you ran](P1_SCHEMA_URL).
+- **Project idea.** Develop an inventory management system for a clothing boutique that allows the management of products, categories, customers, suppliers, and sales through a relational database. The project aims to optimize inventory control, simplify business operations, improve data organization, reduce errors, and support better decision-making.
+- **Models.** Link the [ER diagram](https://github.com/ValeAlonso-star/DB-Coursework-2027-1/blob/entrega-3CV2-Boutique-Style/proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/diagrama-er.png), [EER diagram](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL), including its tables, keys, and constraints. Explain how you preserved each generalization or specialization, including completeness and disjointness. Include the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script you ran](P1_SCHEMA_URL).
 - **Published landing page.** Link the [landing page on GitHub Pages](https://valealonso-star.github.io/practica1-bd/) and the [source tree at the revision submitted for this partial](https://github.com/ValeAlonso-star/practica1-bd/tree/practica31). Identifies **Boutique Style** and the problem of inventory and stock control for garments and accessories, while providing access to the repository (`https://github.com/ValeAlonso-star/practica1-bd`) and the ER, EER, and relational model diagrams in branches `practica2` and `practica3`.
 
 ### Evidence for Partial 1
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships, and cardinalities in the domain |
-| [EER diagram](docs/img/parcial-1/02-eer.png) | Extended model elements and constraints |
-| [Relational model](docs/img/parcial-1/03-relacional.png) | Tables, keys, and correspondence with the EER model |
-| [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
+| [ER diagram](docs/img/parcial-1/diagrama-er.png) | Entities, relationships, and cardinalities in the domain |
+| [EER diagram](docs/img/parcial-1/diagrama-eer.png) | Extended model elements and constraints |
+| [Relational model](docs/img/parcial-1/modelo-relacional.png) | Tables, keys, and correspondence with the EER model |
+| [Public landing page](docs/img/parcial-1/landing-page.png) | Published introductory page |
+
 
 ## Partial 2
 
@@ -74,6 +75,7 @@ Include five distinct screenshots of the working final application. Replace the 
 
 | Team member | Contribution | Evidence |
 | --- | --- | --- |
-| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
+| ALONSO PEÑA VALERIA ELIDE (`ValeAlonso-star`) | Parcial 1 (landing page y estructura del repositorio), Parcial 2 (despliegue y pruebas de persistencia en `public.cliente_3fn`), Parcial 3 (flujo CRUD, pruebas funcionales e integración de evidencias) | [Commits](https://github.com/ValeAlonso-star/DB-Coursework-2027-1/commits/entrega-3CV2-Boutique-Style?author=ValeAlonso-star) |
+| PEREZ MATEOS EVELYN YAMILET (`EvelynPerez08`) | Parcial 1 (diagramas ER, EER y modelo relacional), Parcial 2 y Parcial 3 (arquitectura, migraciones y pruebas de backend/BD) | [Commits](https://github.com/ValeAlonso-star/DB-Coursework-2027-1/commits/entrega-3CV2-Boutique-Style?author=EvelynPerez08) |
+| GONZALES MARTINEZ IRVIN  | Parcial 1, Parcial 2 y Parcial 3 (apoyo en desarrollo, pruebas y validación del sistema Boutique Style) | [Commits](https://github.com/ValeAlonso-star/DB-Coursework-2027-1/commits/entrega-3CV2-Boutique-Style) |
 
-Credit data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.
