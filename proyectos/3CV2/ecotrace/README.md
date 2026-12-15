@@ -26,7 +26,7 @@ Semester 2027-1 · Group 3CV2 · Computer Systems Engineering · IPN · ESCOM
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram | Pending upload |
+| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram | [[Artículo original](principal/img/par1/artc_orig.png)]<br>Artículo original: título, autores y fuente de publicación (ICOKG 2026, Springer, en prensa). |
 | [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram | Pending upload |
 | [![Complete relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Complete relational model | Pending upload |
 | [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Initial simulated landing page | Pending upload |
