@@ -414,8 +414,8 @@ The final model should correspond to the implemented PostgreSQL schema.
 ### Demo
 
 - [Team repository – TestDefinitivo](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/tree/TestDefinitivo)
-- [Public application demonstration](https://gabrielhuav.github.io/PublicMunicipalWorks_DWH/)
-- [Smart Map](https://gabrielhuav.github.io/PublicMunicipalWorks_DWH/mapa/)
+- [Public application demonstration](https://francesbran23.github.io/PublicMunicipalWorks_DWH/)
+- [Smart Map](https://francesbran23.github.io/PublicMunicipalWorks_DWH/mapa/)
 
 The complete team video demonstration should be added here when published:
 
