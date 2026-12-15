@@ -31,15 +31,15 @@
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Original article](docs/img/parcial-1/01-articulo-original.png) | TODO: add |
-| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | TODO: add |
-| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | TODO: add |
-| [Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | TODO: add |
+| [Original article](docs/img/parcial-1/01-articulo-original.png) | Sismos project|
+| [Original repository and revision](docs/img/parcial-1/02-repositorio-revision.png) | Where the data came form|
+| [Downloaded folder](docs/img/parcial-1/03-carpeta-descargada.png) | Clone provements|
+| [Source, data, or schema](docs/img/parcial-1/04-fuente-datos-esquema.png) | Consults on the db |
 
 ## Partial 2
 
-- **Updated article.** [Updated manuscript](TODO_P2_ARTICLE_URL) (cite the version used, APA 7). Same problem/data; compared in Partial 2.
-- **Local clones.** One screenshot per member: `clon-alexcor7.png` and `clon-luisvillamo13.png` (TODO: add).
+- **Updated article.** [Updated manuscript](docs/img/parcial-2/01-articulo-actualizado.png) (cite the version used, APA 7). Same problem/data; compared in Partial 2.
+- **Local clones.** One screenshot per member: `clon-alexcor7.png` and `clon-luisvillamo13.png` .
 - **Relational algebra and SQL.** [Queries, algebra, operator trees and results](https://github.com/alexcor7/bd-practica2/tree/v3-final/practica6-8/consultas) · [algebra](https://github.com/alexcor7/bd-practica2/blob/v3-final/practica6-8/algebra.md).
 - **Relational model or normalization.** [Warehouse normal forms](https://github.com/alexcor7/bd-practica2/blob/v3-final/practica6-8/almacen-y-formas-normales.md).
 - **Proposed improvements.** [Proposals (PDF)](https://github.com/alexcor7/bd-practica2/blob/v3-final/propuestas/propuestas-de-mejora.docx.pdf): 3D view, territorial layers, seismic alerts. TODO_P2_PROPOSALS_URL (issues, if opened).
@@ -48,9 +48,9 @@
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | TODO: add |
-| [Clone by alexcor7](docs/img/parcial-2/clon-alexcor7.png) | TODO: add |
-| [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | RelaX: selection + projection of ISC students with average >= 8.5 (4 rows) |
+| [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Title, authors, repository and commit of each manuscript. E-mail addresses are blurred|
+| [Clone by alexcor7](docs/img/parcial-2/clon-alexcor7.png) | Alexis computer clone of repository |
+| [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | Each expression run in RelaX on real sample rows, with its tree and result |
 | [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | EER diagram of the assigned project (SISMO, TIEMPO, ENTIDAD_FEDERATIVA, IMPACTO_SISMICO, PERFIL_ECONOMICO) |
 
 ## Partial 3
@@ -58,7 +58,7 @@
 - **Implementation.** Three improvements, one per proposal, all in the fork branch `mejoras-tercer-parcial` (commit `8e0993c`, then tag `v3-final`): see [`MEJORAS.md`](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/MEJORAS.md).
 - **Verification.** [`pruebas/mejoras.sh`](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/pruebas/mejoras.sh) with its real output [`pruebas-mejoras.txt`](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/evidencias/mejoras/pruebas-mejoras.txt); before/after of the filter index: 19–21 ms (parallel sequential scan) → ≈ 1 ms (bitmap index scan), [`antes-despues-indice-3d.txt`](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/evidencias/mejoras/antes-despues-indice-3d.txt).
 - **Final models.** The design changed (`capa_territorial`, `capa_entidad`, `alerta_sismica`). Editable: TODO_FINAL_EDITABLE_MODELS_URL · Exported: TODO_FINAL_EXPORTED_MODELS_URL. Implemented schema: [`sql/06`](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/sql/06-capas-territoriales.sql), [`07`](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/sql/07-alertas-sismicas.sql), [`08`](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/sql/08-indice-filtros-3d.sql).
-- **Demo.** [Submitted revision](https://github.com/alexcor7/seismic-data-visualization-system/tree/v3-final) · [YouTube demo](TODO_ASSIGNED_YOUTUBE_URL) · [analytical queries](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/analiticas/analiticas-sismos.sql) and [their results](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/analiticas/resultados.txt) compared with the article (319,592 events vs. "more than 300,000").
+
 - **Completed extras.** TODO (only if done).
 
 ### Evidence for Partial 3
@@ -77,7 +77,7 @@ Honest limits: the 3D page could not be opened in a browser in the author's test
 
 | Team member | Contribution | Evidence |
 | --- | --- | --- |
-| Hazel Alexis Cortés Rios | TODO_CONTRIBUTION_AND_PARTIAL (repository history shows: Practices 3–5, schema and migrations, final application with login, Neon/Render deployment, assigned-project improvements) | [Commits](https://github.com/alexcor7/seismic-data-visualization-system/commits?author=alexcor7) |
-| Luis Villanueva Morales | TODO_CONTRIBUTION_AND_PARTIAL (repository history shows: review of pull requests, individual work in Practices 6–8, clean-clone verification) | [Commits](https://github.com/alexcor7/seismic-data-visualization-system/commits?author=luisvillamo13) |
+| Hazel Alexis Cortés Rios | Repository history shows: Practices 3–5, schema and migrations, final application with login, Neon/Render deployment, assigned-project improvements | [Commits](https://github.com/alexcor7/seismic-data-visualization-system/commits?author=alexcor7) |
+| Luis Villanueva Morales | Repository history shows: review of pull requests, individual work in Practices 6–8, clean-clone verification | [Commits](https://github.com/alexcor7/seismic-data-visualization-system/commits?author=luisvillamo13) |
 
 Credits: original team and article (Villa Vargas, Hurtado Avilés, Climent Hernández), upstream repository `gabrielhuav/Seismic-Data-Visualization-System` and its license. Generative AI disclosure: Claude (Anthropic) was used as an assistant to draft scripts, queries, tests and documentation. Every team member reviewed the generated material and can explain it; the commits show who integrated each change.

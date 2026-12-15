@@ -61,16 +61,16 @@ A finished, publicly accessible web application for school sports management: lo
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/alexcor7/bd-practica2/tree/v3-final"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://sistemadeportivo-escom.onrender.com/"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
-  <a href="TODO_ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="https://youtu.be/YBeDxRJVcYs"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](https://github.com/alexcor7/bd-practica2/commits/v3-final) · [GitHub Pages](https://alexcor7.github.io/BD-Practica2/)
 
 #### Demo video
 
-![Original project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Video%20not%20submitted&color=6E7781&style=for-the-badge)
+[![Original project demo video thumbnail](principal/docs/img/parcial-3/miniatua.png)](https://youtu.be/YBeDxRJVcYs)
 
-[Watch the original project demo on YouTube](TODO_ORIGINAL_YOUTUBE_URL)
+[Watch the original project demo on YouTube](https://youtu.be/YBeDxRJVcYs)
 
 ### Assigned project · Cuando México tiembla
 
@@ -80,16 +80,11 @@ A data warehouse of 319,592 Mexican earthquakes with a dashboard (article: AZCAT
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/alexcor7/seismic-data-visualization-system/tree/v3-final"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="TODO_ASSIGNED_PAGES_URL"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
-  <a href="TODO_ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](https://github.com/alexcor7/seismic-data-visualization-system/commits/v3-final)
 
-#### Demo video
 
-![Assigned project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Video%20not%20submitted&color=6E7781&style=for-the-badge)
-
-[Watch the assigned project demo on YouTube](TODO_ASSIGNED_YOUTUBE_URL)
 
 ### Gallery · Partial 3
 
