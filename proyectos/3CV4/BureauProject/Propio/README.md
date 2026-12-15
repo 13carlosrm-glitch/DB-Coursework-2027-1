@@ -49,7 +49,7 @@ Developed by **INOVA Software** for the Database Systems course (ESCOM-IPN, 2020
   <a href="#partial-1"><img alt="Go to Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
   <a href="#partial-2"><img alt="Go to Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
   <a href="#partial-3"><img alt="Go to Parrtial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
-  <a href="../README.md"><img alt="Back to portfolio" src="https://img.shields.io/badge/Portfolio-116466?style=for-the-badge"></a>
+  <a href="https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/Portafolio%20de%20Bases%20de%20Datos%20%E2%80%93%20Proyecto%20del%20tercer%20parcial.pdf"><img alt="Back to portfolio" src="https://img.shields.io/badge/Portfolio-116466?style=for-the-badge"></a>
 </p>
 
 
