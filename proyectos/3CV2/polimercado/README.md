@@ -46,9 +46,9 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Original project · 4 captures | Assigned project |
 | --- | --- |
 | [![Entry screen of the public application](evidencias/landingPage.png)](evidencias/landingPage.png)<br>Entry screen of the public application | ![Screenshot not submitted](https://img.shields.io/badge/Screenshot%20not%20submitted-6c757d?style=for-the-badge)<br>Updated manuscript (R3) |
-| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Local repository clone](evidencias/2Parcial/SegundoParcial2.png)](evidencias/2Parcial/SegundoParcial2.png)<br>Local repository clone |
+| [![Test record submitted through the public application](evidencias/2Parcial/TestRecord.png)](evidencias/2Parcial/TestRecord.png)<br>Test record submitted through the public application | [![Local repository clone](evidencias/2Parcial/SegundoParcial2.png)](evidencias/2Parcial/SegundoParcial2.png)<br>Local repository clone |
 | [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](evidencias/2Parcial/SegundoParcial3.png)](evidencias/2Parcial/SegundoParcial3.png)<br>Relational algebra query and result |
-| [![SELECT shows the same test record](evidencias/2Parcial/TestRecord.png)](evidencias/2Parcial/TestRecord.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](evidencias/2Parcial/SegundoParcial4.png)](evidencias/2Parcial/SegundoParcial4.png)<br>Dimensional normalization analysis |
+| [![SELECT shows the same test record](evidencias/prueba_select.png)](evidencias/prueba_select.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](evidencias/2Parcial/SegundoParcial4.png)](evidencias/2Parcial/SegundoParcial4.png)<br>Dimensional normalization analysis |
 ## Partial 3
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
