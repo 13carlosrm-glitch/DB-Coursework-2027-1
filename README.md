@@ -54,6 +54,41 @@ The portfolio follows the three assessment periods of the course. Open a team in
 Original project: ER, EER and relational models plus the public landing page. Assigned project: the original article, its repository and revision, the downloaded project and its data or schema.
 
 <details>
+<summary><b>3BV1 · angiezains / RamsesSalinas333</b> · D&#x27;tailing Auto · Sismos · <i>3 screenshots</i></summary>
+
+<p align="center">
+  <a href="https://github.com/angiezains"><img src="https://img.shields.io/static/v1?label=&amp;message=angiezains&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="angiezains" loading="lazy"></a>
+  <a href="https://github.com/RamsesSalinas333"><img src="https://img.shields.io/static/v1?label=&amp;message=RamsesSalinas333&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="RamsesSalinas333" loading="lazy"></a>
+  <a href="proyectos/D%C2%B4taling%20auto/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/44"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2344&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #44" loading="lazy"></a>
+</p>
+
+#### Original project · D&#x27;tailing Auto
+
+<p>
+  <a href="proyectos/D%C2%B4taling%20auto/propio/README.md#partial-1"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://ramsessalinas333.github.io/base-de-datow-web/"><img src="https://img.shields.io/static/v1?label=&amp;message=Landing%20page&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Landing page" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/D%C2%B4taling%20auto/propio/docs/img/parcial-1/01-er.png"><img src="proyectos/D%C2%B4taling%20auto/propio/docs/img/parcial-1/01-er.png" width="260" alt="ER" loading="lazy"></a><br><sub>ER</sub></td>
+<td align="center" width="33%"><a href="proyectos/D%C2%B4taling%20auto/propio/docs/eer.png"><img src="proyectos/D%C2%B4taling%20auto/propio/docs/eer.png" width="260" alt="EER" loading="lazy"></a><br><sub>EER</sub></td>
+<td align="center" width="33%"><a href="proyectos/D%C2%B4taling%20auto/propio/docs/schema.png"><img src="proyectos/D%C2%B4taling%20auto/propio/docs/schema.png" width="260" alt="Relational" loading="lazy"></a><br><sub>Relational</sub></td>
+</tr>
+</table>
+
+#### Assigned project · Sismos
+
+<p>
+  <a href="proyectos/D%C2%B4taling%20auto/principal/README.md#partial-1"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+</p>
+
+_No screenshots were submitted for this partial._
+
+</details>
+
+<details>
 <summary><b>3BV1 · lisie02</b> · EcoData · Municipal Public Works Data Warehouse · <i>4 screenshots</i></summary>
 
 <p align="center">
@@ -149,6 +184,7 @@ Original project: ER, EER and relational models plus the public landing page. As
   <a href="https://github.com/OmarFloresIIA"><img src="https://img.shields.io/static/v1?label=&amp;message=OmarFloresIIA&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="OmarFloresIIA" loading="lazy"></a>
   <a href="proyectos/3BV1/ORBON/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/26"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2326&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #26" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/43"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2343&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #43" loading="lazy"></a>
 </p>
 
 #### Original project · ORBON (ERGON Industrial Sales)
@@ -301,6 +337,7 @@ Original project: ER, EER and relational models plus the public landing page. As
   <a href="proyectos/3CV2/Catscoms/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #8" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/33"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2333&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #33" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/42"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2342&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #42" loading="lazy"></a>
 </p>
 
 #### Original project · Gestorix — Gestor Académico ESCOM-IPN
@@ -1179,6 +1216,35 @@ _No screenshots were submitted for this partial._
 Original project: the public application, its database connection and the SQL query for the same record. Assigned project: the updated manuscript, each member's local clone, relational algebra queries and the normalization analysis.
 
 <details>
+<summary><b>3BV1 · angiezains / RamsesSalinas333</b> · D&#x27;tailing Auto · Sismos · <i>no screenshots</i></summary>
+
+<p align="center">
+  <a href="https://github.com/angiezains"><img src="https://img.shields.io/static/v1?label=&amp;message=angiezains&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="angiezains" loading="lazy"></a>
+  <a href="https://github.com/RamsesSalinas333"><img src="https://img.shields.io/static/v1?label=&amp;message=RamsesSalinas333&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="RamsesSalinas333" loading="lazy"></a>
+  <a href="proyectos/D%C2%B4taling%20auto/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/44"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2344&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #44" loading="lazy"></a>
+</p>
+
+#### Original project · D&#x27;tailing Auto
+
+<p>
+  <a href="proyectos/D%C2%B4taling%20auto/propio/README.md#partial-2"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/RamsesSalinas333/base-de-datow-web"><img src="https://img.shields.io/static/v1?label=&amp;message=Source%20code&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" loading="lazy"></a>
+</p>
+
+_No screenshots were submitted for this partial._
+
+#### Assigned project · Sismos
+
+<p>
+  <a href="proyectos/D%C2%B4taling%20auto/principal/README.md#partial-2"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+</p>
+
+_No screenshots were submitted for this partial._
+
+</details>
+
+<details>
 <summary><b>3BV1 · lisie02</b> · EcoData · Municipal Public Works Data Warehouse · <i>5 screenshots</i></summary>
 
 <p align="center">
@@ -1284,6 +1350,7 @@ Original project: the public application, its database connection and the SQL qu
   <a href="https://github.com/OmarFloresIIA"><img src="https://img.shields.io/static/v1?label=&amp;message=OmarFloresIIA&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="OmarFloresIIA" loading="lazy"></a>
   <a href="proyectos/3BV1/ORBON/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/26"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2326&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #26" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/43"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2343&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #43" loading="lazy"></a>
 </p>
 
 #### Original project · ORBON (ERGON Industrial Sales)
@@ -1449,6 +1516,7 @@ Original project: the public application, its database connection and the SQL qu
   <a href="proyectos/3CV2/Catscoms/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #8" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/33"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2333&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #33" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/42"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2342&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #42" loading="lazy"></a>
 </p>
 
 #### Original project · Gestorix — Gestor Académico ESCOM-IPN
@@ -2398,6 +2466,38 @@ _No screenshots were submitted for this partial._
 Original project: the finished application in use and the demo video. Assigned project: the implemented improvements with before-and-after results.
 
 <details>
+<summary><b>3BV1 · angiezains / RamsesSalinas333</b> · D&#x27;tailing Auto · Sismos · <i>no screenshots</i></summary>
+
+<p align="center">
+  <a href="https://github.com/angiezains"><img src="https://img.shields.io/static/v1?label=&amp;message=angiezains&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="angiezains" loading="lazy"></a>
+  <a href="https://github.com/RamsesSalinas333"><img src="https://img.shields.io/static/v1?label=&amp;message=RamsesSalinas333&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="RamsesSalinas333" loading="lazy"></a>
+  <a href="proyectos/D%C2%B4taling%20auto/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/44"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2344&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #44" loading="lazy"></a>
+</p>
+
+#### Original project · D&#x27;tailing Auto
+
+Customer appointments and service orders for an auto-detailing shop, from vehicle intake to technician assignment and supply usage, with a web application deployed on Render.
+
+<p>
+  <a href="proyectos/D%C2%B4taling%20auto/propio/README.md#partial-3"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+</p>
+
+_No screenshots were submitted for this partial._
+
+#### Assigned project · Sismos
+
+The team reports data integrity constraints and query indexes on the spatial and temporal dimensions of the earthquake warehouse, checked with execution plans before and after.
+
+<p>
+  <a href="proyectos/D%C2%B4taling%20auto/principal/README.md#partial-3"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+</p>
+
+_No screenshots were submitted for this partial._
+
+</details>
+
+<details>
 <summary><b>3BV1 · lisie02</b> · EcoData · Municipal Public Works Data Warehouse · <i>5 screenshots</i></summary>
 
 <p align="center">
@@ -2504,6 +2604,7 @@ A web map that lets non-specialists explore Mexico's earthquake catalogue alongs
   <a href="https://github.com/OmarFloresIIA"><img src="https://img.shields.io/static/v1?label=&amp;message=OmarFloresIIA&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="OmarFloresIIA" loading="lazy"></a>
   <a href="proyectos/3BV1/ORBON/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/26"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2326&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #26" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/43"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2343&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #43" loading="lazy"></a>
 </p>
 
 #### Original project · ORBON (ERGON Industrial Sales)
@@ -2668,6 +2769,7 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
   <a href="proyectos/3CV2/Catscoms/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #8" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/33"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2333&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #33" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/42"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2342&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #42" loading="lazy"></a>
 </p>
 
 #### Original project · Gestorix — Gestor Académico ESCOM-IPN

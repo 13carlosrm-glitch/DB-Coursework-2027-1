@@ -30,10 +30,10 @@ Team pull request: Pending PR URL (to be linked once opened). Each member must s
 
 | Original project · D'tailing Auto | Assigned project · Sismos |
 | --- | --- |
-| [![ER](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER · Entities and relationships for appointment and shop management | [![Paper](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Paper · title, authors and DOI |
-| [![EER](propio/docs/eer.png)](propio/docs/eer.png)<br>EER · two specializations | [![Upstream](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Upstream · reviewed commit |
-| [![Relational](propio/docs/schema.png)](propio/docs/schema.png)<br>Relational model · keys and cardinalities | [![Checkout](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Local checkout · cloned by Angie Lalaine Molina Zavaleta |
-| [![Landing](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page (`https://ramsessalinas333.github.io/base-de-datow-web/`) | [![Data](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Data or schema view |
+| [![ER](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER · Entities and relationships for appointment and shop management | ![Paper](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Paper · title, authors and DOI |
+| [![EER](propio/docs/eer.png)](propio/docs/eer.png)<br>EER · two specializations | ![Upstream](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Upstream · reviewed commit |
+| [![Relational](propio/docs/schema.png)](propio/docs/schema.png)<br>Relational model · keys and cardinalities | ![Checkout](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Local checkout · cloned by Angie Lalaine Molina Zavaleta |
+| ![Landing](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Public landing page (`https://ramsessalinas333.github.io/base-de-datow-web/`) | ![Data](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Data or schema view |
 
 ## Partial 2
 
@@ -46,12 +46,12 @@ Team pull request: Pending PR URL (to be linked once opened). Each member must s
 
 | Original project · D'tailing Auto | Assigned project · Sismos |
 | --- | --- |
-| [![Public page](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Public page opened | [![Updated paper](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
-| [![Registration](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Registration completed | [![Clone](principal/docs/img/parcial-2/clon-angiezains.png)](principal/docs/img/parcial-2/clon-angiezains.png)<br>@angiezains · local checkout |
-| [![Backend](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend–database connection (local port 5050 / Render) | [![Normalization](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Dimension analysis (Star schema / 3NF dimensions) |
-| [![Select](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>Stored record · test appointment ID | [![Q1](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Q1 · Selection and projection of high-magnitude events ($\sigma, \pi$) |
-| [![RelaX](propio/docs/img/parcial-2/relax.png)](propio/docs/img/parcial-2/relax.png)<br>RelaX · Appointment and customer join query | [![Q2](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png)<br>Q2 · Natural join between events and seismic regions ($\bowtie$) |
-|  | [![Q3](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png)<br>Q3 · Aggregation of seismic events by depth/region ($\gamma$) |
+| ![Public page](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Public page opened | ![Updated paper](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Updated manuscript |
+| ![Registration](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Registration completed | ![Clone](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>@angiezains · local checkout |
+| ![Backend](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Backend–database connection (local port 5050 / Render) | ![Normalization](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Dimension analysis (Star schema / 3NF dimensions) |
+| ![Select](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Stored record · test appointment ID | ![Q1](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Q1 · Selection and projection of high-magnitude events ($\sigma, \pi$) |
+| ![RelaX](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>RelaX · Appointment and customer join query | ![Q2](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Q2 · Natural join between events and seismic regions ($\bowtie$) |
+|  | ![Q3](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Q3 · Aggregation of seismic events by depth/region ($\gamma$) |
 
 ## Partial 3
 
@@ -91,8 +91,8 @@ Pending YouTube demo link (timestamps: `03:00` Sismos relational algebra & impro
 
 | Original project · D'tailing Auto | Assigned project · Sismos |
 | --- | --- |
-| [![Access](propio/docs/img/parcial-3/01-acceso.png)](propio/docs/img/parcial-3/01-acceso.png)<br>Public access | [![Before](principal/docs/img/parcial-3/mejora-01-antes.png)](principal/docs/img/parcial-3/mejora-01-antes.png)<br>Improvement 1 · before |
-| [![Main](propio/docs/img/parcial-3/02-operacion.png)](propio/docs/img/parcial-3/02-operacion.png)<br>Main operation | [![After](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Improvement 1 · after |
-| [![Data](propio/docs/img/parcial-3/03-datos.png)](propio/docs/img/parcial-3/03-datos.png)<br>Stored data | [![Imp2](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Improvement 2 · before and after |
-| [![Feature](propio/docs/img/parcial-3/04-funcion.png)](propio/docs/img/parcial-3/04-funcion.png)<br>Another feature | [![Tests](principal/docs/img/parcial-3/pruebas.png)](principal/docs/img/parcial-3/pruebas.png)<br>Automated verification |
-| [![Validation](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation or representative result |  |
+| ![Access](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Public access | ![Before](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Improvement 1 · before |
+| ![Main](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Main operation | ![After](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Improvement 1 · after |
+| ![Data](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Stored data | ![Imp2](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Improvement 2 · before and after |
+| ![Feature](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Another feature | ![Tests](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Automated verification |
+| ![Validation](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Validation or representative result |  |
