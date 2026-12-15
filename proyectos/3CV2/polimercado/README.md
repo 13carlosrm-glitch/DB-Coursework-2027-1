@@ -29,7 +29,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| [![ER diagram](evidencias/ModeloER.png)](evidencias/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](evidencias/PrimerParfcial%281%29.png)](evidencias/PrimerParfcial%281%29.png)<br>Original article with title, authors, and DOI or source |
+| [![ER diagram](evidencias/ModeloER.png)](evidencias/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](evidencias/autor.png)](evidencias/autor.png)<br>Original article with title, authors, and DOI or source |
 | [![EER diagram](evidencias/ModeloEER.jpg)](evidencias/ModeloEER.jpg)<br>EER diagram | [![Original repository and revision](evidencias/PrimerParcial2.jpeg)](evidencias/PrimerParcial2.jpeg)<br>Original repository and downloaded revision |
 | [![Complete relational model](evidencias/ModeloRelacionalCompleto.png)](evidencias/ModeloRelacionalCompleto.png)<br>Complete relational model | [![Downloaded local project folder](evidencias/PrimerParcial%283%29.jpeg)](evidencias/PrimerParcial%283%29.jpeg)<br>Downloaded folder |
 | [![Public landing page](evidencias/landingPage.png)](evidencias/landingPage.png)<br>Public landing page | [![Source, data, or schema](evidencias/PrimerParcial%284%29.jpeg)](evidencias/PrimerParcial%284%29.jpeg)<br>Source, data, or schema in the repository or article |
