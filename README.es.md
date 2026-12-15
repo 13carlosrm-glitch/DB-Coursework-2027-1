@@ -50,10 +50,10 @@ Los equipos están ordenados por grupo. Abre un equipo para ver lo que entregó 
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/28%20equipos-6F1D46?style=for-the-badge" alt="28 equipos" loading="lazy">
-  <img src="https://img.shields.io/badge/64%20estudiantes-116466?style=for-the-badge" alt="64 estudiantes" loading="lazy">
-  <img src="https://img.shields.io/badge/764%20capturas-B42339?style=for-the-badge" alt="764 capturas" loading="lazy">
-  <img src="https://img.shields.io/badge/71%20pull%20requests-4B5563?style=for-the-badge" alt="71 pull requests" loading="lazy">
+  <img src="https://img.shields.io/badge/29%20equipos-6F1D46?style=for-the-badge" alt="29 equipos" loading="lazy">
+  <img src="https://img.shields.io/badge/65%20estudiantes-116466?style=for-the-badge" alt="65 estudiantes" loading="lazy">
+  <img src="https://img.shields.io/badge/798%20capturas-B42339?style=for-the-badge" alt="798 capturas" loading="lazy">
+  <img src="https://img.shields.io/badge/72%20pull%20requests-4B5563?style=for-the-badge" alt="72 pull requests" loading="lazy">
 </p>
 
 ### Grupo 3BV1
@@ -962,7 +962,7 @@ The Municipal Public Works Data Warehouse (`PublicMunicipalWorks_IJCOPI`) models
 </details>
 
 <details>
-<summary><b>tiagosanchezrod-ux / val0444</b> · EcoTrace E-Waste · Mexico City Water Consumption Data Warehouse (Agua CDMX) · <i>31 capturas</i></summary>
+<summary><b>tiagosanchezrod-ux / val0444</b> · EcoTrace E-Waste · Mexico City Water Consumption Data Warehouse (Agua CDMX) · <i>49 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/tiagosanchezrod-ux"><img src="https://img.shields.io/badge/tiagosanchezrod--ux-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="tiagosanchezrod-ux" loading="lazy"></a>
@@ -983,10 +983,10 @@ The Municipal Public Works Data Warehouse (`PublicMunicipalWorks_IJCOPI`) models
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Initial simulated landing page | Pending upload |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/ecotrace/principal/img/par1/artc_orig.png" alt="Original article: title, authors and publication source (ICOKG 2026, Springer, in press)" width="260" loading="lazy"><br>Original article: title, authors and publication source (ICOKG 2026, Springer, in press) |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/ecotrace/principal/img/par1/rep_original.png" alt="Original repository and its review: versions v0 (base) and v3 (updated)" width="260" loading="lazy"><br>Original repository and its review: versions v0 (base) and v3 (updated) |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/ecotrace/principal/img/par1/proy_desc.jpeg" alt="Downloaded project: folder cloned on the computer (pwd and ls)" width="260" loading="lazy"><br>Downloaded project: folder cloned on the computer |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Initial simulated landing page | <img src="proyectos/3CV2/ecotrace/principal/img/par1/DatosPostSQL.png" alt="Data in PostgreSQL: warehouse tables and COUNT(*) of fact_consumo_agua = 70,886" width="260" loading="lazy"><br>Data in PostgreSQL: warehouse tables and COUNT(*) of fact_consumo_agua = 70,886, same as the article|
 
 ##### Más evidencia del equipo
 
@@ -1012,10 +1012,10 @@ The Municipal Public Works Data Warehouse (`PublicMunicipalWorks_IJCOPI`) models
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the application" width="260" loading="lazy"><br>Application entry screen | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/02-backend-docker.png" alt="Backend and PostgreSQL + Docker" width="260" loading="lazy"><br>Backend connection and PostgreSQL + Docker | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/03-normalizacion.png" alt="Normalization 1FN to FNBC" width="260" loading="lazy"><br>Normalization analysis (1FN to FNBC) | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/04-relax-sql.png" alt="Relational algebra vs SQL in RelaX" width="260" loading="lazy"><br>Relational algebra in RelaX vs. SQL | Pending upload |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the application" width="260" loading="lazy"><br>Application entry screen | <img src="proyectos/3CV2/ecotrace/principal/img/par2/art_act.png" alt="Updated manuscript v3: first page with title and authors" width="260" loading="lazy"><br>Updated manuscript v3: first page with title and authors |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/02-backend-docker.png" alt="Backend and PostgreSQL + Docker" width="260" loading="lazy"><br>Backend connection and PostgreSQL + Docker |  <img src="proyectos/3CV2/ecotrace/principal/img/par2/rep_clonado.png" alt="Cloned repository" width="260" loading="lazy"><br>Cloned repository |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/03-normalizacion.png" alt="Normalization 1FN to FNBC" width="260" loading="lazy"><br>Normalization analysis (1FN to FNBC) | <img src="proyectos/3CV2/ecotrace/principal/img/par2/norm.png" alt="Normalization checks run in pgAdmin 4 with their results" width="260" loading="lazy"><br>Normalization checks run in pgAdmin 4 with their results |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/04-relax-sql.png" alt="Relational algebra vs SQL in RelaX" width="260" loading="lazy"><br>Relational algebra in RelaX vs. SQL | |
 
 ##### Más evidencia del equipo
 
@@ -1032,6 +1032,11 @@ The Municipal Public Works Data Warehouse (`PublicMunicipalWorks_IJCOPI`) models
 </tr>
 <tr>
 <td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/06-corpus-fuentes.png" width="260" alt="Corpus ampliado de fuentes abiertas" loading="lazy"><br><sub>Corpus ampliado de fuentes abiertas</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/par2/cons1_pg.png" width="260" alt="Consulta 1 de álgebra relacional en PostgreSQL" loading="lazy"><br><sub>Consulta 1 de álgebra relacional en PostgreSQL</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/par2/cons2_pg.png" width="260" alt="Consulta 2 de álgebra relacional en PostgreSQL" loading="lazy"><br><sub>Consulta 2 de álgebra relacional en PostgreSQL</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/par2/cons3_pg.png" width="260" alt="Consulta 3 de álgebra relacional en PostgreSQL" loading="lazy"><br><sub>Consulta 3 de álgebra relacional en PostgreSQL</sub></td>
 </tr>
 </table>
 
@@ -1065,10 +1070,10 @@ EcoTrace E-Waste tracks electronic waste from reception at the scale through com
 
 | Original project · 5 distinct captures | Assigned project · implemented improvements |
 | --- | --- |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/01-inicio-publico.png" alt="Public application on GitHub Pages" width="260" loading="lazy"><br>Public entry screen on GitHub Pages | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/02-registro-ui.png" alt="Live registration in the UI" width="260" loading="lazy"><br>Live reception registration in the UI | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/03-tabla-actualizada.png" alt="Updated receptions table" width="260" loading="lazy"><br>Updated receptions table with generated folio | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/04-render-live.png" alt="Render backend service live" width="260" loading="lazy"><br>Render backend service in Live state | |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/01-inicio-publico.png" alt="Public application on GitHub Pages" width="260" loading="lazy"><br>Public entry screen on GitHub Pages | <img src="proyectos/3CV2/ecotrace/principal/img/par3/1mejora.png" alt="Improvement 1 · Data cube: cube grand total equals the fact table total" width="260" loading="lazy"><br>Improvement · cube grand total equals the fact table total |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/02-registro-ui.png" alt="Live registration in the UI" width="260" loading="lazy"><br>Live reception registration in the UI | <img src="proyectos/3CV2/ecotrace/principal/img/par3/2mejora_rollup_Alcaldia.png" alt="Improvement 1 · Roll-up by borough (Cuauhtémoc first)" width="260" loading="lazy"><br>Improvement · Roll-up by borough (Cuauhtémoc first) |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/03-tabla-actualizada.png" alt="Updated receptions table" width="260" loading="lazy"><br>Updated receptions table with generated folio |  <img src="proyectos/3CV2/ecotrace/principal/img/par3/3mejclasificacion_colonias.png" alt="Improvement 2 · Neighborhood classification (29 with no volume)" width="260" loading="lazy"><br>Improvement  · Neighborhood classification (29 with no volume) |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/04-render-live.png" alt="Render backend service live" width="260" loading="lazy"><br>Render backend service in Live state | <img src="proyectos/3CV2/ecotrace/principal/img/par3/4reparto_col_Alc.png" alt="Improvement 2 · Distribution of the 29 neighborhoods by borough" width="260" loading="lazy"><br>Improvement · Distribution of the 29 neighborhoods by borough |
 | <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/05-neon-select.png" alt="SELECT in Neon confirming persisted data" width="260" loading="lazy"><br>SELECT in Neon confirming persisted record | |
 
 ##### Más evidencia del equipo
@@ -1086,6 +1091,12 @@ EcoTrace E-Waste tracks electronic waste from reception at the scale through com
 </tr>
 <tr>
 <td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/07-anomalias.png" width="260" alt="Evaluación de detección de anomalías" loading="lazy"><br><sub>Evaluación de detección de anomalías</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_xml.png" width="260" alt="Definición del cubo de datos en consumo_agua.xml" loading="lazy"><br><sub>Definición del cubo de datos en consumo_agua.xml</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_saiku_panel.png" width="260" alt="Panel de Saiku con el cubo de consumo de agua" loading="lazy"><br><sub>Panel de Saiku con el cubo de consumo de agua</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_mdx_top5.png" width="260" alt="Consulta MDX: 5 alcaldías con más consumo" loading="lazy"><br><sub>Consulta MDX: 5 alcaldías con más consumo</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_mdx_bimestre.png" width="260" alt="Consulta MDX: consumo por alcaldía y bimestre" loading="lazy"><br><sub>Consulta MDX: consumo por alcaldía y bimestre</sub></td>
 </tr>
 </table>
 
@@ -2071,7 +2082,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 </details>
 
 <details>
-<summary><b>Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD</b> · Bureau-Manager · PublicMunicipalWorks_DWH · <i>18 capturas</i></summary>
+<summary><b>Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD</b> · Bureau-Manager · PublicMunicipalWorks_DWH · <i>26 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Francesbran23"><img src="https://img.shields.io/badge/Francesbran23-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Francesbran23" loading="lazy"></a>
@@ -2097,6 +2108,14 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 <tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_landing_page.png" width="260" alt="Public landing page" loading="lazy"><br><sub>Public landing page</sub></td><td></td></tr>
 </table>
 
+##### Más evidencia del equipo
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/err_propio.jpeg" width="260" alt="Diagrama EER" loading="lazy"><br><sub>Diagrama EER</sub></td>
+</tr>
+</table>
+
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
 | Project | Required evidence | Submitted |
@@ -2112,6 +2131,24 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 <tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_web_registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td></td></tr>
 <tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_databse.png" width="260" alt="Backend-to-DBMS connection" loading="lazy"><br><sub>Backend-to-DBMS connection</sub></td><td></td></tr>
 <tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_select_database.png" width="260" alt="SELECT query for the same record" loading="lazy"><br><sub>SELECT query for the same record</sub></td><td></td></tr>
+</table>
+
+##### Más evidencia del equipo
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/carpeta_local.jpeg" width="260" alt="Carpeta local del proyecto descargado" loading="lazy"><br><sub>Carpeta local del proyecto descargado</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/clonado_repo.png" width="260" alt="Repositorio clonado por Carapia" loading="lazy"><br><sub>Repositorio clonado por Carapia</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/carpeta_local_taylinn.jpg" width="260" alt="Repositorio clonado por Taylin" loading="lazy"><br><sub>Repositorio clonado por Taylin</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/castillo_ruiz_local.png" width="260" alt="Repositorio clonado por Yerai" loading="lazy"><br><sub>Repositorio clonado por Yerai</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/query1.jpeg" width="260" alt="Consulta 1 de álgebra relacional con su resultado" loading="lazy"><br><sub>Consulta 1 de álgebra relacional con su resultado</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/query2.jpeg" width="260" alt="Consulta 2 de álgebra relacional con su resultado" loading="lazy"><br><sub>Consulta 2 de álgebra relacional con su resultado</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/query3.jpeg" width="260" alt="Consulta 3 de álgebra relacional con su resultado" loading="lazy"><br><sub>Consulta 3 de álgebra relacional con su resultado</sub></td>
+</tr>
 </table>
 
 #### Parcial 3 · Aplicación terminada y mejoras
@@ -2394,6 +2431,7 @@ We documented and reviewed the assigned seismic warehouse and partial deliverabl
   <a href="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/README.md"><img src="https://img.shields.io/badge/Portafolio%20del%20equipo-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/68"><img src="https://img.shields.io/badge/PR%20%2368-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #68" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/75"><img src="https://img.shields.io/badge/PR%20%2375-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #75" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/78"><img src="https://img.shields.io/badge/PR%20%2378-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #78" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -3076,12 +3114,79 @@ A star-schema data warehouse of Mexico City water consumption and weather data i
 
 </details>
 
+<details>
+<summary><b>adamighti2</b> · TRAZEX · customs operation files · Mexico City water consumption data warehouse (Data_Warehouse_static) · <i>8 capturas</i></summary>
+
+<p align="center">
+  <a href="https://github.com/adamighti2"><img src="https://img.shields.io/badge/adamighti2-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="adamighti2" loading="lazy"></a>
+  <a href="proyectos/3CV4/TRAZEX/README.md"><img src="https://img.shields.io/badge/Portafolio%20del%20equipo-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
+</p>
+
+#### Parcial 1 · Modelos y artículo asignado
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · TRAZEX](proyectos/3CV4/TRAZEX/propio/README.md#partial-1) | Project idea, ER, EER, relational model, DDL and public introductory landing page. |
+| [Assigned project · Water consumption in Mexico City](proyectos/3CV4/TRAZEX/principal/README.md#partial-1) | Original conference manuscript, archived repository revision, downloaded folder, reading summary and original SQL schema. |
+
+##### Gallery · Partial 1
+
+| Original project | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER model, reconstructed | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="260" loading="lazy"><br>Title and authors; contact details omitted |
+| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER model, revised | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository" width="260" loading="lazy"><br>Archived revision c4de86d |
+| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/03-relacional.png" alt="Relational model" width="260" loading="lazy"><br>Relational model | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded folder" width="260" loading="lazy"><br>Original revision downloaded on @adamighti2’s computer |
+| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>[GitHub Pages](https://adamighti2.github.io/DB-Coursework-2027-1/proyectos/3CV4/TRAZEX/propio/landing/) | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Original SQL schema" width="260" loading="lazy"><br>Exported view of verified upstream DDL |
+
+#### Parcial 2 · Aplicación pública y álgebra relacional
+
+#### Proyecto propio · TRAZEX · customs operation files
+
+<p>
+  <a href="proyectos/3CV4/TRAZEX/propio/README.md"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="https://github.com/adamighti2/TRAZEX-Proyecto-P2/tree/61bbc9dea95e2bf45112f5d4dfecbe4cbd3098c5"><img src="https://img.shields.io/badge/C%C3%B3digo%20fuente%20en%20la%20revisi%C3%B3n-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Código fuente en la revisión" loading="lazy"></a>
+</p>
+
+_El equipo no entregó capturas en este parcial._
+
+#### Proyecto asignado · Mexico City water consumption data warehouse (Data_Warehouse_static)
+
+<p>
+  <a href="proyectos/3CV4/TRAZEX/principal/README.md"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+</p>
+
+_El equipo no entregó capturas en este parcial._
+
+#### Parcial 3 · Aplicación terminada y mejoras
+
+#### Proyecto propio · TRAZEX · customs operation files
+
+Sistema para organizar expedientes de operaciones aduanales de una agencia de comercio exterior: clientes, empleados, operaciones, requisitos, documentos versionados, embarques e incidencias. El alumno entregó los modelos ER, EER y relacional, una migración de integridad en PostgreSQL 16 con pruebas aprobadas y una landing pública. Solo entregó el Parcial 1.
+
+<p>
+  <a href="proyectos/3CV4/TRAZEX/propio/README.md"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+</p>
+
+_El equipo no entregó capturas en este parcial._
+
+#### Proyecto asignado · Mexico City water consumption data warehouse (Data_Warehouse_static)
+
+Almacén de consumo de agua del artículo de ICOKG 2026, en su revisión archivada. El alumno documentó el manuscrito original, la revisión congelada del repositorio, la carpeta descargada y el esquema SQL original.
+
+<p>
+  <a href="proyectos/3CV4/TRAZEX/principal/README.md"><img src="https://img.shields.io/badge/P%C3%A1gina%20del%20proyecto-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+</p>
+
+_El equipo no entregó capturas en este parcial._
+
+</details>
+
 <p align="right"><sub><a href="#catálogo-del-semestre">Volver arriba</a></sub></p>
 
 ### Colaboradores
 
 <details>
-<summary><b>Ver a los 64 estudiantes del semestre por grupo</b></summary>
+<summary><b>Ver a los 65 estudiantes del semestre por grupo</b></summary>
 
 Cada estudiante de los equipos de este semestre. Selecciona una foto para abrir su perfil de GitHub.
 
@@ -3159,29 +3264,30 @@ Cada estudiante de los equipos de este semestre. Selecciona una foto para abrir 
 <table>
 <tr>
 <td align="center" width="16%"><a href="https://github.com/Actronix09"><img src="https://github.com/Actronix09.png?size=120" width="64" height="64" alt="Actronix09" loading="lazy"><br><sub>Actronix09</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/adamighti2"><img src="https://github.com/adamighti2.png?size=120" width="64" height="64" alt="adamighti2" loading="lazy"><br><sub>adamighti2</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/alexcor7"><img src="https://github.com/alexcor7.png?size=120" width="64" height="64" alt="alexcor7" loading="lazy"><br><sub>alexcor7</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/AngelSL1405"><img src="https://github.com/AngelSL1405.png?size=120" width="64" height="64" alt="AngelSL1405" loading="lazy"><br><sub>AngelSL1405</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/Borshe10"><img src="https://github.com/Borshe10.png?size=120" width="64" height="64" alt="Borshe10" loading="lazy"><br><sub>Borshe10</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/bRYANNDAVID78"><img src="https://github.com/bRYANNDAVID78.png?size=120" width="64" height="64" alt="bRYANNDAVID78" loading="lazy"><br><sub>bRYANNDAVID78</sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/carlosmedina12"><img src="https://github.com/carlosmedina12.png?size=120" width="64" height="64" alt="carlosmedina12" loading="lazy"><br><sub>carlosmedina12</sub></a></td>
 </tr>
 <tr>
+<td align="center" width="16%"><a href="https://github.com/carlosmedina12"><img src="https://github.com/carlosmedina12.png?size=120" width="64" height="64" alt="carlosmedina12" loading="lazy"><br><sub>carlosmedina12</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/chuchin-rp"><img src="https://github.com/chuchin-rp.png?size=120" width="64" height="64" alt="chuchin-rp" loading="lazy"><br><sub>chuchin-rp</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/danniwla"><img src="https://github.com/danniwla.png?size=120" width="64" height="64" alt="danniwla" loading="lazy"><br><sub>danniwla</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/Danonnninoooo"><img src="https://github.com/Danonnninoooo.png?size=120" width="64" height="64" alt="Danonnninoooo" loading="lazy"><br><sub>Danonnninoooo</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/EMMAUELMG15"><img src="https://github.com/EMMAUELMG15.png?size=120" width="64" height="64" alt="EMMAUELMG15" loading="lazy"><br><sub>EMMAUELMG15</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/EugenioArr"><img src="https://github.com/EugenioArr.png?size=120" width="64" height="64" alt="EugenioArr" loading="lazy"><br><sub>EugenioArr</sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/Francesbran23"><img src="https://github.com/Francesbran23.png?size=120" width="64" height="64" alt="Francesbran23" loading="lazy"><br><sub>Francesbran23</sub></a></td>
 </tr>
 <tr>
+<td align="center" width="16%"><a href="https://github.com/Francesbran23"><img src="https://github.com/Francesbran23.png?size=120" width="64" height="64" alt="Francesbran23" loading="lazy"><br><sub>Francesbran23</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/jennifermataa19-oss"><img src="https://github.com/jennifermataa19-oss.png?size=120" width="64" height="64" alt="jennifermataa19-oss" loading="lazy"><br><sub>jennifermataa19-oss</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/luisvillamo13"><img src="https://github.com/luisvillamo13.png?size=120" width="64" height="64" alt="luisvillamo13" loading="lazy"><br><sub>luisvillamo13</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/Monse-Teran"><img src="https://github.com/Monse-Teran.png?size=120" width="64" height="64" alt="Monse-Teran" loading="lazy"><br><sub>Monse-Teran</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/romerosj26"><img src="https://github.com/romerosj26.png?size=120" width="64" height="64" alt="romerosj26" loading="lazy"><br><sub>romerosj26</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/ruizyeraai-CD"><img src="https://github.com/ruizyeraai-CD.png?size=120" width="64" height="64" alt="ruizyeraai-CD" loading="lazy"><br><sub>ruizyeraai-CD</sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/Samuel-Hdzx07"><img src="https://github.com/Samuel-Hdzx07.png?size=120" width="64" height="64" alt="Samuel-Hdzx07" loading="lazy"><br><sub>Samuel-Hdzx07</sub></a></td>
 </tr>
 <tr>
+<td align="center" width="16%"><a href="https://github.com/Samuel-Hdzx07"><img src="https://github.com/Samuel-Hdzx07.png?size=120" width="64" height="64" alt="Samuel-Hdzx07" loading="lazy"><br><sub>Samuel-Hdzx07</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/SebasTMC"><img src="https://github.com/SebasTMC.png?size=120" width="64" height="64" alt="SebasTMC" loading="lazy"><br><sub>SebasTMC</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/taylinjimenez69-rgb"><img src="https://github.com/taylinjimenez69-rgb.png?size=120" width="64" height="64" alt="taylinjimenez69-rgb" loading="lazy"><br><sub>taylinjimenez69-rgb</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/Zuzuuuu2729"><img src="https://github.com/Zuzuuuu2729.png?size=120" width="64" height="64" alt="Zuzuuuu2729" loading="lazy"><br><sub>Zuzuuuu2729</sub></a></td>
