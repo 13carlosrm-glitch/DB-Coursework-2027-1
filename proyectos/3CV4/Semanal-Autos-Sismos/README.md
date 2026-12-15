@@ -2,7 +2,7 @@
 
 **Bases de Datos · 3CV4 · 2027-1 · ESCOM · IPN**
 
-[Daniel Patiño Farias](https://github.com/Danonnninoooo) · [Arath Sebastian Sanchez Valenzuela](https://github.com/Zuzuuuu2729)
+[Daniel Alejandro Patiño Farias](https://github.com/Danonnninoooo) · [Arath Sebastian Sanchez Valenzuela](https://github.com/Zuzuuuu2729)
 
 <p align="center">
   <a href="#parcial-1"><img src="https://img.shields.io/static/v1?label=&amp;message=Parcial%201&amp;color=116466&amp;style=for-the-badge" alt="Parcial 1"></a>
@@ -24,7 +24,7 @@
 
 | Integrante | GitHub | Aportaciones documentadas |
 | --- | --- | --- |
-| [Daniel Patiño Farias](https://github.com/Danonnninoooo) | [@Danonnninoooo](https://github.com/Danonnninoooo) | [Esquema SQL](https://github.com/Danonnninoooo/practica-1-bases-de-datos/commit/386c38ebf61ab73a5a13ae88ebdf3b0908e6ad14), [aplicación Flask](https://github.com/Danonnninoooo/practica-1-bases-de-datos/commit/b7ab566a8e879640c7c9c83a13f6f8584f299f89), [pruebas y documentación](https://github.com/Danonnninoooo/practica-1-bases-de-datos/pull/10). |
+| [Daniel Alejandro Patiño Farias](https://github.com/Danonnninoooo) | [@Danonnninoooo](https://github.com/Danonnninoooo) | [Esquema SQL](https://github.com/Danonnninoooo/practica-1-bases-de-datos/commit/386c38ebf61ab73a5a13ae88ebdf3b0908e6ad14), [aplicación Flask](https://github.com/Danonnninoooo/practica-1-bases-de-datos/commit/b7ab566a8e879640c7c9c83a13f6f8584f299f89), [pruebas y documentación](https://github.com/Danonnninoooo/practica-1-bases-de-datos/pull/10). |
 | [Arath Sebastian Sanchez Valenzuela](https://github.com/Zuzuuuu2729) | [@Zuzuuuu2729](https://github.com/Zuzuuuu2729) | [Presentación del proyecto](https://github.com/Danonnninoooo/practica-1-bases-de-datos/commit/6254c8a293d204a142daa2d5352647306d1a9062) e [integración de cambios](https://github.com/Danonnninoooo/practica-1-bases-de-datos/pull/5). |
 
 ## Parcial 1
