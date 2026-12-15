@@ -1,0 +1,582 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2500 1800" width="2500" height="1800" style="background:#ffffff;font-family:'Segoe UI',Arial,sans-serif;">
+<defs><style>
+  .title { font-size: 28px; font-weight: 700; fill: #0f172a; }
+  .sub { font-size: 15px; fill: #475569; }
+  .ent-box { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2.2; rx: 4; }
+  .sub-box { fill: #ede9fe; stroke: #6d28d9; stroke-width: 2.2; rx: 4; }
+  .weak-outer { fill: #fef3c7; stroke: #b45309; stroke-width: 2.2; rx: 4; }
+  .weak-inner { fill: none; stroke: #b45309; stroke-width: 1.6; rx: 2; }
+  .ent-txt { font-size: 14px; font-weight: 700; fill: #0f172a; text-anchor: middle; dominant-baseline: central; }
+  .rel-box { fill: #dcfce7; stroke: #15803d; stroke-width: 2; }
+  .rel-inner { fill: none; stroke: #15803d; stroke-width: 1.4; }
+  .rel-txt { font-size: 12.5px; font-weight: 700; fill: #14532d; text-anchor: middle; dominant-baseline: central; }
+  .attr-oval { fill: #f8fafc; stroke: #64748b; stroke-width: 1.5; }
+  .attr-txt { font-size: 11.5px; fill: #1e293b; text-anchor: middle; dominant-baseline: central; }
+  .pk-txt { font-size: 11.5px; font-weight: 700; fill: #0f172a; text-decoration: underline; text-anchor: middle; dominant-baseline: central; }
+  .ppk-txt { font-size: 11.5px; font-weight: 700; fill: #92400e; text-anchor: middle; dominant-baseline: central; }
+  .conn { stroke: #475569; stroke-width: 1.7; fill: none; }
+  .conn-attr { stroke: #94a3b8; stroke-width: 1.3; fill: none; }
+  .conn-total-bg { stroke: #475569; stroke-width: 6; fill: none; }
+  .conn-total-fg { stroke: #ffffff; stroke-width: 2.2; fill: none; }
+  .card { font-size: 12px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+  .card-bg { fill: #ffffff; opacity: 0.9; }
+  .isa-circle { fill: #fef9c3; stroke: #a16207; stroke-width: 2.4; }
+  .isa-txt { font-size: 16px; font-weight: 800; fill: #713f12; text-anchor: middle; dominant-baseline: central; }
+  .zone-box { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.4; stroke-dasharray: 6 5; rx: 10; }
+  .zone-lbl { font-size: 13px; font-weight: 700; fill: #475569; letter-spacing: 0.5px; }
+</style></defs>
+<text x="45" y="44" class="title">Gestorix — Modelo Entidad-Relación (ER · Notación Peter Chen)</text>
+<text x="45" y="70" class="sub">Alineado al esquema final de 26 tablas (sql/00-tablas.sql) · Rectángulos: entidades | Doble rectángulo: entidad débil | Óvalos subrayados: PK | Rombos: relaciones con (min, max)</text>
+<rect x="35" y="90" width="1005" height="790" class="zone-box"/><text x="55" y="115" class="zone-lbl">1. PLAN DE ESTUDIOS, SERIACION Y OPTATIVAS</text>
+<rect x="1065" y="90" width="1400" height="790" class="zone-box"/><text x="1085" y="115" class="zone-lbl">2. PERIODOS, CALENDARIO IPN, PROFESORES, OFERTA, SESIONES Y CUPOS</text>
+<rect x="35" y="905" width="1225" height="860" class="zone-box"/><text x="55" y="930" class="zone-lbl">3. USUARIOS, SEGURIDAD, AVANCE ACADEMICO, HORARIO Y AGENDA</text>
+<rect x="1285" y="905" width="1180" height="860" class="zone-box"/><text x="1305" y="930" class="zone-lbl">4. COMENTARIOS, RUBRICAS, RESPUESTAS, REPORTES Y BITACORA</text>
+<line x1="220" y1="260" x2="110" y2="185" class="conn-attr"/>
+<line x1="220" y1="260" x2="220" y2="175" class="conn-attr"/>
+<line x1="220" y1="260" x2="95" y2="235" class="conn-attr"/>
+<line x1="220" y1="260" x2="100" y2="290" class="conn-attr"/>
+<line x1="220" y1="260" x2="125" y2="345" class="conn-attr"/>
+<line x1="720" y1="280" x2="625" y2="195" class="conn-attr"/>
+<line x1="720" y1="280" x2="720" y2="185" class="conn-attr"/>
+<line x1="720" y1="280" x2="825" y2="195" class="conn-attr"/>
+<line x1="720" y1="280" x2="895" y2="210" class="conn-attr"/>
+<line x1="720" y1="280" x2="552" y2="300" class="conn-attr"/>
+<line x1="720" y1="280" x2="555" y2="352" class="conn-attr"/>
+<line x1="720" y1="280" x2="570" y2="245" class="conn-attr"/>
+<line x1="720" y1="280" x2="625" y2="392" class="conn-attr"/>
+<line x1="720" y1="280" x2="785" y2="392" class="conn-attr"/>
+<line x1="230" y1="690" x2="115" y2="650" class="conn-attr"/>
+<line x1="230" y1="690" x2="105" y2="705" class="conn-attr"/>
+<line x1="230" y1="690" x2="135" y2="755" class="conn-attr"/>
+<line x1="1350" y1="220" x2="1255" y2="155" class="conn-attr"/>
+<line x1="1350" y1="220" x2="1350" y2="145" class="conn-attr"/>
+<line x1="1350" y1="220" x2="1440" y2="155" class="conn-attr"/>
+<line x1="1950" y1="220" x2="1855" y2="155" class="conn-attr"/>
+<line x1="1950" y1="220" x2="1950" y2="145" class="conn-attr"/>
+<line x1="1950" y1="220" x2="2040" y2="155" class="conn-attr"/>
+<line x1="1950" y1="220" x2="2085" y2="220" class="conn-attr"/>
+<line x1="2240" y1="440" x2="2170" y2="365" class="conn-attr"/>
+<line x1="2240" y1="440" x2="2285" y2="360" class="conn-attr"/>
+<line x1="2240" y1="440" x2="2355" y2="405" class="conn-attr"/>
+<line x1="2240" y1="440" x2="2355" y2="465" class="conn-attr"/>
+<line x1="2240" y1="440" x2="2315" y2="518" class="conn-attr"/>
+<line x1="1700" y1="470" x2="1575" y2="435" class="conn-attr"/>
+<line x1="1700" y1="470" x2="1575" y2="488" class="conn-attr"/>
+<line x1="1700" y1="470" x2="1600" y2="538" class="conn-attr"/>
+<line x1="1700" y1="470" x2="1805" y2="410" class="conn-attr"/>
+<line x1="1230" y1="470" x2="1125" y2="425" class="conn-attr"/>
+<line x1="1230" y1="470" x2="1120" y2="480" class="conn-attr"/>
+<line x1="1230" y1="470" x2="1135" y2="532" class="conn-attr"/>
+<line x1="1700" y1="760" x2="1585" y2="800" class="conn-attr"/>
+<line x1="2220" y1="760" x2="2325" y2="715" class="conn-attr"/>
+<line x1="2220" y1="760" x2="2330" y2="770" class="conn-attr"/>
+<line x1="2220" y1="760" x2="2315" y2="820" class="conn-attr"/>
+<line x1="680" y1="1230" x2="570" y2="1155" class="conn-attr"/>
+<line x1="680" y1="1230" x2="540" y2="1205" class="conn-attr"/>
+<line x1="680" y1="1230" x2="545" y2="1258" class="conn-attr"/>
+<line x1="680" y1="1230" x2="565" y2="1308" class="conn-attr"/>
+<line x1="680" y1="1230" x2="790" y2="1152" class="conn-attr"/>
+<line x1="680" y1="1230" x2="820" y2="1205" class="conn-attr"/>
+<line x1="680" y1="1230" x2="815" y2="1260" class="conn-attr"/>
+<line x1="185" y1="1170" x2="85" y2="1125" class="conn-attr"/>
+<line x1="185" y1="1170" x2="80" y2="1178" class="conn-attr"/>
+<line x1="185" y1="1170" x2="90" y2="1228" class="conn-attr"/>
+<line x1="210" y1="1450" x2="100" y2="1405" class="conn-attr"/>
+<line x1="210" y1="1450" x2="95" y2="1460" class="conn-attr"/>
+<line x1="210" y1="1450" x2="105" y2="1510" class="conn-attr"/>
+<line x1="210" y1="1450" x2="210" y2="1528" class="conn-attr"/>
+<line x1="680" y1="1590" x2="565" y2="1645" class="conn-attr"/>
+<line x1="680" y1="1590" x2="650" y2="1665" class="conn-attr"/>
+<line x1="680" y1="1590" x2="750" y2="1665" class="conn-attr"/>
+<line x1="680" y1="1590" x2="815" y2="1625" class="conn-attr"/>
+<line x1="220" y1="1675" x2="105" y2="1635" class="conn-attr"/>
+<line x1="220" y1="1675" x2="340" y2="1675" class="conn-attr"/>
+<line x1="1660" y1="1160" x2="1565" y2="1075" class="conn-attr"/>
+<line x1="1660" y1="1160" x2="1660" y2="1068" class="conn-attr"/>
+<line x1="1660" y1="1160" x2="1775" y2="1082" class="conn-attr"/>
+<line x1="1660" y1="1160" x2="1535" y2="1238" class="conn-attr"/>
+<line x1="1660" y1="1160" x2="1625" y2="1264" class="conn-attr"/>
+<line x1="2230" y1="1160" x2="2325" y2="1115" class="conn-attr"/>
+<line x1="2230" y1="1160" x2="2330" y2="1205" class="conn-attr"/>
+<line x1="1580" y1="1560" x2="1470" y2="1615" class="conn-attr"/>
+<line x1="1580" y1="1560" x2="1555" y2="1635" class="conn-attr"/>
+<line x1="1580" y1="1560" x2="1655" y2="1635" class="conn-attr"/>
+<line x1="1580" y1="1560" x2="1455" y2="1545" class="conn-attr"/>
+<line x1="2160" y1="1490" x2="2265" y2="1445" class="conn-attr"/>
+<line x1="2160" y1="1490" x2="2275" y2="1495" class="conn-attr"/>
+<line x1="2160" y1="1490" x2="2255" y2="1550" class="conn-attr"/>
+<line x1="1060" y1="1640" x2="960" y2="1690" class="conn-attr"/>
+<line x1="1060" y1="1640" x2="1060" y2="1710" class="conn-attr"/>
+<line x1="1060" y1="1640" x2="1170" y2="1690" class="conn-attr"/>
+<line x1="220" y1="260" x2="460" y2="270" class="conn"/>
+<line x1="460" y1="270" x2="720" y2="280" class="conn-total-bg"/>
+<line x1="460" y1="270" x2="720" y2="280" class="conn-total-fg"/>
+<line x1="930" y1="185" x2="930" y2="133" class="conn-attr"/>
+<line x1="720" y1="280" x2="930" y2="185" class="conn"/>
+<line x1="930" y1="185" x2="720" y2="280" class="conn"/>
+<path d="M 795 292 Q 865 315 890 340" class="conn"/>
+<path d="M 775 302 Q 830 355 945 363" class="conn"/>
+<line x1="220" y1="260" x2="225" y2="475" class="conn"/>
+<line x1="225" y1="475" x2="230" y2="690" class="conn-total-bg"/>
+<line x1="225" y1="475" x2="230" y2="690" class="conn-total-fg"/>
+<line x1="230" y1="690" x2="560" y2="760" class="conn"/>
+<line x1="560" y1="760" x2="720" y2="280" class="conn"/>
+<line x1="1350" y1="220" x2="1650" y2="220" class="conn"/>
+<line x1="1650" y1="220" x2="1950" y2="220" class="conn"/>
+<line x1="1350" y1="220" x2="1525" y2="345" class="conn"/>
+<line x1="1525" y1="345" x2="1700" y2="470" class="conn-total-bg"/>
+<line x1="1525" y1="345" x2="1700" y2="470" class="conn-total-fg"/>
+<line x1="720" y1="280" x2="1185" y2="305" class="conn"/>
+<line x1="1185" y1="305" x2="1700" y2="470" class="conn-total-bg"/>
+<line x1="1185" y1="305" x2="1700" y2="470" class="conn-total-fg"/>
+<line x1="2240" y1="440" x2="1975" y2="455" class="conn"/>
+<line x1="1975" y1="455" x2="1700" y2="470" class="conn"/>
+<line x1="1350" y1="220" x2="1230" y2="345" class="conn"/>
+<line x1="720" y1="280" x2="1230" y2="345" class="conn"/>
+<line x1="1230" y1="345" x2="1230" y2="470" class="conn-total-bg"/>
+<line x1="1230" y1="345" x2="1230" y2="470" class="conn-total-fg"/>
+<line x1="1700" y1="470" x2="1700" y2="615" class="conn"/>
+<line x1="1700" y1="615" x2="1700" y2="760" class="conn-total-bg"/>
+<line x1="1700" y1="615" x2="1700" y2="760" class="conn-total-fg"/>
+<line x1="1700" y1="760" x2="1965" y2="760" class="conn-total-bg"/>
+<line x1="1700" y1="760" x2="1965" y2="760" class="conn-total-fg"/>
+<line x1="1965" y1="760" x2="2220" y2="760" class="conn"/>
+<line x1="220" y1="260" x2="360" y2="980" class="conn"/>
+<line x1="360" y1="980" x2="680" y2="1230" class="conn-total-bg"/>
+<line x1="360" y1="980" x2="680" y2="1230" class="conn-total-fg"/>
+<line x1="220" y1="260" x2="500" y2="980" class="conn"/>
+<line x1="500" y1="980" x2="680" y2="1230" class="conn"/>
+<line x1="865" y1="990" x2="755" y2="945" class="conn-attr"/>
+<line x1="865" y1="990" x2="865" y2="932" class="conn-attr"/>
+<line x1="865" y1="990" x2="990" y2="945" class="conn-attr"/>
+<line x1="720" y1="280" x2="865" y2="990" class="conn"/>
+<line x1="865" y1="990" x2="680" y2="1230" class="conn"/>
+<line x1="1700" y1="470" x2="1150" y2="980" class="conn"/>
+<line x1="1150" y1="980" x2="680" y2="1230" class="conn"/>
+<line x1="680" y1="1230" x2="425" y2="1185" class="conn"/>
+<line x1="425" y1="1185" x2="185" y2="1170" class="conn-total-bg"/>
+<line x1="425" y1="1185" x2="185" y2="1170" class="conn-total-fg"/>
+<line x1="680" y1="1230" x2="445" y2="1355" class="conn"/>
+<line x1="445" y1="1355" x2="210" y2="1450" class="conn-total-bg"/>
+<line x1="445" y1="1355" x2="210" y2="1450" class="conn-total-fg"/>
+<line x1="680" y1="1230" x2="680" y2="1410" class="conn"/>
+<line x1="680" y1="1410" x2="680" y2="1590" class="conn-total-bg"/>
+<line x1="680" y1="1410" x2="680" y2="1590" class="conn-total-fg"/>
+<line x1="680" y1="1590" x2="945" y2="1365" class="conn"/>
+<line x1="945" y1="1365" x2="720" y2="280" class="conn"/>
+<line x1="680" y1="1230" x2="1170" y2="1185" class="conn"/>
+<line x1="1170" y1="1185" x2="1660" y2="1160" class="conn"/>
+<line x1="1660" y1="1160" x2="1920" y2="980" class="conn-total-bg"/>
+<line x1="1660" y1="1160" x2="1920" y2="980" class="conn-total-fg"/>
+<line x1="1920" y1="980" x2="2240" y2="440" class="conn"/>
+<line x1="1660" y1="1160" x2="1420" y2="980" class="conn-total-bg"/>
+<line x1="1660" y1="1160" x2="1420" y2="980" class="conn-total-fg"/>
+<line x1="1420" y1="980" x2="720" y2="280" class="conn"/>
+<line x1="1660" y1="1160" x2="1950" y2="1160" class="conn"/>
+<line x1="1950" y1="1160" x2="2230" y2="1160" class="conn-total-bg"/>
+<line x1="1950" y1="1160" x2="2230" y2="1160" class="conn-total-fg"/>
+<line x1="1660" y1="1160" x2="1620" y2="1360" class="conn"/>
+<line x1="1620" y1="1360" x2="1580" y2="1560" class="conn-total-bg"/>
+<line x1="1620" y1="1360" x2="1580" y2="1560" class="conn-total-fg"/>
+<line x1="680" y1="1230" x2="1160" y2="1430" class="conn"/>
+<line x1="1160" y1="1430" x2="1580" y2="1560" class="conn"/>
+<line x1="1660" y1="1160" x2="1900" y2="1315" class="conn"/>
+<line x1="1900" y1="1315" x2="2160" y2="1490" class="conn"/>
+<line x1="1580" y1="1560" x2="1870" y2="1525" class="conn"/>
+<line x1="1870" y1="1525" x2="2160" y2="1490" class="conn"/>
+<line x1="680" y1="1230" x2="1430" y2="1695" class="conn"/>
+<line x1="1430" y1="1695" x2="2160" y2="1490" class="conn"/>
+<line x1="680" y1="1230" x2="885" y2="1510" class="conn"/>
+<line x1="885" y1="1510" x2="1060" y2="1640" class="conn"/>
+<rect x="150" y="238" width="140" height="44" class="ent-box"/>
+<text x="220" y="260" class="ent-txt">CARRERA</text>
+<ellipse cx="110" cy="185" rx="44" ry="16" class="attr-oval"/>
+<text x="110" y="185" class="pk-txt">codigo</text>
+<ellipse cx="220" cy="175" rx="40" ry="16" class="attr-oval"/>
+<text x="220" y="175" class="attr-txt">letra</text>
+<ellipse cx="95" cy="235" rx="46" ry="16" class="attr-oval"/>
+<text x="95" y="235" class="attr-txt">nombre</text>
+<ellipse cx="100" cy="290" rx="38" ry="16" class="attr-oval"/>
+<text x="100" y="290" class="attr-txt">plan</text>
+<ellipse cx="125" cy="345" rx="74" ry="17" class="attr-oval"/>
+<text x="125" y="345" class="attr-txt">carga_min/med/max</text>
+<rect x="645" y="258" width="150" height="44" class="ent-box"/>
+<text x="720" y="280" class="ent-txt">MATERIA</text>
+<ellipse cx="625" cy="195" rx="42" ry="16" class="attr-oval"/>
+<text x="625" y="195" class="pk-txt">clave</text>
+<ellipse cx="720" cy="185" rx="46" ry="16" class="attr-oval"/>
+<text x="720" y="185" class="attr-txt">nombre</text>
+<ellipse cx="825" cy="195" rx="56" ry="16" class="attr-oval"/>
+<text x="825" y="195" class="attr-txt">nombre_saes</text>
+<ellipse cx="895" cy="210" rx="46" ry="16" class="attr-oval"/>
+<text x="895" y="210" class="attr-txt">semestre</text>
+<ellipse cx="552" cy="300" rx="56" ry="16" class="attr-oval"/>
+<text x="552" y="300" class="attr-txt">creditos / ua</text>
+<ellipse cx="555" cy="352" rx="68" ry="16" class="attr-oval"/>
+<text x="555" y="352" class="attr-txt">horas_t / horas_p</text>
+<ellipse cx="570" cy="245" rx="60" ry="16" class="attr-oval"/>
+<text x="570" y="245" class="attr-txt">tipo (OBL/OPT)</text>
+<ellipse cx="625" cy="392" rx="48" ry="16" class="attr-oval"/>
+<text x="625" y="392" class="attr-txt">sin_clase</text>
+<ellipse cx="785" cy="392" rx="78" ry="16" class="attr-oval"/>
+<text x="785" y="392" class="attr-txt">nombre_en / se_ofrece</text>
+<rect x="147.5" y="668" width="165" height="44" class="ent-box"/>
+<text x="230" y="690" class="ent-txt">RUTA_OPTATIVA</text>
+<ellipse cx="115" cy="650" rx="32" ry="15" class="attr-oval"/>
+<text x="115" y="650" class="pk-txt">id</text>
+<ellipse cx="105" cy="705" rx="46" ry="16" class="attr-oval"/>
+<text x="105" y="705" class="attr-txt">nombre</text>
+<ellipse cx="135" cy="755" rx="40" ry="16" class="attr-oval"/>
+<text x="135" y="755" class="attr-txt">icono</text>
+<rect x="1280" y="198" width="140" height="44" class="ent-box"/>
+<text x="1350" y="220" class="ent-txt">PERIODO</text>
+<ellipse cx="1255" cy="155" rx="44" ry="16" class="attr-oval"/>
+<text x="1255" y="155" class="pk-txt">codigo</text>
+<ellipse cx="1350" cy="145" rx="40" ry="16" class="attr-oval"/>
+<text x="1350" y="145" class="attr-txt">inicio</text>
+<ellipse cx="1440" cy="155" rx="36" ry="16" class="attr-oval"/>
+<text x="1440" y="155" class="attr-txt">fin</text>
+<rect x="1857.5" y="198" width="185" height="44" class="ent-box"/>
+<text x="1950" y="220" class="ent-txt">EVENTO_CALENDARIO</text>
+<ellipse cx="1855" cy="155" rx="32" ry="15" class="attr-oval"/>
+<text x="1855" y="155" class="pk-txt">id</text>
+<ellipse cx="1950" cy="145" rx="40" ry="16" class="attr-oval"/>
+<text x="1950" y="145" class="attr-txt">inicio</text>
+<ellipse cx="2040" cy="155" rx="36" ry="16" class="attr-oval"/>
+<text x="2040" y="155" class="attr-txt">fin</text>
+<ellipse cx="2085" cy="220" rx="38" ry="16" class="attr-oval"/>
+<text x="2085" y="220" class="attr-txt">tipo</text>
+<rect x="2167.5" y="418" width="145" height="44" class="ent-box"/>
+<text x="2240" y="440" class="ent-txt">PROFESOR</text>
+<ellipse cx="2170" cy="365" rx="32" ry="15" class="attr-oval"/>
+<text x="2170" y="365" class="pk-txt">id</text>
+<ellipse cx="2285" cy="360" rx="46" ry="16" class="attr-oval"/>
+<text x="2285" y="360" class="attr-txt">nombre</text>
+<ellipse cx="2355" cy="405" rx="58" ry="16" class="attr-oval"/>
+<text x="2355" y="405" class="attr-txt">nombre_norm</text>
+<ellipse cx="2355" cy="465" rx="64" ry="16" class="attr-oval"/>
+<text x="2355" y="465" class="attr-txt">mp_calidad / dif</text>
+<ellipse cx="2315" cy="518" rx="60" ry="16" class="attr-oval"/>
+<text x="2315" y="518" class="attr-txt">mp_link / rec</text>
+<rect x="1627.5" y="448" width="145" height="44" class="ent-box"/>
+<text x="1700" y="470" class="ent-txt">OFERTA</text>
+<ellipse cx="1575" cy="435" rx="32" ry="15" class="attr-oval"/>
+<text x="1575" y="435" class="pk-txt">id</text>
+<ellipse cx="1575" cy="488" rx="42" ry="16" class="attr-oval"/>
+<text x="1575" y="488" class="attr-txt">grupo</text>
+<ellipse cx="1600" cy="538" rx="40" ry="16" class="attr-oval"/>
+<text x="1600" y="538" class="attr-txt">turno</text>
+<ellipse cx="1805" cy="410" rx="64" ry="16" class="attr-oval"/>
+<text x="1805" y="410" class="attr-txt">edificio / salon</text>
+<rect x="1165" y="448" width="130" height="44" class="ent-box"/>
+<text x="1230" y="470" class="ent-txt">CUPO</text>
+<ellipse cx="1125" cy="425" rx="42" ry="16" class="attr-oval"/>
+<text x="1125" y="425" class="pk-txt">grupo</text>
+<ellipse cx="1120" cy="480" rx="38" ry="16" class="attr-oval"/>
+<text x="1120" y="480" class="attr-txt">cupo</text>
+<ellipse cx="1135" cy="532" rx="46" ry="16" class="attr-oval"/>
+<text x="1135" y="532" class="attr-txt">inscritos</text>
+<rect x="1627.5" y="737" width="145" height="46" class="weak-outer"/>
+<rect x="1632.5" y="742" width="135" height="36" class="weak-inner"/>
+<text x="1700" y="760" class="ent-txt">SESION</text>
+<ellipse cx="1585" cy="800" rx="38" ry="16" class="attr-oval"/>
+<text x="1585" y="800" class="ppk-txt">dia</text>
+<line x1="1562.2" y1="808" x2="1607.8" y2="808" stroke="#92400e" stroke-width="1.2" stroke-dasharray="3 2"/>
+<rect x="2150" y="738" width="140" height="44" class="ent-box"/>
+<text x="2220" y="760" class="ent-txt">BLOQUE</text>
+<ellipse cx="2325" cy="715" rx="46" ry="16" class="attr-oval"/>
+<text x="2325" y="715" class="pk-txt">numero</text>
+<ellipse cx="2330" cy="770" rx="40" ry="16" class="attr-oval"/>
+<text x="2330" y="770" class="attr-txt">inicio</text>
+<ellipse cx="2315" cy="820" rx="36" ry="16" class="attr-oval"/>
+<text x="2315" y="820" class="attr-txt">fin</text>
+<rect x="602.5" y="1207" width="155" height="46" class="ent-box"/>
+<text x="680" y="1230" class="ent-txt">USUARIO</text>
+<ellipse cx="570" cy="1155" rx="32" ry="15" class="attr-oval"/>
+<text x="570" y="1155" class="pk-txt">id</text>
+<ellipse cx="540" cy="1205" rx="44" ry="16" class="attr-oval"/>
+<text x="540" y="1205" class="attr-txt">correo</text>
+<ellipse cx="545" cy="1258" rx="38" ry="16" class="attr-oval"/>
+<text x="545" y="1258" class="attr-txt">alias</text>
+<ellipse cx="565" cy="1308" rx="34" ry="15" class="attr-oval"/>
+<text x="565" y="1308" class="attr-txt">rol</text>
+<ellipse cx="790" cy="1152" rx="66" ry="16" class="attr-oval"/>
+<text x="790" y="1152" class="attr-txt">hash / verificado</text>
+<ellipse cx="820" cy="1205" rx="68" ry="16" class="attr-oval"/>
+<text x="820" y="1205" class="attr-txt">ingreso / baneado</text>
+<ellipse cx="815" cy="1260" rx="58" ry="16" class="attr-oval"/>
+<text x="815" y="1260" class="attr-txt">alias_cambios</text>
+<rect x="120" y="1148" width="130" height="44" class="ent-box"/>
+<text x="185" y="1170" class="ent-txt">TOKEN</text>
+<ellipse cx="85" cy="1125" rx="40" ry="16" class="attr-oval"/>
+<text x="85" y="1125" class="pk-txt">hash</text>
+<ellipse cx="80" cy="1178" rx="38" ry="15" class="attr-oval"/>
+<text x="80" y="1178" class="attr-txt">tipo</text>
+<ellipse cx="90" cy="1228" rx="42" ry="16" class="attr-oval"/>
+<text x="90" y="1228" class="attr-txt">expira</text>
+<rect x="132.5" y="1427" width="155" height="46" class="weak-outer"/>
+<rect x="137.5" y="1432" width="145" height="36" class="weak-inner"/>
+<text x="210" y="1450" class="ent-txt">ALIAS_CAMBIO</text>
+<ellipse cx="100" cy="1405" rx="32" ry="15" class="attr-oval"/>
+<text x="100" y="1405" class="ppk-txt">id</text>
+<line x1="80.8" y1="1413" x2="119.2" y2="1413" stroke="#92400e" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="95" cy="1460" rx="56" ry="16" class="attr-oval"/>
+<text x="95" y="1460" class="attr-txt">alias_anterior</text>
+<ellipse cx="105" cy="1510" rx="54" ry="16" class="attr-oval"/>
+<text x="105" y="1510" class="attr-txt">alias_nuevo</text>
+<ellipse cx="210" cy="1528" rx="44" ry="16" class="attr-oval"/>
+<text x="210" y="1528" class="attr-txt">cuando</text>
+<rect x="597.5" y="1568" width="165" height="44" class="ent-box"/>
+<text x="680" y="1590" class="ent-txt">RECORDATORIO</text>
+<ellipse cx="565" cy="1645" rx="32" ry="15" class="attr-oval"/>
+<text x="565" y="1645" class="pk-txt">id</text>
+<ellipse cx="650" cy="1665" rx="52" ry="16" class="attr-oval"/>
+<text x="650" y="1665" class="attr-txt">fecha / hora</text>
+<ellipse cx="750" cy="1665" rx="40" ry="16" class="attr-oval"/>
+<text x="750" y="1665" class="attr-txt">titulo</text>
+<ellipse cx="815" cy="1625" rx="38" ry="16" class="attr-oval"/>
+<text x="815" y="1625" class="attr-txt">nota</text>
+<rect x="135" y="1654" width="170" height="42" class="ent-box"/>
+<text x="220" y="1675" class="ent-txt">CORREO_BORRADO</text>
+<ellipse cx="105" cy="1635" rx="40" ry="15" class="attr-oval"/>
+<text x="105" y="1635" class="pk-txt">hash</text>
+<ellipse cx="340" cy="1675" rx="42" ry="15" class="attr-oval"/>
+<text x="340" y="1675" class="attr-txt">hasta</text>
+<rect x="1580" y="1137" width="160" height="46" class="ent-box"/>
+<text x="1660" y="1160" class="ent-txt">COMENTARIO</text>
+<ellipse cx="1565" cy="1075" rx="32" ry="15" class="attr-oval"/>
+<text x="1565" y="1075" class="pk-txt">id</text>
+<ellipse cx="1660" cy="1068" rx="56" ry="16" class="attr-oval"/>
+<text x="1660" y="1068" class="attr-txt">calidad / dif</text>
+<ellipse cx="1775" cy="1082" rx="52" ry="16" class="attr-oval"/>
+<text x="1775" y="1082" class="attr-txt">recomienda</text>
+<ellipse cx="1535" cy="1238" rx="64" ry="16" class="attr-oval"/>
+<text x="1535" y="1238" class="attr-txt">texto / anonimo</text>
+<ellipse cx="1625" cy="1264" rx="64" ry="16" class="attr-oval"/>
+<text x="1625" y="1264" class="attr-txt">estado / creado</text>
+<rect x="2160" y="1137" width="140" height="46" class="weak-outer"/>
+<rect x="2165" y="1142" width="130" height="36" class="weak-inner"/>
+<text x="2230" y="1160" class="ent-txt">RUBRICA</text>
+<ellipse cx="2325" cy="1115" rx="50" ry="16" class="attr-oval"/>
+<text x="2325" y="1115" class="ppk-txt">concepto</text>
+<line x1="2295" y1="1123" x2="2355" y2="1123" stroke="#92400e" stroke-width="1.2" stroke-dasharray="3 2"/>
+<ellipse cx="2330" cy="1205" rx="52" ry="16" class="attr-oval"/>
+<text x="2330" y="1205" class="attr-txt">porcentaje</text>
+<rect x="1502.5" y="1538" width="155" height="44" class="ent-box"/>
+<text x="1580" y="1560" class="ent-txt">RESPUESTA</text>
+<ellipse cx="1470" cy="1615" rx="32" ry="15" class="attr-oval"/>
+<text x="1470" y="1615" class="pk-txt">id</text>
+<ellipse cx="1555" cy="1635" rx="40" ry="16" class="attr-oval"/>
+<text x="1555" y="1635" class="attr-txt">texto</text>
+<ellipse cx="1655" cy="1635" rx="66" ry="16" class="attr-oval"/>
+<text x="1655" y="1635" class="attr-txt">anonimo / estado</text>
+<ellipse cx="1455" cy="1545" rx="68" ry="16" class="attr-oval"/>
+<text x="1455" y="1545" class="attr-txt">oculta_con_padre</text>
+<rect x="2087.5" y="1468" width="145" height="44" class="ent-box"/>
+<text x="2160" y="1490" class="ent-txt">REPORTE</text>
+<ellipse cx="2265" cy="1445" rx="32" ry="15" class="attr-oval"/>
+<text x="2265" y="1445" class="pk-txt">id</text>
+<ellipse cx="2275" cy="1495" rx="44" ry="16" class="attr-oval"/>
+<text x="2275" y="1495" class="attr-txt">motivo</text>
+<ellipse cx="2255" cy="1550" rx="64" ry="16" class="attr-oval"/>
+<text x="2255" y="1550" class="attr-txt">estado / creado</text>
+<rect x="987.5" y="1618" width="145" height="44" class="ent-box"/>
+<text x="1060" y="1640" class="ent-txt">BITACORA</text>
+<ellipse cx="960" cy="1690" rx="32" ry="15" class="attr-oval"/>
+<text x="960" y="1690" class="pk-txt">id</text>
+<ellipse cx="1060" cy="1710" rx="44" ry="16" class="attr-oval"/>
+<text x="1060" y="1710" class="attr-txt">accion</text>
+<ellipse cx="1170" cy="1690" rx="64" ry="16" class="attr-oval"/>
+<text x="1170" y="1690" class="attr-txt">motivo / cuando</text>
+<polygon points="460,246 515,270 460,294 405,270" class="rel-box"/>
+<text x="460" y="270" class="rel-txt">Ofrece</text>
+<polygon points="930,162 986,185 930,208 874,185" class="rel-box"/>
+<text x="930" y="185" class="rel-txt">Seriacion</text>
+<ellipse cx="930" cy="133" rx="42" ry="15" class="attr-oval"/>
+<text x="930" y="133" class="attr-txt">oficial</text>
+<polygon points="945,317 1000,340 945,363 890,340" class="rel-box"/>
+<text x="945" y="340" class="rel-txt">Equivale</text>
+<polygon points="225,452 280,475 225,498 170,475" class="rel-box"/>
+<text x="225" y="475" class="rel-txt">Define</text>
+<polygon points="560,737 615,760 560,783 505,760" class="rel-box"/>
+<text x="560" y="760" class="rel-txt">Agrupa</text>
+<polygon points="1650,197 1705,220 1650,243 1595,220" class="rel-box"/>
+<text x="1650" y="220" class="rel-txt">Incluye</text>
+<polygon points="1525,321 1584,345 1525,369 1466,345" class="rel-box"/>
+<text x="1525" y="345" class="rel-txt">En_Periodo</text>
+<polygon points="1185,281 1242,305 1185,329 1128,305" class="rel-box"/>
+<text x="1185" y="305" class="rel-txt">Se_Oferta</text>
+<polygon points="1975,432 2030,455 1975,478 1920,455" class="rel-box"/>
+<text x="1975" y="455" class="rel-txt">Imparte</text>
+<polygon points="1230,321 1288,345 1230,369 1172,345" class="rel-box"/>
+<text x="1230" y="345" class="rel-txt">Tiene_Cupo</text>
+<polygon points="1700,589 1765,615 1700,641 1635,615" class="rel-box"/>
+<polygon points="1700,594 1759,615 1700,636 1641,615" class="rel-inner"/>
+<text x="1700" y="615" class="rel-txt">Tiene_Sesion</text>
+<polygon points="1965,737 2022,760 1965,783 1908,760" class="rel-box"/>
+<text x="1965" y="760" class="rel-txt">En_Bloque</text>
+<polygon points="360,957 415,980 360,1003 305,980" class="rel-box"/>
+<text x="360" y="980" class="rel-txt">Estudia</text>
+<polygon points="500,957 555,980 500,1003 445,980" class="rel-box"/>
+<text x="500" y="980" class="rel-txt">Modera</text>
+<polygon points="865,966 921,990 865,1014 809,990" class="rel-box"/>
+<text x="865" y="990" class="rel-txt">Avance</text>
+<ellipse cx="755" cy="945" rx="54" ry="15" class="attr-oval"/>
+<text x="755" y="945" class="attr-txt">veces / calif</text>
+<ellipse cx="865" cy="932" rx="62" ry="15" class="attr-oval"/>
+<text x="865" y="932" class="attr-txt">calif_ets / resul</text>
+<ellipse cx="990" cy="945" rx="68" ry="15" class="attr-oval"/>
+<text x="990" y="945" class="attr-txt">proyecto_en_curso</text>
+<polygon points="1150,957 1206,980 1150,1003 1094,980" class="rel-box"/>
+<text x="1150" y="980" class="rel-txt">Inscribe</text>
+<polygon points="425,1162 482,1185 425,1208 368,1185" class="rel-box"/>
+<text x="425" y="1185" class="rel-txt">Usa_Token</text>
+<polygon points="445,1330 509,1355 445,1380 381,1355" class="rel-box"/>
+<polygon points="445,1335 503,1355 445,1375 387,1355" class="rel-inner"/>
+<text x="445" y="1355" class="rel-txt">Cambia_Alias</text>
+<polygon points="680,1387 735,1410 680,1433 625,1410" class="rel-box"/>
+<text x="680" y="1410" class="rel-txt">Agenda</text>
+<polygon points="945,1342 1004,1365 945,1388 886,1365" class="rel-box"/>
+<text x="945" y="1365" class="rel-txt">Ref_Materia</text>
+<polygon points="1170,1162 1225,1185 1170,1208 1115,1185" class="rel-box"/>
+<text x="1170" y="1185" class="rel-txt">Publica</text>
+<polygon points="1920,957 1980,980 1920,1003 1860,980" class="rel-box"/>
+<text x="1920" y="980" class="rel-txt">Evalua_Prof</text>
+<polygon points="1420,957 1479,980 1420,1003 1361,980" class="rel-box"/>
+<text x="1420" y="980" class="rel-txt">Evalua_Mat</text>
+<polygon points="1950,1135 2012,1160 1950,1185 1888,1160" class="rel-box"/>
+<polygon points="1950,1140 2006,1160 1950,1180 1894,1160" class="rel-inner"/>
+<text x="1950" y="1160" class="rel-txt">Desglosa</text>
+<polygon points="1620,1337 1678,1360 1620,1383 1562,1360" class="rel-box"/>
+<text x="1620" y="1360" class="rel-txt">Responde</text>
+<polygon points="1160,1407 1222,1430 1160,1453 1098,1430" class="rel-box"/>
+<text x="1160" y="1430" class="rel-txt">Escribe_Resp</text>
+<polygon points="1900,1292 1961,1315 1900,1338 1839,1315" class="rel-box"/>
+<text x="1900" y="1315" class="rel-txt">Reporta_Com</text>
+<polygon points="1870,1502 1933,1525 1870,1548 1807,1525" class="rel-box"/>
+<text x="1870" y="1525" class="rel-txt">Reporta_Resp</text>
+<polygon points="1430,1672 1486,1695 1430,1718 1374,1695" class="rel-box"/>
+<text x="1430" y="1695" class="rel-txt">Resuelve</text>
+<polygon points="885,1487 940,1510 885,1533 830,1510" class="rel-box"/>
+<text x="885" y="1510" class="rel-txt">Registra</text>
+<rect x="305" y="245" width="46" height="16" rx="3" class="card-bg"/>
+<text x="328" y="257" class="card">(1,N)</text>
+<rect x="580" y="257" width="46" height="16" rx="3" class="card-bg"/>
+<text x="603" y="269" class="card">(1,1)</text>
+<rect x="805" y="205" width="46" height="16" rx="3" class="card-bg"/>
+<text x="828" y="217" class="card">(0,N)</text>
+<rect x="827" y="233" width="46" height="16" rx="3" class="card-bg"/>
+<text x="850" y="245" class="card">(0,N)</text>
+<rect x="822" y="304" width="36" height="16" rx="3" class="card-bg"/><text x="840" y="316" class="card">(0,N)</text>
+<rect x="816" y="344" width="36" height="16" rx="3" class="card-bg"/><text x="834" y="356" class="card">(0,N)</text>
+<rect x="224" y="363" width="46" height="16" rx="3" class="card-bg"/>
+<text x="247" y="375" class="card">(0,N)</text>
+<rect x="229" y="578" width="46" height="16" rx="3" class="card-bg"/>
+<text x="252" y="590" class="card">(1,1)</text>
+<rect x="372" y="706" width="46" height="16" rx="3" class="card-bg"/>
+<text x="395" y="718" class="card">(0,N)</text>
+<rect x="603" y="487" width="46" height="16" rx="3" class="card-bg"/>
+<text x="626" y="499" class="card">(0,N)</text>
+<rect x="1477" y="199" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1500" y="211" class="card">(0,N)</text>
+<rect x="1777" y="199" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1800" y="211" class="card">(0,1)</text>
+<rect x="1394" y="276" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1417" y="288" class="card">(0,N)</text>
+<rect x="1626" y="401" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1649" y="413" class="card">(1,1)</text>
+<rect x="939" y="272" width="46" height="16" rx="3" class="card-bg"/>
+<text x="962" y="284" class="card">(0,N)</text>
+<rect x="1483" y="419" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1506" y="431" class="card">(1,1)</text>
+<rect x="2085" y="427" width="46" height="16" rx="3" class="card-bg"/>
+<text x="2108" y="439" class="card">(0,N)</text>
+<rect x="1815" y="441" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1838" y="453" class="card">(0,1)</text>
+<rect x="1241" y="274" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1264" y="286" class="card">(0,N)</text>
+<rect x="1044" y="329" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1067" y="341" class="card">(0,N)</text>
+<rect x="1231" y="401" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1254" y="413" class="card">(1,1)</text>
+<rect x="1703" y="533" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1726" y="545" class="card">(0,N)</text>
+<rect x="1703" y="679" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1726" y="691" class="card">(1,1)</text>
+<rect x="1809" y="739" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1832" y="751" class="card">(1,1)</text>
+<rect x="2069" y="739" width="46" height="16" rx="3" class="card-bg"/>
+<text x="2092" y="751" class="card">(0,N)</text>
+<rect x="262" y="719" width="46" height="16" rx="3" class="card-bg"/>
+<text x="285" y="731" class="card">(0,N)</text>
+<rect x="497" y="1084" width="46" height="16" rx="3" class="card-bg"/>
+<text x="520" y="1096" class="card">(1,1)</text>
+<rect x="421" y="769" width="46" height="16" rx="3" class="card-bg"/>
+<text x="444" y="781" class="card">(0,N)</text>
+<rect x="589" y="1096" width="46" height="16" rx="3" class="card-bg"/>
+<text x="612" y="1108" class="card">(0,N)</text>
+<rect x="820" y="754" width="46" height="16" rx="3" class="card-bg"/>
+<text x="843" y="766" class="card">(0,N)</text>
+<rect x="783" y="1089" width="46" height="16" rx="3" class="card-bg"/>
+<text x="806" y="1101" class="card">(0,N)</text>
+<rect x="1327" y="808" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1350" y="820" class="card">(0,N)</text>
+<rect x="892" y="1084" width="46" height="16" rx="3" class="card-bg"/>
+<text x="915" y="1096" class="card">(0,N)</text>
+<rect x="529" y="1187" width="46" height="16" rx="3" class="card-bg"/>
+<text x="552" y="1199" class="card">(0,N)</text>
+<rect x="282" y="1157" width="46" height="16" rx="3" class="card-bg"/>
+<text x="305" y="1169" class="card">(1,1)</text>
+<rect x="519" y="1275" width="46" height="16" rx="3" class="card-bg"/>
+<text x="542" y="1287" class="card">(0,N)</text>
+<rect x="285" y="1385" width="46" height="16" rx="3" class="card-bg"/>
+<text x="308" y="1397" class="card">(1,1)</text>
+<rect x="681" y="1311" width="46" height="16" rx="3" class="card-bg"/>
+<text x="704" y="1323" class="card">(0,N)</text>
+<rect x="681" y="1491" width="46" height="16" rx="3" class="card-bg"/>
+<text x="704" y="1503" class="card">(1,1)</text>
+<rect x="776" y="1494" width="46" height="16" rx="3" class="card-bg"/>
+<text x="799" y="1506" class="card">(0,1)</text>
+<rect x="773" y="510" width="46" height="16" rx="3" class="card-bg"/>
+<text x="796" y="522" class="card">(0,N)</text>
+<rect x="902" y="1187" width="46" height="16" rx="3" class="card-bg"/>
+<text x="925" y="1199" class="card">(0,N)</text>
+<rect x="1392" y="1151" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1415" y="1163" class="card">(0,1)</text>
+<rect x="1745" y="1053" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1768" y="1065" class="card">(1,1)</text>
+<rect x="2059" y="658" width="46" height="16" rx="3" class="card-bg"/>
+<text x="2082" y="670" class="card">(0,N)</text>
+<rect x="1537" y="1055" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1560" y="1067" class="card">(1,1)</text>
+<rect x="872" y="434" width="46" height="16" rx="3" class="card-bg"/>
+<text x="895" y="446" class="card">(0,N)</text>
+<rect x="1782" y="1139" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1805" y="1151" class="card">(0,N)</text>
+<rect x="2067" y="1139" width="46" height="16" rx="3" class="card-bg"/>
+<text x="2090" y="1151" class="card">(1,1)</text>
+<rect x="1644" y="1273" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1667" y="1285" class="card">(0,N)</text>
+<rect x="1601" y="1451" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1624" y="1463" class="card">(1,1)</text>
+<rect x="897" y="1309" width="46" height="16" rx="3" class="card-bg"/>
+<text x="920" y="1321" class="card">(0,N)</text>
+<rect x="1347" y="1474" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1370" y="1486" class="card">(0,1)</text>
+<rect x="1757" y="1217" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1780" y="1229" class="card">(0,N)</text>
+<rect x="2007" y="1381" width="46" height="16" rx="3" class="card-bg"/>
+<text x="2030" y="1393" class="card">(0,1)</text>
+<rect x="1702" y="1547" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1725" y="1559" class="card">(0,N)</text>
+<rect x="1992" y="1513" width="46" height="16" rx="3" class="card-bg"/>
+<text x="2015" y="1525" class="card">(0,1)</text>
+<rect x="1122" y="1523" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1145" y="1535" class="card">(0,N)</text>
+<rect x="1881" y="1567" width="46" height="16" rx="3" class="card-bg"/>
+<text x="1904" y="1579" class="card">(0,1)</text>
+<rect x="777" y="1351" width="46" height="16" rx="3" class="card-bg"/>
+<text x="800" y="1363" class="card">(0,N)</text>
+<rect x="967" y="1556" width="46" height="16" rx="3" class="card-bg"/>
+<text x="990" y="1568" class="card">(0,1)</text>
+</svg>
