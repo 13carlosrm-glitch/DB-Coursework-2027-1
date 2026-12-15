@@ -10,7 +10,9 @@ Semester 2027-1 · 3BV1 · IPN · ESCOM
 
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-| Suárez Mendoza Lis Rosaura | [@lisie02](https://github.com/lisie02) | Individual work for Partial 3: EcoData database (migrations, queries, triggers, procedures, CI), web application, assigned warehouse reproduction and analysis, and this portfolio |
+| Suárez Mendoza Lis Rosaura | [@lisie02](https://github.com/lisie02) | Active participation and contributions throughout the EcoData project. |
+| Gutiérrez Cruz Alison | [@AliGuti01](https://github.com/AliGuti01) | Active participation and contributions throughout the EcoData project. |
+| Marquez Chávez Kassumy Nallely | [@kassumy19marquez-code](https://github.com/kassumy19marquez-code) | Active participation and contributions throughout the EcoData project. |
 
 Earlier partials were developed in a team repository that also lists Marquez Chávez Kassumy Nallely and Gutiérrez Cruz Alison ([original Practice 1 README](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/docs/README-practica1.md)); their individual evidence there keeps their names.
 

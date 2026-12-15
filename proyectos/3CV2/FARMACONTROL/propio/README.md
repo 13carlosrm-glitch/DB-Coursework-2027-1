@@ -44,10 +44,10 @@ Configure your own database in `.env` using the [sample configuration](https://g
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [ER diagram](docs/img/parcial-1/Modelo-ER.png) | Entities and relationships |
-| [EER diagram](docs/img/parcial-1/Modelo-EER.png) | Extended model |
-| [Relational model](docs/img/parcial-1/Modelo-relacional.png) | Relational schema |
-| [Landing page](docs/img/parcial-1/landing-page.png) | Published introductory page |
+| [<img src="docs/img/parcial-1/Modelo-ER.png" alt="ER diagram" width="360">](docs/img/parcial-1/Modelo-ER.png)<br>ER diagram | Entities and relationships |
+| [<img src="docs/img/parcial-1/Modelo-EER.png" alt="EER diagram" width="360">](docs/img/parcial-1/Modelo-EER.png)<br>EER diagram | Extended model |
+| [<img src="docs/img/parcial-1/Modelo-relacional.png" alt="Relational model" width="360">](docs/img/parcial-1/Modelo-relacional.png)<br>Relational model | Relational schema |
+| [<img src="docs/img/parcial-1/landing-page.png" alt="Landing page" width="360">](docs/img/parcial-1/landing-page.png)<br>Landing page | Published introductory page |
 
 **TODO:** confirm how total specialization is enforced in the deployed database, not only how disjointness is checked.
 
@@ -63,10 +63,10 @@ Configure your own database in `.env` using the [sample configuration](https://g
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Public application](docs/img/parcial-2/app-publica-inio.png) | Public entry screen |
-| [Registration form](docs/img/parcial-2/Registro-formulario.png) | Test submission |
-| [Backend connection](docs/img/parcial-2/conexion-backend-bd.png) | Connection with credentials hidden |
-| [SELECT](docs/img/parcial-2/prueba-registro.png) | Stored test record |
+| [<img src="docs/img/parcial-2/app-publica-inio.png" alt="Public application" width="360">](docs/img/parcial-2/app-publica-inio.png)<br>Public application | Public entry screen |
+| [<img src="docs/img/parcial-2/Registro-formulario.png" alt="Registration form" width="360">](docs/img/parcial-2/Registro-formulario.png)<br>Registration form | Test submission |
+| [<img src="docs/img/parcial-2/conexion-backend-bd.png" alt="Backend connection" width="360">](docs/img/parcial-2/conexion-backend-bd.png)<br>Backend connection | Connection with credentials hidden |
+| [<img src="docs/img/parcial-2/prueba-registro.png" alt="SELECT" width="360">](docs/img/parcial-2/prueba-registro.png)<br>SELECT | Stored test record |
 
 Architecture diagram: [separate evidence](docs/img/parcial-2/arquitectura-despliegue.svg). **TODO:** record the exact test key and matching SELECT; confirm outside-network verification and link the specific RelaX/SQL comparison. [Comparison evidence](https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos/blob/e2733ee36919c73205647807e5ecef973f0d787a/practica%206_8/evidencias/cotejo.md).
 
@@ -80,11 +80,12 @@ Architecture diagram: [separate evidence](docs/img/parcial-2/arquitectura-despli
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Products](docs/img/parcial-3/app-mejoras-productos.png) | Product catalog |
-| [Batches](docs/img/parcial-3/app-mejoras-lotes.png) | Batch and expiration management |
-| TODO: public entry screen | Final app opens from the Internet |
-| TODO: successful registration | Main database-backed operation |
-| TODO: validation or another application feature | User-facing result |
+| [<img src="docs/img/parcial-3/app-mejoras-productos.png" alt="Products" width="360">](docs/img/parcial-3/app-mejoras-productos.png)<br>Products | Product catalog |
+| [<img src="docs/img/parcial-3/app-mejoras-lotes.png" alt="Batches" width="360">](docs/img/parcial-3/app-mejoras-lotes.png)<br>Batches | Batch and expiration management |
+| [<img src="docs/img/parcial-3/panel-inicio.png" alt="Entry screen" width="360">](docs/img/parcial-3/panel-inicio.png)<br>Entry screen | Final app opens from the Internet |
+| [<img src="docs/img/parcial-3/compras-formulario.png" alt="Purchase form" width="360">](docs/img/parcial-3/compras-formulario.png)<br>Purchase form | Purchase registration form |
+| [<img src="docs/img/parcial-3/panel-ventas.png" alt="Sales panel" width="360">](docs/img/parcial-3/panel-ventas.png)<br>Sales panel | Registered sales |
+| [<img src="docs/img/parcial-3/validacion-errores-api.png" alt="API validation" width="360">](docs/img/parcial-3/validacion-errores-api.png)<br>API validation | Validation errors returned by the API |
 
 
 Screenshots: [products](docs/img/parcial-3/app-mejoras-productos.png), [batches](docs/img/parcial-3/app-mejoras-lotes.png), [API validation](docs/img/parcial-3/validacion-errores-api.png), [indexes and view](docs/img/parcial-3/esquema-mejoras-sql.png), [query plan](docs/img/parcial-3/consulta-optimizada-explain.png). The indexes and view were run directly in the database; their script is not in the repository yet.
