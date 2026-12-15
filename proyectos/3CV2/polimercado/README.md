@@ -95,7 +95,7 @@ The assigned project implements a containerized PostgreSQL Data Warehouse based 
 
 ### Gallery · Partial 3
 
-| Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
+| Original project · 5 distinct captures |  |
 | --- | --- |
 | [![Final public application](evidencias/prueba_2.png)](evidencias/prueba_2.png)<br>Public entry screen | 
 | [![Registration in the final application](evidencias/prueba_2.png)](evidencias/prueba_2.png)<br> |
