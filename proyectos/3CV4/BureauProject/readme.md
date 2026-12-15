@@ -87,7 +87,7 @@ Bureau-Manager is a condominium management system that lets an administrator reg
 
 #### Demo video
 
-[Watch the original project demo on YouTube](ORIGINAL_YOUTUBE_URL)
+[Watch the original project demo on YouTube](https://youtu.be/XHqwbC3jBpY)
 
 ### Assigned project · PUBLICMUNICIPALWORKS_DWH
 
@@ -110,7 +110,7 @@ PublicMunicipalWorks_DWH is a dimensional data warehouse (10 dimensions, 2 fact 
 
 #### Demo video
 
-[Watch the assigned project demo on YouTube](ASSIGNED_YOUTUBE_URL)
+[Watch the assigned project demo on YouTube](https://youtu.be/XHqwbC3jBpY)
 
 ### Gallery · Partial 3
 
