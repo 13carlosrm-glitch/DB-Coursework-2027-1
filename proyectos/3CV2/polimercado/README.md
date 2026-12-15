@@ -47,7 +47,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | --- | --- |
 | [![Entry screen of the public application](evidencias/landingPage.png)](evidencias/landingPage.png)<br>Entry screen of the public application | ![Screenshot not submitted](https://img.shields.io/badge/Screenshot%20not%20submitted-6c757d?style=for-the-badge)<br>Updated manuscript (R3) |
 | [![Test record submitted through the public application](evidencias/2Parcial/TestRecord.png)](evidencias/2Parcial/TestRecord.png)<br>Test record submitted through the public application | [![Local repository clone](evidencias/2Parcial/SegundoParcial2.png)](evidencias/2Parcial/SegundoParcial2.png)<br>Local repository clone |
-| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](evidencias/2Parcial/SegundoParcial3.png)](evidencias/2Parcial/SegundoParcial3.png)<br>Relational algebra query and result |
+| [![Backend connection to the DBMS](evidencias/SegundoParcial.jpeg)](evidencias/SegundoParcial.jpeg)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](evidencias/2Parcial/SegundoParcial3.png)](evidencias/2Parcial/SegundoParcial3.png)<br>Relational algebra query and result |
 | [![SELECT shows the same test record](evidencias/prueba_select.png)](evidencias/prueba_select.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](evidencias/2Parcial/SegundoParcial4.png)](evidencias/2Parcial/SegundoParcial4.png)<br>Dimensional normalization analysis |
 ## Partial 3
 
@@ -97,8 +97,7 @@ The assigned project implements a containerized PostgreSQL Data Warehouse based 
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](evidencias/prueba_2.png)](evidencias/prueba_2.png)<br>Public entry screen | [![Improvement 1: Damage registry](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Improvement 1: Damage registry (`fact_registro_danos`) · [Before-and-after verification](principal/README.md#partial-3) |
-| [![Registration in the final application](evidencias/prueba_2.png)](evidencias/prueba_2.png)<br> | [![Improvement 2: Seismic swarm detection](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Improvement 2: Seismic swarm detection (`vw_deteccion_enjambres`) · [Before-and-after verification](principal/README.md#partial-3) |
-| [![Query result in the final application](evidencias/prueba_3.png)](evidencias/prueba_3.png)<br> | [![Improvement 3: Automated zone alerts](principal/docs/img/parcial-3/mejora-03.png)](principal/docs/img/parcial-3/mejora-03.png)<br>Improvement 3: Automated zone alerts (`trg_alerta_sismo`) · [Before-and-after verification](principal/README.md#partial-3) |
-| [![Report in the final application](evidencias/prueba_4.png)](evidencias/prueba_4.png)<br> | |
-| [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Constraint & input validation with test data | |
+| [![Final public application](evidencias/prueba_2.png)](evidencias/prueba_2.png)<br>Public entry screen | 
+| [![Registration in the final application](evidencias/prueba_2.png)](evidencias/prueba_2.png)<br> |
+| [![Query result in the final application](evidencias/prueba_3.png)](evidencias/prueba_3.png)<br> |
+| [![Report in the final application](evidencias/prueba_4.png)](evidencias/prueba_4.png)<br> | 
