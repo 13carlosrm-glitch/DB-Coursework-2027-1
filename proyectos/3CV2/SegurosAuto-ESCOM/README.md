@@ -70,16 +70,16 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/A7LAS-1/SEGUNDA_ENTREGA_PROYECTO"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://a7las-1.github.io/SEGUNDA_ENTREGA_PROYECTO/"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
-  <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="https://youtu.be/fSCwRJ1HeOA?si=i6O7TN6bKFEoPcJA"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](ORIGINAL_CONTRIBUTIONS_URL) · [GitHub Pages](https://a7las-1.github.io/SEGUNDA_ENTREGA_PROYECTO/) · [Reproduction instructions](propio/docs/README-proyecto-entregado.md) · [Architecture diagram](propio/docs/img/parcial-3/diagrama-arquitectura-repositorio.png)
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
+[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/fSCwRJ1HeOA?si=i6O7TN6bKFEoPcJA)
 
-[Watch the original project demo on YouTube](ORIGINAL_YOUTUBE_URL)
+[Watch the original project demo on YouTube](https://youtu.be/fSCwRJ1HeOA?si=i6O7TN6bKFEoPcJA)
 
 ### Assigned project · PROJECT_NAME
 
