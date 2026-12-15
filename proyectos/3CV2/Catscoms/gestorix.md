@@ -25,7 +25,7 @@
   - **DDL completo:** [`sql/00-tablas.sql`](https://github.com/pablo140706/Gestorix-Web/blob/main/sql/00-tablas.sql) + [`migraciones/`](https://github.com/pablo140706/Gestorix-Web/tree/main/migraciones).
 
 ### 3. Landing page
-- **URL pública:** <https://pablo140706.github.io/gestorix-estatico/> *(o enlace de la landing publicada en el 1.er parcial)*
+- **URL pública:** <https://pablo140706.github.io/gestorix-estatico/> (versión estática / landing publicada).
 
 ### 4. Capturas del primer parcial
 | Qué comprueba | Archivo (vista legible) | Editable |
@@ -40,7 +40,7 @@
 ## Segundo parcial · Aplicación conectada y Prácticas 6, 7 y 8
 
 ### 1. Aplicación web conectada a PostgreSQL y evidencia de registro
-- **URL pública probada:** `<https://thwarting-earthling-evasive.ngrok-free.dev>` (2.º parcial con ngrok) / `<https://gestorix-web.onrender.com>` (3.er parcial en la nube).
+- **URL pública probada:** `thwarting-earthling-evasive.ngrok-free.dev` (túnel en 2.º parcial) → <https://gestorix-web.onrender.com> (despliegue fijo en la nube en 3.er parcial).
 - **Flujo de prueba:** Registro de cuenta nueva desde el formulario web (`POST api/cuenta/registro.php` en JSON) → validación en PHP + `password_hash()` (bcrypt) + consulta preparada con rol de mínimo privilegio `gestorix_app` → verificación por enlace (`token` SHA-256) → comprobación en pgAdmin con:
   ```sql
   SELECT id, correo, alias, carrera, rol, verificado, creado
