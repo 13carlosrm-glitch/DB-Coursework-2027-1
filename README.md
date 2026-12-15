@@ -41,12 +41,12 @@ Use the [Native Mobile Application Development portfolio](https://github.com/gab
 
 ## Semester portfolio
 
-The portfolio follows the three assessment periods of the course. Open a team inside a partial to see the evidence it submitted for that partial, for both projects. Select a screenshot to open it at full size.
+Teams are listed by group. Open a team to see what it submitted in Partial 1, Partial 2 and Partial 3, for both projects. Select a screenshot to open it at full size.
 
 <p align="center">
-  <a href="#partial-1--models-and-the-assigned-article"><img src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge" alt="Partial 1" loading="lazy"></a>
-  <a href="#partial-2--public-application-and-relational-algebra"><img src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge" alt="Partial 2" loading="lazy"></a>
-  <a href="#partial-3--finished-application-and-improvements"><img src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge" alt="Partial 3" loading="lazy"></a>
+  <a href="#group-3bv1"><img src="https://img.shields.io/badge/Group%203BV1-6F1D46?style=for-the-badge" alt="Group 3BV1" loading="lazy"></a>
+  <a href="#group-3cv2"><img src="https://img.shields.io/badge/Group%203CV2-6F1D46?style=for-the-badge" alt="Group 3CV2" loading="lazy"></a>
+  <a href="#group-3cv4"><img src="https://img.shields.io/badge/Group%203CV4-6F1D46?style=for-the-badge" alt="Group 3CV4" loading="lazy"></a>
 </p>
 
 <p align="center">
@@ -56,14 +56,10 @@ The portfolio follows the three assessment periods of the course. Open a team in
   <img src="https://img.shields.io/badge/68%20pull%20requests-4B5563?style=for-the-badge" alt="68 pull requests" loading="lazy">
 </p>
 
-### Partial 1 · Models and the assigned article
-
-Original project: ER, EER and relational models plus the public landing page. Assigned project: the original article, its repository and revision, the downloaded project and its data or schema.
-
-#### Evidence by team
+### Group 3BV1
 
 <details>
-<summary><b>D&#x27;tailing Auto</b> + Sismos · 3BV1 · angiezains / RamsesSalinas333 · <i>3 screenshots</i></summary>
+<summary><b>angiezains / RamsesSalinas333</b> · D&#x27;tailing Auto · Sismos · <i>3 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/angiezains"><img src="https://img.shields.io/badge/angiezains-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="angiezains" loading="lazy"></a>
@@ -71,6 +67,8 @@ Original project: ER, EER and relational models plus the public landing page. As
   <a href="proyectos/D%C2%B4taling%20auto/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/44"><img src="https://img.shields.io/badge/PR%20%2344-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #44" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
 
 | Project | Required evidence | Submitted |
 | --- | --- | --- |
@@ -86,869 +84,7 @@ Original project: ER, EER and relational models plus the public landing page. As
 <tr><td align="center" width="50%"><img src="proyectos/D%C2%B4taling%20auto/propio/docs/schema.png" width="260" alt="Relational" loading="lazy"><br><sub>Relational</sub></td><td></td></tr>
 </table>
 
-</details>
-
-<details>
-<summary><b>EcoData</b> + Municipal Public Works Data Warehouse · 3BV1 · lisie02 · <i>9 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/lisie02"><img src="https://img.shields.io/badge/lisie02-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="lisie02" loading="lazy"></a>
-  <a href="proyectos/3BV1/EcoData/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/25"><img src="https://img.shields.io/badge/PR%20%2325-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #25" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/63"><img src="https://img.shields.io/badge/PR%20%2363-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #63" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · EcoData](proyectos/3BV1/EcoData/propio/README.md#partial-1) | Project idea, ER diagram, EER inventory, relational model, and the published landing page |
-| [Assigned project · Municipal Public Works DWH](proyectos/3BV1/EcoData/principal/README.md#partial-1) | Original article, repository and revision, downloaded fork, and the schema in the repository |
-
-Earlier deliverables: [first-period presentation](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/presentacion%20primera%20parte%20proyecto.pdf) · [reading notes](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/Fichas_Articulos.md)
-
-##### Gallery · Partial 1
-
-| Original project | Assigned project |
-| --- | --- |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Schema of the assigned warehouse" width="260" loading="lazy"><br>Extended model of the public works schema |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="260" loading="lazy"><br>Original article with title, authors and source |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/03-relacional.png" alt="Relational model" width="260" loading="lazy"><br>Relational model of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Repository and revision" width="260" loading="lazy"><br>Original repository at revision 59a0f9d |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Landing page at its public URL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded folder" width="260" loading="lazy"><br>Downloaded folder of the warehouse on the local computer |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/05-verificacion-almacen.png" width="260" alt="Warehouse data loaded and verified" loading="lazy"><br><sub>Warehouse data loaded and verified</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>HuellaRed</b> + Seismic Data Visualization System · 3BV1 · GaelZamudio / alejandrotrc11 / pepeluis280807-boop · <i>10 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/GaelZamudio"><img src="https://img.shields.io/badge/GaelZamudio-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GaelZamudio" loading="lazy"></a>
-  <a href="https://github.com/alejandrotrc11"><img src="https://img.shields.io/badge/alejandrotrc11-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alejandrotrc11" loading="lazy"></a>
-  <a href="https://github.com/pepeluis280807-boop"><img src="https://img.shields.io/badge/pepeluis280807--boop-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="pepeluis280807-boop" loading="lazy"></a>
-  <a href="proyectos/3BV1/HuellaRed/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/2"><img src="https://img.shields.io/badge/PR%20%232-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #2" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/50"><img src="https://img.shields.io/badge/PR%20%2350-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #50" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/53"><img src="https://img.shields.io/badge/PR%20%2353-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #53" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/66"><img src="https://img.shields.io/badge/PR%20%2366-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #66" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · HuellaRed](proyectos/3BV1/HuellaRed/propio/README.md#partial-1) | Problem, ER, EER, relational mapping and public landing page |
-| [Assigned project · Seismic Data Visualization](proyectos/3BV1/HuellaRed/principal/README.md#partial-1) | Original reading, revision, local checkout and data |
-
-##### Gallery · Partial 1
-
-| Original project · HuellaRed | Assigned project · Sismos |
-| --- | --- |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/01-er.png" alt="ER · rescue network" width="260" loading="lazy"><br>ER · rescue network | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/01-articulo-original.png" alt="AZCATL · title, authors and DOI" width="260" loading="lazy"><br>AZCATL · title, authors and DOI |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/eer.png" alt="EER · three specializations" width="260" loading="lazy"><br>EER · three specializations | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Upstream · 8569667" width="260" loading="lazy"><br>Upstream · 8569667 |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/schema.png" alt="Relational model · keys and cardinalities" width="260" loading="lazy"><br>Relational model · keys and cardinalities | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Local checkout · Gael" width="260" loading="lazy"><br>Local checkout · Gael |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="State population in pgAdmin" width="260" loading="lazy"><br>State population in pgAdmin |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/05-mapa.png" alt="Original map running locally" width="260" loading="lazy"><br>Original map running locally |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/03-relacional.png" width="260" alt="Relacional" loading="lazy"><br><sub>Relacional</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>ORBON (ERGON Industrial Sales)</b> + Municipal Public Works DWH &amp; Lakehouse (PublicMunicipalWorks_IJCOPI) · 3BV1 · oatbrend / OmarFloresIIA · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/oatbrend"><img src="https://img.shields.io/badge/oatbrend-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="oatbrend" loading="lazy"></a>
-  <a href="https://github.com/OmarFloresIIA"><img src="https://img.shields.io/badge/OmarFloresIIA-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="OmarFloresIIA" loading="lazy"></a>
-  <a href="proyectos/3BV1/ORBON/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/26"><img src="https://img.shields.io/badge/PR%20%2326-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #26" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/43"><img src="https://img.shields.io/badge/PR%20%2343-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #43" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · ORBON (ERGON Industrial Sales)](proyectos/3BV1/ORBON/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model (10 tables in 3FN/BCNF), and the published landing page on GitHub Pages |
-| [Assigned project · Municipal Public Works DWH (`PublicMunicipalWorks_DWH` / `IJCOPI`)](proyectos/3BV1/ORBON/principal/README.md#partial-1) | Original article reading, repository and revision (`TestDefinitivo`, commit `7ecb6ea`), local Docker setup, and schema correspondence |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram (`Diagrama-ER-E5`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/01-articulo-original.jpg" alt="Original article" width="260" loading="lazy"><br>Article identification (title, authors, source) |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram (Chen notation) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/02-repositorio-revision.jpg" alt="Original repository and revision" width="260" loading="lazy"><br>Repository and revision reviewed |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/03-relacional.jpg" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model (10 tables aligned 1:1 with DDL) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded and running local project in Docker |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/04-landing-publica.jpg" alt="Public landing page" width="260" loading="lazy"><br>Public landing page (`omarfloresiia.github.io/Proyecto-ORBON/`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Database schema & tables verified against the article |
-
-</details>
-
-<details>
-<summary><b>El Pistón</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · Kazuto834 / Ouh-danikalol / DiegoIslasRamirez · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Kazuto834"><img src="https://img.shields.io/badge/Kazuto834-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Kazuto834" loading="lazy"></a>
-  <a href="https://github.com/Ouh-danikalol"><img src="https://img.shields.io/badge/Ouh--danikalol-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ouh-danikalol" loading="lazy"></a>
-  <a href="https://github.com/DiegoIslasRamirez"><img src="https://img.shields.io/badge/DiegoIslasRamirez-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="DiegoIslasRamirez" loading="lazy"></a>
-  <a href="proyectos/3CV2/Almacen-El-Piston/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/5"><img src="https://img.shields.io/badge/PR%20%235-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #5" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · El Pistón](proyectos/3CV2/Almacen-El-Piston/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · Municipal Public Works DWH](proyectos/3CV2/Almacen-El-Piston/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
-
-</details>
-
-<details>
-<summary><b>Boutique Style</b> + Seismic Data Visualization System · 3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21 · <i>9 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/ValeAlonso-star"><img src="https://img.shields.io/badge/ValeAlonso--star-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAlonso-star" loading="lazy"></a>
-  <a href="https://github.com/EvelynPerez08"><img src="https://img.shields.io/badge/EvelynPerez08-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EvelynPerez08" loading="lazy"></a>
-  <a href="https://github.com/irvinho-21"><img src="https://img.shields.io/badge/irvinho--21-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="irvinho-21" loading="lazy"></a>
-  <a href="proyectos/3CV2/Boutique-Style/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/21"><img src="https://img.shields.io/badge/PR%20%2321-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #21" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/30"><img src="https://img.shields.io/badge/PR%20%2330-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #30" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/32"><img src="https://img.shields.io/badge/PR%20%2332-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #32" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/34"><img src="https://img.shields.io/badge/PR%20%2334-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #34" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/36"><img src="https://img.shields.io/badge/PR%20%2336-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #36" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · Boutique Style](proyectos/3CV2/Boutique-Style/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 5 captures |
-| [Assigned project · Seismic Data Visualization System](proyectos/3CV2/Boutique-Style/principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 4 captures |
-
-##### Gallery · Partial 1
-
-<table>
-<tr><th>Original project · 5 captures</th><th>Assigned project · 4 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/diagrama-er.png" width="260" alt="ER diagram" loading="lazy"><br><sub>ER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-1/01-articulo-original.png" width="260" alt="Title and authors of the original article" loading="lazy"><br><sub>Title and authors of the original article</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/diagrama-eer.png" width="260" alt="EER diagram" loading="lazy"><br><sub>EER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-1/02-repositorio-revision.jpeg" width="260" alt="Original repository and revision" loading="lazy"><br><sub>Original repository and revision</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/modelo-relacional-d.png" width="260" alt="Complete relational model" loading="lazy"><br><sub>Complete relational model</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-1/03-carpeta-descargada.jpeg" width="260" alt="Downloaded local project folder" loading="lazy"><br><sub>Downloaded local project folder</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/landing-page.png" width="260" alt="Public landing page" loading="lazy"><br><sub>Public landing page</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-1/04-fuente-datos-esquema.jpeg" width="260" alt="Source, data, or schema" loading="lazy"><br><sub>Source, data, or schema</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/modelo-relacional.png" width="260" alt="Modelo relacional" loading="lazy"><br><sub>Modelo relacional</sub></td><td></td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Gestorix — Gestor Académico ESCOM-IPN</b> + Almacén de Sismos (Seismic_Data_Geosciences) · 3CV2 · pablo140706 / Ayddoous10 / daenesgo · <i>9 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/pablo140706"><img src="https://img.shields.io/badge/pablo140706-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="pablo140706" loading="lazy"></a>
-  <a href="https://github.com/Ayddoous10"><img src="https://img.shields.io/badge/Ayddoous10-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ayddoous10" loading="lazy"></a>
-  <a href="https://github.com/daenesgo"><img src="https://img.shields.io/badge/daenesgo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="daenesgo" loading="lazy"></a>
-  <a href="proyectos/3CV2/Catscoms/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/8"><img src="https://img.shields.io/badge/PR%20%238-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #8" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/33"><img src="https://img.shields.io/badge/PR%20%2333-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #33" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/42"><img src="https://img.shields.io/badge/PR%20%2342-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #42" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/58"><img src="https://img.shields.io/badge/PR%20%2358-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #58" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/64"><img src="https://img.shields.io/badge/PR%20%2364-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #64" loading="lazy"></a>
-</p>
-
-##### Galería · Primer parcial
-
-| Proyecto propio (`Gestorix`) | Proyecto asignado (`Seismic_Data_Geosciences`) |
-|---|---|
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/01-er.png" alt="Modelo ER (Peter Chen)" width="260" loading="lazy"><br>*01 · Modelo ER (Peter Chen)* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/01-er.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/01-articulo-original.jpg" alt="Artículo original Azcatl" width="260" loading="lazy"><br>*01 · Artículo original (DOI `10.24275/AZC2026E1004`)* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/02-eer.png" alt="Modelo EER (Peter Chen)" width="260" loading="lazy"><br>*02 · Modelo EER con `ISA (d, t)`* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/02-eer.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/02-repositorio-original.png" alt="Repositorio original" width="260" loading="lazy"><br>*02 · Repositorio original (`gabrielhuav`, commit `8569667`)* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/03-relacional.png" alt="Modelo Relacional (28 tablas)" width="260" loading="lazy"><br>*03 · Modelo Relacional (28 tablas con `ISA (d, t)`)* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/03-relacional.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/03-proyecto-descargado.png" alt="Proyecto descargado" width="260" loading="lazy"><br>*03 · Proyecto descargado en local* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/04-landing-publica.png" alt="Landing pública" width="260" loading="lazy"><br>*04 · Landing page en URL pública* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/04-docker-corriendo.png" alt="Docker corriendo" width="260" loading="lazy"><br>*04 · Contenedores Docker en ejecución* |
-| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/05-vista-datos-esquema.jpg" alt="Vista datos y esquema" width="260" loading="lazy"><br>*05 · Vista de datos y esquema correspondiente al artículo* |
-
-</details>
-
-<details>
-<summary><b>CitasMed</b> + Sismos (Seismic Data Geosciences) · 3CV2 · ZoulessAG / AlooXoX / alcatel04 / ElSlowee · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/ZoulessAG"><img src="https://img.shields.io/badge/ZoulessAG-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ZoulessAG" loading="lazy"></a>
-  <a href="https://github.com/AlooXoX"><img src="https://img.shields.io/badge/AlooXoX-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AlooXoX" loading="lazy"></a>
-  <a href="https://github.com/alcatel04"><img src="https://img.shields.io/badge/alcatel04-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alcatel04" loading="lazy"></a>
-  <a href="https://github.com/ElSlowee"><img src="https://img.shields.io/badge/ElSlowee-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ElSlowee" loading="lazy"></a>
-  <a href="proyectos/3CV2/CitasMed/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/6"><img src="https://img.shields.io/badge/PR%20%236-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #6" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/31"><img src="https://img.shields.io/badge/PR%20%2331-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #31" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/56"><img src="https://img.shields.io/badge/PR%20%2356-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #56" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/73"><img src="https://img.shields.io/badge/PR%20%2373-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #73" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · CitasMed](proyectos/3CV2/CitasMed/propio/README.md#partial-1) | Clinical laboratory & appointments idea, ER diagram, EER diagram (Chen & Crow's Feet), complete relational model, and published GitHub Pages landing page |
-| [Assigned project · Sismos](proyectos/3CV2/CitasMed/principal/README.md#partial-1) | Original AZCATL paper (`doi:10.24275/AZC2026E1004`), `Seismic-Data-Visualization-System` repository, local clone, and SSN/INEGI dimensional schema |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram (Chen) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page (`zoulessag.github.io/practica1-bd/`) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
-
-</details>
-
-<details>
-<summary><b>Farmacia VitalMed</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · naxxinivaldezadame / alejamartin / renemalagon · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/naxxinivaldezadame"><img src="https://img.shields.io/badge/naxxinivaldezadame-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="naxxinivaldezadame" loading="lazy"></a>
-  <a href="https://github.com/alejamartin"><img src="https://img.shields.io/badge/alejamartin-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alejamartin" loading="lazy"></a>
-  <a href="https://github.com/renemalagon"><img src="https://img.shields.io/badge/renemalagon-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="renemalagon" loading="lazy"></a>
-  <a href="proyectos/3CV2/Compila-Pero-No-Corre/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/7"><img src="https://img.shields.io/badge/PR%20%237-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/41"><img src="https://img.shields.io/badge/PR%20%2341-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #41" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · Farmacia VitalMed](proyectos/3CV2/Compila-Pero-No-Corre/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · Municipal Public Works Data Warehouse](proyectos/3CV2/Compila-Pero-No-Corre/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
-
-</details>
-
-<details>
-<summary><b>EcoTrace E-Waste</b> + Mexico City Water Consumption Data Warehouse (Agua CDMX) · 3CV2 · tiagosanchezrod-ux / val0444 · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/tiagosanchezrod-ux"><img src="https://img.shields.io/badge/tiagosanchezrod--ux-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="tiagosanchezrod-ux" loading="lazy"></a>
-  <a href="https://github.com/val0444"><img src="https://img.shields.io/badge/val0444-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="val0444" loading="lazy"></a>
-  <a href="proyectos/3CV2/ecotrace/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/3"><img src="https://img.shields.io/badge/PR%20%233-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #3" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/20"><img src="https://img.shields.io/badge/PR%20%2320-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #20" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · EcoTrace E-Waste](proyectos/3CV2/ecotrace/propio/README.md#partial-1) | Operational interview, initial simulated landing page, ER diagram, EER diagram (`DONANTE` specialization `d` and weak entities), relational model, and DDL |
-| [Assigned project · Agua CDMX](proyectos/3CV2/ecotrace/principal/README.md#partial-1) | Original article, repository revision, downloaded project, and warehouse tables |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Initial simulated landing page | Pending upload |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/01-articulo-original.png" width="260" alt="Original article" loading="lazy"><br><sub>Original article</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/02-repositorio.png" width="260" alt="Original repository" loading="lazy"><br><sub>Original repository</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/03-clon.png" width="260" alt="Local clone" loading="lazy"><br><sub>Local clone</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/04-esquema-datos.png" width="260" alt="Warehouse schema and data in pgAdmin" loading="lazy"><br><sub>Warehouse schema and data in pgAdmin</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>eKaizen</b> + Seismic Data Visualization System (Sismos) · 3CV2 · AndresGzX / Xavxd · <i>12 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/badge/AndresGzX-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
-  <a href="https://github.com/Xavxd"><img src="https://img.shields.io/badge/Xavxd-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Xavxd" loading="lazy"></a>
-  <a href="proyectos/3CV2/Ekaizen/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/22"><img src="https://img.shields.io/badge/PR%20%2322-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #22" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/badge/PR%20%2338-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/61"><img src="https://img.shields.io/badge/PR%20%2361-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #61" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · Ekaizen](proyectos/3CV2/Ekaizen/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · Sismos](proyectos/3CV2/Ekaizen/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/er_propio_1.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors and DOI 
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/relacional_propio.png" alt="Complete relational model" width="260" loading="lazy"></a><br>Complete relational model | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/conexionBD.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
-.
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png" width="260" alt="Modelo Relacional Proyecto Propio 1" loading="lazy"><br><sub>Modelo Relacional Proyecto Propio 1</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/folder_propio.png" width="260" alt="Folder propio" loading="lazy"><br><sub>Folder propio</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/revision_propio.jpeg" width="260" alt="Revision propio" loading="lazy"><br><sub>Revision propio</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/data_sismic.png" width="260" alt="Original repository README describing the data sources" loading="lazy"><br><sub>Original repository README describing the data sources</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>FARMACONTROL</b> + Water consumption in Mexico City (Data Warehouse IJCOPI) · 3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan · <i>9 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/ValeAR1"><img src="https://img.shields.io/badge/ValeAR1-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAR1" loading="lazy"></a>
-  <a href="https://github.com/DaichiMercer"><img src="https://img.shields.io/badge/DaichiMercer-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="DaichiMercer" loading="lazy"></a>
-  <a href="https://github.com/AngelaItzelRoldan"><img src="https://img.shields.io/badge/AngelaItzelRoldan-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AngelaItzelRoldan" loading="lazy"></a>
-  <a href="proyectos/3CV2/FARMACONTROL/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/28"><img src="https://img.shields.io/badge/PR%20%2328-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #28" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/35"><img src="https://img.shields.io/badge/PR%20%2335-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #35" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · FARMACONTROL](proyectos/3CV2/FARMACONTROL/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · Water consumption in Mexico City (Data Warehouse IJCOPI)](proyectos/3CV2/FARMACONTROL/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-ER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-EER.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-antiguo.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-descargado.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/landing-page.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/consulta-bdconectada.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-actualizado.png" width="260" alt="Repositorio actualizado" loading="lazy"><br><sub>Repositorio actualizado</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>SuperMarket</b> + Consumo de agua en la CDMX (Data Warehouse Agua) · 3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola · <i>11 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Fkpiccolo22"><img src="https://img.shields.io/badge/Fkpiccolo22-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fkpiccolo22" loading="lazy"></a>
-  <a href="https://github.com/LuceroPenaPiccoloAmendola"><img src="https://img.shields.io/badge/LuceroPenaPiccoloAmendola-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="LuceroPenaPiccoloAmendola" loading="lazy"></a>
-  <a href="proyectos/3CV2/Lucero-Piccolo/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/17"><img src="https://img.shields.io/badge/PR%20%2317-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #17" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/54"><img src="https://img.shields.io/badge/PR%20%2354-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #54" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · SuperMarket](proyectos/3CV2/Lucero-Piccolo/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · Agua_CDMX](proyectos/3CV2/Lucero-Piccolo/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/ModeloER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/articulo.jpg" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/ModeloEER.jpg" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/02-repositorio-revision.jpeg" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/relacional.jpg" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/03-carpeta-descargada.jpeg" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/04-landing-publica2.jpeg" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/estrella.JPG" width="260" alt="Estrella" loading="lazy"><br><sub>Estrella</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/pregunta.JPG" width="260" alt="Pregunta" loading="lazy"><br><sub>Pregunta</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/EER_Model.jpeg" width="260" alt="EER Model" loading="lazy"><br><sub>EER Model</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Los Postres de Malu</b> + Obras Públicas Municipales (Public Municipal Works) · 3CV2 · MADC-FS11 · <i>7 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/MADC-FS11"><img src="https://img.shields.io/badge/MADC--FS11-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="MADC-FS11" loading="lazy"></a>
-  <a href="proyectos/3CV2/malu-marco-dichi/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/19"><img src="https://img.shields.io/badge/PR%20%2319-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #19" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · Los Postres de Malu](proyectos/3CV2/malu-marco-dichi/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 3 of 4 captures |
-| [Assigned project · Obras Públicas Municipales (Public Municipal Works)](proyectos/3CV2/malu-marco-dichi/principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 4 captures |
-
-##### Gallery · Partial 1
-
-<table>
-<tr><th>Original project · 3 captures</th><th>Assigned project · 4 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-1/01-er.png" width="260" alt="ER diagram" loading="lazy"><br><sub>ER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-1/01-fork.png" width="260" alt="Team fork of the assigned repository" loading="lazy"><br><sub>Team fork of the assigned repository</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-1/02-eer.png" width="260" alt="EER model" loading="lazy"><br><sub>EER model</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-1/02-clon.png" width="260" alt="Local clone of the assigned project" loading="lazy"><br><sub>Local clone of the assigned project</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-1/03-relacional.png" width="260" alt="Relational model" loading="lazy"><br><sub>Relational model</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-1/03-commits.png" width="260" alt="Commit history of the fork" loading="lazy"><br><sub>Commit history of the fork</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-1/04-eer.png" width="260" alt="EER model of Public Municipal Works" loading="lazy"><br><sub>EER model of Public Municipal Works</sub></td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Veterinary Clinic</b> + Seismic Data Geosciences · 3CV2 · FERVERDZ18 / jcmj3256-collab · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/FERVERDZ18"><img src="https://img.shields.io/badge/FERVERDZ18-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="FERVERDZ18" loading="lazy"></a>
-  <a href="https://github.com/jcmj3256-collab"><img src="https://img.shields.io/badge/jcmj3256--collab-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="jcmj3256-collab" loading="lazy"></a>
-  <a href="proyectos/3CV2/Munoz-Verduzco/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/18"><img src="https://img.shields.io/badge/PR%20%2318-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #18" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/74"><img src="https://img.shields.io/badge/PR%20%2374-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #74" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · Veterinary Clinic](proyectos/3CV2/Munoz-Verduzco/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · Seismic Data Geosciences](proyectos/3CV2/Munoz-Verduzco/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
- 
-##### Gallery · Partial 1
- 
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/ModeloER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/Modelo_EER.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/Modelo_Relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
-
-</details>
-
-<details>
-<summary><b>PoliMercado</b> + Seismic Data Visualization System · 3CV2 · giovaniscoo / Yair07rm / emoctezumap · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/giovaniscoo"><img src="https://img.shields.io/badge/giovaniscoo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="giovaniscoo" loading="lazy"></a>
-  <a href="https://github.com/Yair07rm"><img src="https://img.shields.io/badge/Yair07rm-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Yair07rm" loading="lazy"></a>
-  <a href="https://github.com/emoctezumap"><img src="https://img.shields.io/badge/emoctezumap-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="emoctezumap" loading="lazy"></a>
-  <a href="proyectos/3CV2/polimercado/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/46"><img src="https://img.shields.io/badge/PR%20%2346-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #46" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/51"><img src="https://img.shields.io/badge/PR%20%2351-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #51" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/62"><img src="https://img.shields.io/badge/PR%20%2362-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #62" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · PoliMercado](proyectos/3CV2/polimercado/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · Seismic Data Visualization System](proyectos/3CV2/polimercado/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV2/polimercado/evidencias/ModeloER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/polimercado/evidencias/autor.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/polimercado/evidencias/ModeloEER.jpg" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial2.jpeg" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/polimercado/evidencias/ModeloRelacionalCompleto.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial%283%29.jpeg" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/polimercado/evidencias/landingPage.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial%284%29.jpeg" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
-
-</details>
-
-<details>
-<summary><b>Sistema de Prevención de Apagones (CFE)</b> + Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · 3CV2 · zacksito6 · <i>5 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/zacksito6"><img src="https://img.shields.io/badge/zacksito6-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="zacksito6" loading="lazy"></a>
-  <a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/14"><img src="https://img.shields.io/badge/PR%20%2314-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #14" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/37"><img src="https://img.shields.io/badge/PR%20%2337-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #37" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · Sistema de Prevención de Apagones (CFE)](proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 4 captures |
-| [Assigned project · Almacén de Datos Sísmicos (Seismic_Data_Geosciences)](proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 1 of 4 captures |
-
-##### Gallery · Partial 1
-
-<table>
-<tr><th>Original project · 4 captures</th><th>Assigned project · 1 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/01-eer-infraestructura.png" width="260" alt="EER model: infrastructure and reports" loading="lazy"><br><sub>EER model: infrastructure and reports</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/docs/img/parcial-1/01-observatorio-catalogos.png" width="260" alt="Seismic Catalogue Observatory running locally" loading="lazy"><br><sub>Seismic Catalogue Observatory running locally</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/02-eer-atencion-sla.png" width="260" alt="EER model: field response and SLA audit" loading="lazy"><br><sub>EER model: field response and SLA audit</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/03-relacional-reportes.png" width="260" alt="Relational model: reports and service points" loading="lazy"><br><sub>Relational model: reports and service points</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/04-relacional-infraestructura.png" width="260" alt="Relational model: infrastructure, work orders and views" loading="lazy"><br><sub>Relational model: infrastructure, work orders and views</sub></td><td></td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>SegurosAuto-ESCOM (Auto Insurance Management System)</b> + Seismic Data Warehouse (DWSismos) · 3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1 · <i>9 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/JoshuaAvalos06"><img src="https://img.shields.io/badge/JoshuaAvalos06-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="JoshuaAvalos06" loading="lazy"></a>
-  <a href="https://github.com/l14mbr4v0"><img src="https://img.shields.io/badge/l14mbr4v0-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="l14mbr4v0" loading="lazy"></a>
-  <a href="https://github.com/A7LAS-1"><img src="https://img.shields.io/badge/A7LAS--1-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="A7LAS-1" loading="lazy"></a>
-  <a href="proyectos/3CV2/SegurosAuto-ESCOM/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/27"><img src="https://img.shields.io/badge/PR%20%2327-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #27" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/49"><img src="https://img.shields.io/badge/PR%20%2349-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #49" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/52"><img src="https://img.shields.io/badge/PR%20%2352-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #52" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · SegurosAuto-ESCOM](proyectos/3CV2/SegurosAuto-ESCOM/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · DWSismos](proyectos/3CV2/SegurosAuto-ESCOM/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI (`10.24275/AZC2026E1004`) |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/05-pagina-demo.png" width="260" alt="Pagina demo" loading="lazy"><br><sub>Pagina demo</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>AEROIPN</b> · 3CV4 · danniwla · <i>no screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/danniwla"><img src="https://img.shields.io/badge/danniwla-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="danniwla" loading="lazy"></a>
-  <a href="proyectos/3CV4/AEROIPN/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/23"><img src="https://img.shields.io/badge/PR%20%2323-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #23" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · AEROIPN](proyectos/3CV4/AEROIPN/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-| Assigned project | Original article, repository and revision, downloaded folder, and its data or schema | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-
-##### Gallery · Partial 1
-
-<img src="https://img.shields.io/badge/No%20captures%20submitted%20for%20this%20partial-6E7781?style=for-the-badge" alt="No captures submitted for this partial" loading="lazy">
-
-</details>
-
-<details>
-<summary><b>Bureau-Manager</b> + PublicMunicipalWorks_DWH · 3CV4 · Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD · <i>5 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Francesbran23"><img src="https://img.shields.io/badge/Francesbran23-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Francesbran23" loading="lazy"></a>
-  <a href="https://github.com/taylinjimenez69-rgb"><img src="https://img.shields.io/badge/taylinjimenez69--rgb-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="taylinjimenez69-rgb" loading="lazy"></a>
-  <a href="https://github.com/ruizyeraai-CD"><img src="https://img.shields.io/badge/ruizyeraai--CD-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ruizyeraai-CD" loading="lazy"></a>
-  <a href="proyectos/3CV4/BureauProject/readme.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/11"><img src="https://img.shields.io/badge/PR%20%2311-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #11" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · Bureau-Manager](proyectos/3CV4/BureauProject/Propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 3 of 4 captures |
-| [Assigned project · PublicMunicipalWorks_DWH](proyectos/3CV4/BureauProject/Principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 2 of 4 captures |
-
-##### Gallery · Partial 1
-
-<table>
-<tr><th>Original project · 3 captures</th><th>Assigned project · 2 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_diagrama_err.png" width="260" alt="EER diagram" loading="lazy"><br><sub>EER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/asignado_documento.png" width="260" alt="Original article" loading="lazy"><br><sub>Original article</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_diagrama_relacional.png" width="260" alt="Relational model" loading="lazy"><br><sub>Relational model</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/asignado_relacional.png" width="260" alt="Relational model of the warehouse" loading="lazy"><br><sub>Relational model of the warehouse</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_landing_page.png" width="260" alt="Public landing page" loading="lazy"><br><sub>Public landing page</sub></td><td></td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Car Dealership Sales and Rental System</b> + Mexico City water consumption data warehouse (Data_Warehouse_static) · 3CV4 · EMMAUELMG15 / romerosj26 · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/EMMAUELMG15"><img src="https://img.shields.io/badge/EMMAUELMG15-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EMMAUELMG15" loading="lazy"></a>
-  <a href="https://github.com/romerosj26"><img src="https://img.shields.io/badge/romerosj26-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="romerosj26" loading="lazy"></a>
-  <a href="proyectos/3CV4/Concesionaria-Morales-Romero/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/15"><img src="https://img.shields.io/badge/PR%20%2315-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #15" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · Car Dealership Sales and Rental System](proyectos/3CV4/Concesionaria-Morales-Romero/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · Mexico City Water Consumption Data Warehouse](proyectos/3CV4/Concesionaria-Morales-Romero/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
-
-</details>
-
-<details>
-<summary><b>Primary School Management System</b> + Seismic Data Visualization System (Sismos) · 3CV4 · SebasTMC / bRYANNDAVID78 · <i>9 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/SebasTMC"><img src="https://img.shields.io/badge/SebasTMC-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SebasTMC" loading="lazy"></a>
-  <a href="https://github.com/bRYANNDAVID78"><img src="https://img.shields.io/badge/bRYANNDAVID78-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="bRYANNDAVID78" loading="lazy"></a>
-  <a href="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/16"><img src="https://img.shields.io/badge/PR%20%2316-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #16" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| :--- | :--- |
-| [Original project · Primary School Management](proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/README.md) | Project scope, ER diagram, EER diagram, relational model, and published landing page |
-| [Assigned project · Sismos](proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/README.md) | Original article, source repository revision, downloaded project, and data/schema correspondence |
-
-##### Gallery · Partial 1
-
-| Original project · Captures | Assigned project · Captures |
-| :--- | :--- |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/01-er.png" alt="ER Diagram" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/01-articulo-original.png" alt="Assigned Partial 1" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/02-eer.png" alt="EER Diagram" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Assigned Partial 1 Alt" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/03-relacional.png" alt="Relational Model" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Assigned Partial 1 Rel" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/04-landing-publica.png" alt="Landing Page" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Assigned Partial 1 View" width="260" loading="lazy"> |
-
----
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/eer-reconstruido.png" width="260" alt="Eer reconstruido" loading="lazy"><br><sub>Eer reconstruido</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>La Mesa — Restaurant Management System</b> + Sismos de México · 3CV4 · EugenioArr / Borshe10 · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/EugenioArr"><img src="https://img.shields.io/badge/EugenioArr-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EugenioArr" loading="lazy"></a>
-  <a href="https://github.com/Borshe10"><img src="https://img.shields.io/badge/Borshe10-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Borshe10" loading="lazy"></a>
-  <a href="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/68"><img src="https://img.shields.io/badge/PR%20%2368-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #68" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · La Mesa — Restaurant Management System](proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and public landing page |
-| [Assigned project · Sismos de México](proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/README.md#partial-1) | Original research article, source repository and revision, downloaded project folder, and original source code, data, or database schema |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 4 captures |
-| --- | --- |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/03-relacional.png" alt="Relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded project" width="260" loading="lazy"><br>Downloaded project folder |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Original source" width="260" loading="lazy"><br>Source code, data, or original database schema |
-
-</details>
-
-<details>
-<summary><b>LUMINA</b> + Seismic data observatory (Seismic_Data_Geosciences) · 3CV4 · Monse-Teran / jennifermataa19-oss / chuchin-rp · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Monse-Teran"><img src="https://img.shields.io/badge/Monse--Teran-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Monse-Teran" loading="lazy"></a>
-  <a href="https://github.com/jennifermataa19-oss"><img src="https://img.shields.io/badge/jennifermataa19--oss-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="jennifermataa19-oss" loading="lazy"></a>
-  <a href="https://github.com/chuchin-rp"><img src="https://img.shields.io/badge/chuchin--rp-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="chuchin-rp" loading="lazy"></a>
-  <a href="proyectos/3CV4/lumina/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/4"><img src="https://img.shields.io/badge/PR%20%234-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #4" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/57"><img src="https://img.shields.io/badge/PR%20%2357-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #57" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/70"><img src="https://img.shields.io/badge/PR%20%2370-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #70" loading="lazy"></a>
-</p>
-
-<p align="center"><sub>Also on the team, with no GitHub user listed: Ramos Padrón Jesús Emmanuel.</sub></p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · LUMINA](proyectos/3CV4/lumina/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 4 captures |
-| [Assigned project · Seismic data observatory (Seismic_Data_Geosciences)](proyectos/3CV4/lumina/principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 4 captures |
-
-##### Gallery · Partial 1
-
-<table>
-<tr><th>Original project · 4 captures</th><th>Assigned project · 4 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-1/01-er.png" width="260" alt="ER diagram" loading="lazy"><br><sub>ER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-1/01-articulo-original.png" width="260" alt="Original article" loading="lazy"><br><sub>Original article</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-1/EER.jpeg" width="260" alt="EER diagram" loading="lazy"><br><sub>EER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-1/02-repositorio-revision.png" width="260" alt="Original repository and revision" loading="lazy"><br><sub>Original repository and revision</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-1/modelo-relacional.jpeg" width="260" alt="Relational model" loading="lazy"><br><sub>Relational model</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" width="260" alt="Data and schema" loading="lazy"><br><sub>Data and schema</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-1/04-landing-publica.png" width="260" alt="Public landing page" loading="lazy"><br><sub>Public landing page</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-1/landing-almacen-sismos.png" width="260" alt="Published landing page" loading="lazy"><br><sub>Published landing page</sub></td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Semanal Autos</b> + Sismos de México · 3CV4 · Danonnninoooo / Zuzuuuu2729 · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Danonnninoooo"><img src="https://img.shields.io/badge/Danonnninoooo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Danonnninoooo" loading="lazy"></a>
-  <a href="https://github.com/Zuzuuuu2729"><img src="https://img.shields.io/badge/Zuzuuuu2729-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Zuzuuuu2729" loading="lazy"></a>
-  <a href="proyectos/3CV4/Semanal-Autos-Sismos/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/24"><img src="https://img.shields.io/badge/PR%20%2324-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #24" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/48"><img src="https://img.shields.io/badge/PR%20%2348-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #48" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/69"><img src="https://img.shields.io/badge/PR%20%2369-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #69" loading="lazy"></a>
-</p>
-
-| Proyecto | Evidencias |
-| --- | --- |
-| [Semanal Autos](proyectos/3CV4/Semanal-Autos-Sismos/propio/README.md#parcial-1) | Cuatro vistas del diseño, transformación a tablas, restricciones y página pública. |
-| [Sismos](proyectos/3CV4/Semanal-Autos-Sismos/principal/README.md#parcial-1) | Artículo de AZCATL, revisión original, archivos descargados y esquema del almacén. |
-
-**Semanal Autos · 4 capturas**
-
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/01-er.png" alt="ER original de la renta semanal" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/02-eer.png" alt="EER de la práctica 2" width="260" loading="lazy"> |
-| --- | --- |
-| ER original de la renta semanal | EER de la práctica 2 |
-
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/03-relacional.png" alt="Modelo relacional del primer parcial" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/04-landing-publica.jpg" alt="Página de presentación en GitHub Pages" width="260" loading="lazy"> |
-| --- | --- |
-| Modelo relacional del primer parcial | Página de presentación en GitHub Pages |
-
-**Sismos · 4 capturas**
-
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/01-articulo-original.jpg" alt="Página de AZCATL con título, autores y DOI" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/02-repositorio-revision.jpg" alt="Repositorio original del mapa en la revisión 8569667" width="260" loading="lazy"> |
-| --- | --- |
-| Página de AZCATL con título, autores y DOI | Repositorio original del mapa en la revisión 8569667 |
-
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Carpeta local de la descarga parcial de revisión" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="DDL de las cuatro dimensiones y la tabla de hechos" width="260" loading="lazy"> |
-| --- | --- |
-| Carpeta local de la descarga parcial de revisión | DDL de las cuatro dimensiones y la tabla de hechos |
-
-[Presentación del primer parcial](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/561333f96fb610c0465d79973fed89e3e1a94e6b/exposicion/presentacion-del-proyecto.pdf) · [Fichas de lectura](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/561333f96fb610c0465d79973fed89e3e1a94e6b/exposicion/fichas-articulos.md) · [Código de la portada actualizada](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/0b43d2bb0ecef13d06dfe750626e1ce5e6f8c9bb/index.html)
-
-</details>
-
-<details>
-<summary><b>Sistema de Comandas Profesional</b> + Sismos y fuentes alternas · 3CV4 · Actronix09 / Samuel-Hdzx07 · <i>10 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Actronix09"><img src="https://img.shields.io/badge/Actronix09-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Actronix09" loading="lazy"></a>
-  <a href="https://github.com/Samuel-Hdzx07"><img src="https://img.shields.io/badge/Samuel--Hdzx07-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Samuel-Hdzx07" loading="lazy"></a>
-  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/1"><img src="https://img.shields.io/badge/PR%20%231-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #1" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/29"><img src="https://img.shields.io/badge/PR%20%2329-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #29" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/55"><img src="https://img.shields.io/badge/PR%20%2355-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #55" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/65"><img src="https://img.shields.io/badge/PR%20%2365-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #65" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/67"><img src="https://img.shields.io/badge/PR%20%2367-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #67" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/71"><img src="https://img.shields.io/badge/PR%20%2371-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #71" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · Sistema de Comandas Profesional](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model with its EER mapping, and the published landing page |
-| [Assigned project · Sismos](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/README.md#partial-1) | EER model of the earthquake warehouse and its mapping to the tables, original article, repository at `8569667`, downloaded project, and the warehouse tables that match the article |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures | Assigned project · 6 captures |
-| --- | --- |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/05-eer-sismos.png" alt="EER model of the earthquake warehouse" width="260" loading="lazy"><br>EER model of the earthquake warehouse (Chen) |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/06-correspondencia-eer-tablas.png" alt="From the EER model to the tables" width="260" loading="lazy"><br>From the EER model to the five warehouse tables |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors and DOI |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository at the downloaded revision |
-| | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded project running" width="260" loading="lazy"><br>Downloaded project running |
-| | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Warehouse tables and data" width="260" loading="lazy"><br>Warehouse tables and data |
-
-</details>
-
-<details>
-<summary><b>ESCOM Deportes</b> + Cuando México tiembla · 3CV4 · alexcor7 / luisvillamo13 · <i>8 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/alexcor7"><img src="https://img.shields.io/badge/alexcor7-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alexcor7" loading="lazy"></a>
-  <a href="https://github.com/luisvillamo13"><img src="https://img.shields.io/badge/luisvillamo13-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="luisvillamo13" loading="lazy"></a>
-  <a href="proyectos/3CV4/sistema-deportivo-escom/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/39"><img src="https://img.shields.io/badge/PR%20%2339-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #39" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/47"><img src="https://img.shields.io/badge/PR%20%2347-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #47" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/60"><img src="https://img.shields.io/badge/PR%20%2360-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #60" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/72"><img src="https://img.shields.io/badge/PR%20%2372-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #72" loading="lazy"></a>
-</p>
-
-| Project                                                                   | Evidence                                                                                                                       |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| [Original project · ESCOM Deportes](proyectos/3CV4/sistema-deportivo-escom/propio/README.md#partial-1)           | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page                               |
-| [Assigned project · Sismos](proyectos/3CV4/sistema-deportivo-escom/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
-
-##### Gallery · Partial 1
-
-| Original project · 4 captures                                                                                                                         | Assigned project · 4 captures                                                                                                                                                                            |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram                                               | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI                     |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram                                           | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded folder" width="260" loading="lazy"><br>Downloaded folder                                              |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page   | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema                              |
-
-</details>
-
-<details>
-<summary><b>Material receiving appointments (recibo-citas)</b> + Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · 3CV4 · AngelSL1405 · <i>3 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/AngelSL1405"><img src="https://img.shields.io/badge/AngelSL1405-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AngelSL1405" loading="lazy"></a>
-  <a href="proyectos/3CV4/Sistema-Recibo-Materiales/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/12"><img src="https://img.shields.io/badge/PR%20%2312-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #12" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · Material receiving appointments (recibo-citas)](proyectos/3CV4/Sistema-Recibo-Materiales/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 3 of 4 captures |
-| [Assigned project · Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI)](proyectos/3CV4/Sistema-Recibo-Materiales/principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-
-##### Gallery · Partial 1
-
-<table>
-<tr><th>Original project · 3 captures</th><th>Assigned project · 0 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p1_propio_er.png" width="260" alt="Modelo ER" loading="lazy"><br><sub>Modelo ER</sub></td><td align="center"><img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p1_propio_eer.png" width="260" alt="Modelo EER" loading="lazy"><br><sub>Modelo EER</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p1_propio_relacional.png" width="260" alt="Modelo Relacional" loading="lazy"><br><sub>Modelo Relacional</sub></td><td></td></tr>
-</table>
-
-</details>
-
-<p align="right"><sub><a href="#semester-portfolio">Back to top</a></sub></p>
-
-### Partial 2 · Public application and relational algebra
-
-Original project: the public application, its database connection and the SQL query for the same record. Assigned project: the updated manuscript, each member's local clone, relational algebra queries and the normalization analysis.
-
-#### Evidence by team
-
-<details>
-<summary><b>D&#x27;tailing Auto</b> + Sismos · 3BV1 · angiezains / RamsesSalinas333 · <i>no screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/angiezains"><img src="https://img.shields.io/badge/angiezains-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="angiezains" loading="lazy"></a>
-  <a href="https://github.com/RamsesSalinas333"><img src="https://img.shields.io/badge/RamsesSalinas333-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="RamsesSalinas333" loading="lazy"></a>
-  <a href="proyectos/D%C2%B4taling%20auto/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/44"><img src="https://img.shields.io/badge/PR%20%2344-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #44" loading="lazy"></a>
-</p>
+#### Partial 2 · Public application and relational algebra
 
 | Project | Required evidence | Submitted |
 | --- | --- | --- |
@@ -959,1014 +95,7 @@ Original project: the public application, its database connection and the SQL qu
 
 <img src="https://img.shields.io/badge/No%20captures%20submitted%20for%20this%20partial-6E7781?style=for-the-badge" alt="No captures submitted for this partial" loading="lazy">
 
-</details>
-
-<details>
-<summary><b>EcoData</b> + Municipal Public Works Data Warehouse · 3BV1 · lisie02 · <i>12 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/lisie02"><img src="https://img.shields.io/badge/lisie02-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="lisie02" loading="lazy"></a>
-  <a href="proyectos/3BV1/EcoData/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/25"><img src="https://img.shields.io/badge/PR%20%2325-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #25" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/63"><img src="https://img.shields.io/badge/PR%20%2363-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #63" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · EcoData](proyectos/3BV1/EcoData/propio/README.md#partial-2) | Public web application at <https://ecodata-web.onrender.com>, backend connection to PostgreSQL, a test record, and the [deployment architecture](proyectos/3BV1/EcoData/propio/docs/arquitectura.png) |
-| [Assigned project · Municipal Public Works DWH](proyectos/3BV1/EcoData/principal/README.md#partial-2) | Reproducible build of the warehouse, three analytic queries, relational model, and proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project | Assigned project |
-| --- | --- |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model" width="260" loading="lazy"><br>Relational model of the assigned project |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/02-app-registro.png" alt="User registration" width="260" loading="lazy"><br>Registration form of the public application | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript (IJCOPI) |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="260" loading="lazy"><br>Connection to the ecodata database in PostgreSQL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/clon-lisie02.png" alt="Clone" width="260" loading="lazy"><br>Clone on lisie02's PC |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/04-select-registro.png" alt="Verification in PostgreSQL" width="260" loading="lazy"><br>Verification query in PostgreSQL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-01.png" alt="Q1" width="260" loading="lazy"><br>Q1 selection in RelaX |
-| <img src="proyectos/3BV1/EcoData/propio/docs/arquitectura.png" alt="Architecture" width="260" loading="lazy"><br>Deployment architecture | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-02.png" alt="Q2" width="260" loading="lazy"><br>Q2 projection in RelaX |
-| | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-03.png" alt="Q3" width="260" loading="lazy"><br>Q3 join in RelaX |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/relax.png" width="260" alt="Relax" loading="lazy"><br><sub>Relax</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>HuellaRed</b> + Seismic Data Visualization System · 3BV1 · GaelZamudio / alejandrotrc11 / pepeluis280807-boop · <i>16 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/GaelZamudio"><img src="https://img.shields.io/badge/GaelZamudio-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GaelZamudio" loading="lazy"></a>
-  <a href="https://github.com/alejandrotrc11"><img src="https://img.shields.io/badge/alejandrotrc11-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alejandrotrc11" loading="lazy"></a>
-  <a href="https://github.com/pepeluis280807-boop"><img src="https://img.shields.io/badge/pepeluis280807--boop-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="pepeluis280807-boop" loading="lazy"></a>
-  <a href="proyectos/3BV1/HuellaRed/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/2"><img src="https://img.shields.io/badge/PR%20%232-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #2" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/50"><img src="https://img.shields.io/badge/PR%20%2350-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #50" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/53"><img src="https://img.shields.io/badge/PR%20%2353-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #53" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/66"><img src="https://img.shields.io/badge/PR%20%2366-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #66" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · HuellaRed](proyectos/3BV1/HuellaRed/propio/README.md#partial-2) | HTTPS registration, matching SQL, normalization and [deployment architecture](proyectos/3BV1/HuellaRed/propio/README.md#deployment-architecture) |
-| [Assigned project · Seismic Data Visualization](proyectos/3BV1/HuellaRed/principal/README.md#partial-2) | R3, clone evidence, three SQL and RelaX comparisons, normal forms and proposals |
-
-##### Gallery · Partial 2
-
-| Original project · HuellaRed | Assigned project · Sismos |
-| --- | --- |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/01-app-entrada.png" alt="Public sign-in" width="260" loading="lazy"><br>Public sign-in | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="R3 · title page excerpt" width="260" loading="lazy"><br>R3 · title page excerpt |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/02-app-registro.png" alt="HR3BV1Demo registered" width="260" loading="lazy"><br>HR3BV1Demo registered | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/clon-GaelZamudio.png" alt="GaelZamudio · local R3 checkout" width="260" loading="lazy"><br>GaelZamudio · local R3 checkout |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Web container connection" width="260" loading="lazy"><br>Web container connection | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Dimension analysis" width="260" loading="lazy"><br>Dimension analysis |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/04-select-registro.png" alt="Stored record · ID 7" width="260" loading="lazy"><br>Stored record · ID 7 | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-01.png" alt="Q1 · state population" width="260" loading="lazy"><br>Q1 · state population |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/relax.png" alt="RelaX · available animals" width="260" loading="lazy"><br>RelaX · available animals | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-02.png" alt="Q2 · economic output" width="260" loading="lazy"><br>Q2 · economic output |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-03.png" alt="Q3 · impacts in 2017" width="260" loading="lazy"><br>Q3 · impacts in 2017 |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-03-final.png" alt="Q3 · final row count" width="260" loading="lazy"><br>Q3 · final row count |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-01.png" alt="RelaX · Q1 sample" width="260" loading="lazy"><br>RelaX · Q1 sample |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-02.png" alt="RelaX · Q2 sample" width="260" loading="lazy"><br>RelaX · Q2 sample |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-03.png" alt="RelaX · Q3 sample" width="260" loading="lazy"><br>RelaX · Q3 sample |
-
-Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-boop.
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/05-urls.png" width="260" alt="Urls" loading="lazy"><br><sub>Urls</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>ORBON (ERGON Industrial Sales)</b> + Municipal Public Works DWH &amp; Lakehouse (PublicMunicipalWorks_IJCOPI) · 3BV1 · oatbrend / OmarFloresIIA · <i>12 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/oatbrend"><img src="https://img.shields.io/badge/oatbrend-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="oatbrend" loading="lazy"></a>
-  <a href="https://github.com/OmarFloresIIA"><img src="https://img.shields.io/badge/OmarFloresIIA-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="OmarFloresIIA" loading="lazy"></a>
-  <a href="proyectos/3BV1/ORBON/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/26"><img src="https://img.shields.io/badge/PR%20%2326-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #26" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/43"><img src="https://img.shields.io/badge/PR%20%2343-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #43" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · ORBON (ERGON Industrial Sales)](proyectos/3BV1/ORBON/propio/README.md#partial-2) | Public web application connected to PostgreSQL 17 via Flask API + ngrok, test client `#42` registration and SQL `SELECT` verification. [Deployment architecture diagram](proyectos/3BV1/ORBON/propio/docs/img/parcial-2/arquitectura.svg) |
-| [Assigned project · Municipal Public Works Lakehouse (`PublicMunicipalWorks_IJCOPI`)](proyectos/3BV1/ORBON/principal/README.md#partial-2) | Updated IJCOPI extended manuscript, repository fork/clone per team member, 3 relational algebra queries with SQL & results, dimensional normalization analysis, and proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/01-app-entrada.jpg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application connected (`En línea`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/01-articulo-actualizado.jpg" alt="Updated manuscript" width="260" loading="lazy"><br>Updated IJCOPI extended manuscript (`Paper37_IJCOPI_v1_extendida`) |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test client `#42` (`elspd`) submitted through the public web app | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/clon-OmarFloresIIA.jpg" alt="Repository cloned by OmarFloresIIA" width="260" loading="lazy"><br>Fork/clone of Omar Flores Olivares (`@OmarFloresIIA`) |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/03-backend-sgbd.jpg" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to PostgreSQL 17 (`pg-ventas-expo`, 10 tables in 3FN/BCNF) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/clon-oatbrend.jpg" alt="Repository cloned by oatbrend" width="260" loading="lazy"><br>Fork/clone of Brenda Roa Venegas (`@oatbrend`) |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/04-select-registro.jpg" alt="SELECT shows the same test record" width="260" loading="lazy"><br>`SELECT` in pgAdmin verifying test client `#42` (`elspd`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query 1" width="260" loading="lazy"><br>Query 1 ($\gamma$): progress reports count per public work |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/arquitectura.svg" alt="Deployment architecture diagram" width="260" loading="lazy"><br>Actual deployment architecture (`Browser → GitHub Pages → ngrok → Flask 3.1.0 → PostgreSQL 17`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2" width="260" loading="lazy"><br>Query 2 ($\text{⟕}, \sigma, \pi, \bowtie, \gamma$): citizen participation by region |
-| | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-03.jpg" alt="Relational algebra query 3" width="260" loading="lazy"><br>Query 3 ($\bowtie, \sigma, \pi$): critical audit alerts |
-| | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model" width="260" loading="lazy"><br>Operational relational model & dimensional normalization analysis |
-
-</details>
-
-<details>
-<summary><b>El Pistón</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · Kazuto834 / Ouh-danikalol / DiegoIslasRamirez · <i>11 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Kazuto834"><img src="https://img.shields.io/badge/Kazuto834-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Kazuto834" loading="lazy"></a>
-  <a href="https://github.com/Ouh-danikalol"><img src="https://img.shields.io/badge/Ouh--danikalol-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ouh-danikalol" loading="lazy"></a>
-  <a href="https://github.com/DiegoIslasRamirez"><img src="https://img.shields.io/badge/DiegoIslasRamirez-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="DiegoIslasRamirez" loading="lazy"></a>
-  <a href="proyectos/3CV2/Almacen-El-Piston/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/5"><img src="https://img.shields.io/badge/PR%20%235-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #5" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · El Pistón](proyectos/3CV2/Almacen-El-Piston/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/Almacen-El-Piston/propio/docs/diagramas/arquitectura.png) |
-| [Assigned project · Municipal Public Works DWH](proyectos/3CV2/Almacen-El-Piston/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/clon-Kazuto834.png" alt="Repository cloned by Kazuto834" width="260" loading="lazy"><br>Clone on Kazuto834's PC (Mario Garcia) |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge" alt="Repository cloned by Danaet" loading="lazy"><br>Clone on [COMPLETAR_USER_DANAET]'s PC (Danaet González) |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/clon-DiegoIslasRamirez.png" alt="Repository cloned by Diego" width="260" loading="lazy"><br>Clone on DiegoIslasRamirez's PC (Diego Islas) |
-| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query 1" width="260" loading="lazy"><br>Relational algebra query 1 and result |
-| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2" width="260" loading="lazy"><br>Relational algebra query 2 and result |
-| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query 3" width="260" loading="lazy"><br>Relational algebra query 3 and result |
-| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Dimensional normalization analysis |
-
-</details>
-
-<details>
-<summary><b>Boutique Style</b> + Seismic Data Visualization System · 3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21 · <i>11 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/ValeAlonso-star"><img src="https://img.shields.io/badge/ValeAlonso--star-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAlonso-star" loading="lazy"></a>
-  <a href="https://github.com/EvelynPerez08"><img src="https://img.shields.io/badge/EvelynPerez08-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EvelynPerez08" loading="lazy"></a>
-  <a href="https://github.com/irvinho-21"><img src="https://img.shields.io/badge/irvinho--21-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="irvinho-21" loading="lazy"></a>
-  <a href="proyectos/3CV2/Boutique-Style/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/21"><img src="https://img.shields.io/badge/PR%20%2321-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #21" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/30"><img src="https://img.shields.io/badge/PR%20%2330-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #30" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/32"><img src="https://img.shields.io/badge/PR%20%2332-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #32" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/34"><img src="https://img.shields.io/badge/PR%20%2334-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #34" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/36"><img src="https://img.shields.io/badge/PR%20%2336-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #36" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · Boutique Style](proyectos/3CV2/Boutique-Style/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 4 captures |
-| [Assigned project · Seismic Data Visualization System](proyectos/3CV2/Boutique-Style/principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | 7 captures |
-
-##### Gallery · Partial 2
-
-<table>
-<tr><th>Original project · 4 captures</th><th>Assigned project · 7 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-2/01-app-entrada.png" width="260" alt="Entry screen of the public application" loading="lazy"><br><sub>Entry screen of the public application</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/clon-ValeAlonso-star.png" width="260" alt="Clonación del repositorio" loading="lazy"><br><sub>Clonación del repositorio</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-2/02-app-registro.png" width="260" alt="Test record submitted through the public application" loading="lazy"><br><sub>Test record submitted through the public application</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/consulta-01.png" width="260" alt="Consulta 1" loading="lazy"><br><sub>Consulta 1</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-2/03-backend-sgbd.png" width="260" alt="Backend connection to the DBMS" loading="lazy"><br><sub>Backend connection to the DBMS</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 2" loading="lazy"><br><sub>Consulta 2</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-2/04-select-registro.png" width="260" alt="SELECT shows the same test record" loading="lazy"><br><sub>SELECT shows the same test record</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 3" loading="lazy"><br><sub>Consulta 3</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="260" alt="Modelo del proyecto asignado" loading="lazy"><br><sub>Modelo del proyecto asignado</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/01-articulo-actualizado.png" width="260" alt="Updated manuscript" loading="lazy"><br><sub>Updated manuscript</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/clon-GITHUB_USER.png" width="260" alt="Repository cloned by Irvin" loading="lazy"><br><sub>Repository cloned by Irvin</sub></td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Gestorix — Gestor Académico ESCOM-IPN</b> + Almacén de Sismos (Seismic_Data_Geosciences) · 3CV2 · pablo140706 / Ayddoous10 / daenesgo · <i>13 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/pablo140706"><img src="https://img.shields.io/badge/pablo140706-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="pablo140706" loading="lazy"></a>
-  <a href="https://github.com/Ayddoous10"><img src="https://img.shields.io/badge/Ayddoous10-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ayddoous10" loading="lazy"></a>
-  <a href="https://github.com/daenesgo"><img src="https://img.shields.io/badge/daenesgo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="daenesgo" loading="lazy"></a>
-  <a href="proyectos/3CV2/Catscoms/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/8"><img src="https://img.shields.io/badge/PR%20%238-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #8" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/33"><img src="https://img.shields.io/badge/PR%20%2333-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #33" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/42"><img src="https://img.shields.io/badge/PR%20%2342-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #42" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/58"><img src="https://img.shields.io/badge/PR%20%2358-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #58" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/64"><img src="https://img.shields.io/badge/PR%20%2364-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #64" loading="lazy"></a>
-</p>
-
-##### Galería · Segundo parcial
-
-| Proyecto propio (`Gestorix`) | Proyecto asignado (`Seismic_Data_Geosciences`) |
-|---|---|
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/01-publica-inicio.png" alt="Página pública al abrir" width="260" loading="lazy"><br>*01 · Página pública al abrirla* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/01-manuscrito-r3.jpg" alt="Manuscrito R3/R4" width="260" loading="lazy"><br>*01 · Manuscrito actualizado `R3/R4`* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/02-registro-completado.png" alt="Registro completado" width="260" loading="lazy"><br>*02 · Flujo de registro completado* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/01b-zenodo-r3.jpg" alt="Zenodo R3" width="260" loading="lazy"><br>*01b · Registro Zenodo `2026.11.19-r3`* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/03-conexion-backend-bd.png" alt="Conexión backend y BD" width="260" loading="lazy"><br>*03 · Conexión backend ↔ PostgreSQL* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/02-clon-pablo.png" alt="Clon Pablo" width="260" loading="lazy"><br>*02 · Clon local — Mora Acosta Pablo* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/04-select-pgadmin.png" alt="SELECT en pgAdmin/Neon" width="260" loading="lazy"><br>*04 · `SELECT` de comprobación en Neon / pgAdmin* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/03-fork-emiliano.jpg" alt="Fork Emiliano" width="260" loading="lazy"><br>*03 · Fork — Estrada Sánchez Emiliano* |
-| [📐 Ver diagrama de arquitectura completo](proyectos/3CV2/Catscoms/arquitectura.md) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/04-fork-david.jpg" alt="Fork David" width="260" loading="lazy"><br>*04 · Fork — Espinosa Gómez David Enrique* |
-| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/05-consulta-1-algebra.jpg" alt="Consulta 1 RelaX" width="260" loading="lazy"><br>*05 · Consulta 1 en RelaX (proyección)* |
-| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/06-consulta-2-algebra.jpg" alt="Consulta 2 RelaX" width="260" loading="lazy"><br>*06 · Consulta 2 en RelaX (selección)* |
-| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/07-consulta-3-algebra.jpg" alt="Consulta 3 RelaX" width="260" loading="lazy"><br>*07 · Consulta 3 en RelaX (reunión)* |
-| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/08-modelo-normalizacion.png" alt="Modelo y normalización SQLite" width="260" loading="lazy"><br>*08 · Modelo SQLite y análisis de normalización* |
-
-</details>
-
-<details>
-<summary><b>CitasMed</b> + Sismos (Seismic Data Geosciences) · 3CV2 · ZoulessAG / AlooXoX / alcatel04 / ElSlowee · <i>14 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/ZoulessAG"><img src="https://img.shields.io/badge/ZoulessAG-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ZoulessAG" loading="lazy"></a>
-  <a href="https://github.com/AlooXoX"><img src="https://img.shields.io/badge/AlooXoX-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AlooXoX" loading="lazy"></a>
-  <a href="https://github.com/alcatel04"><img src="https://img.shields.io/badge/alcatel04-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alcatel04" loading="lazy"></a>
-  <a href="https://github.com/ElSlowee"><img src="https://img.shields.io/badge/ElSlowee-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ElSlowee" loading="lazy"></a>
-  <a href="proyectos/3CV2/CitasMed/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/6"><img src="https://img.shields.io/badge/PR%20%236-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #6" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/31"><img src="https://img.shields.io/badge/PR%20%2331-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #31" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/56"><img src="https://img.shields.io/badge/PR%20%2356-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #56" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/73"><img src="https://img.shields.io/badge/PR%20%2373-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #73" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · CitasMed](proyectos/3CV2/CitasMed/propio/README.md#partial-2) | Public web application via ngrok, Node.js + Express (`usr_app` pool), and `SELECT` verification in PostgreSQL 15. [Deployment architecture diagram](proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/diagrama-arquitectura.png) |
-| [Assigned project · Sismos](proyectos/3CV2/CitasMed/principal/README.md#partial-2) | Updated R3 manuscript (`Seismic_Data_Geosciences`), local clones per team member, relational algebra queries & trees, dimensional normalization analysis, and 2 proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated R3 manuscript |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-ZoulessAG.png" alt="Repository cloned by Ian" width="260" loading="lazy"><br>Clone on ZoulessAG's PC |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to PostgreSQL (`usr_app`, credentials out of view) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-AlooXoX.png" alt="Repository cloned by Alondra" width="260" loading="lazy"><br>Clone on AlooXoX's PC |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>`SELECT` for the same test record | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-alcatel04.png" alt="Repository cloned by Joel" width="260" loading="lazy"><br>Clone on alcatel04's PC |
-| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-ElSlowee.png" alt="Repository cloned by Kevin" width="260" loading="lazy"><br>Clone on ElSlowee's PC |
-| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Dimensional normalization analysis (`dim_zonas` / `dim_economia`) |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/diagrama-arquitectura.png" width="260" alt="Diagrama arquitectura" loading="lazy"><br><sub>Diagrama arquitectura</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Farmacia VitalMed</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · naxxinivaldezadame / alejamartin / renemalagon · <i>11 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/naxxinivaldezadame"><img src="https://img.shields.io/badge/naxxinivaldezadame-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="naxxinivaldezadame" loading="lazy"></a>
-  <a href="https://github.com/alejamartin"><img src="https://img.shields.io/badge/alejamartin-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alejamartin" loading="lazy"></a>
-  <a href="https://github.com/renemalagon"><img src="https://img.shields.io/badge/renemalagon-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="renemalagon" loading="lazy"></a>
-  <a href="proyectos/3CV2/Compila-Pero-No-Corre/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/7"><img src="https://img.shields.io/badge/PR%20%237-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/41"><img src="https://img.shields.io/badge/PR%20%2341-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #41" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · Farmacia VitalMed](proyectos/3CV2/Compila-Pero-No-Corre/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/arquitectura-despliegue.png) |
-| [Assigned project · Municipal Public Works Data Warehouse](proyectos/3CV2/Compila-Pero-No-Corre/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-naxxinivaldezadame.png" alt="Repository cloned by naxxinivaldezadame" width="260" loading="lazy"><br>Clone on naxxinivaldezadame's PC |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-alejamartin.png" alt="Repository cloned by alejamartin" width="260" loading="lazy"><br>Clone on alejamartin's PC |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-renemalagon.png" alt="Repository cloned by renemalagon" width="260" loading="lazy"><br>Clone on renemalagon's PC |
-| | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/arquitectura-despliegue.png" width="260" alt="Arquitectura despliegue" loading="lazy"><br><sub>Arquitectura despliegue</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>EcoTrace E-Waste</b> + Mexico City Water Consumption Data Warehouse (Agua CDMX) · 3CV2 · tiagosanchezrod-ux / val0444 · <i>11 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/tiagosanchezrod-ux"><img src="https://img.shields.io/badge/tiagosanchezrod--ux-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="tiagosanchezrod-ux" loading="lazy"></a>
-  <a href="https://github.com/val0444"><img src="https://img.shields.io/badge/val0444-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="val0444" loading="lazy"></a>
-  <a href="proyectos/3CV2/ecotrace/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/3"><img src="https://img.shields.io/badge/PR%20%233-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #3" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/20"><img src="https://img.shields.io/badge/PR%20%2320-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #20" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · EcoTrace E-Waste](proyectos/3CV2/ecotrace/propio/README.md#partial-2) | Local PostgreSQL + Docker connection, backend API, normalization (1FN to FNBC), relational algebra in RelaX vs. SQL, and [Deployment architecture diagram](proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/arquitectura.png) |
-| [Assigned project · Agua CDMX](proyectos/3CV2/ecotrace/principal/README.md#partial-2) | Updated manuscript, local clones, RelaX and SQL queries, normalization analysis, and proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the application" width="260" loading="lazy"><br>Application entry screen | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/02-backend-docker.png" alt="Backend and PostgreSQL + Docker" width="260" loading="lazy"><br>Backend connection and PostgreSQL + Docker | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/03-normalizacion.png" alt="Normalization 1FN to FNBC" width="260" loading="lazy"><br>Normalization analysis (1FN to FNBC) | Pending upload |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/04-relax-sql.png" alt="Relational algebra vs SQL in RelaX" width="260" loading="lazy"><br>Relational algebra in RelaX vs. SQL | Pending upload |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Cloud deployment architecture" loading="lazy"><br><sub>Cloud deployment architecture</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/01-manuscrito-actualizado.png" width="260" alt="Updated manuscript" loading="lazy"><br><sub>Updated manuscript</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/02-git-log.png" width="260" alt="Clone and commit history" loading="lazy"><br><sub>Clone and commit history</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/03-arbol-consulta.png" width="260" alt="Relational algebra query tree" loading="lazy"><br><sub>Relational algebra query tree</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/04-resultado-consulta.png" width="260" alt="Query result in pgAdmin" loading="lazy"><br><sub>Query result in pgAdmin</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/05-consulta-sql.png" width="260" alt="Equivalent SQL query" loading="lazy"><br><sub>Equivalent SQL query</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/06-corpus-fuentes.png" width="260" alt="Extended corpus of open data sources" loading="lazy"><br><sub>Extended corpus of open data sources</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>eKaizen</b> + Seismic Data Visualization System (Sismos) · 3CV2 · AndresGzX / Xavxd · <i>12 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/badge/AndresGzX-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
-  <a href="https://github.com/Xavxd"><img src="https://img.shields.io/badge/Xavxd-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Xavxd" loading="lazy"></a>
-  <a href="proyectos/3CV2/Ekaizen/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/22"><img src="https://img.shields.io/badge/PR%20%2322-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #22" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/badge/PR%20%2338-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/61"><img src="https://img.shields.io/badge/PR%20%2361-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #61" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · Ekaizen](proyectos/3CV2/Ekaizen/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/arquitectura.png) |
-| [Assigned project · Sismos](proyectos/3CV2/Ekaizen/propio/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/test_app.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" alt="Repository cloned by a team member" width="260" loading="lazy"><br>Clone on @AndriuxGzX PC |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/supabase_rela.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/clone_repo_a.jpeg" width="260" alt="Clone repo a" loading="lazy"><br><sub>Clone repo a</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/clone_x.png" width="260" alt="Clone x" loading="lazy"><br><sub>Clone x</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/sismic_x.jpeg" width="260" alt="Sismic x" loading="lazy"><br><sub>Sismic x</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/sismic_a.png" width="260" alt="Team fork of the seismic repository on GitHub" loading="lazy"><br><sub>Team fork of the seismic repository on GitHub</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>FARMACONTROL</b> + Water consumption in Mexico City (Data Warehouse IJCOPI) · 3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan · <i>12 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/ValeAR1"><img src="https://img.shields.io/badge/ValeAR1-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAR1" loading="lazy"></a>
-  <a href="https://github.com/DaichiMercer"><img src="https://img.shields.io/badge/DaichiMercer-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="DaichiMercer" loading="lazy"></a>
-  <a href="https://github.com/AngelaItzelRoldan"><img src="https://img.shields.io/badge/AngelaItzelRoldan-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AngelaItzelRoldan" loading="lazy"></a>
-  <a href="proyectos/3CV2/FARMACONTROL/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/28"><img src="https://img.shields.io/badge/PR%20%2328-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #28" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/35"><img src="https://img.shields.io/badge/PR%20%2335-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #35" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · FARMACONTROL](proyectos/3CV2/FARMACONTROL/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/arquitectura-despliegue.svg) |
-| [Assigned project · Water consumption in Mexico City (Data Warehouse IJCOPI)](proyectos/3CV2/FARMACONTROL/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/app-publica-inio.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/manuscrito-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/Registro-formulario.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/angelica-clon.jpeg" alt="Repository cloned by a team member" width="260" loading="lazy"><br>Clone on a teammate's computer |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/conexion-backend-bd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/prueba-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/modelo-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
-| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/valeria-clon.png" alt="Repository cloned by ValeAR1" width="260" loading="lazy"><br>Clone on ValeAR1's PC |
-
-| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2 and result" width="260" loading="lazy"><br>Relational algebra query 2 and result |
-| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query 3 and result" width="260" loading="lazy"><br>Relational algebra query 3 and result |
-| | **TODO:** clone on DaichiMercer’s PC |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/clon-DaichiMercer.png" width="260" alt="Clon DaichiMercer" loading="lazy"><br><sub>Clon DaichiMercer</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>SuperMarket</b> + Consumo de agua en la CDMX (Data Warehouse Agua) · 3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola · <i>9 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Fkpiccolo22"><img src="https://img.shields.io/badge/Fkpiccolo22-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fkpiccolo22" loading="lazy"></a>
-  <a href="https://github.com/LuceroPenaPiccoloAmendola"><img src="https://img.shields.io/badge/LuceroPenaPiccoloAmendola-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="LuceroPenaPiccoloAmendola" loading="lazy"></a>
-  <a href="proyectos/3CV2/Lucero-Piccolo/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/17"><img src="https://img.shields.io/badge/PR%20%2317-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #17" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/54"><img src="https://img.shields.io/badge/PR%20%2354-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #54" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · SuperMarket](proyectos/3CV2/Lucero-Piccolo/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/Arquitecture_Diagram.jpeg) |
-| [Assigned project · Agua_CDMX](proyectos/3CV2/Lucero-Piccolo/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/01-app-entrada.jpeg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/01-articulo-actualizado.jpeg" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/SQL_Web.jpeg" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/clon-GITHUB_USER.jpeg" alt="Repository cloned by a team member" width="260" loading="lazy"><br>Clone on GITHUB_USER's PC |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/DB_Connection.jpeg" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/consulta-01.jpg" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/SQL_DB.jpeg" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/Arquitecture_Diagram.jpeg" width="260" alt="Arquitecture Diagram" loading="lazy"><br><sub>Arquitecture Diagram</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Los Postres de Malu</b> + Obras Públicas Municipales (Public Municipal Works) · 3CV2 · MADC-FS11 · <i>13 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/MADC-FS11"><img src="https://img.shields.io/badge/MADC--FS11-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="MADC-FS11" loading="lazy"></a>
-  <a href="proyectos/3CV2/malu-marco-dichi/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/19"><img src="https://img.shields.io/badge/PR%20%2319-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #19" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · Los Postres de Malu](proyectos/3CV2/malu-marco-dichi/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 5 captures |
-| [Assigned project · Obras Públicas Municipales (Public Municipal Works)](proyectos/3CV2/malu-marco-dichi/principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | 8 captures |
-
-##### Gallery · Partial 2
-
-<table>
-<tr><th>Original project · 5 captures</th><th>Assigned project · 8 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-2/01-app-pedido.png" width="260" alt="Public application: test order" loading="lazy"><br><sub>Public application: test order</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/01-pagina-local.png" width="260" alt="Public Works site running locally" loading="lazy"><br><sub>Public Works site running locally</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-2/02-docker-compose.png" width="260" alt="Database running with Docker Compose" loading="lazy"><br><sub>Database running with Docker Compose</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/02-api.png" width="260" alt="API running in Docker" loading="lazy"><br><sub>API running in Docker</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-2/03-carga-datos.png" width="260" alt="Data load into PostgreSQL" loading="lazy"><br><sub>Data load into PostgreSQL</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/03-consulta-1.png" width="260" alt="Query on the public works data, 1" loading="lazy"><br><sub>Query on the public works data, 1</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-2/04-select-registro.png" width="260" alt="SELECT showing the test order" loading="lazy"><br><sub>SELECT showing the test order</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/04-consulta-2.png" width="260" alt="Query on the public works data, 2" loading="lazy"><br><sub>Query on the public works data, 2</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-2/05-relax.png" width="260" alt="Relational algebra query in RelaX" loading="lazy"><br><sub>Relational algebra query in RelaX</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/05-consulta-3.png" width="260" alt="Query on the public works data, 3" loading="lazy"><br><sub>Query on the public works data, 3</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/06-mejora-1.png" width="260" alt="Proposed improvement 1 (EER)" loading="lazy"><br><sub>Proposed improvement 1 (EER)</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/07-mejora-2.png" width="260" alt="Proposed improvement 2 (EER)" loading="lazy"><br><sub>Proposed improvement 2 (EER)</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/08-mejora-3.png" width="260" alt="Proposed improvement 3 (EER)" loading="lazy"><br><sub>Proposed improvement 3 (EER)</sub></td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Veterinary Clinic</b> + Seismic Data Geosciences · 3CV2 · FERVERDZ18 / jcmj3256-collab · <i>14 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/FERVERDZ18"><img src="https://img.shields.io/badge/FERVERDZ18-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="FERVERDZ18" loading="lazy"></a>
-  <a href="https://github.com/jcmj3256-collab"><img src="https://img.shields.io/badge/jcmj3256--collab-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="jcmj3256-collab" loading="lazy"></a>
-  <a href="proyectos/3CV2/Munoz-Verduzco/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/18"><img src="https://img.shields.io/badge/PR%20%2318-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #18" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/74"><img src="https://img.shields.io/badge/PR%20%2374-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #74" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · Veterinary Clinic](proyectos/3CV2/Munoz-Verduzco/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/Munoz-Verduzco/propio/docs/arquitectura.png) |
-| [Assigned project · Seismic Data Geosciences](proyectos/3CV2/Munoz-Verduzco/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
- 
-##### Gallery · Partial 2
- 
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/01-app-entrada.jpeg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/02-app-registro.jpeg" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/clon-jcmj3256-collab.png" alt="Repository cloned by jcmj3256-collab" width="260" loading="lazy"><br>Clone on jcmj3256-collab's PC |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/clon-FERVERDZ18.png" alt="Repository cloned by FERVERDZ18" width="260" loading="lazy"><br>Clone on FERVERDZ18's PC |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query A" width="260" loading="lazy"><br>Relational algebra query A and result |
-| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query B" width="260" loading="lazy"><br>Relational algebra query B and result |
-| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query C" width="260" loading="lazy"><br>Relational algebra query C and result |
-| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-a.png" width="260" alt="Arbol consulta a" loading="lazy"><br><sub>Arbol consulta a</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-b.png" width="260" alt="Arbol consulta b" loading="lazy"><br><sub>Arbol consulta b</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-c.png" width="260" alt="Arbol consulta c" loading="lazy"><br><sub>Arbol consulta c</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>PoliMercado</b> + Seismic Data Visualization System · 3CV2 · giovaniscoo / Yair07rm / emoctezumap · <i>7 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/giovaniscoo"><img src="https://img.shields.io/badge/giovaniscoo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="giovaniscoo" loading="lazy"></a>
-  <a href="https://github.com/Yair07rm"><img src="https://img.shields.io/badge/Yair07rm-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Yair07rm" loading="lazy"></a>
-  <a href="https://github.com/emoctezumap"><img src="https://img.shields.io/badge/emoctezumap-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="emoctezumap" loading="lazy"></a>
-  <a href="proyectos/3CV2/polimercado/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/46"><img src="https://img.shields.io/badge/PR%20%2346-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #46" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/51"><img src="https://img.shields.io/badge/PR%20%2351-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #51" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/62"><img src="https://img.shields.io/badge/PR%20%2362-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #62" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · PoliMercado](proyectos/3CV2/polimercado/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. Deployment architecture diagram: pending |
-| [Assigned project · Seismic Data Visualization System](proyectos/3CV2/polimercado/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3CV2/polimercado/evidencias/landingPage.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="https://img.shields.io/badge/Screenshot%20not%20submitted-6c757d?style=for-the-badge" alt="Screenshot not submitted" loading="lazy"><br>Updated manuscript (R3) |
-| <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/TestRecord.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial2.png" alt="Local repository clone" width="260" loading="lazy"><br>Local repository clone |
-| <img src="proyectos/3CV2/polimercado/evidencias/SegundoParcial.jpeg" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial3.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| <img src="proyectos/3CV2/polimercado/evidencias/prueba_select.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial4.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Dimensional normalization analysis |
-
-</details>
-
-<details>
-<summary><b>Sistema de Prevención de Apagones (CFE)</b> + Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · 3CV2 · zacksito6 · <i>6 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/zacksito6"><img src="https://img.shields.io/badge/zacksito6-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="zacksito6" loading="lazy"></a>
-  <a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/14"><img src="https://img.shields.io/badge/PR%20%2314-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #14" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/37"><img src="https://img.shields.io/badge/PR%20%2337-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #37" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · Sistema de Prevención de Apagones (CFE)](proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 3 of 4 captures |
-| [Assigned project · Almacén de Datos Sísmicos (Seismic_Data_Geosciences)](proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | 3 of 4 captures |
-
-##### Gallery · Partial 2
-
-<table>
-<tr><th>Original project · 3 captures</th><th>Assigned project · 3 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/01-app-inicio.png" width="260" alt="Public application home page" loading="lazy"><br><sub>Public application home page</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/docs/img/parcial-2/01-diseno-sistema.png" width="260" alt="System design of the Seismic Observatory" loading="lazy"><br><sub>System design of the Seismic Observatory</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/02-app-registro.png" width="260" alt="Outage report registration" loading="lazy"><br><sub>Outage report registration</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/docs/img/parcial-2/02-inicio.png" width="260" alt="Observatory home view" loading="lazy"><br><sub>Observatory home view</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/03-select-postgresql.png" width="260" alt="SQL query showing the stored report in PostgreSQL" loading="lazy"><br><sub>SQL query showing the stored report in PostgreSQL</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/docs/img/parcial-2/03-fuentes.png" width="260" alt="Catalog sources" loading="lazy"><br><sub>Catalog sources</sub></td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>SegurosAuto-ESCOM (Auto Insurance Management System)</b> + Seismic Data Warehouse (DWSismos) · 3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1 · <i>12 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/JoshuaAvalos06"><img src="https://img.shields.io/badge/JoshuaAvalos06-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="JoshuaAvalos06" loading="lazy"></a>
-  <a href="https://github.com/l14mbr4v0"><img src="https://img.shields.io/badge/l14mbr4v0-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="l14mbr4v0" loading="lazy"></a>
-  <a href="https://github.com/A7LAS-1"><img src="https://img.shields.io/badge/A7LAS--1-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="A7LAS-1" loading="lazy"></a>
-  <a href="proyectos/3CV2/SegurosAuto-ESCOM/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/27"><img src="https://img.shields.io/badge/PR%20%2327-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #27" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/49"><img src="https://img.shields.io/badge/PR%20%2349-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #49" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/52"><img src="https://img.shields.io/badge/PR%20%2352-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #52" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · SegurosAuto-ESCOM](proyectos/3CV2/SegurosAuto-ESCOM/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/diagrama-arquitectura.png) |
-| [Assigned project · DWSismos](proyectos/3CV2/SegurosAuto-ESCOM/principal/README.md#partial-2) | Updated manuscript (R3), local clone of `DWSismos`, relational algebra query trees and results, and star-schema normalization analysis |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project · 6 captures |
-| --- | --- |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript (`Seismic_CG_manuscript_R3.docx`) |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-local.png" alt="Local clone of DWSismos" width="260" loading="lazy"><br>Local clone of `DWSismos` |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-1.png" alt="Relational algebra query tree 1" width="260" loading="lazy"><br>Relational algebra query tree 1 and result |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-2.png" alt="Relational algebra query tree 2" width="260" loading="lazy"><br>Relational algebra query tree 2 and result |
-| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-3.png" alt="Relational algebra query tree 3" width="260" loading="lazy"><br>Relational algebra query tree 3 and result |
-| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-local.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model and star-schema normalization analysis |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/diagrama-arquitectura.png" width="260" alt="Deployment Architecture Diagram" loading="lazy"><br><sub>Deployment Architecture Diagram</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/05-tunel-cloudflare.png" width="260" alt="Cloudflare Tunnel Active Connection" loading="lazy"><br><sub>Cloudflare Tunnel Active Connection</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/equipo-seguros/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Deployment architecture" loading="lazy"><br><sub>Deployment architecture</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>AEROIPN</b> · 3CV4 · danniwla · <i>no screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/danniwla"><img src="https://img.shields.io/badge/danniwla-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="danniwla" loading="lazy"></a>
-  <a href="proyectos/3CV4/AEROIPN/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/23"><img src="https://img.shields.io/badge/PR%20%2323-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #23" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · AEROIPN](proyectos/3CV4/AEROIPN/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-| Assigned project | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-
-##### Gallery · Partial 2
-
-<img src="https://img.shields.io/badge/No%20captures%20submitted%20for%20this%20partial-6E7781?style=for-the-badge" alt="No captures submitted for this partial" loading="lazy">
-
-</details>
-
-<details>
-<summary><b>Bureau-Manager</b> + PublicMunicipalWorks_DWH · 3CV4 · Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD · <i>4 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Francesbran23"><img src="https://img.shields.io/badge/Francesbran23-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Francesbran23" loading="lazy"></a>
-  <a href="https://github.com/taylinjimenez69-rgb"><img src="https://img.shields.io/badge/taylinjimenez69--rgb-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="taylinjimenez69-rgb" loading="lazy"></a>
-  <a href="https://github.com/ruizyeraai-CD"><img src="https://img.shields.io/badge/ruizyeraai--CD-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ruizyeraai-CD" loading="lazy"></a>
-  <a href="proyectos/3CV4/BureauProject/readme.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/11"><img src="https://img.shields.io/badge/PR%20%2311-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #11" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · Bureau-Manager](proyectos/3CV4/BureauProject/Propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 4 captures |
-| [Assigned project · PublicMunicipalWorks_DWH](proyectos/3CV4/BureauProject/Principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-
-##### Gallery · Partial 2
-
-<table>
-<tr><th>Original project · 4 captures</th><th>Assigned project · 0 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_web_inicio.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center"><img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_web_registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_databse.png" width="260" alt="Backend-to-DBMS connection" loading="lazy"><br><sub>Backend-to-DBMS connection</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_select_database.png" width="260" alt="SELECT query for the same record" loading="lazy"><br><sub>SELECT query for the same record</sub></td><td></td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Car Dealership Sales and Rental System</b> + Mexico City water consumption data warehouse (Data_Warehouse_static) · 3CV4 · EMMAUELMG15 / romerosj26 · <i>13 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/EMMAUELMG15"><img src="https://img.shields.io/badge/EMMAUELMG15-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EMMAUELMG15" loading="lazy"></a>
-  <a href="https://github.com/romerosj26"><img src="https://img.shields.io/badge/romerosj26-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="romerosj26" loading="lazy"></a>
-  <a href="proyectos/3CV4/Concesionaria-Morales-Romero/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/15"><img src="https://img.shields.io/badge/PR%20%2315-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #15" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · Car Dealership Sales and Rental System](proyectos/3CV4/Concesionaria-Morales-Romero/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/arquitectura.png) |
-| [Assigned project · Mexico City Water Consumption Data Warehouse](proyectos/3CV4/Concesionaria-Morales-Romero/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project · 5 captures |
-| --- | --- |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/clon-romerosj26.png" alt="Repository cloned by @romerosj26" width="260" loading="lazy"><br>Clone on @romerosj26's PC |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra queries with their results" width="260" loading="lazy"><br>Relational algebra queries and results |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization analysis" width="260" loading="lazy"><br>Dependency checks for the normalization analysis |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q1.png" width="260" alt="Árbol de la consulta 1" loading="lazy"><br><sub>Árbol de la consulta 1</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q2.png" width="260" alt="Árbol de la consulta 2" loading="lazy"><br><sub>Árbol de la consulta 2</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q3.png" width="260" alt="Árbol de la consulta 3" loading="lazy"><br><sub>Árbol de la consulta 3</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/clon-EMMAUELMG15.png" width="260" alt="Clon EMMAUELMG15" loading="lazy"><br><sub>Clon EMMAUELMG15</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Primary School Management System</b> + Seismic Data Visualization System (Sismos) · 3CV4 · SebasTMC / bRYANNDAVID78 · <i>12 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/SebasTMC"><img src="https://img.shields.io/badge/SebasTMC-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SebasTMC" loading="lazy"></a>
-  <a href="https://github.com/bRYANNDAVID78"><img src="https://img.shields.io/badge/bRYANNDAVID78-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="bRYANNDAVID78" loading="lazy"></a>
-  <a href="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/16"><img src="https://img.shields.io/badge/PR%20%2316-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #16" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| :--- | :--- |
-| [Original project · Primary School Management](proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/README.md) | Connected web application with database, external test record + `SELECT` verification, and architecture diagram |
-| [Assigned project · Sismos](proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/README.md) | Updated manuscript (R3), relational algebra and normalization analysis, and improvement proposals |
-
-##### Gallery · Partial 2
-
-| Original project · Captures | Assigned project · Captures |
-| :--- | :--- |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/01-app-entrada.png" alt="App Entry" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Assigned Partial 2" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/02-app-registro.png" alt="App Register" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/clon-SebasTMC.png" alt="Assigned Partial 2 Alt" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend DB" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/clon-bRYANNDAVID78.png" alt="Assigned Partial 2 Query" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/04-select-registro.png" alt="Select Record" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-01.png" alt="Assigned Partial 2 Model" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/arquitectura.png" alt="Architecture Diagram" width="260" loading="lazy"> | — |
-
----
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="260" alt="Modelo o normalizacion" loading="lazy"><br><sub>Modelo o normalizacion</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>La Mesa — Restaurant Management System</b> + Sismos de México · 3CV4 · EugenioArr / Borshe10 · <i>11 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/EugenioArr"><img src="https://img.shields.io/badge/EugenioArr-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EugenioArr" loading="lazy"></a>
-  <a href="https://github.com/Borshe10"><img src="https://img.shields.io/badge/Borshe10-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Borshe10" loading="lazy"></a>
-  <a href="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/68"><img src="https://img.shields.io/badge/PR%20%2368-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #68" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · La Mesa — Restaurant Management System](proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/README.md#partial-2) | Public web application deployed on Netlify, connection to the Supabase PostgreSQL database, and SQL query result showing the same test record submitted through the application. [Deployment architecture diagram](proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/05-arquitectura.png) |
-| [Assigned project · Sismos de México](proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/README.md#partial-2) | Updated manuscript, local repository clone for each team member, relational algebra queries and results, relational model or normalization analysis, and proposed database improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/01-app-entrada.png" alt="Application entry screen" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record" width="260" loading="lazy"><br>Test record submitted through the application | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/clon-GITHUB_USER.png" alt="Repository clone" width="260" loading="lazy"><br>Repository clone on the first team member's computer |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="260" loading="lazy"><br>Backend connection to Supabase, with credentials out of view | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query" width="260" loading="lazy"><br>Relational algebra query and result |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/04-select-registro.png" alt="SQL record" width="260" loading="lazy"><br>SELECT showing the same test record | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/modelo-normalizado.png" alt="Relational model" width="260" loading="lazy"><br>Relational model or normalization analysis |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/05-arquitectura.png" width="260" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>LUMINA</b> + Seismic data observatory (Seismic_Data_Geosciences) · 3CV4 · Monse-Teran / jennifermataa19-oss / chuchin-rp · <i>12 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Monse-Teran"><img src="https://img.shields.io/badge/Monse--Teran-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Monse-Teran" loading="lazy"></a>
-  <a href="https://github.com/jennifermataa19-oss"><img src="https://img.shields.io/badge/jennifermataa19--oss-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="jennifermataa19-oss" loading="lazy"></a>
-  <a href="https://github.com/chuchin-rp"><img src="https://img.shields.io/badge/chuchin--rp-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="chuchin-rp" loading="lazy"></a>
-  <a href="proyectos/3CV4/lumina/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/4"><img src="https://img.shields.io/badge/PR%20%234-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #4" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/57"><img src="https://img.shields.io/badge/PR%20%2357-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #57" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/70"><img src="https://img.shields.io/badge/PR%20%2370-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #70" loading="lazy"></a>
-</p>
-
-<p align="center"><sub>Also on the team, with no GitHub user listed: Ramos Padrón Jesús Emmanuel.</sub></p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · LUMINA](proyectos/3CV4/lumina/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 4 captures |
-| [Assigned project · Seismic data observatory (Seismic_Data_Geosciences)](proyectos/3CV4/lumina/principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | 8 captures |
-
-##### Gallery · Partial 2
-
-<table>
-<tr><th>Original project · 4 captures</th><th>Assigned project · 8 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/arquitectura.png" width="260" alt="Deployment diagram" loading="lazy"><br><sub>Deployment diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/01-articulo-actualizado.png" width="260" alt="Updated manuscript" loading="lazy"><br><sub>Updated manuscript</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-2/01-app-entrada.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/Evidencia-Monse.png" width="260" alt="Clone · Monse-Teran" loading="lazy"><br><sub>Clone · Monse-Teran</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-2/registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/Evidencia-Jennifer.png" width="260" alt="Clone · GITHUB_USER_JENNIFER" loading="lazy"><br><sub>Clone · GITHUB_USER_JENNIFER</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-2/03-backend-sgbd.png" width="260" alt="Backend connection to the DBMS" loading="lazy"><br><sub>Backend connection to the DBMS</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/Evidencia-Jesus.png" width="260" alt="Clone · GITHUB_USER_JESUS" loading="lazy"><br><sub>Clone · GITHUB_USER_JESUS</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/consulta-01.png" width="260" alt="Query 1 in RelaX" loading="lazy"><br><sub>Query 1 in RelaX</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Query 2 in RelaX" loading="lazy"><br><sub>Query 2 in RelaX</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Query 3 in RelaX" loading="lazy"><br><sub>Query 3 in RelaX</sub></td></tr>
-<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="260" alt="Normalization analysis" loading="lazy"><br><sub>Normalization analysis</sub></td></tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Semanal Autos</b> + Sismos de México · 3CV4 · Danonnninoooo / Zuzuuuu2729 · <i>12 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Danonnninoooo"><img src="https://img.shields.io/badge/Danonnninoooo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Danonnninoooo" loading="lazy"></a>
-  <a href="https://github.com/Zuzuuuu2729"><img src="https://img.shields.io/badge/Zuzuuuu2729-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Zuzuuuu2729" loading="lazy"></a>
-  <a href="proyectos/3CV4/Semanal-Autos-Sismos/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/24"><img src="https://img.shields.io/badge/PR%20%2324-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #24" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/48"><img src="https://img.shields.io/badge/PR%20%2348-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #48" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/69"><img src="https://img.shields.io/badge/PR%20%2369-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #69" loading="lazy"></a>
-</p>
-
-| Proyecto | Evidencias |
-| --- | --- |
-| [Semanal Autos](proyectos/3CV4/Semanal-Autos-Sismos/propio/README.md#parcial-2) | Alta de cliente, consulta de verificación, [arquitectura](proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/arquitectura.png) y comparación de SQL con RelaX. |
-| [Sismos](proyectos/3CV4/Semanal-Autos-Sismos/principal/README.md#parcial-2) | Manuscrito R3, consultas, resultados de SQLite y RelaX, modelo de datos y propuestas de mejora. |
-
-**Semanal Autos · 4 capturas**
-
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/01-app-entrada.png" alt="Inicio de la aplicación en Render" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/02-app-registro.png" alt="Respuesta del alta con el código de cliente" width="260" loading="lazy"> |
-| --- | --- |
-| Inicio de la aplicación en Render | Respuesta del alta con el código de cliente |
-
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Catálogo consultado desde PostgreSQL" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/04-select-registro.png" alt="Consulta de pgAdmin por correo de prueba" width="260" loading="lazy"> |
-| --- | --- |
-| Catálogo consultado desde PostgreSQL | Consulta de pgAdmin por correo de prueba |
-
-**Sismos · 6 capturas**
-
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Título y autores del manuscrito R3" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/modelo-actual.png" alt="Modelo de SQLite en el explorador de consultas" width="260" loading="lazy"> |
-| --- | --- |
-| Título y autores del manuscrito R3 | Modelo de SQLite en el explorador de consultas |
-
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/clon-Danonnninoooo.png" alt="Clon del observatorio en la computadora de Daniel" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-01.png" alt="Selección y proyección ejecutadas en RelaX" width="260" loading="lazy"> |
-| --- | --- |
-| Clon del observatorio en la computadora de Daniel | Selección y proyección ejecutadas en RelaX |
-
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-02.png" alt="Reunión con catálogos en RelaX" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-03.png" alt="Agrupación anual en RelaX" width="260" loading="lazy"> |
-| --- | --- |
-| Reunión con catálogos en RelaX | Agrupación anual en RelaX |
-
-El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath.
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/arquitectura.png" width="260" alt="Arquitectura desde el navegador hasta PostgreSQL en Neon" loading="lazy"><br><sub>Arquitectura desde el navegador hasta PostgreSQL en Neon</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/observatorio.jpg" width="260" alt="Observatorio de cuatro catálogos sísmicos" loading="lazy"><br><sub>Observatorio de cuatro catálogos sísmicos</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Sistema de Comandas Profesional</b> + Sismos y fuentes alternas · 3CV4 · Actronix09 / Samuel-Hdzx07 · <i>19 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/Actronix09"><img src="https://img.shields.io/badge/Actronix09-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Actronix09" loading="lazy"></a>
-  <a href="https://github.com/Samuel-Hdzx07"><img src="https://img.shields.io/badge/Samuel--Hdzx07-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Samuel-Hdzx07" loading="lazy"></a>
-  <a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/1"><img src="https://img.shields.io/badge/PR%20%231-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #1" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/29"><img src="https://img.shields.io/badge/PR%20%2329-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #29" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/55"><img src="https://img.shields.io/badge/PR%20%2355-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #55" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/65"><img src="https://img.shields.io/badge/PR%20%2365-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #65" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/67"><img src="https://img.shields.io/badge/PR%20%2367-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #67" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/71"><img src="https://img.shields.io/badge/PR%20%2371-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #71" loading="lazy"></a>
-</p>
-
-| Project | Evidence |
-| --- | --- |
-| [Original project · Sistema de Comandas Profesional](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, the SQL result for the same test record, the deployment architecture diagram and the database constraints |
-| [Assigned project · Sismos and fuentes alternas](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/README.md#partial-2) | System diagram, constraints of the three warehouses, three updated manuscripts, a local clone per team member, three relational algebra queries with results, normalization analysis and the proposed improvements |
-
-##### Gallery · Partial 2
-
-| Original project · 6 captures | Assigned project |
-| --- | --- |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-sismos.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript R3 (earthquakes). Also [water v3](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-agua.png) and [public works extended](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-obras.png) |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record `231-1-9` submitted through the public application | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Actronix09.png" alt="Repository cloned by Actronix09" width="260" loading="lazy"><br>Clone on Actronix09's PC · [Clone on Samuel-Hdzx07's PC](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Samuel-Hdzx07.png) |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Query I3 in RelaX with its result. Also [I1](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-01.png) and [I2](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-02.png) |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for order `37530` and account `(231, 9)` | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization analysis" width="260" loading="lazy"><br>Normalization analysis of the earthquake warehouse |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/arquitectura.png" alt="Deployment architecture diagram" width="260" loading="lazy"><br>Deployment architecture diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/diagrama-sistema.png" alt="System diagram of fuentes alternas" width="260" loading="lazy"><br>System diagram: the common pattern and the data flow of each warehouse |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/05-restricciones.png" alt="Database constraints" width="260" loading="lazy"><br>Constraints per table and the `CHECK` rules of `comanda` and `pago` | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-sismos.png" alt="Constraints of the earthquake warehouse" width="260" loading="lazy"><br>Constraints of the earthquake warehouse · [Water and public works](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-agua-obras.png) |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/02a-app-confirmar.png" width="260" alt="A app confirmar" loading="lazy"><br><sub>A app confirmar</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-agua.png" width="260" alt="Articulo actualizado agua" loading="lazy"><br><sub>Articulo actualizado agua</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-obras.png" width="260" alt="Articulo actualizado obras" loading="lazy"><br><sub>Articulo actualizado obras</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Samuel-Hdzx07.png" width="260" alt="Clon Samuel Hdzx07" loading="lazy"><br><sub>Clon Samuel Hdzx07</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-01.png" width="260" alt="Consulta 01" loading="lazy"><br><sub>Consulta 01</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-agua-obras.png" width="260" alt="Restricciones agua obras" loading="lazy"><br><sub>Restricciones agua obras</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>ESCOM Deportes</b> + Cuando México tiembla · 3CV4 · alexcor7 / luisvillamo13 · <i>9 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/alexcor7"><img src="https://img.shields.io/badge/alexcor7-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alexcor7" loading="lazy"></a>
-  <a href="https://github.com/luisvillamo13"><img src="https://img.shields.io/badge/luisvillamo13-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="luisvillamo13" loading="lazy"></a>
-  <a href="proyectos/3CV4/sistema-deportivo-escom/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/39"><img src="https://img.shields.io/badge/PR%20%2339-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #39" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/47"><img src="https://img.shields.io/badge/PR%20%2347-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #47" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/60"><img src="https://img.shields.io/badge/PR%20%2360-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #60" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/72"><img src="https://img.shields.io/badge/PR%20%2372-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #72" loading="lazy"></a>
-</p>
-
-| Project                                                                   | Evidence                                                                                                                                                     |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [Original project · ESCOM Deportes](proyectos/3CV4/sistema-deportivo-escom/propio/README.md#partial-2)           | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/arquitectura-despliegue.png) |
-| [Assigned project · Cuando México tiembla](proyectos/3CV4/sistema-deportivo-escom/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, normalization analysis, and proposed improvements                 |
-
-##### Gallery · Partial 2
-
-| Original project · 4 captures                                                                                                                                                    | Assigned project                                                                                                                                                                   |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen" width="260" loading="lazy"><br>Entry screen of the public application                          | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript                  |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record" width="260" loading="lazy"><br>Test record submitted through the public application           | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/clon-alexcor7.png" alt="Clone by alexcor7" width="260" loading="lazy"><br>Clone on alexcor7's PC                                   |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="260" loading="lazy"><br>Backend connection to the DBMS, credentials out of view | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query" width="260" loading="lazy"><br>Relational algebra query and result                   |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT" width="260" loading="lazy"><br>SELECT for the same test record                               | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization" width="260" loading="lazy"><br>Relational model or normalization analysis |
-
-##### More evidence from the team
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/arquitectura-despliegue.png" width="260" alt="Arquitectura despliegue" loading="lazy"><br><sub>Arquitectura despliegue</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>Material receiving appointments (recibo-citas)</b> + Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · 3CV4 · AngelSL1405 · <i>7 screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/AngelSL1405"><img src="https://img.shields.io/badge/AngelSL1405-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AngelSL1405" loading="lazy"></a>
-  <a href="proyectos/3CV4/Sistema-Recibo-Materiales/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/12"><img src="https://img.shields.io/badge/PR%20%2312-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #12" loading="lazy"></a>
-</p>
-
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · Material receiving appointments (recibo-citas)](proyectos/3CV4/Sistema-Recibo-Materiales/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 6 captures |
-| [Assigned project · Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI)](proyectos/3CV4/Sistema-Recibo-Materiales/principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | 1 of 4 captures |
-
-##### Gallery · Partial 2
-
-<table>
-<tr><th>Original project · 6 captures</th><th>Assigned project · 1 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_arquitectura.png" width="260" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_asig_relax_Q2.jpg" width="260" alt="RelaX Q2 asignado" loading="lazy"><br><sub>RelaX Q2 asignado</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_relax_E11.jpg" width="260" alt="RelaX E11" loading="lazy"><br><sub>RelaX E11</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_publica_inicio.jpg" width="260" alt="Inicio público" loading="lazy"><br><sub>Inicio público</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_registro_ok.jpg" width="260" alt="Registro Cita 100" loading="lazy"><br><sub>Registro Cita 100</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_conexion_bd.jpg" width="260" alt="Salud BD" loading="lazy"><br><sub>Salud BD</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_select_bd.png" width="260" alt="SELECT Cita 100" loading="lazy"><br><sub>SELECT Cita 100</sub></td><td></td></tr>
-</table>
-
-</details>
-
-<p align="right"><sub><a href="#semester-portfolio">Back to top</a></sub></p>
-
-### Partial 3 · Finished application and improvements
-
-Original project: the finished application in use and the demo video. Assigned project: the implemented improvements with before-and-after results.
-
-#### Evidence by team
-
-<details>
-<summary><b>D&#x27;tailing Auto</b> + Sismos · 3BV1 · angiezains / RamsesSalinas333 · <i>no screenshots</i></summary>
-
-<p align="center">
-  <a href="https://github.com/angiezains"><img src="https://img.shields.io/badge/angiezains-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="angiezains" loading="lazy"></a>
-  <a href="https://github.com/RamsesSalinas333"><img src="https://img.shields.io/badge/RamsesSalinas333-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="RamsesSalinas333" loading="lazy"></a>
-  <a href="proyectos/D%C2%B4taling%20auto/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/44"><img src="https://img.shields.io/badge/PR%20%2344-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #44" loading="lazy"></a>
-</p>
+#### Partial 3 · Finished application and improvements
 
 | Project | Required evidence | Submitted |
 | --- | --- | --- |
@@ -1999,7 +128,7 @@ The team reports data integrity constraints and query indexes on the spatial and
 </details>
 
 <details>
-<summary><b>EcoData</b> + Municipal Public Works Data Warehouse · 3BV1 · lisie02 · <i>7 screenshots</i></summary>
+<summary><b>lisie02</b> · EcoData · Municipal Public Works Data Warehouse · <i>28 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/lisie02"><img src="https://img.shields.io/badge/lisie02-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="lisie02" loading="lazy"></a>
@@ -2007,6 +136,60 @@ The team reports data integrity constraints and query indexes on the spatial and
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/25"><img src="https://img.shields.io/badge/PR%20%2325-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #25" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/63"><img src="https://img.shields.io/badge/PR%20%2363-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #63" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · EcoData](proyectos/3BV1/EcoData/propio/README.md#partial-1) | Project idea, ER diagram, EER inventory, relational model, and the published landing page |
+| [Assigned project · Municipal Public Works DWH](proyectos/3BV1/EcoData/principal/README.md#partial-1) | Original article, repository and revision, downloaded fork, and the schema in the repository |
+
+Earlier deliverables: [first-period presentation](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/presentacion%20primera%20parte%20proyecto.pdf) · [reading notes](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/Fichas_Articulos.md)
+
+##### Gallery · Partial 1
+
+| Original project | Assigned project |
+| --- | --- |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Schema of the assigned warehouse" width="260" loading="lazy"><br>Extended model of the public works schema |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="260" loading="lazy"><br>Original article with title, authors and source |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/03-relacional.png" alt="Relational model" width="260" loading="lazy"><br>Relational model of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Repository and revision" width="260" loading="lazy"><br>Original repository at revision 59a0f9d |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Landing page at its public URL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded folder" width="260" loading="lazy"><br>Downloaded folder of the warehouse on the local computer |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/05-verificacion-almacen.png" width="260" alt="Warehouse data loaded and verified" loading="lazy"><br><sub>Warehouse data loaded and verified</sub></td>
+</tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · EcoData](proyectos/3BV1/EcoData/propio/README.md#partial-2) | Public web application at <https://ecodata-web.onrender.com>, backend connection to PostgreSQL, a test record, and the [deployment architecture](proyectos/3BV1/EcoData/propio/docs/arquitectura.png) |
+| [Assigned project · Municipal Public Works DWH](proyectos/3BV1/EcoData/principal/README.md#partial-2) | Reproducible build of the warehouse, three analytic queries, relational model, and proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project | Assigned project |
+| --- | --- |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model" width="260" loading="lazy"><br>Relational model of the assigned project |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/02-app-registro.png" alt="User registration" width="260" loading="lazy"><br>Registration form of the public application | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript (IJCOPI) |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="260" loading="lazy"><br>Connection to the ecodata database in PostgreSQL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/clon-lisie02.png" alt="Clone" width="260" loading="lazy"><br>Clone on lisie02's PC |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/04-select-registro.png" alt="Verification in PostgreSQL" width="260" loading="lazy"><br>Verification query in PostgreSQL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-01.png" alt="Q1" width="260" loading="lazy"><br>Q1 selection in RelaX |
+| <img src="proyectos/3BV1/EcoData/propio/docs/arquitectura.png" alt="Architecture" width="260" loading="lazy"><br>Deployment architecture | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-02.png" alt="Q2" width="260" loading="lazy"><br>Q2 projection in RelaX |
+| | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-03.png" alt="Q3" width="260" loading="lazy"><br>Q3 join in RelaX |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/relax.png" width="260" alt="Relax" loading="lazy"><br><sub>Relax</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 ##### Original project · EcoData
 
@@ -2056,7 +239,7 @@ The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded 
 </details>
 
 <details>
-<summary><b>HuellaRed</b> + Seismic Data Visualization System · 3BV1 · GaelZamudio / alejandrotrc11 / pepeluis280807-boop · <i>11 screenshots</i></summary>
+<summary><b>GaelZamudio / alejandrotrc11 / pepeluis280807-boop</b> · HuellaRed · Seismic Data Visualization System · <i>37 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/GaelZamudio"><img src="https://img.shields.io/badge/GaelZamudio-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GaelZamudio" loading="lazy"></a>
@@ -2068,6 +251,65 @@ The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded 
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/53"><img src="https://img.shields.io/badge/PR%20%2353-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #53" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/66"><img src="https://img.shields.io/badge/PR%20%2366-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #66" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · HuellaRed](proyectos/3BV1/HuellaRed/propio/README.md#partial-1) | Problem, ER, EER, relational mapping and public landing page |
+| [Assigned project · Seismic Data Visualization](proyectos/3BV1/HuellaRed/principal/README.md#partial-1) | Original reading, revision, local checkout and data |
+
+##### Gallery · Partial 1
+
+| Original project · HuellaRed | Assigned project · Sismos |
+| --- | --- |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/01-er.png" alt="ER · rescue network" width="260" loading="lazy"><br>ER · rescue network | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/01-articulo-original.png" alt="AZCATL · title, authors and DOI" width="260" loading="lazy"><br>AZCATL · title, authors and DOI |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/eer.png" alt="EER · three specializations" width="260" loading="lazy"><br>EER · three specializations | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Upstream · 8569667" width="260" loading="lazy"><br>Upstream · 8569667 |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/schema.png" alt="Relational model · keys and cardinalities" width="260" loading="lazy"><br>Relational model · keys and cardinalities | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Local checkout · Gael" width="260" loading="lazy"><br>Local checkout · Gael |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="State population in pgAdmin" width="260" loading="lazy"><br>State population in pgAdmin |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/05-mapa.png" alt="Original map running locally" width="260" loading="lazy"><br>Original map running locally |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/03-relacional.png" width="260" alt="Relacional" loading="lazy"><br><sub>Relacional</sub></td>
+</tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · HuellaRed](proyectos/3BV1/HuellaRed/propio/README.md#partial-2) | HTTPS registration, matching SQL, normalization and [deployment architecture](proyectos/3BV1/HuellaRed/propio/README.md#deployment-architecture) |
+| [Assigned project · Seismic Data Visualization](proyectos/3BV1/HuellaRed/principal/README.md#partial-2) | R3, clone evidence, three SQL and RelaX comparisons, normal forms and proposals |
+
+##### Gallery · Partial 2
+
+| Original project · HuellaRed | Assigned project · Sismos |
+| --- | --- |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/01-app-entrada.png" alt="Public sign-in" width="260" loading="lazy"><br>Public sign-in | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="R3 · title page excerpt" width="260" loading="lazy"><br>R3 · title page excerpt |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/02-app-registro.png" alt="HR3BV1Demo registered" width="260" loading="lazy"><br>HR3BV1Demo registered | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/clon-GaelZamudio.png" alt="GaelZamudio · local R3 checkout" width="260" loading="lazy"><br>GaelZamudio · local R3 checkout |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Web container connection" width="260" loading="lazy"><br>Web container connection | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Dimension analysis" width="260" loading="lazy"><br>Dimension analysis |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/04-select-registro.png" alt="Stored record · ID 7" width="260" loading="lazy"><br>Stored record · ID 7 | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-01.png" alt="Q1 · state population" width="260" loading="lazy"><br>Q1 · state population |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/relax.png" alt="RelaX · available animals" width="260" loading="lazy"><br>RelaX · available animals | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-02.png" alt="Q2 · economic output" width="260" loading="lazy"><br>Q2 · economic output |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-03.png" alt="Q3 · impacts in 2017" width="260" loading="lazy"><br>Q3 · impacts in 2017 |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-03-final.png" alt="Q3 · final row count" width="260" loading="lazy"><br>Q3 · final row count |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-01.png" alt="RelaX · Q1 sample" width="260" loading="lazy"><br>RelaX · Q1 sample |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-02.png" alt="RelaX · Q2 sample" width="260" loading="lazy"><br>RelaX · Q2 sample |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-03.png" alt="RelaX · Q3 sample" width="260" loading="lazy"><br>RelaX · Q3 sample |
+
+Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-boop.
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/05-urls.png" width="260" alt="Urls" loading="lazy"><br><sub>Urls</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 ##### Original project · HuellaRed
 
@@ -2115,7 +357,7 @@ YouTube recording and public link pending.
 </details>
 
 <details>
-<summary><b>ORBON (ERGON Industrial Sales)</b> + Municipal Public Works DWH &amp; Lakehouse (PublicMunicipalWorks_IJCOPI) · 3BV1 · oatbrend / OmarFloresIIA · <i>9 screenshots</i></summary>
+<summary><b>oatbrend / OmarFloresIIA</b> · ORBON (ERGON Industrial Sales) · Municipal Public Works DWH &amp; Lakehouse (PublicMunicipalWorks_IJCOPI) · <i>29 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/oatbrend"><img src="https://img.shields.io/badge/oatbrend-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="oatbrend" loading="lazy"></a>
@@ -2124,6 +366,43 @@ YouTube recording and public link pending.
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/26"><img src="https://img.shields.io/badge/PR%20%2326-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #26" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/43"><img src="https://img.shields.io/badge/PR%20%2343-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #43" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · ORBON (ERGON Industrial Sales)](proyectos/3BV1/ORBON/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model (10 tables in 3FN/BCNF), and the published landing page on GitHub Pages |
+| [Assigned project · Municipal Public Works DWH (`PublicMunicipalWorks_DWH` / `IJCOPI`)](proyectos/3BV1/ORBON/principal/README.md#partial-1) | Original article reading, repository and revision (`TestDefinitivo`, commit `7ecb6ea`), local Docker setup, and schema correspondence |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram (`Diagrama-ER-E5`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/01-articulo-original.jpg" alt="Original article" width="260" loading="lazy"><br>Article identification (title, authors, source) |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram (Chen notation) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/02-repositorio-revision.jpg" alt="Original repository and revision" width="260" loading="lazy"><br>Repository and revision reviewed |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/03-relacional.jpg" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model (10 tables aligned 1:1 with DDL) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded and running local project in Docker |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/04-landing-publica.jpg" alt="Public landing page" width="260" loading="lazy"><br>Public landing page (`omarfloresiia.github.io/Proyecto-ORBON/`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Database schema & tables verified against the article |
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · ORBON (ERGON Industrial Sales)](proyectos/3BV1/ORBON/propio/README.md#partial-2) | Public web application connected to PostgreSQL 17 via Flask API + ngrok, test client `#42` registration and SQL `SELECT` verification. [Deployment architecture diagram](proyectos/3BV1/ORBON/propio/docs/img/parcial-2/arquitectura.svg) |
+| [Assigned project · Municipal Public Works Lakehouse (`PublicMunicipalWorks_IJCOPI`)](proyectos/3BV1/ORBON/principal/README.md#partial-2) | Updated IJCOPI extended manuscript, repository fork/clone per team member, 3 relational algebra queries with SQL & results, dimensional normalization analysis, and proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/01-app-entrada.jpg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application connected (`En línea`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/01-articulo-actualizado.jpg" alt="Updated manuscript" width="260" loading="lazy"><br>Updated IJCOPI extended manuscript (`Paper37_IJCOPI_v1_extendida`) |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test client `#42` (`elspd`) submitted through the public web app | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/clon-OmarFloresIIA.jpg" alt="Repository cloned by OmarFloresIIA" width="260" loading="lazy"><br>Fork/clone of Omar Flores Olivares (`@OmarFloresIIA`) |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/03-backend-sgbd.jpg" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to PostgreSQL 17 (`pg-ventas-expo`, 10 tables in 3FN/BCNF) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/clon-oatbrend.jpg" alt="Repository cloned by oatbrend" width="260" loading="lazy"><br>Fork/clone of Brenda Roa Venegas (`@oatbrend`) |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/04-select-registro.jpg" alt="SELECT shows the same test record" width="260" loading="lazy"><br>`SELECT` in pgAdmin verifying test client `#42` (`elspd`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query 1" width="260" loading="lazy"><br>Query 1 ($\gamma$): progress reports count per public work |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/arquitectura.svg" alt="Deployment architecture diagram" width="260" loading="lazy"><br>Actual deployment architecture (`Browser → GitHub Pages → ngrok → Flask 3.1.0 → PostgreSQL 17`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2" width="260" loading="lazy"><br>Query 2 ($\text{⟕}, \sigma, \pi, \bowtie, \gamma$): citizen participation by region |
+| | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-03.jpg" alt="Relational algebra query 3" width="260" loading="lazy"><br>Query 3 ($\bowtie, \sigma, \pi$): critical audit alerts |
+| | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model" width="260" loading="lazy"><br>Operational relational model & dimensional normalization analysis |
+
+#### Partial 3 · Finished application and improvements
 
 ##### Original project · ORBON (ERGON Industrial Sales)
 
@@ -2177,8 +456,12 @@ On top of the updated IJCOPI dimensional warehouse and Flask API (`PublicMunicip
 
 </details>
 
+<p align="right"><sub><a href="#semester-portfolio">Back to top</a></sub></p>
+
+### Group 3CV2
+
 <details>
-<summary><b>El Pistón</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · Kazuto834 / Ouh-danikalol / DiegoIslasRamirez · <i>10 screenshots</i></summary>
+<summary><b>Kazuto834 / Ouh-danikalol / DiegoIslasRamirez</b> · El Pistón · Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · <i>29 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/Kazuto834"><img src="https://img.shields.io/badge/Kazuto834-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Kazuto834" loading="lazy"></a>
@@ -2187,6 +470,44 @@ On top of the updated IJCOPI dimensional warehouse and Flask API (`PublicMunicip
   <a href="proyectos/3CV2/Almacen-El-Piston/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/5"><img src="https://img.shields.io/badge/PR%20%235-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #5" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · El Pistón](proyectos/3CV2/Almacen-El-Piston/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Municipal Public Works DWH](proyectos/3CV2/Almacen-El-Piston/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · El Pistón](proyectos/3CV2/Almacen-El-Piston/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/Almacen-El-Piston/propio/docs/diagramas/arquitectura.png) |
+| [Assigned project · Municipal Public Works DWH](proyectos/3CV2/Almacen-El-Piston/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/clon-Kazuto834.png" alt="Repository cloned by Kazuto834" width="260" loading="lazy"><br>Clone on Kazuto834's PC (Mario Garcia) |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge" alt="Repository cloned by Danaet" loading="lazy"><br>Clone on [COMPLETAR_USER_DANAET]'s PC (Danaet González) |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/clon-DiegoIslasRamirez.png" alt="Repository cloned by Diego" width="260" loading="lazy"><br>Clone on DiegoIslasRamirez's PC (Diego Islas) |
+| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query 1" width="260" loading="lazy"><br>Relational algebra query 1 and result |
+| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2" width="260" loading="lazy"><br>Relational algebra query 2 and result |
+| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query 3" width="260" loading="lazy"><br>Relational algebra query 3 and result |
+| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Dimensional normalization analysis |
+
+#### Partial 3 · Finished application and improvements
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
@@ -2244,7 +565,7 @@ Geospatial dimensional data warehouse for monitoring municipal public works (`Pu
 </details>
 
 <details>
-<summary><b>Boutique Style</b> + Seismic Data Visualization System · 3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21 · <i>8 screenshots</i></summary>
+<summary><b>ValeAlonso-star / EvelynPerez08 / irvinho-21</b> · Boutique Style · Seismic Data Visualization System · <i>28 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAlonso-star"><img src="https://img.shields.io/badge/ValeAlonso--star-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAlonso-star" loading="lazy"></a>
@@ -2257,6 +578,46 @@ Geospatial dimensional data warehouse for monitoring municipal public works (`Pu
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/34"><img src="https://img.shields.io/badge/PR%20%2334-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #34" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/36"><img src="https://img.shields.io/badge/PR%20%2336-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #36" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Boutique Style](proyectos/3CV2/Boutique-Style/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 5 captures |
+| [Assigned project · Seismic Data Visualization System](proyectos/3CV2/Boutique-Style/principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 4 captures |
+
+##### Gallery · Partial 1
+
+<table>
+<tr><th>Original project · 5 captures</th><th>Assigned project · 4 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/diagrama-er.png" width="260" alt="ER diagram" loading="lazy"><br><sub>ER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-1/01-articulo-original.png" width="260" alt="Title and authors of the original article" loading="lazy"><br><sub>Title and authors of the original article</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/diagrama-eer.png" width="260" alt="EER diagram" loading="lazy"><br><sub>EER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-1/02-repositorio-revision.jpeg" width="260" alt="Original repository and revision" loading="lazy"><br><sub>Original repository and revision</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/modelo-relacional-d.png" width="260" alt="Complete relational model" loading="lazy"><br><sub>Complete relational model</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-1/03-carpeta-descargada.jpeg" width="260" alt="Downloaded local project folder" loading="lazy"><br><sub>Downloaded local project folder</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/landing-page.png" width="260" alt="Public landing page" loading="lazy"><br><sub>Public landing page</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-1/04-fuente-datos-esquema.jpeg" width="260" alt="Source, data, or schema" loading="lazy"><br><sub>Source, data, or schema</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/modelo-relacional.png" width="260" alt="Modelo relacional" loading="lazy"><br><sub>Modelo relacional</sub></td><td></td></tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Boutique Style](proyectos/3CV2/Boutique-Style/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 4 captures |
+| [Assigned project · Seismic Data Visualization System](proyectos/3CV2/Boutique-Style/principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | 7 captures |
+
+##### Gallery · Partial 2
+
+<table>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 7 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-2/01-app-entrada.png" width="260" alt="Entry screen of the public application" loading="lazy"><br><sub>Entry screen of the public application</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/clon-ValeAlonso-star.png" width="260" alt="Clonación del repositorio" loading="lazy"><br><sub>Clonación del repositorio</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-2/02-app-registro.png" width="260" alt="Test record submitted through the public application" loading="lazy"><br><sub>Test record submitted through the public application</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/consulta-01.png" width="260" alt="Consulta 1" loading="lazy"><br><sub>Consulta 1</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-2/03-backend-sgbd.png" width="260" alt="Backend connection to the DBMS" loading="lazy"><br><sub>Backend connection to the DBMS</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 2" loading="lazy"><br><sub>Consulta 2</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-2/04-select-registro.png" width="260" alt="SELECT shows the same test record" loading="lazy"><br><sub>SELECT shows the same test record</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 3" loading="lazy"><br><sub>Consulta 3</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="260" alt="Modelo del proyecto asignado" loading="lazy"><br><sub>Modelo del proyecto asignado</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/01-articulo-actualizado.png" width="260" alt="Updated manuscript" loading="lazy"><br><sub>Updated manuscript</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/clon-GITHUB_USER.png" width="260" alt="Repository cloned by Irvin" loading="lazy"><br><sub>Repository cloned by Irvin</sub></td></tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 | Project | Required evidence | Submitted |
 | --- | --- | --- |
@@ -2304,7 +665,7 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
 </details>
 
 <details>
-<summary><b>Gestorix — Gestor Académico ESCOM-IPN</b> + Almacén de Sismos (Seismic_Data_Geosciences) · 3CV2 · pablo140706 / Ayddoous10 / daenesgo · <i>8 screenshots</i></summary>
+<summary><b>pablo140706 / Ayddoous10 / daenesgo</b> · Gestorix — Gestor Académico ESCOM-IPN · Almacén de Sismos (Seismic_Data_Geosciences) · <i>30 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/pablo140706"><img src="https://img.shields.io/badge/pablo140706-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="pablo140706" loading="lazy"></a>
@@ -2317,6 +678,36 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/58"><img src="https://img.shields.io/badge/PR%20%2358-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #58" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/64"><img src="https://img.shields.io/badge/PR%20%2364-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #64" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+##### Galería · Primer parcial
+
+| Proyecto propio (`Gestorix`) | Proyecto asignado (`Seismic_Data_Geosciences`) |
+|---|---|
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/01-er.png" alt="Modelo ER (Peter Chen)" width="260" loading="lazy"><br>*01 · Modelo ER (Peter Chen)* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/01-er.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/01-articulo-original.jpg" alt="Artículo original Azcatl" width="260" loading="lazy"><br>*01 · Artículo original (DOI `10.24275/AZC2026E1004`)* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/02-eer.png" alt="Modelo EER (Peter Chen)" width="260" loading="lazy"><br>*02 · Modelo EER con `ISA (d, t)`* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/02-eer.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/02-repositorio-original.png" alt="Repositorio original" width="260" loading="lazy"><br>*02 · Repositorio original (`gabrielhuav`, commit `8569667`)* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/03-relacional.png" alt="Modelo Relacional (28 tablas)" width="260" loading="lazy"><br>*03 · Modelo Relacional (28 tablas con `ISA (d, t)`)* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/03-relacional.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/03-proyecto-descargado.png" alt="Proyecto descargado" width="260" loading="lazy"><br>*03 · Proyecto descargado en local* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/04-landing-publica.png" alt="Landing pública" width="260" loading="lazy"><br>*04 · Landing page en URL pública* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/04-docker-corriendo.png" alt="Docker corriendo" width="260" loading="lazy"><br>*04 · Contenedores Docker en ejecución* |
+| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/05-vista-datos-esquema.jpg" alt="Vista datos y esquema" width="260" loading="lazy"><br>*05 · Vista de datos y esquema correspondiente al artículo* |
+
+#### Partial 2 · Public application and relational algebra
+
+##### Galería · Segundo parcial
+
+| Proyecto propio (`Gestorix`) | Proyecto asignado (`Seismic_Data_Geosciences`) |
+|---|---|
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/01-publica-inicio.png" alt="Página pública al abrir" width="260" loading="lazy"><br>*01 · Página pública al abrirla* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/01-manuscrito-r3.jpg" alt="Manuscrito R3/R4" width="260" loading="lazy"><br>*01 · Manuscrito actualizado `R3/R4`* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/02-registro-completado.png" alt="Registro completado" width="260" loading="lazy"><br>*02 · Flujo de registro completado* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/01b-zenodo-r3.jpg" alt="Zenodo R3" width="260" loading="lazy"><br>*01b · Registro Zenodo `2026.11.19-r3`* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/03-conexion-backend-bd.png" alt="Conexión backend y BD" width="260" loading="lazy"><br>*03 · Conexión backend ↔ PostgreSQL* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/02-clon-pablo.png" alt="Clon Pablo" width="260" loading="lazy"><br>*02 · Clon local — Mora Acosta Pablo* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/04-select-pgadmin.png" alt="SELECT en pgAdmin/Neon" width="260" loading="lazy"><br>*04 · `SELECT` de comprobación en Neon / pgAdmin* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/03-fork-emiliano.jpg" alt="Fork Emiliano" width="260" loading="lazy"><br>*03 · Fork — Estrada Sánchez Emiliano* |
+| [📐 Ver diagrama de arquitectura completo](proyectos/3CV2/Catscoms/arquitectura.md) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/04-fork-david.jpg" alt="Fork David" width="260" loading="lazy"><br>*04 · Fork — Espinosa Gómez David Enrique* |
+| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/05-consulta-1-algebra.jpg" alt="Consulta 1 RelaX" width="260" loading="lazy"><br>*05 · Consulta 1 en RelaX (proyección)* |
+| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/06-consulta-2-algebra.jpg" alt="Consulta 2 RelaX" width="260" loading="lazy"><br>*06 · Consulta 2 en RelaX (selección)* |
+| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/07-consulta-3-algebra.jpg" alt="Consulta 3 RelaX" width="260" loading="lazy"><br>*07 · Consulta 3 en RelaX (reunión)* |
+| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/08-modelo-normalizacion.png" alt="Modelo y normalización SQLite" width="260" loading="lazy"><br>*08 · Modelo SQLite y análisis de normalización* |
+
+#### Partial 3 · Finished application and improvements
 
 ##### Galería · Tercer parcial
 
@@ -2334,7 +725,7 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
 </details>
 
 <details>
-<summary><b>CitasMed</b> + Sismos (Seismic Data Geosciences) · 3CV2 · ZoulessAG / AlooXoX / alcatel04 / ElSlowee · <i>13 screenshots</i></summary>
+<summary><b>ZoulessAG / AlooXoX / alcatel04 / ElSlowee</b> · CitasMed · Sismos (Seismic Data Geosciences) · <i>35 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/ZoulessAG"><img src="https://img.shields.io/badge/ZoulessAG-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ZoulessAG" loading="lazy"></a>
@@ -2347,6 +738,53 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/56"><img src="https://img.shields.io/badge/PR%20%2356-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #56" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/73"><img src="https://img.shields.io/badge/PR%20%2373-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #73" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · CitasMed](proyectos/3CV2/CitasMed/propio/README.md#partial-1) | Clinical laboratory & appointments idea, ER diagram, EER diagram (Chen & Crow's Feet), complete relational model, and published GitHub Pages landing page |
+| [Assigned project · Sismos](proyectos/3CV2/CitasMed/principal/README.md#partial-1) | Original AZCATL paper (`doi:10.24275/AZC2026E1004`), `Seismic-Data-Visualization-System` repository, local clone, and SSN/INEGI dimensional schema |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram (Chen) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page (`zoulessag.github.io/practica1-bd/`) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · CitasMed](proyectos/3CV2/CitasMed/propio/README.md#partial-2) | Public web application via ngrok, Node.js + Express (`usr_app` pool), and `SELECT` verification in PostgreSQL 15. [Deployment architecture diagram](proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/diagrama-arquitectura.png) |
+| [Assigned project · Sismos](proyectos/3CV2/CitasMed/principal/README.md#partial-2) | Updated R3 manuscript (`Seismic_Data_Geosciences`), local clones per team member, relational algebra queries & trees, dimensional normalization analysis, and 2 proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated R3 manuscript |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-ZoulessAG.png" alt="Repository cloned by Ian" width="260" loading="lazy"><br>Clone on ZoulessAG's PC |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to PostgreSQL (`usr_app`, credentials out of view) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-AlooXoX.png" alt="Repository cloned by Alondra" width="260" loading="lazy"><br>Clone on AlooXoX's PC |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>`SELECT` for the same test record | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-alcatel04.png" alt="Repository cloned by Joel" width="260" loading="lazy"><br>Clone on alcatel04's PC |
+| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-ElSlowee.png" alt="Repository cloned by Kevin" width="260" loading="lazy"><br>Clone on ElSlowee's PC |
+| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
+| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Dimensional normalization analysis (`dim_zonas` / `dim_economia`) |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/diagrama-arquitectura.png" width="260" alt="Diagrama arquitectura" loading="lazy"><br><sub>Diagrama arquitectura</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video.
 
@@ -2416,7 +854,7 @@ Implemented two improvements on top of the updated R3 observatory: (1) normalize
 </details>
 
 <details>
-<summary><b>Farmacia VitalMed</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · naxxinivaldezadame / alejamartin / renemalagon · <i>6 screenshots</i></summary>
+<summary><b>naxxinivaldezadame / alejamartin / renemalagon</b> · Farmacia VitalMed · Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · <i>25 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/naxxinivaldezadame"><img src="https://img.shields.io/badge/naxxinivaldezadame-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="naxxinivaldezadame" loading="lazy"></a>
@@ -2426,6 +864,50 @@ Implemented two improvements on top of the updated R3 observatory: (1) normalize
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/7"><img src="https://img.shields.io/badge/PR%20%237-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/41"><img src="https://img.shields.io/badge/PR%20%2341-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #41" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Farmacia VitalMed](proyectos/3CV2/Compila-Pero-No-Corre/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Municipal Public Works Data Warehouse](proyectos/3CV2/Compila-Pero-No-Corre/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Farmacia VitalMed](proyectos/3CV2/Compila-Pero-No-Corre/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/arquitectura-despliegue.png) |
+| [Assigned project · Municipal Public Works Data Warehouse](proyectos/3CV2/Compila-Pero-No-Corre/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-naxxinivaldezadame.png" alt="Repository cloned by naxxinivaldezadame" width="260" loading="lazy"><br>Clone on naxxinivaldezadame's PC |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-alejamartin.png" alt="Repository cloned by alejamartin" width="260" loading="lazy"><br>Clone on alejamartin's PC |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-renemalagon.png" alt="Repository cloned by renemalagon" width="260" loading="lazy"><br>Clone on renemalagon's PC |
+| | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
+| | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/arquitectura-despliegue.png" width="260" alt="Arquitectura despliegue" loading="lazy"><br><sub>Arquitectura despliegue</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
@@ -2480,7 +962,7 @@ The Municipal Public Works Data Warehouse (`PublicMunicipalWorks_IJCOPI`) models
 </details>
 
 <details>
-<summary><b>EcoTrace E-Waste</b> + Mexico City Water Consumption Data Warehouse (Agua CDMX) · 3CV2 · tiagosanchezrod-ux / val0444 · <i>12 screenshots</i></summary>
+<summary><b>tiagosanchezrod-ux / val0444</b> · EcoTrace E-Waste · Mexico City Water Consumption Data Warehouse (Agua CDMX) · <i>31 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/tiagosanchezrod-ux"><img src="https://img.shields.io/badge/tiagosanchezrod--ux-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="tiagosanchezrod-ux" loading="lazy"></a>
@@ -2489,6 +971,71 @@ The Municipal Public Works Data Warehouse (`PublicMunicipalWorks_IJCOPI`) models
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/3"><img src="https://img.shields.io/badge/PR%20%233-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #3" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/20"><img src="https://img.shields.io/badge/PR%20%2320-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #20" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · EcoTrace E-Waste](proyectos/3CV2/ecotrace/propio/README.md#partial-1) | Operational interview, initial simulated landing page, ER diagram, EER diagram (`DONANTE` specialization `d` and weak entities), relational model, and DDL |
+| [Assigned project · Agua CDMX](proyectos/3CV2/ecotrace/principal/README.md#partial-1) | Original article, repository revision, downloaded project, and warehouse tables |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | Pending upload |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | Pending upload |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | Pending upload |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Initial simulated landing page | Pending upload |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/01-articulo-original.png" width="260" alt="Original article" loading="lazy"><br><sub>Original article</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/02-repositorio.png" width="260" alt="Original repository" loading="lazy"><br><sub>Original repository</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/03-clon.png" width="260" alt="Local clone" loading="lazy"><br><sub>Local clone</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/04-esquema-datos.png" width="260" alt="Warehouse schema and data in pgAdmin" loading="lazy"><br><sub>Warehouse schema and data in pgAdmin</sub></td>
+</tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · EcoTrace E-Waste](proyectos/3CV2/ecotrace/propio/README.md#partial-2) | Local PostgreSQL + Docker connection, backend API, normalization (1FN to FNBC), relational algebra in RelaX vs. SQL, and [Deployment architecture diagram](proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/arquitectura.png) |
+| [Assigned project · Agua CDMX](proyectos/3CV2/ecotrace/principal/README.md#partial-2) | Updated manuscript, local clones, RelaX and SQL queries, normalization analysis, and proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the application" width="260" loading="lazy"><br>Application entry screen | Pending upload |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/02-backend-docker.png" alt="Backend and PostgreSQL + Docker" width="260" loading="lazy"><br>Backend connection and PostgreSQL + Docker | Pending upload |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/03-normalizacion.png" alt="Normalization 1FN to FNBC" width="260" loading="lazy"><br>Normalization analysis (1FN to FNBC) | Pending upload |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/04-relax-sql.png" alt="Relational algebra vs SQL in RelaX" width="260" loading="lazy"><br>Relational algebra in RelaX vs. SQL | Pending upload |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Cloud deployment architecture" loading="lazy"><br><sub>Cloud deployment architecture</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/01-manuscrito-actualizado.png" width="260" alt="Updated manuscript" loading="lazy"><br><sub>Updated manuscript</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/02-git-log.png" width="260" alt="Clone and commit history" loading="lazy"><br><sub>Clone and commit history</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/03-arbol-consulta.png" width="260" alt="Relational algebra query tree" loading="lazy"><br><sub>Relational algebra query tree</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/04-resultado-consulta.png" width="260" alt="Query result in pgAdmin" loading="lazy"><br><sub>Query result in pgAdmin</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/05-consulta-sql.png" width="260" alt="Equivalent SQL query" loading="lazy"><br><sub>Equivalent SQL query</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/06-corpus-fuentes.png" width="260" alt="Extended corpus of open data sources" loading="lazy"><br><sub>Extended corpus of open data sources</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 Demo video on YouTube: [EcoTrace E-Waste · Full Demo](https://youtu.be/mmbM-NZbid8)
 
@@ -2545,7 +1092,7 @@ EcoTrace E-Waste tracks electronic waste from reception at the scale through com
 </details>
 
 <details>
-<summary><b>eKaizen</b> + Seismic Data Visualization System (Sismos) · 3CV2 · AndresGzX / Xavxd · <i>9 screenshots</i></summary>
+<summary><b>AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>33 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/badge/AndresGzX-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
@@ -2555,6 +1102,68 @@ EcoTrace E-Waste tracks electronic waste from reception at the scale through com
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/badge/PR%20%2338-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/61"><img src="https://img.shields.io/badge/PR%20%2361-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #61" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Ekaizen](proyectos/3CV2/Ekaizen/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Sismos](proyectos/3CV2/Ekaizen/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/er_propio_1.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors and DOI 
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/relacional_propio.png" alt="Complete relational model" width="260" loading="lazy"></a><br>Complete relational model | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/conexionBD.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+.
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png" width="260" alt="Modelo Relacional Proyecto Propio 1" loading="lazy"><br><sub>Modelo Relacional Proyecto Propio 1</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/folder_propio.png" width="260" alt="Folder propio" loading="lazy"><br><sub>Folder propio</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/revision_propio.jpeg" width="260" alt="Revision propio" loading="lazy"><br><sub>Revision propio</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/data_sismic.png" width="260" alt="Original repository README describing the data sources" loading="lazy"><br><sub>Original repository README describing the data sources</sub></td>
+</tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Ekaizen](proyectos/3CV2/Ekaizen/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/arquitectura.png) |
+| [Assigned project · Sismos](proyectos/3CV2/Ekaizen/propio/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/test_app.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" alt="Repository cloned by a team member" width="260" loading="lazy"><br>Clone on @AndriuxGzX PC |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/supabase_rela.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/clone_repo_a.jpeg" width="260" alt="Clone repo a" loading="lazy"><br><sub>Clone repo a</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/clone_x.png" width="260" alt="Clone x" loading="lazy"><br><sub>Clone x</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/sismic_x.jpeg" width="260" alt="Sismic x" loading="lazy"><br><sub>Sismic x</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/sismic_a.png" width="260" alt="Team fork of the seismic repository on GitHub" loading="lazy"><br><sub>Team fork of the seismic repository on GitHub</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
@@ -2607,7 +1216,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 </details>
 
 <details>
-<summary><b>FARMACONTROL</b> + Water consumption in Mexico City (Data Warehouse IJCOPI) · 3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan · <i>11 screenshots</i></summary>
+<summary><b>ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>32 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAR1"><img src="https://img.shields.io/badge/ValeAR1-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAR1" loading="lazy"></a>
@@ -2617,6 +1226,61 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/28"><img src="https://img.shields.io/badge/PR%20%2328-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #28" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/35"><img src="https://img.shields.io/badge/PR%20%2335-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #35" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · FARMACONTROL](proyectos/3CV2/FARMACONTROL/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Water consumption in Mexico City (Data Warehouse IJCOPI)](proyectos/3CV2/FARMACONTROL/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-ER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-EER.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-antiguo.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-descargado.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/landing-page.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/consulta-bdconectada.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-actualizado.png" width="260" alt="Repositorio actualizado" loading="lazy"><br><sub>Repositorio actualizado</sub></td>
+</tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · FARMACONTROL](proyectos/3CV2/FARMACONTROL/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/arquitectura-despliegue.svg) |
+| [Assigned project · Water consumption in Mexico City (Data Warehouse IJCOPI)](proyectos/3CV2/FARMACONTROL/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/app-publica-inio.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/manuscrito-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/Registro-formulario.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/angelica-clon.jpeg" alt="Repository cloned by a team member" width="260" loading="lazy"><br>Clone on a teammate's computer |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/conexion-backend-bd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/prueba-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/modelo-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
+| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/valeria-clon.png" alt="Repository cloned by ValeAR1" width="260" loading="lazy"><br>Clone on ValeAR1's PC |
+
+| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2 and result" width="260" loading="lazy"><br>Relational algebra query 2 and result |
+| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query 3 and result" width="260" loading="lazy"><br>Relational algebra query 3 and result |
+| | **TODO:** clone on DaichiMercer’s PC |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/clon-DaichiMercer.png" width="260" alt="Clon DaichiMercer" loading="lazy"><br><sub>Clon DaichiMercer</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 Shared demo: [YouTube](https://youtu.be/Csw7lIiGwYI). **TODO:** confirm the start time of each project's demonstration.
 
@@ -2680,7 +1344,7 @@ Supplementary technical evidence: [API validation](proyectos/3CV2/FARMACONTROL/p
 </details>
 
 <details>
-<summary><b>SuperMarket</b> + Consumo de agua en la CDMX (Data Warehouse Agua) · 3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola · <i>6 screenshots</i></summary>
+<summary><b>Fkpiccolo22 / LuceroPenaPiccoloAmendola</b> · SuperMarket · Consumo de agua en la CDMX (Data Warehouse Agua) · <i>26 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/Fkpiccolo22"><img src="https://img.shields.io/badge/Fkpiccolo22-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fkpiccolo22" loading="lazy"></a>
@@ -2689,6 +1353,58 @@ Supplementary technical evidence: [API validation](proyectos/3CV2/FARMACONTROL/p
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/17"><img src="https://img.shields.io/badge/PR%20%2317-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #17" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/54"><img src="https://img.shields.io/badge/PR%20%2354-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #54" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · SuperMarket](proyectos/3CV2/Lucero-Piccolo/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Agua_CDMX](proyectos/3CV2/Lucero-Piccolo/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/ModeloER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/articulo.jpg" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/ModeloEER.jpg" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/02-repositorio-revision.jpeg" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/relacional.jpg" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/03-carpeta-descargada.jpeg" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/04-landing-publica2.jpeg" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/estrella.JPG" width="260" alt="Estrella" loading="lazy"><br><sub>Estrella</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/pregunta.JPG" width="260" alt="Pregunta" loading="lazy"><br><sub>Pregunta</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/EER_Model.jpeg" width="260" alt="EER Model" loading="lazy"><br><sub>EER Model</sub></td>
+</tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · SuperMarket](proyectos/3CV2/Lucero-Piccolo/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/Arquitecture_Diagram.jpeg) |
+| [Assigned project · Agua_CDMX](proyectos/3CV2/Lucero-Piccolo/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/01-app-entrada.jpeg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/01-articulo-actualizado.jpeg" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/SQL_Web.jpeg" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/clon-GITHUB_USER.jpeg" alt="Repository cloned by a team member" width="260" loading="lazy"><br>Clone on GITHUB_USER's PC |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/DB_Connection.jpeg" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/consulta-01.jpg" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/SQL_DB.jpeg" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/Arquitecture_Diagram.jpeg" width="260" alt="Arquitecture Diagram" loading="lazy"><br><sub>Arquitecture Diagram</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
@@ -2745,13 +1461,53 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 </details>
 
 <details>
-<summary><b>Los Postres de Malu</b> + Obras Públicas Municipales (Public Municipal Works) · 3CV2 · MADC-FS11 · <i>7 screenshots</i></summary>
+<summary><b>MADC-FS11</b> · Los Postres de Malu · Obras Públicas Municipales (Public Municipal Works) · <i>27 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/MADC-FS11"><img src="https://img.shields.io/badge/MADC--FS11-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="MADC-FS11" loading="lazy"></a>
   <a href="proyectos/3CV2/malu-marco-dichi/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/19"><img src="https://img.shields.io/badge/PR%20%2319-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #19" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Los Postres de Malu](proyectos/3CV2/malu-marco-dichi/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 3 of 4 captures |
+| [Assigned project · Obras Públicas Municipales (Public Municipal Works)](proyectos/3CV2/malu-marco-dichi/principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 4 captures |
+
+##### Gallery · Partial 1
+
+<table>
+<tr><th>Original project · 3 captures</th><th>Assigned project · 4 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-1/01-er.png" width="260" alt="ER diagram" loading="lazy"><br><sub>ER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-1/01-fork.png" width="260" alt="Team fork of the assigned repository" loading="lazy"><br><sub>Team fork of the assigned repository</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-1/02-eer.png" width="260" alt="EER model" loading="lazy"><br><sub>EER model</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-1/02-clon.png" width="260" alt="Local clone of the assigned project" loading="lazy"><br><sub>Local clone of the assigned project</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-1/03-relacional.png" width="260" alt="Relational model" loading="lazy"><br><sub>Relational model</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-1/03-commits.png" width="260" alt="Commit history of the fork" loading="lazy"><br><sub>Commit history of the fork</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-1/04-eer.png" width="260" alt="EER model of Public Municipal Works" loading="lazy"><br><sub>EER model of Public Municipal Works</sub></td></tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Los Postres de Malu](proyectos/3CV2/malu-marco-dichi/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 5 captures |
+| [Assigned project · Obras Públicas Municipales (Public Municipal Works)](proyectos/3CV2/malu-marco-dichi/principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | 8 captures |
+
+##### Gallery · Partial 2
+
+<table>
+<tr><th>Original project · 5 captures</th><th>Assigned project · 8 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-2/01-app-pedido.png" width="260" alt="Public application: test order" loading="lazy"><br><sub>Public application: test order</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/01-pagina-local.png" width="260" alt="Public Works site running locally" loading="lazy"><br><sub>Public Works site running locally</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-2/02-docker-compose.png" width="260" alt="Database running with Docker Compose" loading="lazy"><br><sub>Database running with Docker Compose</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/02-api.png" width="260" alt="API running in Docker" loading="lazy"><br><sub>API running in Docker</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-2/03-carga-datos.png" width="260" alt="Data load into PostgreSQL" loading="lazy"><br><sub>Data load into PostgreSQL</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/03-consulta-1.png" width="260" alt="Query on the public works data, 1" loading="lazy"><br><sub>Query on the public works data, 1</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-2/04-select-registro.png" width="260" alt="SELECT showing the test order" loading="lazy"><br><sub>SELECT showing the test order</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/04-consulta-2.png" width="260" alt="Query on the public works data, 2" loading="lazy"><br><sub>Query on the public works data, 2</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/propio/docs/img/parcial-2/05-relax.png" width="260" alt="Relational algebra query in RelaX" loading="lazy"><br><sub>Relational algebra query in RelaX</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/05-consulta-3.png" width="260" alt="Query on the public works data, 3" loading="lazy"><br><sub>Query on the public works data, 3</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/06-mejora-1.png" width="260" alt="Proposed improvement 1 (EER)" loading="lazy"><br><sub>Proposed improvement 1 (EER)</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/07-mejora-2.png" width="260" alt="Proposed improvement 2 (EER)" loading="lazy"><br><sub>Proposed improvement 2 (EER)</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV2/malu-marco-dichi/principal/docs/img/parcial-2/08-mejora-3.png" width="260" alt="Proposed improvement 3 (EER)" loading="lazy"><br><sub>Proposed improvement 3 (EER)</sub></td></tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 | Project | Required evidence | Submitted |
 | --- | --- | --- |
@@ -2797,7 +1553,7 @@ A data warehouse of municipal public works used to query progress and follow up 
 </details>
 
 <details>
-<summary><b>Veterinary Clinic</b> + Seismic Data Geosciences · 3CV2 · FERVERDZ18 / jcmj3256-collab · <i>20 screenshots</i></summary>
+<summary><b>FERVERDZ18 / jcmj3256-collab</b> · Veterinary Clinic · Seismic Data Geosciences · <i>42 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/FERVERDZ18"><img src="https://img.shields.io/badge/FERVERDZ18-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="FERVERDZ18" loading="lazy"></a>
@@ -2806,6 +1562,53 @@ A data warehouse of municipal public works used to query progress and follow up 
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/18"><img src="https://img.shields.io/badge/PR%20%2318-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #18" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/74"><img src="https://img.shields.io/badge/PR%20%2374-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #74" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Veterinary Clinic](proyectos/3CV2/Munoz-Verduzco/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Seismic Data Geosciences](proyectos/3CV2/Munoz-Verduzco/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+ 
+##### Gallery · Partial 1
+ 
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/ModeloER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/Modelo_EER.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/Modelo_Relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Veterinary Clinic](proyectos/3CV2/Munoz-Verduzco/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/Munoz-Verduzco/propio/docs/arquitectura.png) |
+| [Assigned project · Seismic Data Geosciences](proyectos/3CV2/Munoz-Verduzco/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+ 
+##### Gallery · Partial 2
+ 
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/01-app-entrada.jpeg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/02-app-registro.jpeg" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/clon-jcmj3256-collab.png" alt="Repository cloned by jcmj3256-collab" width="260" loading="lazy"><br>Clone on jcmj3256-collab's PC |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/clon-FERVERDZ18.png" alt="Repository cloned by FERVERDZ18" width="260" loading="lazy"><br>Clone on FERVERDZ18's PC |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query A" width="260" loading="lazy"><br>Relational algebra query A and result |
+| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query B" width="260" loading="lazy"><br>Relational algebra query B and result |
+| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query C" width="260" loading="lazy"><br>Relational algebra query C and result |
+| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-a.png" width="260" alt="Arbol consulta a" loading="lazy"><br><sub>Arbol consulta a</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-b.png" width="260" alt="Arbol consulta b" loading="lazy"><br><sub>Arbol consulta b</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-c.png" width="260" alt="Arbol consulta c" loading="lazy"><br><sub>Arbol consulta c</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 Both projects are shown in one shared demo video, attached as a [GitHub release](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) (`video1125744666.mp4`, 52 MB) and also on [YouTube](https://youtu.be/0ROnm81CHyc), which removed it by mistake while an appeal is pending. The original project starts at 0:00 and the assigned project at 13:00. The same video is also stored in this repository as a file: [docs/video/demo-final.mp4](proyectos/3CV2/Munoz-Verduzco/docs/video/demo-final.mp4).
  
@@ -2897,7 +1700,7 @@ On the local database only, we attacked a deliberately vulnerable owner search w
 </details>
 
 <details>
-<summary><b>PoliMercado</b> + Seismic Data Visualization System · 3CV2 · giovaniscoo / Yair07rm / emoctezumap · <i>3 screenshots</i></summary>
+<summary><b>giovaniscoo / Yair07rm / emoctezumap</b> · PoliMercado · Seismic Data Visualization System · <i>18 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/giovaniscoo"><img src="https://img.shields.io/badge/giovaniscoo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="giovaniscoo" loading="lazy"></a>
@@ -2908,6 +1711,40 @@ On the local database only, we attacked a deliberately vulnerable owner search w
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/51"><img src="https://img.shields.io/badge/PR%20%2351-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #51" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/62"><img src="https://img.shields.io/badge/PR%20%2362-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #62" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · PoliMercado](proyectos/3CV2/polimercado/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Seismic Data Visualization System](proyectos/3CV2/polimercado/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV2/polimercado/evidencias/ModeloER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/polimercado/evidencias/autor.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/polimercado/evidencias/ModeloEER.jpg" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial2.jpeg" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/polimercado/evidencias/ModeloRelacionalCompleto.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial%283%29.jpeg" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/polimercado/evidencias/landingPage.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial%284%29.jpeg" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · PoliMercado](proyectos/3CV2/polimercado/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. Deployment architecture diagram: pending |
+| [Assigned project · Seismic Data Visualization System](proyectos/3CV2/polimercado/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV2/polimercado/evidencias/landingPage.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="https://img.shields.io/badge/Screenshot%20not%20submitted-6c757d?style=for-the-badge" alt="Screenshot not submitted" loading="lazy"><br>Updated manuscript (R3) |
+| <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/TestRecord.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial2.png" alt="Local repository clone" width="260" loading="lazy"><br>Local repository clone |
+| <img src="proyectos/3CV2/polimercado/evidencias/SegundoParcial.jpeg" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial3.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
+| <img src="proyectos/3CV2/polimercado/evidencias/prueba_select.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial4.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Dimensional normalization analysis |
+
+#### Partial 3 · Finished application and improvements
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
@@ -2959,7 +1796,7 @@ The assigned project implements a containerized PostgreSQL Data Warehouse based 
 </details>
 
 <details>
-<summary><b>Sistema de Prevención de Apagones (CFE)</b> + Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · 3CV2 · zacksito6 · <i>9 screenshots</i></summary>
+<summary><b>zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>20 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/zacksito6"><img src="https://img.shields.io/badge/zacksito6-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="zacksito6" loading="lazy"></a>
@@ -2967,6 +1804,41 @@ The assigned project implements a containerized PostgreSQL Data Warehouse based 
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/14"><img src="https://img.shields.io/badge/PR%20%2314-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #14" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/37"><img src="https://img.shields.io/badge/PR%20%2337-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #37" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Sistema de Prevención de Apagones (CFE)](proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 4 captures |
+| [Assigned project · Almacén de Datos Sísmicos (Seismic_Data_Geosciences)](proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 1 of 4 captures |
+
+##### Gallery · Partial 1
+
+<table>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 1 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/01-eer-infraestructura.png" width="260" alt="EER model: infrastructure and reports" loading="lazy"><br><sub>EER model: infrastructure and reports</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/docs/img/parcial-1/01-observatorio-catalogos.png" width="260" alt="Seismic Catalogue Observatory running locally" loading="lazy"><br><sub>Seismic Catalogue Observatory running locally</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/02-eer-atencion-sla.png" width="260" alt="EER model: field response and SLA audit" loading="lazy"><br><sub>EER model: field response and SLA audit</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/03-relacional-reportes.png" width="260" alt="Relational model: reports and service points" loading="lazy"><br><sub>Relational model: reports and service points</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/04-relacional-infraestructura.png" width="260" alt="Relational model: infrastructure, work orders and views" loading="lazy"><br><sub>Relational model: infrastructure, work orders and views</sub></td><td></td></tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Sistema de Prevención de Apagones (CFE)](proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 3 of 4 captures |
+| [Assigned project · Almacén de Datos Sísmicos (Seismic_Data_Geosciences)](proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | 3 of 4 captures |
+
+##### Gallery · Partial 2
+
+<table>
+<tr><th>Original project · 3 captures</th><th>Assigned project · 3 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/01-app-inicio.png" width="260" alt="Public application home page" loading="lazy"><br><sub>Public application home page</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/docs/img/parcial-2/01-diseno-sistema.png" width="260" alt="System design of the Seismic Observatory" loading="lazy"><br><sub>System design of the Seismic Observatory</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/02-app-registro.png" width="260" alt="Outage report registration" loading="lazy"><br><sub>Outage report registration</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/docs/img/parcial-2/02-inicio.png" width="260" alt="Observatory home view" loading="lazy"><br><sub>Observatory home view</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/03-select-postgresql.png" width="260" alt="SQL query showing the stored report in PostgreSQL" loading="lazy"><br><sub>SQL query showing the stored report in PostgreSQL</sub></td><td align="center" width="50%"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/docs/img/parcial-2/03-fuentes.png" width="260" alt="Catalog sources" loading="lazy"><br><sub>Catalog sources</sub></td></tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 | Project | Required evidence | Submitted |
 | --- | --- | --- |
@@ -3005,7 +1877,7 @@ A browser-based observatory of North American earthquake catalogs. The student u
 </details>
 
 <details>
-<summary><b>SegurosAuto-ESCOM (Auto Insurance Management System)</b> + Seismic Data Warehouse (DWSismos) · 3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1 · <i>10 screenshots</i></summary>
+<summary><b>JoshuaAvalos06 / l14mbr4v0 / A7LAS-1</b> · SegurosAuto-ESCOM (Auto Insurance Management System) · Seismic Data Warehouse (DWSismos) · <i>31 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/JoshuaAvalos06"><img src="https://img.shields.io/badge/JoshuaAvalos06-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="JoshuaAvalos06" loading="lazy"></a>
@@ -3016,6 +1888,60 @@ A browser-based observatory of North American earthquake catalogs. The student u
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/49"><img src="https://img.shields.io/badge/PR%20%2349-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #49" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/52"><img src="https://img.shields.io/badge/PR%20%2352-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #52" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · SegurosAuto-ESCOM](proyectos/3CV2/SegurosAuto-ESCOM/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · DWSismos](proyectos/3CV2/SegurosAuto-ESCOM/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI (`10.24275/AZC2026E1004`) |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/05-pagina-demo.png" width="260" alt="Pagina demo" loading="lazy"><br><sub>Pagina demo</sub></td>
+</tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · SegurosAuto-ESCOM](proyectos/3CV2/SegurosAuto-ESCOM/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/diagrama-arquitectura.png) |
+| [Assigned project · DWSismos](proyectos/3CV2/SegurosAuto-ESCOM/principal/README.md#partial-2) | Updated manuscript (R3), local clone of `DWSismos`, relational algebra query trees and results, and star-schema normalization analysis |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project · 6 captures |
+| --- | --- |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript (`Seismic_CG_manuscript_R3.docx`) |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-local.png" alt="Local clone of DWSismos" width="260" loading="lazy"><br>Local clone of `DWSismos` |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-1.png" alt="Relational algebra query tree 1" width="260" loading="lazy"><br>Relational algebra query tree 1 and result |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-2.png" alt="Relational algebra query tree 2" width="260" loading="lazy"><br>Relational algebra query tree 2 and result |
+| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-3.png" alt="Relational algebra query tree 3" width="260" loading="lazy"><br>Relational algebra query tree 3 and result |
+| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-local.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model and star-schema normalization analysis |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/diagrama-arquitectura.png" width="260" alt="Deployment Architecture Diagram" loading="lazy"><br><sub>Deployment Architecture Diagram</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/05-tunel-cloudflare.png" width="260" alt="Cloudflare Tunnel Active Connection" loading="lazy"><br><sub>Cloudflare Tunnel Active Connection</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV2/equipo-seguros/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Deployment architecture" loading="lazy"><br><sub>Deployment architecture</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
@@ -3087,14 +2013,42 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 </details>
 
+<p align="right"><sub><a href="#semester-portfolio">Back to top</a></sub></p>
+
+### Group 3CV4
+
 <details>
-<summary><b>AEROIPN</b> · 3CV4 · danniwla · <i>no screenshots</i></summary>
+<summary><b>danniwla</b> · AEROIPN · <i>no screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/danniwla"><img src="https://img.shields.io/badge/danniwla-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="danniwla" loading="lazy"></a>
   <a href="proyectos/3CV4/AEROIPN/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/23"><img src="https://img.shields.io/badge/PR%20%2323-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #23" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · AEROIPN](proyectos/3CV4/AEROIPN/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+| Assigned project | Original article, repository and revision, downloaded folder, and its data or schema | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+
+##### Gallery · Partial 1
+
+<img src="https://img.shields.io/badge/No%20captures%20submitted%20for%20this%20partial-6E7781?style=for-the-badge" alt="No captures submitted for this partial" loading="lazy">
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · AEROIPN](proyectos/3CV4/AEROIPN/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+| Assigned project | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+
+##### Gallery · Partial 2
+
+<img src="https://img.shields.io/badge/No%20captures%20submitted%20for%20this%20partial-6E7781?style=for-the-badge" alt="No captures submitted for this partial" loading="lazy">
+
+#### Partial 3 · Finished application and improvements
 
 | Project | Required evidence | Submitted |
 | --- | --- | --- |
@@ -3114,7 +2068,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 </details>
 
 <details>
-<summary><b>Bureau-Manager</b> + PublicMunicipalWorks_DWH · 3CV4 · Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD · <i>9 screenshots</i></summary>
+<summary><b>Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD</b> · Bureau-Manager · PublicMunicipalWorks_DWH · <i>18 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/Francesbran23"><img src="https://img.shields.io/badge/Francesbran23-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Francesbran23" loading="lazy"></a>
@@ -3123,6 +2077,41 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   <a href="proyectos/3CV4/BureauProject/readme.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/11"><img src="https://img.shields.io/badge/PR%20%2311-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #11" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Bureau-Manager](proyectos/3CV4/BureauProject/Propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 3 of 4 captures |
+| [Assigned project · PublicMunicipalWorks_DWH](proyectos/3CV4/BureauProject/Principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 2 of 4 captures |
+
+##### Gallery · Partial 1
+
+<table>
+<tr><th>Original project · 3 captures</th><th>Assigned project · 2 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_diagrama_err.png" width="260" alt="EER diagram" loading="lazy"><br><sub>EER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/asignado_documento.png" width="260" alt="Original article" loading="lazy"><br><sub>Original article</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_diagrama_relacional.png" width="260" alt="Relational model" loading="lazy"><br><sub>Relational model</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/asignado_relacional.png" width="260" alt="Relational model of the warehouse" loading="lazy"><br><sub>Relational model of the warehouse</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_landing_page.png" width="260" alt="Public landing page" loading="lazy"><br><sub>Public landing page</sub></td><td></td></tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Bureau-Manager](proyectos/3CV4/BureauProject/Propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 4 captures |
+| [Assigned project · PublicMunicipalWorks_DWH](proyectos/3CV4/BureauProject/Principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+
+##### Gallery · Partial 2
+
+<table>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 0 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_web_inicio.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center"><img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_web_registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_databse.png" width="260" alt="Backend-to-DBMS connection" loading="lazy"><br><sub>Backend-to-DBMS connection</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_select_database.png" width="260" alt="SELECT query for the same record" loading="lazy"><br><sub>SELECT query for the same record</sub></td><td></td></tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 | Project | Required evidence | Submitted |
 | --- | --- | --- |
@@ -3170,7 +2159,7 @@ A dimensional data warehouse for monitoring municipal public works in Temascalte
 </details>
 
 <details>
-<summary><b>Car Dealership Sales and Rental System</b> + Mexico City water consumption data warehouse (Data_Warehouse_static) · 3CV4 · EMMAUELMG15 / romerosj26 · <i>11 screenshots</i></summary>
+<summary><b>EMMAUELMG15 / romerosj26</b> · Car Dealership Sales and Rental System · Mexico City water consumption data warehouse (Data_Warehouse_static) · <i>32 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/EMMAUELMG15"><img src="https://img.shields.io/badge/EMMAUELMG15-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EMMAUELMG15" loading="lazy"></a>
@@ -3178,6 +2167,54 @@ A dimensional data warehouse for monitoring municipal public works in Temascalte
   <a href="proyectos/3CV4/Concesionaria-Morales-Romero/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/15"><img src="https://img.shields.io/badge/PR%20%2315-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #15" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Car Dealership Sales and Rental System](proyectos/3CV4/Concesionaria-Morales-Romero/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
+| [Assigned project · Mexico City Water Consumption Data Warehouse](proyectos/3CV4/Concesionaria-Morales-Romero/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Car Dealership Sales and Rental System](proyectos/3CV4/Concesionaria-Morales-Romero/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/arquitectura.png) |
+| [Assigned project · Mexico City Water Consumption Data Warehouse](proyectos/3CV4/Concesionaria-Morales-Romero/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project · 5 captures |
+| --- | --- |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/clon-romerosj26.png" alt="Repository cloned by @romerosj26" width="260" loading="lazy"><br>Clone on @romerosj26's PC |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra queries with their results" width="260" loading="lazy"><br>Relational algebra queries and results |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization analysis" width="260" loading="lazy"><br>Dependency checks for the normalization analysis |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q1.png" width="260" alt="Árbol de la consulta 1" loading="lazy"><br><sub>Árbol de la consulta 1</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q2.png" width="260" alt="Árbol de la consulta 2" loading="lazy"><br><sub>Árbol de la consulta 2</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q3.png" width="260" alt="Árbol de la consulta 3" loading="lazy"><br><sub>Árbol de la consulta 3</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/clon-EMMAUELMG15.png" width="260" alt="Clon EMMAUELMG15" loading="lazy"><br><sub>Clon EMMAUELMG15</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 Each project has its own demo on YouTube, within 15 minutes.
 
@@ -3232,7 +2269,7 @@ Static dashboard and PostgreSQL data warehouse in Docker, with two improvements 
 </details>
 
 <details>
-<summary><b>Primary School Management System</b> + Seismic Data Visualization System (Sismos) · 3CV4 · SebasTMC / bRYANNDAVID78 · <i>14 screenshots</i></summary>
+<summary><b>SebasTMC / bRYANNDAVID78</b> · Primary School Management System · Seismic Data Visualization System (Sismos) · <i>35 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/SebasTMC"><img src="https://img.shields.io/badge/SebasTMC-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SebasTMC" loading="lazy"></a>
@@ -3240,6 +2277,63 @@ Static dashboard and PostgreSQL data warehouse in Docker, with two improvements 
   <a href="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/16"><img src="https://img.shields.io/badge/PR%20%2316-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #16" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| :--- | :--- |
+| [Original project · Primary School Management](proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/README.md) | Project scope, ER diagram, EER diagram, relational model, and published landing page |
+| [Assigned project · Sismos](proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/README.md) | Original article, source repository revision, downloaded project, and data/schema correspondence |
+
+##### Gallery · Partial 1
+
+| Original project · Captures | Assigned project · Captures |
+| :--- | :--- |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/01-er.png" alt="ER Diagram" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/01-articulo-original.png" alt="Assigned Partial 1" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/02-eer.png" alt="EER Diagram" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Assigned Partial 1 Alt" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/03-relacional.png" alt="Relational Model" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Assigned Partial 1 Rel" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/04-landing-publica.png" alt="Landing Page" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Assigned Partial 1 View" width="260" loading="lazy"> |
+
+---
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/eer-reconstruido.png" width="260" alt="Eer reconstruido" loading="lazy"><br><sub>Eer reconstruido</sub></td>
+</tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| :--- | :--- |
+| [Original project · Primary School Management](proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/README.md) | Connected web application with database, external test record + `SELECT` verification, and architecture diagram |
+| [Assigned project · Sismos](proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/README.md) | Updated manuscript (R3), relational algebra and normalization analysis, and improvement proposals |
+
+##### Gallery · Partial 2
+
+| Original project · Captures | Assigned project · Captures |
+| :--- | :--- |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/01-app-entrada.png" alt="App Entry" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Assigned Partial 2" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/02-app-registro.png" alt="App Register" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/clon-SebasTMC.png" alt="Assigned Partial 2 Alt" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend DB" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/clon-bRYANNDAVID78.png" alt="Assigned Partial 2 Query" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/04-select-registro.png" alt="Select Record" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-01.png" alt="Assigned Partial 2 Model" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/arquitectura.png" alt="Architecture Diagram" width="260" loading="lazy"> | — |
+
+---
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="260" alt="Modelo o normalizacion" loading="lazy"><br><sub>Modelo o normalizacion</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 YouTube demo (up to 15 minutes): [Watch on YouTube](https://youtu.be/bVEp9TXQ2gE)
 
@@ -3289,7 +2383,7 @@ We documented and reviewed the assigned seismic warehouse and partial deliverabl
 </details>
 
 <details>
-<summary><b>La Mesa — Restaurant Management System</b> + Sismos de México · 3CV4 · EugenioArr / Borshe10 · <i>8 screenshots</i></summary>
+<summary><b>EugenioArr / Borshe10</b> · La Mesa — Restaurant Management System · Sismos de México · <i>27 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/EugenioArr"><img src="https://img.shields.io/badge/EugenioArr-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EugenioArr" loading="lazy"></a>
@@ -3297,6 +2391,50 @@ We documented and reviewed the assigned seismic warehouse and partial deliverabl
   <a href="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/68"><img src="https://img.shields.io/badge/PR%20%2368-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #68" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · La Mesa — Restaurant Management System](proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and public landing page |
+| [Assigned project · Sismos de México](proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/README.md#partial-1) | Original research article, source repository and revision, downloaded project folder, and original source code, data, or database schema |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/03-relacional.png" alt="Relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded project" width="260" loading="lazy"><br>Downloaded project folder |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Original source" width="260" loading="lazy"><br>Source code, data, or original database schema |
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · La Mesa — Restaurant Management System](proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/README.md#partial-2) | Public web application deployed on Netlify, connection to the Supabase PostgreSQL database, and SQL query result showing the same test record submitted through the application. [Deployment architecture diagram](proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/05-arquitectura.png) |
+| [Assigned project · Sismos de México](proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/README.md#partial-2) | Updated manuscript, local repository clone for each team member, relational algebra queries and results, relational model or normalization analysis, and proposed database improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/01-app-entrada.png" alt="Application entry screen" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record" width="260" loading="lazy"><br>Test record submitted through the application | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/clon-GITHUB_USER.png" alt="Repository clone" width="260" loading="lazy"><br>Repository clone on the first team member's computer |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="260" loading="lazy"><br>Backend connection to Supabase, with credentials out of view | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query" width="260" loading="lazy"><br>Relational algebra query and result |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/04-select-registro.png" alt="SQL record" width="260" loading="lazy"><br>SELECT showing the same test record | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/modelo-normalizado.png" alt="Relational model" width="260" loading="lazy"><br>Relational model or normalization analysis |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/05-arquitectura.png" width="260" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
@@ -3365,7 +2503,7 @@ The team documented the original project, analyzed its relational structure, dev
 </details>
 
 <details>
-<summary><b>LUMINA</b> + Seismic data observatory (Seismic_Data_Geosciences) · 3CV4 · Monse-Teran / jennifermataa19-oss / chuchin-rp · <i>6 screenshots</i></summary>
+<summary><b>Monse-Teran / jennifermataa19-oss / chuchin-rp</b> · LUMINA · Seismic data observatory (Seismic_Data_Geosciences) · <i>26 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/Monse-Teran"><img src="https://img.shields.io/badge/Monse--Teran-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Monse-Teran" loading="lazy"></a>
@@ -3378,6 +2516,46 @@ The team documented the original project, analyzed its relational structure, dev
 </p>
 
 <p align="center"><sub>Also on the team, with no GitHub user listed: Ramos Padrón Jesús Emmanuel.</sub></p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · LUMINA](proyectos/3CV4/lumina/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 4 captures |
+| [Assigned project · Seismic data observatory (Seismic_Data_Geosciences)](proyectos/3CV4/lumina/principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 4 captures |
+
+##### Gallery · Partial 1
+
+<table>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 4 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-1/01-er.png" width="260" alt="ER diagram" loading="lazy"><br><sub>ER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-1/01-articulo-original.png" width="260" alt="Original article" loading="lazy"><br><sub>Original article</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-1/EER.jpeg" width="260" alt="EER diagram" loading="lazy"><br><sub>EER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-1/02-repositorio-revision.png" width="260" alt="Original repository and revision" loading="lazy"><br><sub>Original repository and revision</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-1/modelo-relacional.jpeg" width="260" alt="Relational model" loading="lazy"><br><sub>Relational model</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" width="260" alt="Data and schema" loading="lazy"><br><sub>Data and schema</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-1/04-landing-publica.png" width="260" alt="Public landing page" loading="lazy"><br><sub>Public landing page</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-1/landing-almacen-sismos.png" width="260" alt="Published landing page" loading="lazy"><br><sub>Published landing page</sub></td></tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · LUMINA](proyectos/3CV4/lumina/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 4 captures |
+| [Assigned project · Seismic data observatory (Seismic_Data_Geosciences)](proyectos/3CV4/lumina/principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | 8 captures |
+
+##### Gallery · Partial 2
+
+<table>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 8 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/arquitectura.png" width="260" alt="Deployment diagram" loading="lazy"><br><sub>Deployment diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/01-articulo-actualizado.png" width="260" alt="Updated manuscript" loading="lazy"><br><sub>Updated manuscript</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-2/01-app-entrada.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/Evidencia-Monse.png" width="260" alt="Clone · Monse-Teran" loading="lazy"><br><sub>Clone · Monse-Teran</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-2/registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/Evidencia-Jennifer.png" width="260" alt="Clone · GITHUB_USER_JENNIFER" loading="lazy"><br><sub>Clone · GITHUB_USER_JENNIFER</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/lumina/propio/docs/img/parcial-2/03-backend-sgbd.png" width="260" alt="Backend connection to the DBMS" loading="lazy"><br><sub>Backend connection to the DBMS</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/Evidencia-Jesus.png" width="260" alt="Clone · GITHUB_USER_JESUS" loading="lazy"><br><sub>Clone · GITHUB_USER_JESUS</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/consulta-01.png" width="260" alt="Query 1 in RelaX" loading="lazy"><br><sub>Query 1 in RelaX</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Query 2 in RelaX" loading="lazy"><br><sub>Query 2 in RelaX</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Query 3 in RelaX" loading="lazy"><br><sub>Query 3 in RelaX</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="proyectos/3CV4/lumina/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="260" alt="Normalization analysis" loading="lazy"><br><sub>Normalization analysis</sub></td></tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 | Project | Required evidence | Submitted |
 | --- | --- | --- |
@@ -3424,7 +2602,7 @@ A browser-based observatory that compares earthquake sequences across four North
 </details>
 
 <details>
-<summary><b>Semanal Autos</b> + Sismos de México · 3CV4 · Danonnninoooo / Zuzuuuu2729 · <i>12 screenshots</i></summary>
+<summary><b>Danonnninoooo / Zuzuuuu2729</b> · Semanal Autos · Sismos de México · <i>32 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/Danonnninoooo"><img src="https://img.shields.io/badge/Danonnninoooo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Danonnninoooo" loading="lazy"></a>
@@ -3434,6 +2612,79 @@ A browser-based observatory that compares earthquake sequences across four North
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/48"><img src="https://img.shields.io/badge/PR%20%2348-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #48" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/69"><img src="https://img.shields.io/badge/PR%20%2369-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #69" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Proyecto | Evidencias |
+| --- | --- |
+| [Semanal Autos](proyectos/3CV4/Semanal-Autos-Sismos/propio/README.md#parcial-1) | Cuatro vistas del diseño, transformación a tablas, restricciones y página pública. |
+| [Sismos](proyectos/3CV4/Semanal-Autos-Sismos/principal/README.md#parcial-1) | Artículo de AZCATL, revisión original, archivos descargados y esquema del almacén. |
+
+**Semanal Autos · 4 capturas**
+
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/01-er.png" alt="ER original de la renta semanal" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/02-eer.png" alt="EER de la práctica 2" width="260" loading="lazy"> |
+| --- | --- |
+| ER original de la renta semanal | EER de la práctica 2 |
+
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/03-relacional.png" alt="Modelo relacional del primer parcial" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/04-landing-publica.jpg" alt="Página de presentación en GitHub Pages" width="260" loading="lazy"> |
+| --- | --- |
+| Modelo relacional del primer parcial | Página de presentación en GitHub Pages |
+
+**Sismos · 4 capturas**
+
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/01-articulo-original.jpg" alt="Página de AZCATL con título, autores y DOI" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/02-repositorio-revision.jpg" alt="Repositorio original del mapa en la revisión 8569667" width="260" loading="lazy"> |
+| --- | --- |
+| Página de AZCATL con título, autores y DOI | Repositorio original del mapa en la revisión 8569667 |
+
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Carpeta local de la descarga parcial de revisión" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="DDL de las cuatro dimensiones y la tabla de hechos" width="260" loading="lazy"> |
+| --- | --- |
+| Carpeta local de la descarga parcial de revisión | DDL de las cuatro dimensiones y la tabla de hechos |
+
+[Presentación del primer parcial](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/561333f96fb610c0465d79973fed89e3e1a94e6b/exposicion/presentacion-del-proyecto.pdf) · [Fichas de lectura](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/561333f96fb610c0465d79973fed89e3e1a94e6b/exposicion/fichas-articulos.md) · [Código de la portada actualizada](https://github.com/Danonnninoooo/practica-1-bases-de-datos/blob/0b43d2bb0ecef13d06dfe750626e1ce5e6f8c9bb/index.html)
+
+#### Partial 2 · Public application and relational algebra
+
+| Proyecto | Evidencias |
+| --- | --- |
+| [Semanal Autos](proyectos/3CV4/Semanal-Autos-Sismos/propio/README.md#parcial-2) | Alta de cliente, consulta de verificación, [arquitectura](proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/arquitectura.png) y comparación de SQL con RelaX. |
+| [Sismos](proyectos/3CV4/Semanal-Autos-Sismos/principal/README.md#parcial-2) | Manuscrito R3, consultas, resultados de SQLite y RelaX, modelo de datos y propuestas de mejora. |
+
+**Semanal Autos · 4 capturas**
+
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/01-app-entrada.png" alt="Inicio de la aplicación en Render" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/02-app-registro.png" alt="Respuesta del alta con el código de cliente" width="260" loading="lazy"> |
+| --- | --- |
+| Inicio de la aplicación en Render | Respuesta del alta con el código de cliente |
+
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Catálogo consultado desde PostgreSQL" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/04-select-registro.png" alt="Consulta de pgAdmin por correo de prueba" width="260" loading="lazy"> |
+| --- | --- |
+| Catálogo consultado desde PostgreSQL | Consulta de pgAdmin por correo de prueba |
+
+**Sismos · 6 capturas**
+
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Título y autores del manuscrito R3" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/modelo-actual.png" alt="Modelo de SQLite en el explorador de consultas" width="260" loading="lazy"> |
+| --- | --- |
+| Título y autores del manuscrito R3 | Modelo de SQLite en el explorador de consultas |
+
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/clon-Danonnninoooo.png" alt="Clon del observatorio en la computadora de Daniel" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-01.png" alt="Selección y proyección ejecutadas en RelaX" width="260" loading="lazy"> |
+| --- | --- |
+| Clon del observatorio en la computadora de Daniel | Selección y proyección ejecutadas en RelaX |
+
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-02.png" alt="Reunión con catálogos en RelaX" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-03.png" alt="Agrupación anual en RelaX" width="260" loading="lazy"> |
+| --- | --- |
+| Reunión con catálogos en RelaX | Agrupación anual en RelaX |
+
+El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath.
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/arquitectura.png" width="260" alt="Arquitectura desde el navegador hasta PostgreSQL en Neon" loading="lazy"><br><sub>Arquitectura desde el navegador hasta PostgreSQL en Neon</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/observatorio.jpg" width="260" alt="Observatorio de cuatro catálogos sísmicos" loading="lazy"><br><sub>Observatorio de cuatro catálogos sísmicos</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 | Proyecto | Evidencias |
 | --- | --- |
@@ -3481,7 +2732,7 @@ A browser-based observatory that compares earthquake sequences across four North
 </details>
 
 <details>
-<summary><b>Sistema de Comandas Profesional</b> + Sismos y fuentes alternas · 3CV4 · Actronix09 / Samuel-Hdzx07 · <i>17 screenshots</i></summary>
+<summary><b>Actronix09 / Samuel-Hdzx07</b> · Sistema de Comandas Profesional · Sismos y fuentes alternas · <i>46 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/Actronix09"><img src="https://img.shields.io/badge/Actronix09-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Actronix09" loading="lazy"></a>
@@ -3494,6 +2745,62 @@ A browser-based observatory that compares earthquake sequences across four North
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/67"><img src="https://img.shields.io/badge/PR%20%2367-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #67" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/71"><img src="https://img.shields.io/badge/PR%20%2371-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #71" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Sistema de Comandas Profesional](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model with its EER mapping, and the published landing page |
+| [Assigned project · Sismos](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/README.md#partial-1) | EER model of the earthquake warehouse and its mapping to the tables, original article, repository at `8569667`, downloaded project, and the warehouse tables that match the article |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 6 captures |
+| --- | --- |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/05-eer-sismos.png" alt="EER model of the earthquake warehouse" width="260" loading="lazy"><br>EER model of the earthquake warehouse (Chen) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/06-correspondencia-eer-tablas.png" alt="From the EER model to the tables" width="260" loading="lazy"><br>From the EER model to the five warehouse tables |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors and DOI |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository at the downloaded revision |
+| | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded project running" width="260" loading="lazy"><br>Downloaded project running |
+| | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Warehouse tables and data" width="260" loading="lazy"><br>Warehouse tables and data |
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Sistema de Comandas Profesional](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, the SQL result for the same test record, the deployment architecture diagram and the database constraints |
+| [Assigned project · Sismos and fuentes alternas](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/README.md#partial-2) | System diagram, constraints of the three warehouses, three updated manuscripts, a local clone per team member, three relational algebra queries with results, normalization analysis and the proposed improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 6 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-sismos.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript R3 (earthquakes). Also [water v3](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-agua.png) and [public works extended](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-obras.png) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record `231-1-9` submitted through the public application | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Actronix09.png" alt="Repository cloned by Actronix09" width="260" loading="lazy"><br>Clone on Actronix09's PC · [Clone on Samuel-Hdzx07's PC](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Samuel-Hdzx07.png) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Query I3 in RelaX with its result. Also [I1](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-01.png) and [I2](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-02.png) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for order `37530` and account `(231, 9)` | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization analysis" width="260" loading="lazy"><br>Normalization analysis of the earthquake warehouse |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/arquitectura.png" alt="Deployment architecture diagram" width="260" loading="lazy"><br>Deployment architecture diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/diagrama-sistema.png" alt="System diagram of fuentes alternas" width="260" loading="lazy"><br>System diagram: the common pattern and the data flow of each warehouse |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/05-restricciones.png" alt="Database constraints" width="260" loading="lazy"><br>Constraints per table and the `CHECK` rules of `comanda` and `pago` | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-sismos.png" alt="Constraints of the earthquake warehouse" width="260" loading="lazy"><br>Constraints of the earthquake warehouse · [Water and public works](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-agua-obras.png) |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/02a-app-confirmar.png" width="260" alt="A app confirmar" loading="lazy"><br><sub>A app confirmar</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-agua.png" width="260" alt="Articulo actualizado agua" loading="lazy"><br><sub>Articulo actualizado agua</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-obras.png" width="260" alt="Articulo actualizado obras" loading="lazy"><br><sub>Articulo actualizado obras</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Samuel-Hdzx07.png" width="260" alt="Clon Samuel Hdzx07" loading="lazy"><br><sub>Clon Samuel Hdzx07</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-01.png" width="260" alt="Consulta 01" loading="lazy"><br><sub>Consulta 01</sub></td>
+<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-agua-obras.png" width="260" alt="Restricciones agua obras" loading="lazy"><br><sub>Restricciones agua obras</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 One [YouTube video](https://youtu.be/esat5GoIlaw) covers both projects: the [assigned project demo starts at 13:00](https://youtu.be/esat5GoIlaw?t=780) and the [original project demo at 17:30](https://youtu.be/esat5GoIlaw?t=1050).
 
@@ -3553,7 +2860,7 @@ We kept the original model of each of the three warehouses and added a fact from
 </details>
 
 <details>
-<summary><b>ESCOM Deportes</b> + Cuando México tiembla · 3CV4 · alexcor7 / luisvillamo13 · <i>17 screenshots</i></summary>
+<summary><b>alexcor7 / luisvillamo13</b> · ESCOM Deportes · Cuando México tiembla · <i>34 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/alexcor7"><img src="https://img.shields.io/badge/alexcor7-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alexcor7" loading="lazy"></a>
@@ -3564,6 +2871,48 @@ We kept the original model of each of the three warehouses and added a fact from
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/60"><img src="https://img.shields.io/badge/PR%20%2360-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #60" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/72"><img src="https://img.shields.io/badge/PR%20%2372-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #72" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project                                                                   | Evidence                                                                                                                       |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| [Original project · ESCOM Deportes](proyectos/3CV4/sistema-deportivo-escom/propio/README.md#partial-1)           | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page                               |
+| [Assigned project · Sismos](proyectos/3CV4/sistema-deportivo-escom/principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures                                                                                                                         | Assigned project · 4 captures                                                                                                                                                                            |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram                                               | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI                     |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram                                           | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded folder" width="260" loading="lazy"><br>Downloaded folder                                              |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page   | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema                              |
+
+#### Partial 2 · Public application and relational algebra
+
+| Project                                                                   | Evidence                                                                                                                                                     |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Original project · ESCOM Deportes](proyectos/3CV4/sistema-deportivo-escom/propio/README.md#partial-2)           | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/arquitectura-despliegue.png) |
+| [Assigned project · Cuando México tiembla](proyectos/3CV4/sistema-deportivo-escom/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, normalization analysis, and proposed improvements                 |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures                                                                                                                                                    | Assigned project                                                                                                                                                                   |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen" width="260" loading="lazy"><br>Entry screen of the public application                          | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript                  |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record" width="260" loading="lazy"><br>Test record submitted through the public application           | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/clon-alexcor7.png" alt="Clone by alexcor7" width="260" loading="lazy"><br>Clone on alexcor7's PC                                   |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="260" loading="lazy"><br>Backend connection to the DBMS, credentials out of view | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query" width="260" loading="lazy"><br>Relational algebra query and result                   |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT" width="260" loading="lazy"><br>SELECT for the same test record                               | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization" width="260" loading="lazy"><br>Relational model or normalization analysis |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/arquitectura-despliegue.png" width="260" alt="Arquitectura despliegue" loading="lazy"><br><sub>Arquitectura despliegue</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 Each complete project is shown in a YouTube demo (TODO: one shared video or two; if shared, each button links to the timestamp where its demo starts).
 
@@ -3629,13 +2978,50 @@ A data warehouse of 319,592 Mexican earthquakes with a dashboard (article: AZCAT
 </details>
 
 <details>
-<summary><b>Material receiving appointments (recibo-citas)</b> + Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · 3CV4 · AngelSL1405 · <i>10 screenshots</i></summary>
+<summary><b>AngelSL1405</b> · Material receiving appointments (recibo-citas) · Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · <i>20 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/AngelSL1405"><img src="https://img.shields.io/badge/AngelSL1405-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AngelSL1405" loading="lazy"></a>
   <a href="proyectos/3CV4/Sistema-Recibo-Materiales/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/12"><img src="https://img.shields.io/badge/PR%20%2312-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #12" loading="lazy"></a>
 </p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Material receiving appointments (recibo-citas)](proyectos/3CV4/Sistema-Recibo-Materiales/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 3 of 4 captures |
+| [Assigned project · Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI)](proyectos/3CV4/Sistema-Recibo-Materiales/principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+
+##### Gallery · Partial 1
+
+<table>
+<tr><th>Original project · 3 captures</th><th>Assigned project · 0 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p1_propio_er.png" width="260" alt="Modelo ER" loading="lazy"><br><sub>Modelo ER</sub></td><td align="center"><img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p1_propio_eer.png" width="260" alt="Modelo EER" loading="lazy"><br><sub>Modelo EER</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p1_propio_relacional.png" width="260" alt="Modelo Relacional" loading="lazy"><br><sub>Modelo Relacional</sub></td><td></td></tr>
+</table>
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Material receiving appointments (recibo-citas)](proyectos/3CV4/Sistema-Recibo-Materiales/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 6 captures |
+| [Assigned project · Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI)](proyectos/3CV4/Sistema-Recibo-Materiales/principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | 1 of 4 captures |
+
+##### Gallery · Partial 2
+
+<table>
+<tr><th>Original project · 6 captures</th><th>Assigned project · 1 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_arquitectura.png" width="260" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_asig_relax_Q2.jpg" width="260" alt="RelaX Q2 asignado" loading="lazy"><br><sub>RelaX Q2 asignado</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_relax_E11.jpg" width="260" alt="RelaX E11" loading="lazy"><br><sub>RelaX E11</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_publica_inicio.jpg" width="260" alt="Inicio público" loading="lazy"><br><sub>Inicio público</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_registro_ok.jpg" width="260" alt="Registro Cita 100" loading="lazy"><br><sub>Registro Cita 100</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_conexion_bd.jpg" width="260" alt="Salud BD" loading="lazy"><br><sub>Salud BD</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p2_propio_select_bd.png" width="260" alt="SELECT Cita 100" loading="lazy"><br><sub>SELECT Cita 100</sub></td><td></td></tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
 
 | Project | Required evidence | Submitted |
 | --- | --- | --- |
