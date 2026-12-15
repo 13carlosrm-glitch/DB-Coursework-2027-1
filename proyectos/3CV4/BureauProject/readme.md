@@ -43,14 +43,16 @@ Team pull requests: [#11](https://github.com/gabrielhuav/DB-Coursework-2027-1/pu
 | [Original project · Bureau-Manager](Propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 4 captures |
 | [Assigned project · PublicMunicipalWorks_DWH](Principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
 
+
 ### Gallery · Partial 2
 
 <table>
-<tr><th>Original project · 4 captures</th><th>Assigned project · 0 captures</th></tr>
-<tr><td align="center" width="50%"><img src="docs/img/propio_web_inicio.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center"><img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"></td></tr>
-<tr><td align="center" width="50%"><img src="docs/img/propio_web_registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="docs/img/propio_databse.png" width="260" alt="Backend-to-DBMS connection" loading="lazy"><br><sub>Backend-to-DBMS connection</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="docs/img/propio_select_database.png" width="260" alt="SELECT query for the same record" loading="lazy"><br><sub>SELECT query for the same record</sub></td><td></td></tr>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 5 captures</th></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_inicio.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_csv.png" width="260" alt="Improvement: CSV export" loading="lazy"><br><sub>Improvement: CSV export</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_vista.png" width="260" alt="Improvement: database view" loading="lazy"><br><sub>Improvement: database view</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_databse.png" width="260" alt="Backend-to-DBMS connection" loading="lazy"><br><sub>Backend-to-DBMS connection</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_filtro.png" width="260" alt="Improvement: filters" loading="lazy"><br><sub>Improvement: filters</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_select_database.png" width="260" alt="SELECT query for the same record" loading="lazy"><br><sub>SELECT query for the same record</sub></td><td align="center" width="50%"><img src="docs/img/implementacion_retrasos.png" width="260" alt="Improvement: delay analysis" loading="lazy"><br><sub>Improvement: delay analysis</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="docs/img/asignado_web_implementaciones.png" width="260" alt="Improvements in the web dashboard" loading="lazy"><br><sub>Improvements in the web dashboard</sub></td></tr>
 </table>
 
 ## Partial 3
