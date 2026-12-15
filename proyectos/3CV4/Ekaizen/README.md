@@ -47,13 +47,13 @@ Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 | [![Entry screen of the public application](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)<br>Entry screen of the public application | [![Updated manuscript](../Ekaizen/propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png)](01-articulo-actualizado-sismos.png)<br>Updated manuscript |
 | [![Test record submitted through the public application](../Ekaizen/propio/docs/img/parcial-2/test_app.png)](../Ekaizen/propio/docs/img/parcial-2/test_app.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](../Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png)](../Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png)<br>Clone on @AndriuxGzX PC |
 | [![Backend connection to the DBMS](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](../Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png)](../Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png)<br>Relational algebra query and result |
-| [![SELECT shows the same test record](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
+| [![SELECT shows the same test record](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)](../Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](../Ekaizen/propio/docs/img/parcial-3/supabase_rela.png)](../Ekaizen/propio/docs/img/parcial-3/supabase_rela.png)<br>Relational model or normalization analysis |
 
 ## Partial 3
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
 
-### Original project · PROJECT_NAME
+### Original project · Ekaizen
 
 <p>
   <a href="../Ekaizen/propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
@@ -66,13 +66,11 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 #### Demo video
 
-[![Original project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
+[![Original project demo video thumbnail](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)](https://youtu.be/A8mDS2NndLQ)
 
 [Watch the original project demo on YouTube](https://youtu.be/A8mDS2NndLQ)
 
-### Assigned project · Sismos
-
-<!-- Explain what the assigned project does and which improvements the team implemented. -->
+### Assigned project · Sismos 
 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
@@ -85,7 +83,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/A8mDS2NndLQ)
+[![Assigned project demo video thumbnail](../Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png)](https://youtu.be/A8mDS2NndLQ)
 
 [Watch the assigned project demo on YouTube](https://youtu.be/A8mDS2NndLQ)
 
@@ -93,10 +91,8 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
-| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | |
-| [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
-| [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | |
-| [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
-
-<!-- Use five different features or states that show your final public application working. Repeat the assigned project entry for every implemented improvement. -->
+| [![Final public application](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
+| [![Registration in the final application](../Ekaizen/propio/docs/img/parcial-1/login_propio.png)](../Ekaizen/propio/docs/img/parcial-1/login_propio.png)<br>Successful registration | |
+| [![Query result in the final application](../Ekaizen/propio/docs/img/parcial-2/select_prueba.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
+| [![Report in the final application](../Ekaizen/propio/docs/img/parcial-3/registro_propio.png)](../Ekaizen/propio/docs/img/parcial-3/registro_propio.png)<br>Report | |
+| [![Validation in the final application](../Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg)](../Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg)<br>Validation with test data | |
