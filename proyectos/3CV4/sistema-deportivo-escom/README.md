@@ -64,7 +64,7 @@ A finished, publicly accessible web application for school sports management: lo
   <a href="TODO_ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
-[Team contributions](https://github.com/alexcor7/bd-practica2/commits/v3-final) · [GitHub Pages](TODO_ORIGINAL_PAGES_URL)
+[Team contributions](https://github.com/alexcor7/bd-practica2/commits/v3-final) · [GitHub Pages](https://alexcor7.github.io/BD-Practica2/)
 
 #### Demo video
 
