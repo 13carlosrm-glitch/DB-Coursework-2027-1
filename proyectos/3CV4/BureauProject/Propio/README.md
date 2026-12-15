@@ -49,7 +49,7 @@ Developed by **INOVA Software** for the Database Systems course (ESCOM-IPN, 2020
   <a href="#midterm-1"><img alt="Go to Midterm 1" src="https://img.shields.io/badge/Midterm%201-6F1D46?style=for-the-badge"></a>
   <a href="#midterm-2"><img alt="Go to Midterm 2" src="https://img.shields.io/badge/Midterm%202-6F1D46?style=for-the-badge"></a>
   <a href="#midterm-3"><img alt="Go to Midterm 3" src="https://img.shields.io/badge/Midterm%203-6F1D46?style=for-the-badge"></a>
-  <a href="../README.md"><img alt="Back to portfolio" src="https://img.shields.io/badge/Portfolio-116466?style=for-the-badge"></a>
+  <a href="../readme.md"><img alt="Back to portfolio" src="https://img.shields.io/badge/Portfolio-116466?style=for-the-badge"></a>
 </p>
 
 

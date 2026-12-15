@@ -1,4 +1,105 @@
-# Database Projects · INOVA Software
+# Database projects · Bureau-Manager
+
+Semester 2027-1 · 3CV4 · IPN · ESCOM
+
+<p align="center">
+  <a href="#partial-1"><img src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge" alt="See Partial 1" loading="lazy"></a>
+  <a href="#partial-2"><img src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge" alt="See Partial 2" loading="lazy"></a>
+  <a href="#partial-3"><img src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge" alt="See Partial 3" loading="lazy"></a>
+</p>
+
+A condominium management system that registers condominiums, buildings, apartments and tenants and generates itemized monthly payment receipts as PDF files. The team built it with React, Express and PostgreSQL on Neon, deployed on Vercel and Render.
+
+| Team member | GitHub | Contribution |
+| --- | --- | --- |
+| Gonzalez Carapia Brandon Uziel | [@Francesbran23](https://github.com/Francesbran23) | System foundation, database design, relational structure, and financial and operational dashboard development. |
+| Jimenez Sanchez Taylin | [@taylinjimenez69-rgb](https://github.com/taylinjimenez69-rgb) | Report testing, normalization documentation, citizen participation improvements, and system verification. |
+| Castillo Ruiz Adair Yerai | [@ruizyeraai-CD](https://github.com/ruizyeraai-CD) | Practices 9–11, deployment and service integration, financial analysis, and anomaly detection. |
+
+Team pull requests: [#11](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/11). Each student pastes the team pull request URL in their own Classroom submission.
+
+## Partial 1
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Bureau-Manager](Propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 3 of 4 captures |
+| [Assigned project · PublicMunicipalWorks_DWH](Principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 2 of 4 captures |
+
+### Gallery · Partial 1
+
+<table>
+<tr><th>Original project · 3 captures</th><th>Assigned project · 2 captures</th></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_diagrama_err.png" width="260" alt="EER diagram" loading="lazy"><br><sub>EER diagram</sub></td><td align="center" width="50%"><img src="docs/img/asignado_documento.png" width="260" alt="Original article" loading="lazy"><br><sub>Original article</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_diagrama_relacional.png" width="260" alt="Relational model" loading="lazy"><br><sub>Relational model</sub></td><td align="center" width="50%"><img src="docs/img/asignado_relacional.png" width="260" alt="Relational model of the warehouse" loading="lazy"><br><sub>Relational model of the warehouse</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_landing_page.png" width="260" alt="Public landing page" loading="lazy"><br><sub>Public landing page</sub></td><td></td></tr>
+</table>
+
+## Partial 2
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Bureau-Manager](Propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 4 captures |
+| [Assigned project · PublicMunicipalWorks_DWH](Principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+
+### Gallery · Partial 2
+
+<table>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 0 captures</th></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_inicio.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center"><img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_databse.png" width="260" alt="Backend-to-DBMS connection" loading="lazy"><br><sub>Backend-to-DBMS connection</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_select_database.png" width="260" alt="SELECT query for the same record" loading="lazy"><br><sub>SELECT query for the same record</sub></td><td></td></tr>
+</table>
+
+## Partial 3
+
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Bureau-Manager](Propio/README.md) | Five distinct captures of the finished application in use and the demo video | 4 of 5 captures |
+| [Assigned project · PublicMunicipalWorks_DWH](Principal/README.md) | At least one capture per implemented improvement with before-and-after results, and the demo video | 5 captures |
+
+### Original project · Bureau-Manager
+
+<p>
+  <a href="https://github.com/Francesbran23/proyecto_condominios"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" loading="lazy"></a>
+  <a href="https://proyecto-condominios-g2jf.vercel.app/"><img src="https://img.shields.io/badge/Live%20demo-2ea44f?style=for-the-badge" alt="Live demo" loading="lazy"></a>
+  <a href="https://francesbran23.github.io/practica3_1/"><img src="https://img.shields.io/badge/Landing%20page-2ea44f?style=for-the-badge" alt="Landing page" loading="lazy"></a>
+</p>
+
+#### Demo video
+
+<img src="https://img.shields.io/badge/Video%20not%20submitted%20yet-6E7781?style=for-the-badge" alt="Video not submitted yet" loading="lazy">
+
+### Assigned project · PublicMunicipalWorks_DWH
+
+A dimensional data warehouse for monitoring municipal public works in Temascaltepec. The team studied its model and added dashboards, report exports, citizen observations, budget-versus-expenditure filters and anomaly detection on its fork.
+
+<p>
+  <a href="https://github.com/Francesbran23/PublicMunicipalWorks_DWH/tree/TestDefinitivo"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
+  <a href="https://francesbran23.github.io/PublicMunicipalWorks_DWH/"><img src="https://img.shields.io/badge/Landing%20page-2ea44f?style=for-the-badge" alt="Landing page" loading="lazy"></a>
+  <a href="https://francesbran23.github.io/PublicMunicipalWorks_DWH/reportes.html"><img src="https://img.shields.io/badge/Article-116466?style=for-the-badge" alt="Article" loading="lazy"></a>
+  <a href="https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/paper/Paper_37_1.pdf"><img src="https://img.shields.io/badge/Manuscript-116466?style=for-the-badge" alt="Manuscript" loading="lazy"></a>
+</p>
+
+#### Demo video
+
+<img src="https://img.shields.io/badge/Video%20not%20submitted%20yet-6E7781?style=for-the-badge" alt="Video not submitted yet" loading="lazy">
+
+### Gallery · Partial 3
+
+<table>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 5 captures</th></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_inicio.png" width="260" alt="Public entry screen" loading="lazy"><br><sub>Public entry screen</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_csv.png" width="260" alt="Improvement: CSV export" loading="lazy"><br><sub>Improvement: CSV export</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_registro_condom.png" width="260" alt="Registration" loading="lazy"><br><sub>Registration</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_vista.png" width="260" alt="Improvement: database view" loading="lazy"><br><sub>Improvement: database view</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_funcionmes.png" width="260" alt="Lookup" loading="lazy"><br><sub>Lookup</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_filtro.png" width="260" alt="Improvement: filters" loading="lazy"><br><sub>Improvement: filters</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/recibo.png" width="260" alt="Report" loading="lazy"><br><sub>Report</sub></td><td align="center" width="50%"><img src="docs/img/implementacion_retrasos.png" width="260" alt="Improvement: delay analysis" loading="lazy"><br><sub>Improvement: delay analysis</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="docs/img/asignado_web_implementaciones.png" width="260" alt="Improvements in the web dashboard" loading="lazy"><br><sub>Improvements in the web dashboard</sub></td></tr>
+</table>
+
+## Team notes
+
+<details>
+<summary>The team's own summary, as submitted</summary>
 
 **Semester 2027-1 · Group 3CV4 · IPN · ESCOM**
 
@@ -13,7 +114,7 @@ Both projects were developed and documented throughout the three course partials
 
 ---
 
-## Team Members
+#### Team Members
 
 | Team member | GitHub | Contribution |
 |---|---|---|
@@ -31,14 +132,14 @@ Both projects were developed and documented throughout the three course partials
 
 ---
 
-## Project Overview
+#### Project Overview
 
 | Project | Type | Main technologies | Documentation |
 |---|---|---|---|
 | Bureau-Manager | Personal project | React 18, Node.js, Express, PostgreSQL, Neon, Vercel, Render, Resend | [Project README](https://github.com/Francesbran23/DB-Coursework-2027-1/blob/entrega/proyectos/3CV4/BureauProject/readme.md) |
 | PublicMunicipalWorks_DWH | Assigned project | PostgreSQL 16, Python, Flask, Docker, Nginx, JavaScript | [Project README](https://github.com/Francesbran23/DB-Coursework-2027-1/blob/entrega/proyectos/3CV4/BureauProject/Principal/README.md) |
 
-### Repository Structure
+##### Repository Structure
 
 ```text
 TEAM_NAME/
@@ -64,7 +165,7 @@ TEAM_NAME/
 
 ---
 
-# Partials
+### Partials
 
 
 
@@ -73,7 +174,7 @@ TEAM_NAME/
 | [Personal Project – Bureau-Manager](https://github.com/Francesbran23/proyecto_condominios) | Project concept, problem statement, EER diagram, relational model, database structure, and public landing page. |
 | [Assigned Project – PublicMunicipalWorks_DWH](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/main/README.md) | Original research article, source repository, downloaded project, dimensional model, and database architecture. |
 
-## Personal Project – Bureau-Manager
+#### Personal Project – Bureau-Manager
 
 **Project objective:**
 
@@ -101,7 +202,7 @@ The database design includes:
 
 **Project documentation:** [Bureau-Manager – Partial 1](https://github.com/Francesbran23/DB-Coursework-2027-1/blob/entrega/proyectos/3CV4/BureauProject/Propio/README.md)
 
-## Assigned Project – PublicMunicipalWorks_DWH
+#### Assigned Project – PublicMunicipalWorks_DWH
 
 **Project objective:**
 
@@ -140,4 +241,4 @@ The project includes:
 
 **Project documentation:** [PublicMunicipalWorks_DWH – Partial 1](https://github.com/Francesbran23/DB-Coursework-2027-1/tree/entrega/proyectos/3CV4/BureauProject/Principal)
 
-
+</details>
