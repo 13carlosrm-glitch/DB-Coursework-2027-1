@@ -51,9 +51,9 @@ Los equipos están ordenados por grupo. Abre un equipo para ver lo que entregó 
 
 <p align="center">
   <img src="https://img.shields.io/badge/29%20equipos-6F1D46?style=for-the-badge" alt="29 equipos" loading="lazy">
-  <img src="https://img.shields.io/badge/65%20estudiantes-116466?style=for-the-badge" alt="65 estudiantes" loading="lazy">
-  <img src="https://img.shields.io/badge/809%20capturas-B42339?style=for-the-badge" alt="809 capturas" loading="lazy">
-  <img src="https://img.shields.io/badge/72%20pull%20requests-4B5563?style=for-the-badge" alt="72 pull requests" loading="lazy">
+  <img src="https://img.shields.io/badge/67%20estudiantes-116466?style=for-the-badge" alt="67 estudiantes" loading="lazy">
+  <img src="https://img.shields.io/badge/812%20capturas-B42339?style=for-the-badge" alt="812 capturas" loading="lazy">
+  <img src="https://img.shields.io/badge/83%20pull%20requests-4B5563?style=for-the-badge" alt="83 pull requests" loading="lazy">
 </p>
 
 ### Grupo 3BV1
@@ -128,13 +128,16 @@ The team reports data integrity constraints and query indexes on the spatial and
 </details>
 
 <details>
-<summary><b>lisie02</b> · EcoData · Municipal Public Works Data Warehouse · <i>31 capturas</i></summary>
+<summary><b>lisie02 / AliGuti01 / kassumy19marquez-code</b> · EcoData · Municipal Public Works Data Warehouse · <i>31 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/lisie02"><img src="https://img.shields.io/badge/lisie02-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="lisie02" loading="lazy"></a>
+  <a href="https://github.com/AliGuti01"><img src="https://img.shields.io/badge/AliGuti01-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AliGuti01" loading="lazy"></a>
+  <a href="https://github.com/kassumy19marquez-code"><img src="https://img.shields.io/badge/kassumy19marquez--code-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="kassumy19marquez-code" loading="lazy"></a>
   <a href="proyectos/3BV1/EcoData/README.md"><img src="https://img.shields.io/badge/Portafolio%20del%20equipo-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/25"><img src="https://img.shields.io/badge/PR%20%2325-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #25" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/63"><img src="https://img.shields.io/badge/PR%20%2363-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #63" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/85"><img src="https://img.shields.io/badge/PR%20%2385-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #85" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -474,6 +477,7 @@ On top of the updated IJCOPI dimensional warehouse and Flask API (`PublicMunicip
   <a href="https://github.com/DiegoIslasRamirez"><img src="https://img.shields.io/badge/DiegoIslasRamirez-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="DiegoIslasRamirez" loading="lazy"></a>
   <a href="proyectos/3CV2/Almacen-El-Piston/README.md"><img src="https://img.shields.io/badge/Portafolio%20del%20equipo-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/5"><img src="https://img.shields.io/badge/PR%20%235-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #5" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/83"><img src="https://img.shields.io/badge/PR%20%2383-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #83" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -1244,7 +1248,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 </details>
 
 <details>
-<summary><b>ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>32 capturas</i></summary>
+<summary><b>ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>35 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAR1"><img src="https://img.shields.io/badge/ValeAR1-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAR1" loading="lazy"></a>
@@ -1253,6 +1257,9 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   <a href="proyectos/3CV2/FARMACONTROL/README.md"><img src="https://img.shields.io/badge/Portafolio%20del%20equipo-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/28"><img src="https://img.shields.io/badge/PR%20%2328-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #28" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/35"><img src="https://img.shields.io/badge/PR%20%2335-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #35" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/81"><img src="https://img.shields.io/badge/PR%20%2381-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #81" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/89"><img src="https://img.shields.io/badge/PR%20%2389-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #89" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/92"><img src="https://img.shields.io/badge/PR%20%2392-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #92" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -1266,10 +1273,10 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-ER.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/articulo-original.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-EER.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-antiguo.png" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-descargado.png" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/landing-page.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/consulta-bdconectada.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema in the repository or article |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-ER.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/articulo-original.png" alt="Title and authors" width="400" loading="lazy"><br>Title and authors of the original article |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-EER.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-antiguo.png" alt="Original repository" width="400" loading="lazy"><br>Original repository and revision |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-relacional.png" alt="Relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-descargado.png" alt="Downloaded folder" width="400" loading="lazy"><br>Downloaded local project folder |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/landing-page.png" alt="Landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/consulta-bdconectada.png" alt="Source and schema" width="400" loading="lazy"><br>Source, data, or schema |
 
 ##### Más evidencia del equipo
 
@@ -1283,62 +1290,35 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · FARMACONTROL](proyectos/3CV2/FARMACONTROL/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/arquitectura-despliegue.svg) |
+| [Original project · FARMACONTROL](proyectos/3CV2/FARMACONTROL/propio/README.md#partial-2) | Public web application, backend connection to the DBMS, SQL result for the same test record, and deployment architecture diagram. |
 | [Assigned project · Water consumption in Mexico City (Data Warehouse IJCOPI)](proyectos/3CV2/FARMACONTROL/principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
 
 ##### Gallery · Partial 2
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/app-publica-inio.png" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/manuscrito-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/Registro-formulario.png" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/angelica-clon.jpeg" alt="Repository cloned by a team member" width="400" loading="lazy"><br>Clone on a teammate's computer |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/conexion-backend-bd.png" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="400" loading="lazy"><br>Relational algebra query and result |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/prueba-registro.png" alt="SELECT shows the same test record" width="400" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/modelo-normalizacion.png" alt="Relational model or normalization analysis" width="400" loading="lazy"><br>Relational model or normalization analysis |
-| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/valeria-clon.png" alt="Repository cloned by ValeAR1" width="400" loading="lazy"><br>Clone on ValeAR1's PC |
-
-| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2 and result" width="400" loading="lazy"><br>Relational algebra query 2 and result |
-| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query 3 and result" width="400" loading="lazy"><br>Relational algebra query 3 and result |
-| | **TODO:** clone on DaichiMercer’s PC |
-
-##### Más evidencia del equipo
-
-<table>
-<tr>
-<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/clon-DaichiMercer.png" width="400" alt="Clon DaichiMercer" loading="lazy"><br><sub>Clon DaichiMercer</sub></td>
-</tr>
-</table>
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/app-publica-inio.png" alt="Entry screen" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/manuscrito-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/Registro-formulario.png" alt="Test record" width="400" loading="lazy"><br>Test record submitted | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/angelica-clon.jpeg" alt="Teammate clone" width="400" loading="lazy"><br>Clone on a teammate's computer |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/conexion-backend-bd.png" alt="Backend connection" width="400" loading="lazy"><br>Backend connection with credentials hidden | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra" width="400" loading="lazy"><br>Relational algebra query and result |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/prueba-registro.png" alt="SELECT" width="400" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/modelo-normalizacion.png" alt="Normalization" width="400" loading="lazy"><br>Relational model or normalization analysis |
+| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/valeria-clon.png" alt="ValeAR1 clone" width="400" loading="lazy"><br>Clone on ValeAR1's PC |
+| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-02.png" alt="Query 2" width="400" loading="lazy"><br>Relational algebra query 2 and result |
+| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-03.png" alt="Query 3" width="400" loading="lazy"><br>Relational algebra query 3 and result |
+| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/clon-DaichiMercer.png" alt="DaichiMercer clone" width="400" loading="lazy"><br>Clone on DaichiMercer's PC |
 
 #### Parcial 3 · Aplicación terminada y mejoras
 
-Shared demo: [YouTube](https://youtu.be/Csw7lIiGwYI). **TODO:** confirm the start time of each project's demonstration.
+Shared demo: [YouTube](https://youtu.be/Csw7lIiGwYI). TODO: confirm the start time of each project's demonstration.
 
 ##### Original project · FARMACONTROL
 
 A pharmacy management application with a FastAPI backend and PostgreSQL database. It manages products, categories, manufacturers, batches, purchases and sales.
 
-<p>
+<p align="center">
   <a href="proyectos/3CV2/FARMACONTROL/propio/README.md#partial-3"><img alt="Project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge" loading="lazy"></a>
-  <a href="https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos/tree/e2733ee36919c73205647807e5ecef973f0d787a"><img alt="Source code" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github" loading="lazy"></a>
   <a href="https://practica2-base-de-datos.onrender.com/"><img alt="Public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge" loading="lazy"></a>
   <a href="https://youtu.be/Csw7lIiGwYI"><img alt="YouTube demo" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube" loading="lazy"></a>
 </p>
-
-[Team contributions](https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos/commits/main) · Landing page: **TODO: public URL**.
-
-<a href="https://youtu.be/Csw7lIiGwYI"><img src="https://img.youtube.com/vi/Csw7lIiGwYI/hqdefault.jpg" alt="Demo video thumbnail" width="400" loading="lazy"></a>
-
-##### Assigned project · Water consumption in Mexico City
-
-The assigned data warehouse includes three interface improvements: neighborhood consumption history, season and climatic-period filters, and borough comparisons.
-
-<p>
-  <a href="proyectos/3CV2/FARMACONTROL/principal/README.md#partial-3"><img alt="Project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge" loading="lazy"></a>
-  <a href="https://github.com/ValeAR1/Data_Warehouse_IJCOPI/tree/6659d7f0b1b11db877a5aada318994e96549da29"><img alt="Fork" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github" loading="lazy"></a>
-  <a href="https://github.com/ValeAR1/Data_Warehouse_IJCOPI/pull/1"><img alt="Improvements PR" src="https://img.shields.io/badge/Improvements%20PR-116466?style=for-the-badge" loading="lazy"></a>
-  <a href="https://youtu.be/Csw7lIiGwYI"><img alt="YouTube demo" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube" loading="lazy"></a>
-</p>
-
-[Team contributions](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/commits/main) · Team GitHub Pages: **TODO: confirm URL or indicate local-only demo**.
 
 <a href="https://youtu.be/Csw7lIiGwYI"><img src="https://img.youtube.com/vi/Csw7lIiGwYI/hqdefault.jpg" alt="Demo video thumbnail" width="400" loading="lazy"></a>
 
@@ -1346,23 +1326,32 @@ The assigned data warehouse includes three interface improvements: neighborhood 
 
 | Original project · five distinct application captures | Assigned project · implemented improvements |
 | --- | --- |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-productos.png" alt="Product catalog" width="400" loading="lazy"><br>Product catalog | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-despues.png" alt="Neighborhood consumption history" width="400" loading="lazy"><br>Neighborhood consumption history · [Before and after](proyectos/3CV2/FARMACONTROL/principal/README.md#improvement-1--consumption-history-per-neighborhood) |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-lotes.png" alt="Batches and expiration dates" width="400" loading="lazy"><br>Batches and expiration dates | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba2-despues.png" alt="Season and climatic-period filters" width="400" loading="lazy"><br>Season and climatic-period filters · [Before and after](proyectos/3CV2/FARMACONTROL/principal/README.md#improvement-2--filters-by-season-and-climatic-period) |
-| **TODO:** final public entry screen | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba3-despues.png" alt="Borough consumption comparison" width="400" loading="lazy"><br>Borough consumption comparison · [Before and after](proyectos/3CV2/FARMACONTROL/principal/README.md#improvement-3--consumption-comparison-between-boroughs) |
-| **TODO:** successful test registration and persisted record | |
-| **TODO:** application validation or another distinct user-facing result | |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-productos.png" alt="Product catalog" width="400" loading="lazy"><br>Product catalog | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-despues.png" alt="Neighborhood history" width="400" loading="lazy"><br>Neighborhood consumption history |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-lotes.png" alt="Batches" width="400" loading="lazy"><br>Batches and expiration dates | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba2-despues.png" alt="Season filters" width="400" loading="lazy"><br>Season and climatic-period filters |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/panel-inicio.png" alt="Home panel" width="400" loading="lazy"><br>Final home panel | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba3-despues.png" alt="Borough comparison" width="400" loading="lazy"><br>Borough consumption comparison |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/compras-formulario.png" alt="Purchase form" width="400" loading="lazy"><br>Purchase registration form | |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/panel-ventas.png" alt="Sales panel" width="400" loading="lazy"><br>Sales panel | |
 
-Supplementary technical evidence: [API validation](proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/validacion-errores-api.png), [indexes and view](proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/esquema-mejoras-sql.png), [query plan](proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/consulta-optimizada-explain.png).
+Supplementary technical evidence: API validation, indexes and view, and query plan. See the [complete project README](proyectos/3CV2/FARMACONTROL/propio/README.md).
+
+##### Assigned project · Water consumption in Mexico City
+
+The assigned data warehouse includes interface improvements for neighborhood consumption history, season and climatic-period filters, and borough comparisons.
+
+<p align="center">
+  <a href="proyectos/3CV2/FARMACONTROL/principal/README.md#partial-3"><img alt="Project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge" loading="lazy"></a>
+  <a href="https://github.com/ValeAR1/Data_Warehouse_IJCOPI"><img alt="Fork" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge" loading="lazy"></a>
+</p>
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/validacion-errores-api.png" width="400" alt="API validation" loading="lazy"><br><sub>API validation</sub></td>
 <td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/consulta-optimizada-explain.png" width="400" alt="Consulta optimizada explain" loading="lazy"><br><sub>Consulta optimizada explain</sub></td>
-<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/esquema-mejoras-sql.png" width="400" alt="Esquema mejoras sql" loading="lazy"><br><sub>Esquema mejoras sql</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/validacion-errores-api.png" width="400" alt="Validacion errores api" loading="lazy"><br><sub>Validacion errores api</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/esquema-mejoras-sql.png" width="400" alt="Esquema mejoras sql" loading="lazy"><br><sub>Esquema mejoras sql</sub></td>
 <td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-antes2.png" width="400" alt="Before improvement 1" loading="lazy"><br><sub>Before improvement 1</sub></td>
 </tr>
 <tr>
@@ -1593,6 +1582,7 @@ A data warehouse of municipal public works used to query progress and follow up 
   <a href="proyectos/3CV2/Munoz-Verduzco/README.md"><img src="https://img.shields.io/badge/Portafolio%20del%20equipo-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/18"><img src="https://img.shields.io/badge/PR%20%2318-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #18" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/74"><img src="https://img.shields.io/badge/PR%20%2374-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #74" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/79"><img src="https://img.shields.io/badge/PR%20%2379-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #79" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -1713,6 +1703,10 @@ On the local database only, we attacked a deliberately vulnerable owner search w
  
 ---
 
+---
+
+**Individual submission confirmation:** Fernando García Verduzco (`@FERVERDZ18`) — confirms authorship and deliverables merged in PR #74.
+
 ##### Más evidencia del equipo
 
 <table>
@@ -1746,6 +1740,7 @@ On the local database only, we attacked a deliberately vulnerable owner search w
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/46"><img src="https://img.shields.io/badge/PR%20%2346-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #46" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/51"><img src="https://img.shields.io/badge/PR%20%2351-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #51" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/62"><img src="https://img.shields.io/badge/PR%20%2362-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #62" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/84"><img src="https://img.shields.io/badge/PR%20%2384-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #84" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -2077,6 +2072,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/23"><img src="https://img.shields.io/badge/PR%20%2323-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #23" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/76"><img src="https://img.shields.io/badge/PR%20%2376-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #76" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/77"><img src="https://img.shields.io/badge/PR%20%2377-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #77" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/80"><img src="https://img.shields.io/badge/PR%20%2380-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #80" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -2359,6 +2355,8 @@ Static dashboard and PostgreSQL data warehouse in Docker, with two improvements 
   <a href="https://github.com/bRYANNDAVID78"><img src="https://img.shields.io/badge/bRYANNDAVID78-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="bRYANNDAVID78" loading="lazy"></a>
   <a href="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/README.md"><img src="https://img.shields.io/badge/Portafolio%20del%20equipo-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/16"><img src="https://img.shields.io/badge/PR%20%2316-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #16" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/82"><img src="https://img.shields.io/badge/PR%20%2382-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #82" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/93"><img src="https://img.shields.io/badge/PR%20%2393-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #93" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -2722,6 +2720,7 @@ A browser-based observatory that compares earthquake sequences across four North
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/24"><img src="https://img.shields.io/badge/PR%20%2324-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #24" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/48"><img src="https://img.shields.io/badge/PR%20%2348-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #48" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/69"><img src="https://img.shields.io/badge/PR%20%2369-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #69" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/88"><img src="https://img.shields.io/badge/PR%20%2388-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #88" loading="lazy"></a>
 </p>
 
 #### Parcial 1 · Modelos y artículo asignado
@@ -3259,7 +3258,7 @@ _El equipo no entregó capturas en este parcial._
 ### Colaboradores
 
 <details>
-<summary><b>Ver a los 65 estudiantes del semestre por grupo</b></summary>
+<summary><b>Ver a los 67 estudiantes del semestre por grupo</b></summary>
 
 Cada estudiante de los equipos de este semestre. Selecciona una foto para abrir su perfil de GitHub.
 
@@ -3268,13 +3267,15 @@ Cada estudiante de los equipos de este semestre. Selecciona una foto para abrir 
 <table>
 <tr>
 <td align="center" width="16%"><a href="https://github.com/alejandrotrc11"><img src="https://github.com/alejandrotrc11.png?size=120" width="64" height="64" alt="alejandrotrc11" loading="lazy"><br><sub>alejandrotrc11</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/AliGuti01"><img src="https://github.com/AliGuti01.png?size=120" width="64" height="64" alt="AliGuti01" loading="lazy"><br><sub>AliGuti01</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/angiezains"><img src="https://github.com/angiezains.png?size=120" width="64" height="64" alt="angiezains" loading="lazy"><br><sub>angiezains</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/GaelZamudio"><img src="https://github.com/GaelZamudio.png?size=120" width="64" height="64" alt="GaelZamudio" loading="lazy"><br><sub>GaelZamudio</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/kassumy19marquez-code"><img src="https://github.com/kassumy19marquez-code.png?size=120" width="64" height="64" alt="kassumy19marquez-code" loading="lazy"><br><sub>kassumy19marquez-code</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/lisie02"><img src="https://github.com/lisie02.png?size=120" width="64" height="64" alt="lisie02" loading="lazy"><br><sub>lisie02</sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/oatbrend"><img src="https://github.com/oatbrend.png?size=120" width="64" height="64" alt="oatbrend" loading="lazy"><br><sub>oatbrend</sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/OmarFloresIIA"><img src="https://github.com/OmarFloresIIA.png?size=120" width="64" height="64" alt="OmarFloresIIA" loading="lazy"><br><sub>OmarFloresIIA</sub></a></td>
 </tr>
 <tr>
+<td align="center" width="16%"><a href="https://github.com/oatbrend"><img src="https://github.com/oatbrend.png?size=120" width="64" height="64" alt="oatbrend" loading="lazy"><br><sub>oatbrend</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/OmarFloresIIA"><img src="https://github.com/OmarFloresIIA.png?size=120" width="64" height="64" alt="OmarFloresIIA" loading="lazy"><br><sub>OmarFloresIIA</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/pepeluis280807-boop"><img src="https://github.com/pepeluis280807-boop.png?size=120" width="64" height="64" alt="pepeluis280807-boop" loading="lazy"><br><sub>pepeluis280807-boop</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/RamsesSalinas333"><img src="https://github.com/RamsesSalinas333.png?size=120" width="64" height="64" alt="RamsesSalinas333" loading="lazy"><br><sub>RamsesSalinas333</sub></a></td>
 </tr>
