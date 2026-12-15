@@ -80,7 +80,7 @@ Bureau-Manager is a condominium management system that lets an administrator reg
   <a href="https://proyecto-condominios-g2jf.vercel.app/">
     <img alt="Open the public application" src="https://img.shields.io/badge/Live%20Demo-2ea44f?style=for-the-badge">
   </a>
-  <a href="ORIGINAL_YOUTUBE_URL">
+  <a href="https://youtu.be/XHqwbC3jBpY">
     <img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
   </a>
 </p>
@@ -103,7 +103,7 @@ PublicMunicipalWorks_DWH is a dimensional data warehouse (10 dimensions, 2 fact 
   <a href="https://francesbran23.github.io/PublicMunicipalWorks_DWH/">
     <img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white">
   </a>
-  <a href="ASSIGNED_YOUTUBE_URL">
+  <a href="https://youtu.be/XHqwbC3jBpY">
     <img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
   </a>
 </p>
