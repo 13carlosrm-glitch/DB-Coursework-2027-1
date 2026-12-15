@@ -53,7 +53,7 @@ Teams are listed by group. Open a team to see what it submitted in Partial 1, Pa
   <img src="https://img.shields.io/badge/29%20teams-6F1D46?style=for-the-badge" alt="29 teams" loading="lazy">
   <img src="https://img.shields.io/badge/67%20students-116466?style=for-the-badge" alt="67 students" loading="lazy">
   <img src="https://img.shields.io/badge/812%20screenshots-B42339?style=for-the-badge" alt="812 screenshots" loading="lazy">
-  <img src="https://img.shields.io/badge/83%20pull%20requests-4B5563?style=for-the-badge" alt="83 pull requests" loading="lazy">
+  <img src="https://img.shields.io/badge/85%20pull%20requests-4B5563?style=for-the-badge" alt="85 pull requests" loading="lazy">
 </p>
 
 ### Group 3BV1
@@ -258,6 +258,7 @@ The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded 
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/50"><img src="https://img.shields.io/badge/PR%20%2350-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #50" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/53"><img src="https://img.shields.io/badge/PR%20%2353-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #53" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/66"><img src="https://img.shields.io/badge/PR%20%2366-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #66" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/96"><img src="https://img.shields.io/badge/PR%20%2396-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #96" loading="lazy"></a>
 </p>
 
 #### Partial 1 · Models and the assigned article
@@ -2125,6 +2126,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   <a href="https://github.com/ruizyeraai-CD"><img src="https://img.shields.io/badge/ruizyeraai--CD-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ruizyeraai-CD" loading="lazy"></a>
   <a href="proyectos/3CV4/BureauProject/readme.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/11"><img src="https://img.shields.io/badge/PR%20%2311-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #11" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/101"><img src="https://img.shields.io/badge/PR%20%23101-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #101" loading="lazy"></a>
 </p>
 
 #### Partial 1 · Models and the assigned article
@@ -2136,18 +2138,27 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ##### Gallery · Partial 1
 
-<table>
-<tr><th>Original project · 3 captures</th><th>Assigned project · 2 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_diagrama_err.png" width="260" alt="EER diagram" loading="lazy"><br><sub>EER diagram</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/asignado_documento.png" width="260" alt="Original article" loading="lazy"><br><sub>Original article</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_diagrama_relacional.png" width="260" alt="Relational model" loading="lazy"><br><sub>Relational model</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/asignado_relacional.png" width="260" alt="Relational model of the warehouse" loading="lazy"><br><sub>Relational model of the warehouse</sub></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_landing_page.png" width="260" alt="Public landing page" loading="lazy"><br><sub>Public landing page</sub></td><td></td></tr>
-</table>
+| Original project · 4 captures | Assigned project · 4 capturs |
+| --- | --- | 
+| <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/err_propio.jpeg" alt="Error propio" width="420" loading="lazy"><br>EER diagram | <img src="https://raw.githubusercontent.com/Francesbran23/PublicMunicipalWorks_DWH/TestDefinitivo/db/asignado_documento.png" alt="Title and authors of the original article" width="420" loading="lazy"><br>Original article with title, authors, and publication |
+| <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_diagrama_relacional.png" alt="Complete relational model" width="420" loading="lazy"><br>Complete relational model | <img src="https://raw.githubusercontent.com/Francesbran23/PublicMunicipalWorks_DWH/TestDefinitivo/db/original%20repository.png" alt="Original repository and revision" width="420" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_landing_page.png" alt="Public landing page" width="420" loading="lazy"><br>Public landing page | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/carpeta_local.jpeg" alt="Downloaded local project folder" width="420" loading="lazy"><br>Downloaded folder |
+| <img src="https://raw.githubusercontent.com/Francesbran23/PublicMunicipalWorks_DWH/TestDefinitivo/db/asignado_relacional.png" alt="Data warehouse schema" width="420" loading="lazy"><br>Data warehouse schema in the repository |
 
 ##### More evidence from the team
 
 <table>
 <tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_diagrama_err.png" width="400" alt="EER diagram" loading="lazy"><br><sub>EER diagram</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_diagrama_relacional.png" width="400" alt="Relational model" loading="lazy"><br><sub>Relational model</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_landing_page.png" width="400" alt="Public landing page" loading="lazy"><br><sub>Public landing page</sub></td>
 <td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/err_propio.jpeg" width="400" alt="EER diagram" loading="lazy"><br><sub>EER diagram</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/asignado_documento.png" width="400" alt="Original article" loading="lazy"><br><sub>Original article</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/asignado_relacional.png" width="400" alt="Relational model of the warehouse" loading="lazy"><br><sub>Relational model of the warehouse</sub></td>
 </tr>
 </table>
 
@@ -2161,11 +2172,11 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 ##### Gallery · Partial 2
 
 <table>
-<tr><th>Original project · 4 captures</th><th>Assigned project · 0 captures</th></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_web_inicio.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center"><img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_web_registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_databse.png" width="260" alt="Backend-to-DBMS connection" loading="lazy"><br><sub>Backend-to-DBMS connection</sub></td><td></td></tr>
-<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_select_database.png" width="260" alt="SELECT query for the same record" loading="lazy"><br><sub>SELECT query for the same record</sub></td><td></td></tr>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 4 captures</th></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_web_inicio.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/asignado_relacional.png" width="260" alt="Relational model of the warehouse" loading="lazy"><br><sub>Relational model of the warehouse</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_web_registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/query1.jpeg" width="260" alt="Relational algebra query 1 with result" loading="lazy"><br><sub>Query 1</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_databse.png" width="260" alt="Backend-to-DBMS connection" loading="lazy"><br><sub>Backend-to-DBMS connection</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/query2.jpeg" width="260" alt="Relational algebra query 2 with result" loading="lazy"><br><sub>Query 2</sub></td></tr>
+<tr><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/propio_select_database.png" width="260" alt="SELECT query for the same record" loading="lazy"><br><sub>SELECT query for the same record</sub></td><td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/query3.jpeg" width="260" alt="Relational algebra query 3 with result" loading="lazy"><br><sub>Query 3</sub></td></tr>
 </table>
 
 ##### More evidence from the team
@@ -2179,13 +2190,6 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 <td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/carpeta_local_taylinn.jpg" width="400" alt="Repository cloned by Taylin" loading="lazy"><br><sub>Repository cloned by Taylin</sub></td>
 <td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/castillo_ruiz_local.png" width="400" alt="Repository cloned by Yerai" loading="lazy"><br><sub>Repository cloned by Yerai</sub></td>
 </tr>
-<tr>
-<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/query1.jpeg" width="400" alt="Relational algebra query 1 with its result" loading="lazy"><br><sub>Relational algebra query 1 with its result</sub></td>
-<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/query2.jpeg" width="400" alt="Relational algebra query 2 with its result" loading="lazy"><br><sub>Relational algebra query 2 with its result</sub></td>
-</tr>
-<tr>
-<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/query3.jpeg" width="400" alt="Relational algebra query 3 with its result" loading="lazy"><br><sub>Relational algebra query 3 with its result</sub></td>
-</tr>
 </table>
 
 #### Partial 3 · Finished application and improvements
@@ -2198,29 +2202,50 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 ##### Original project · Bureau-Manager
 
 <p>
-  <a href="https://github.com/Francesbran23/proyecto_condominios"><img src="https://img.shields.io/badge/Source%20code-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" loading="lazy"></a>
-  <a href="https://proyecto-condominios-g2jf.vercel.app/"><img src="https://img.shields.io/badge/Live%20demo-2ea44f?style=for-the-badge" alt="Live demo" loading="lazy"></a>
-  <a href="https://francesbran23.github.io/practica3_1/"><img src="https://img.shields.io/badge/Landing%20page-2ea44f?style=for-the-badge" alt="Landing page" loading="lazy"></a>
+  <a href="https://github.com/Francesbran23/DB-Coursework-2027-1/tree/main/proyectos/3CV4/BureauProject/Propio#partial-3">
+    <img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge" loading="lazy">
+  </a>
+  <a href="https://github.com/Francesbran23/proyecto_condominios">
+    <img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/GitHub%20Repo-181717?style=for-the-badge&logo=github" loading="lazy">
+  </a>
+  <a href="https://proyecto-condominios-g2jf.vercel.app/">
+    <img alt="Open the public application" src="https://img.shields.io/badge/Live%20Demo-2ea44f?style=for-the-badge" loading="lazy">
+  </a>
+  <a href="https://youtu.be/XHqwbC3jBpY">
+    <img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" loading="lazy">
+  </a>
 </p>
 
 ###### Demo video
 
-<img src="https://img.shields.io/badge/Video%20not%20submitted%20yet-6E7781?style=for-the-badge" alt="Video not submitted yet" loading="lazy">
+<a href="https://youtu.be/XHqwbC3jBpY"><img src="https://img.youtube.com/vi/XHqwbC3jBpY/hqdefault.jpg" alt="Watch the original project demo on YouTube" width="320" loading="lazy"></a>
+
+[Watch the original project demo on YouTube](https://youtu.be/XHqwbC3jBpY)
 
 ##### Assigned project · PublicMunicipalWorks_DWH
 
 A dimensional data warehouse for monitoring municipal public works in Temascaltepec. The team studied its model and added dashboards, report exports, citizen observations, budget-versus-expenditure filters and anomaly detection on its fork.
 
 <p>
-  <a href="https://github.com/Francesbran23/PublicMunicipalWorks_DWH/tree/TestDefinitivo"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
-  <a href="https://francesbran23.github.io/PublicMunicipalWorks_DWH/"><img src="https://img.shields.io/badge/Landing%20page-2ea44f?style=for-the-badge" alt="Landing page" loading="lazy"></a>
-  <a href="https://francesbran23.github.io/PublicMunicipalWorks_DWH/reportes.html"><img src="https://img.shields.io/badge/Article-116466?style=for-the-badge" alt="Article" loading="lazy"></a>
-  <a href="https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/TestDefinitivo/paper/Paper_37_1.pdf"><img src="https://img.shields.io/badge/Manuscript-116466?style=for-the-badge" alt="Manuscript" loading="lazy"></a>
+  <a href="https://github.com/Francesbran23/DB-Coursework-2027-1/tree/main/proyectos/3CV4/BureauProject/Principal#partial-3">
+    <img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge" loading="lazy">
+  </a>
+  <a href="https://github.com/Francesbran23/PublicMunicipalWorks_DWH/tree/TestDefinitivo">
+    <img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/GitHub%20Fork-181717?style=for-the-badge&logo=github" loading="lazy">
+  </a>
+  <a href="https://francesbran23.github.io/PublicMunicipalWorks_DWH/">
+    <img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white" loading="lazy">
+  </a>
+  <a href="https://youtu.be/XHqwbC3jBpY">
+    <img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" loading="lazy">
+  </a>
 </p>
 
 ###### Demo video
 
-<img src="https://img.shields.io/badge/Video%20not%20submitted%20yet-6E7781?style=for-the-badge" alt="Video not submitted yet" loading="lazy">
+<a href="https://youtu.be/XHqwbC3jBpY"><img src="https://img.youtube.com/vi/XHqwbC3jBpY/hqdefault.jpg" alt="Watch the assigned project demo on YouTube" width="320" loading="lazy"></a>
+
+[Watch the assigned project demo on YouTube](https://youtu.be/XHqwbC3jBpY)
 
 ##### Gallery · Partial 3
 
