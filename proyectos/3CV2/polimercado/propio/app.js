@@ -3,11 +3,11 @@
  * Entidades: ESCUELA, CATEGORIA, CLIENTE, ESTUDIANTE, DOCENTE_ADMINISTRATIVO,
  *            PRODUCTO, COMPRA, DETALLE_COMPRA, FACTURA
  */
-import { SUPABASE_CONFIG } from './config.js';
-const supabase = window.supabase.createClient(
-    SUPABASE_CONFIG.url,
-    SUPABASE_CONFIG.anonKey
-);
+
+const SUPABASE_URL = 'https://samlcszygcynpljpqeyd.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNhbWxjc3p5Z2N5bnBsanBxZXlkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE4MzMyMjUsImV4cCI6MjEwNzQwOTIyNX0.ew3LLakwlfwHEIfYTvMZohKPy0M7TTCb76CFsWAzoEU';
+
+const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 // ============================================================================
 // CATÁLOGO CENTRALIZADO DE ESCUELAS IPN (SPA: un solo escuela.html para todas)
