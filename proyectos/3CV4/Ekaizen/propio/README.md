@@ -88,7 +88,8 @@ Include one clone screenshot per team member and screenshots of the relational a
 
 - **Implementation.** Build on the proposals from Partial 2. For each improvement, link the issue, the pull request or commit that implements it, and the evidence used to verify the change.
 - **Verification.** Use comparable data and criteria. Record the steps and results before and after the change. Link the scripts and any configuration adjustments needed to reproduce the results.
-- **Final models.** If the design changed, link both the [editable](https://github.com/Xavxd/eKaizen/blob/main/docs/eer_proyecto_propio-1.png) and [exported](https://github.com/Xavxd/eKaizen/blob/main/docs/eer_proyecto_propio-1.pdf) versions of the final EER and relational models. Explain how they map to the [implemented schema](https://github.com/Xavxd/eKaizen/blob/main/README.md).
+- **Final models.** If the design changed, link both the [editable](https://www.figma.com/design/dkmJCSqanfFfssOy4xwwuh/eer_proyecto_propio?node-id=4014-441&t=x37fLcEZ0iCjOzHH-1) and [exported](https://github.com/Xavxd/eKaizen/blob/main/docs/eer_proyecto_propio-1.pdf)
+[editable](https://www.figma.com/design/BwBdOap3Cgy6yMKsVQJygY/Modelo_Relacional_Proyecto_Propio?node-id=14-80&t=eYT1G9sHfRn3x088-1) and [exported](../propio/docs/img/parcial-3/relacional_propio.pdf) versions of the final EER and relational models. Explain how they map to the [implemented schema](https://github.com/Xavxd/eKaizen/blob/main/README.md).
 - **Demo.** Link the [submitted revision](https://github.com/Xavxd/eKaizen), the [complete project demo on YouTube](https://youtu.be/A8mDS2NndLQ), that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
 
 ### Evidence for Partial 3
