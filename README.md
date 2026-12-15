@@ -398,6 +398,7 @@ Original project: ER, EER and relational models plus the public landing page. As
   <a href="https://github.com/renemalagon"><img src="https://img.shields.io/static/v1?label=&amp;message=renemalagon&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="renemalagon" loading="lazy"></a>
   <a href="proyectos/3CV2/Compila-Pero-No-Corre/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%237&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/41"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2341&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #41" loading="lazy"></a>
 </p>
 
 #### Original project · Farmacia VitalMed
@@ -1561,6 +1562,7 @@ Original project: the public application, its database connection and the SQL qu
   <a href="https://github.com/renemalagon"><img src="https://img.shields.io/static/v1?label=&amp;message=renemalagon&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="renemalagon" loading="lazy"></a>
   <a href="proyectos/3CV2/Compila-Pero-No-Corre/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%237&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/41"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2341&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #41" loading="lazy"></a>
 </p>
 
 #### Original project · Farmacia VitalMed
@@ -2778,6 +2780,7 @@ A browser-based seismic data observatory that runs SQLite through WebAssembly ov
   <a href="https://github.com/renemalagon"><img src="https://img.shields.io/static/v1?label=&amp;message=renemalagon&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="renemalagon" loading="lazy"></a>
   <a href="proyectos/3CV2/Compila-Pero-No-Corre/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/7"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%237&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/41"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2341&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #41" loading="lazy"></a>
 </p>
 
 #### Original project · Farmacia VitalMed
