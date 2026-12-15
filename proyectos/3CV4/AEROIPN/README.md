@@ -13,8 +13,9 @@ A flight reservation web application, named only in the pull request description
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
 | danniwla | [@danniwla](https://github.com/danniwla) | Not described by the team |
-| medina angeles carlos antonio | [@carlosmedina](https://github.com/carlosmedina) | Not described by the team |
-Team pull requests: [#23](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/23). Each student pastes the team pull request URL in their own Classroom submission.
+| Medina Angeles Carlos Antonio | [@carlosmedina12](https://github.com/carlosmedina12) | Not described by the team |
+
+Team pull requests: [#23](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/23), [#76](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/76) and [#77](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/77). Each student pastes the team pull request URL in their own Classroom submission.
 
 ## Partial 1
 

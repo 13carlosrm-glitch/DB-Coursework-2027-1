@@ -51,9 +51,9 @@ Teams are listed by group. Open a team to see what it submitted in Partial 1, Pa
 
 <p align="center">
   <img src="https://img.shields.io/badge/28%20teams-6F1D46?style=for-the-badge" alt="28 teams" loading="lazy">
-  <img src="https://img.shields.io/badge/63%20students-116466?style=for-the-badge" alt="63 students" loading="lazy">
+  <img src="https://img.shields.io/badge/64%20students-116466?style=for-the-badge" alt="64 students" loading="lazy">
   <img src="https://img.shields.io/badge/764%20screenshots-B42339?style=for-the-badge" alt="764 screenshots" loading="lazy">
-  <img src="https://img.shields.io/badge/68%20pull%20requests-4B5563?style=for-the-badge" alt="68 pull requests" loading="lazy">
+  <img src="https://img.shields.io/badge/71%20pull%20requests-4B5563?style=for-the-badge" alt="71 pull requests" loading="lazy">
 </p>
 
 ### Group 3BV1
@@ -2018,12 +2018,15 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 ### Group 3CV4
 
 <details>
-<summary><b>danniwla</b> · AEROIPN · <i>no screenshots</i></summary>
+<summary><b>danniwla / carlosmedina12</b> · AEROIPN · <i>no screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/danniwla"><img src="https://img.shields.io/badge/danniwla-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="danniwla" loading="lazy"></a>
+  <a href="https://github.com/carlosmedina12"><img src="https://img.shields.io/badge/carlosmedina12-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="carlosmedina12" loading="lazy"></a>
   <a href="proyectos/3CV4/AEROIPN/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/23"><img src="https://img.shields.io/badge/PR%20%2323-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #23" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/76"><img src="https://img.shields.io/badge/PR%20%2376-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #76" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/77"><img src="https://img.shields.io/badge/PR%20%2377-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #77" loading="lazy"></a>
 </p>
 
 #### Partial 1 · Models and the assigned article
@@ -2390,6 +2393,7 @@ We documented and reviewed the assigned seismic warehouse and partial deliverabl
   <a href="https://github.com/Borshe10"><img src="https://img.shields.io/badge/Borshe10-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Borshe10" loading="lazy"></a>
   <a href="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/68"><img src="https://img.shields.io/badge/PR%20%2368-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #68" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/75"><img src="https://img.shields.io/badge/PR%20%2375-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #75" loading="lazy"></a>
 </p>
 
 #### Partial 1 · Models and the assigned article
@@ -2473,20 +2477,24 @@ The team documented the original project, analyzed its relational structure, dev
 
 <p>
   <a href="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/Seismic-Data-Visualization-System"><img alt="Assigned project repository" src="https://img.shields.io/badge/Repository-116466?style=for-the-badge&logo=github" loading="lazy"></a>
+  <a href="https://youtu.be/dpOcX7hT5RU"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube" loading="lazy"></a>
 </p>
 
 [Team contributions](https://github.com/Borshe10/Proyecto-la-mesa/tree/main/P9-12)
 
 ###### Demo video
 
-<img alt="Assigned project video not submitted yet" src="https://img.shields.io/badge/Video-Not%20submitted%20yet-4B5563?style=for-the-badge" loading="lazy">
+<a href="https://youtu.be/dpOcX7hT5RU"><img src="https://img.youtube.com/vi/dpOcX7hT5RU/hqdefault.jpg" alt="Sismos de México project demo video thumbnail" width="260" loading="lazy"></a>
+
+[Watch the Sismos de México project demo on YouTube](https://youtu.be/dpOcX7hT5RU)
 
 ##### Gallery · Partial 3
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
 | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="260" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-3/mejora-01.png" alt="Implemented improvement" width="260" loading="lazy"><br>Implemented improvement · 3D visualization of seismic events · Before-and-after verification |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/2-registro.png" alt="Registration" width="260" loading="lazy"><br>Successful registration | |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/02-registro.png" alt="Registration" width="260" loading="lazy"><br>Successful registration | |
 | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/03-consulta.png" alt="Query result" width="260" loading="lazy"><br>Query result | |
 | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/04-reporte.png" alt="Administration report" width="260" loading="lazy"><br>Administration report | |
 | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/05-validacion.png" alt="Validation" width="260" loading="lazy"><br>Validation with test data | |
@@ -3073,7 +3081,7 @@ A star-schema data warehouse of Mexico City water consumption and weather data i
 ### Contributors
 
 <details>
-<summary><b>See the 63 students of the semester by group</b></summary>
+<summary><b>See the 64 students of the semester by group</b></summary>
 
 Every student on a team this semester. Select a photo to open the GitHub profile.
 
@@ -3155,25 +3163,26 @@ Every student on a team this semester. Select a photo to open the GitHub profile
 <td align="center" width="16%"><a href="https://github.com/AngelSL1405"><img src="https://github.com/AngelSL1405.png?size=120" width="64" height="64" alt="AngelSL1405" loading="lazy"><br><sub>AngelSL1405</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/Borshe10"><img src="https://github.com/Borshe10.png?size=120" width="64" height="64" alt="Borshe10" loading="lazy"><br><sub>Borshe10</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/bRYANNDAVID78"><img src="https://github.com/bRYANNDAVID78.png?size=120" width="64" height="64" alt="bRYANNDAVID78" loading="lazy"><br><sub>bRYANNDAVID78</sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/chuchin-rp"><img src="https://github.com/chuchin-rp.png?size=120" width="64" height="64" alt="chuchin-rp" loading="lazy"><br><sub>chuchin-rp</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/carlosmedina12"><img src="https://github.com/carlosmedina12.png?size=120" width="64" height="64" alt="carlosmedina12" loading="lazy"><br><sub>carlosmedina12</sub></a></td>
 </tr>
 <tr>
+<td align="center" width="16%"><a href="https://github.com/chuchin-rp"><img src="https://github.com/chuchin-rp.png?size=120" width="64" height="64" alt="chuchin-rp" loading="lazy"><br><sub>chuchin-rp</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/danniwla"><img src="https://github.com/danniwla.png?size=120" width="64" height="64" alt="danniwla" loading="lazy"><br><sub>danniwla</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/Danonnninoooo"><img src="https://github.com/Danonnninoooo.png?size=120" width="64" height="64" alt="Danonnninoooo" loading="lazy"><br><sub>Danonnninoooo</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/EMMAUELMG15"><img src="https://github.com/EMMAUELMG15.png?size=120" width="64" height="64" alt="EMMAUELMG15" loading="lazy"><br><sub>EMMAUELMG15</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/EugenioArr"><img src="https://github.com/EugenioArr.png?size=120" width="64" height="64" alt="EugenioArr" loading="lazy"><br><sub>EugenioArr</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/Francesbran23"><img src="https://github.com/Francesbran23.png?size=120" width="64" height="64" alt="Francesbran23" loading="lazy"><br><sub>Francesbran23</sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/jennifermataa19-oss"><img src="https://github.com/jennifermataa19-oss.png?size=120" width="64" height="64" alt="jennifermataa19-oss" loading="lazy"><br><sub>jennifermataa19-oss</sub></a></td>
 </tr>
 <tr>
+<td align="center" width="16%"><a href="https://github.com/jennifermataa19-oss"><img src="https://github.com/jennifermataa19-oss.png?size=120" width="64" height="64" alt="jennifermataa19-oss" loading="lazy"><br><sub>jennifermataa19-oss</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/luisvillamo13"><img src="https://github.com/luisvillamo13.png?size=120" width="64" height="64" alt="luisvillamo13" loading="lazy"><br><sub>luisvillamo13</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/Monse-Teran"><img src="https://github.com/Monse-Teran.png?size=120" width="64" height="64" alt="Monse-Teran" loading="lazy"><br><sub>Monse-Teran</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/romerosj26"><img src="https://github.com/romerosj26.png?size=120" width="64" height="64" alt="romerosj26" loading="lazy"><br><sub>romerosj26</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/ruizyeraai-CD"><img src="https://github.com/ruizyeraai-CD.png?size=120" width="64" height="64" alt="ruizyeraai-CD" loading="lazy"><br><sub>ruizyeraai-CD</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/Samuel-Hdzx07"><img src="https://github.com/Samuel-Hdzx07.png?size=120" width="64" height="64" alt="Samuel-Hdzx07" loading="lazy"><br><sub>Samuel-Hdzx07</sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/SebasTMC"><img src="https://github.com/SebasTMC.png?size=120" width="64" height="64" alt="SebasTMC" loading="lazy"><br><sub>SebasTMC</sub></a></td>
 </tr>
 <tr>
+<td align="center" width="16%"><a href="https://github.com/SebasTMC"><img src="https://github.com/SebasTMC.png?size=120" width="64" height="64" alt="SebasTMC" loading="lazy"><br><sub>SebasTMC</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/taylinjimenez69-rgb"><img src="https://github.com/taylinjimenez69-rgb.png?size=120" width="64" height="64" alt="taylinjimenez69-rgb" loading="lazy"><br><sub>taylinjimenez69-rgb</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/Zuzuuuu2729"><img src="https://github.com/Zuzuuuu2729.png?size=120" width="64" height="64" alt="Zuzuuuu2729" loading="lazy"><br><sub>Zuzuuuu2729</sub></a></td>
 </tr>
