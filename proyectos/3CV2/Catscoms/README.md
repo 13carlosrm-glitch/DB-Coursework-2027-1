@@ -7,8 +7,6 @@
 
 ---
 
-
-Aquí iniciamos 
 ## 👥 Integrantes y aportaciones
 
 | Integrante | GitHub | Aportaciones principales |
@@ -37,7 +35,7 @@ Aquí iniciamos
 |---|---|
 | [![Modelo ER (Peter Chen)](./capturas/gestorix/parcial-1/01-er.png)](./capturas/gestorix/parcial-1/01-er.png)<br>*01 · Modelo ER (Peter Chen)* ([editable `.svg`](./modelos/01-er.svg)) | [![Artículo original Azcatl](./capturas/sismos/parcial-1/01-articulo-original.jpg)](./capturas/sismos/parcial-1/01-articulo-original.jpg)<br>*01 · Artículo original (DOI `10.24275/AZC2026E1004`)* |
 | [![Modelo EER (Peter Chen)](./capturas/gestorix/parcial-1/02-eer.png)](./capturas/gestorix/parcial-1/02-eer.png)<br>*02 · Modelo EER con `ISA (d, t)`* ([editable `.svg`](./modelos/02-eer.svg)) | [![Repositorio original](./capturas/sismos/parcial-1/02-repositorio-original.png)](./capturas/sismos/parcial-1/02-repositorio-original.png)<br>*02 · Repositorio original (`gabrielhuav`, commit `8569667`)* |
-| [![Modelo Relacional (26 tablas)](./capturas/gestorix/parcial-1/03-relacional.png)](./capturas/gestorix/parcial-1/03-relacional.png)<br>*03 · Modelo Relacional (26 tablas)* ([editable `.svg`](./modelos/03-relacional.svg)) | [![Proyecto descargado](./capturas/sismos/parcial-1/03-proyecto-descargado.png)](./capturas/sismos/parcial-1/03-proyecto-descargado.png)<br>*03 · Proyecto descargado en local* |
+| [![Modelo Relacional (28 tablas)](./capturas/gestorix/parcial-1/03-relacional.png)](./capturas/gestorix/parcial-1/03-relacional.png)<br>*03 · Modelo Relacional (28 tablas con `ISA (d, t)`)* ([editable `.svg`](./modelos/03-relacional.svg)) | [![Proyecto descargado](./capturas/sismos/parcial-1/03-proyecto-descargado.png)](./capturas/sismos/parcial-1/03-proyecto-descargado.png)<br>*03 · Proyecto descargado en local* |
 | [![Landing pública](./capturas/gestorix/parcial-1/04-landing-publica.png)](./capturas/gestorix/parcial-1/04-landing-publica.png)<br>*04 · Landing page en URL pública* | [![Docker corriendo](./capturas/sismos/parcial-1/04-docker-corriendo.png)](./capturas/sismos/parcial-1/04-docker-corriendo.png)<br>*04 · Contenedores Docker en ejecución* |
 | — | [![Vista datos y esquema](./capturas/sismos/parcial-1/05-vista-datos-esquema.jpg)](./capturas/sismos/parcial-1/05-vista-datos-esquema.jpg)<br>*05 · Vista de datos y esquema correspondiente al artículo* |
 
@@ -97,5 +95,3 @@ Aquí iniciamos
 | Demo publicado de Sismos | <https://ayddoous10.github.io/Seismic_Data_Geosciences/> |
 | Fork con mejoras de Sismos (Parcial 3) | <https://github.com/pablo140706/Seismic_Data_Geosciences/commit/91429f2> |
 | Pull Request del portafolio (3.er parcial) | <https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/8> |
- 
- 
