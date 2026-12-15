@@ -45,13 +45,10 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| [![Entry screen of the public application](evidencias/landingPage.png)](evidencias/landingPage.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript (R3) |
-| [![Test record submitted through the public application](evidencias/registro_prueba.png)](evidencias/registro_prueba.png)<br>Test record submitted through the public application | [![Repository cloned by giovaniscoo](evidencias/2Parcial/SegundoParcial2.png)](evidencias/2Parcial/SegundoParcial2.png)<br>Clone on `@giovaniscoo`'s PC |
-| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Repository cloned by Yair](principal/docs/img/parcial-2/clon-yair.png)](principal/docs/img/parcial-2/clon-yair.png)<br>Clone on Yair Tereso's PC |
-| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Repository cloned by Emiliano](principal/docs/img/parcial-2/clon-emiliano.png)](principal/docs/img/parcial-2/clon-emiliano.png)<br>Clone on Emiliano Moctezuma's PC |
-| — | [![Relational algebra query with its result](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result |
-| — | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Dimensional normalization analysis |
-
+| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | ![Screenshot not submitted](https://img.shields.io/badge/Screenshot%20not%20submitted-6c757d?style=for-the-badge)<br>Updated manuscript (R3) |
+| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Local repository clone](evidencias/2Parcial/SegundoParcial2.png)](evidencias/2Parcial/SegundoParcial2.png)<br>Local repository clone |
+| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](evidencias/2Parcial/SegundoParcial3.png)](evidencias/2Parcial/SegundoParcial3.png)<br>Relational algebra query and result |
+| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](evidencias/2Parcial/SegundoParcial4.png)](evidencias/2Parcial/SegundoParcial4.png)<br>Dimensional normalization analysis |
 ## Partial 3
 
 Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
