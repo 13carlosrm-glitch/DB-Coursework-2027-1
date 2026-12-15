@@ -74,11 +74,11 @@ A pharmacy management application with a FastAPI backend and PostgreSQL database
 
 | Original project · five distinct application captures | Assigned project · implemented improvements |
 | --- | --- |
-| [![Product catalog](propio/img/parcial3/app-mejoras-productos.png)](propio/img/parcial3/app-mejoras-productos.png)<br>Product catalog | [![Neighborhood history](principal/docs/img/parcial-3/imagen-prueba1-despues.png)](principal/docs/img/parcial-3/imagen-prueba1-despues.png)<br>Neighborhood consumption history |
-| [![Batches](propio/img/parcial3/app-mejoras-lotes.png)](propio/img/parcial3/app-mejoras-lotes.png)<br>Batches and expiration dates | [![Season filters](principal/docs/img/parcial-3/imagen-prueba2-despues.png)](principal/docs/img/parcial-3/imagen-prueba2-despues.png)<br>Season and climatic-period filters |
-| [![Home panel](propio/img/parcial3/panel-inicio.png)](propio/img/parcial3/panel-inicio.png)<br>Final home panel | [![Borough comparison](principal/docs/img/parcial-3/imagen-prueba3-despues.png)](principal/docs/img/parcial-3/imagen-prueba3-despues.png)<br>Borough consumption comparison |
-| [![Purchase form](propio/img/parcial3/compras-formulario.png)](propio/img/parcial3/compras-formulario.png)<br>Purchase registration form | |
-| [![Sales panel](propio/img/parcial3/panel-ventas.png)](propio/img/parcial3/panel-ventas.png)<br>Sales panel | |
+| [![Product catalog](propio/docs/img/parcial-3/app-mejoras-productos.png)](propio/docs/img/parcial-3/app-mejoras-productos.png)<br>Product catalog | [![Neighborhood history](principal/docs/img/parcial-3/imagen-prueba1-despues.png)](principal/docs/img/parcial-3/imagen-prueba1-despues.png)<br>Neighborhood consumption history |
+| [![Batches](propio/docs/img/parcial-3/app-mejoras-lotes.png)](propio/docs/img/parcial-3/app-mejoras-lotes.png)<br>Batches and expiration dates | [![Season filters](principal/docs/img/parcial-3/imagen-prueba2-despues.png)](principal/docs/img/parcial-3/imagen-prueba2-despues.png)<br>Season and climatic-period filters |
+| [![Home panel](propio/docs/img/parcial-3/panel-inicio.png)](propio/docs/img/parcial-3/panel-inicio.png)<br>Final home panel | [![Borough comparison](principal/docs/img/parcial-3/imagen-prueba3-despues.png)](principal/docs/img/parcial-3/imagen-prueba3-despues.png)<br>Borough consumption comparison |
+| [![Purchase form](propio/docs/img/parcial-3/compras-formulario.png)](propio/docs/img/parcial-3/compras-formulario.png)<br>Purchase registration form | |
+| [![Sales panel](propio/docs/img/parcial-3/panel-ventas.png)](propio/docs/img/parcial-3/panel-ventas.png)<br>Sales panel | |
 
 Supplementary technical evidence: API validation, indexes and view, and query plan. See the [complete project README](propio/README.md).
 
