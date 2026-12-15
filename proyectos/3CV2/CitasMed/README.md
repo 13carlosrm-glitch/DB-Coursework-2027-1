@@ -1,5 +1,5 @@
 # Database projects · CitasMed (Equipo 3CV2)
-
+ae
 Semester 2027-1 · 3CV2 · IPN · ESCOM
 
 <p align="center">
@@ -96,7 +96,7 @@ Implemented two improvements on top of the updated R3 observatory: (1) normalize
 
 [![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://www.youtube.com/watch?v=Z_7UMVTjtz4)
 
-[Watch the assigned project demo on YouTube](https://www.youtube.com/watch?v=Z_7UMVTjtz4)
+[Watch the assigned project demo on YouTube](https://www.youtube.com/watch?v=Z_7UMVTjtz4) 
 
 ### Gallery · Partial 3
 
