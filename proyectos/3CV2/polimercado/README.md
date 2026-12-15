@@ -90,9 +90,11 @@ The assigned project implements a containerized PostgreSQL Data Warehouse based 
 
 #### Demo video
 
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/H-3kx6mvEEE)
+[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://www.youtube.com/watch?v=HOmBKGRZy5k)
 
-[Watch the assigned project demo on YouTube](<ASSIGNED_YOUTUBE_URL>)
+[Watch the assigned project demo on YouTube](https://youtu.be/H-3kx6mvEEE)
+
+[Extra video of church project](https://www.youtube.com/watch?v=C0PRyQ31Mus)
 
 ### Gallery · Partial 3
 
