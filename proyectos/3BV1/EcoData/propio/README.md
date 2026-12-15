@@ -8,16 +8,18 @@ Environmental impact of everyday products · PostgreSQL 18 · Node.js (Express) 
 
 **Problem.** Information about the environmental impact of everyday products (water, energy, CO₂, waste, recyclability) is scattered and rarely cites its source. **Users:** consumers and students who compare products, and capturists who register verified measurements. **Scope:** catalog of products, materials, categories and countries; impact measurements always linked to a verifiable source; web registration with administrator approval.
 
-- ER diagram: [`modelo/diagrama-er.png`](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/modelo/diagrama-er.png)
+- EER diagram (final, generated from the executed schema): [PNG](docs/img/parcial-1/02-eer.png) · editable [`docs/eer.dot`](docs/eer.dot) / [`docs/eer.svg`](docs/eer.svg)
+- Final relational model, generated from the executed DDL (migrations 001–024): [PNG](docs/relacional-final.png) · editable [`docs/relacional-final.dot`](docs/relacional-final.dot) / [`docs/relacional-final.svg`](docs/relacional-final.svg)
+- ER diagram (Practice 1): [`modelo/diagrama-er.png`](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/modelo/diagrama-er.png)
 - EER inventory (generalization *producto* → *reutilizable* / *desechable*): [`proyecto-propio/inventario-eer.md`](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/proyecto-propio/inventario-eer.md)
 - Relational model and EER-to-relational mapping: [`proyecto-propio/modelo-relacional.md`](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/proyecto-propio/modelo-relacional.md), [`proyecto-propio/transformacion.md`](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/proyecto-propio/transformacion.md)
 - DDL actually executed: [`practica9-12/migraciones/001-esquema-ecodata.sql`](https://github.com/lisie02/Practica-1-Modelo-entidad-relaci-n-/blob/503ca2ce86f16077bd51dd8e61615b5c1848ac1a/practica9-12/migraciones/001-esquema-ecodata.sql) (plus migrations 002–024)
 - **Generalization:** the supertype `producto` keeps the common attributes; each subtype is a table whose primary key is also a foreign key to `producto` (`ON DELETE CASCADE`). The hierarchy is **partial** (a product may have no subtype) and **disjoint**: the triggers `trg_disyuncion_reutilizable` and `trg_disyuncion_desechable` (migration 001) reject a product registered in both subtypes.
 - Landing page: <https://lisie02.github.io/Practica-1-Modelo-entidad-relaci-n-/index.html>
 
-| ER | Relational model |
-| --- | --- |
-| ![ER](docs/img/parcial-1/01-er.png) | ![Relational](docs/img/parcial-1/03-relacional.png) |
+| ER | EER | Relational model | Public landing page |
+| --- | --- | --- | --- |
+| ![ER](docs/img/parcial-1/01-er.png)<br>ER diagram | ![EER](docs/img/parcial-1/02-eer.png)<br>EER: partial, disjoint specialization of *producto* | ![Relational](docs/img/parcial-1/03-relacional.png)<br>Relational model | ![Landing](docs/img/parcial-1/04-landing-publica.png)<br>Landing page at its public URL |
 
 ## Partial 2
 
@@ -27,19 +29,19 @@ Environmental impact of everyday products · PostgreSQL 18 · Node.js (Express) 
 
 ### Architecture
 
-```
-Browser ──HTTPS──▶ Render web service (Node.js + Express, server.js) ──TLS / pg──▶ PostgreSQL
-   ▲                         │
-   └── GitHub Pages (landing page, static HTML)
-```
+![Deployment architecture](docs/arquitectura.png)
 
-Internet traffic enters through the Render web service at `ecodata-web.onrender.com` (Render terminates HTTPS and forwards to the Express app, `trust proxy` enabled). The database connection string is a Render environment variable. The landing page is served by GitHub Pages.
+Editable: [`docs/arquitectura.dot`](docs/arquitectura.dot) · [`docs/arquitectura.svg`](docs/arquitectura.svg)
+
+Internet traffic enters through Render's HTTPS proxy at `ecodata-web.onrender.com` (TLS certificate and `*.onrender.com` DNS managed by Render), which forwards to the Express service (`trust proxy` enabled). The service connects to PostgreSQL with `node-postgres` over SSL; the connection string is a Render environment variable and never appears in the repository. The landing page is a static site on GitHub Pages. Docker Compose and GitHub Actions run the same migrations and tests with `postgres:18`.
 
 | Entry screen | Registration | Backend ↔ DBMS | Verification |
 | --- | --- | --- | --- |
 | ![](docs/img/parcial-2/01-app-entrada.png) | ![](docs/img/parcial-2/02-app-registro.png) | ![](docs/img/parcial-2/03-backend-sgbd.png) | ![](docs/img/parcial-2/04-select-registro.png) |
 
 ## Partial 3
+
+**Final models.** The EER and the relational model above are the final versions; the relational diagram is generated from the catalog of the database built by the executed DDL, so it matches it table by table (practice-only normalization tables of Practice 5 are omitted).
 
 **How to reproduce the delivered version** (only Docker is needed):
 

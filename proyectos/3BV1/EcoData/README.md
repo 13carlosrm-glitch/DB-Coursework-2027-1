@@ -30,13 +30,15 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 | Original project | Assigned project |
 | --- | --- |
 | [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram of EcoData | [![Schema of the assigned warehouse](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Extended model of the public works schema |
-| [![Relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Relational model of EcoData | [![Warehouse verification](principal/docs/img/parcial-1/05-verificacion-almacen.png)](principal/docs/img/parcial-1/05-verificacion-almacen.png)<br>Data of the public works database loaded and verified |
+| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram of EcoData | [![Original article](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Original article with title, authors and source |
+| [![Relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Relational model of EcoData | [![Repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Original repository at revision 59a0f9d |
+| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Landing page at its public URL | [![Downloaded folder](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Downloaded folder of the warehouse on the local computer |
 
 ## Partial 2
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · EcoData](propio/README.md#partial-2) | Public web application at <https://ecodata-web.onrender.com>, backend connection to PostgreSQL, a test record, and the [deployment architecture](propio/README.md#architecture) |
+| [Original project · EcoData](propio/README.md#partial-2) | Public web application at <https://ecodata-web.onrender.com>, backend connection to PostgreSQL, a test record, and the [deployment architecture](propio/docs/arquitectura.png) |
 | [Assigned project · Municipal Public Works DWH](principal/README.md#partial-2) | Reproducible build of the warehouse, three analytic queries, relational model, and proposed improvements |
 
 ### Gallery · Partial 2
@@ -44,9 +46,11 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 | Original project | Assigned project |
 | --- | --- |
 | [![Entry screen](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Relational model](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model of the assigned project |
-| [![User registration](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Registration form of the public application | |
-| [![Backend connection](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS | |
-| [![Verification in PostgreSQL](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>Verification query in PostgreSQL | |
+| [![User registration](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Registration form of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript (IJCOPI) |
+| [![Backend connection](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Connection to the ecodata database in PostgreSQL | [![Clone](principal/docs/img/parcial-2/clon-lisie02.png)](principal/docs/img/parcial-2/clon-lisie02.png)<br>Clone on lisie02's PC |
+| [![Verification in PostgreSQL](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>Verification query in PostgreSQL | [![Q1](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Q1 selection in RelaX |
+| [![Architecture](propio/docs/arquitectura.png)](propio/docs/arquitectura.png)<br>Deployment architecture | [![Q2](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png)<br>Q2 projection in RelaX |
+| | [![Q3](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png)<br>Q3 join in RelaX |
 
 ## Partial 3
 
@@ -64,7 +68,7 @@ EcoData stores and compares the environmental impact of everyday products (mater
 
 ### Assigned project · Municipal Public Works DWH
 
-The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded generator) and three analytic queries are compared with the article. Details and improvements in the [project page](principal/README.md#partial-3).
+The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded generator) and three analytic queries are compared with the article. Improvement #6 (evidence integrity with SHA-256 hash, missing/altered/orphan file detection) is implemented in the fork with a before/after test. Details in the [project page](principal/README.md#partial-3).
 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
@@ -74,7 +78,7 @@ The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded 
 
 ### Demo video
 
-Pending: the YouTube demo will be linked here with timestamps for both projects.
+[Watch the demo on YouTube](https://www.youtube.com/watch?v=wzmUbR3i9M8) · walkthrough of the EcoData application and one-command build, the assigned warehouse rebuild, and improvement #6
 
 ### Gallery · Partial 3
 
@@ -85,3 +89,4 @@ Pending: the YouTube demo will be linked here with timestamps for both projects.
 | [![PET filter](propio/docs/img/parcial-3/04-filtros.png)](propio/docs/img/parcial-3/04-filtros.png)<br>Filter by material (PET) |
 | [![Product comparison](propio/docs/img/parcial-3/05-comparacion.png)](propio/docs/img/parcial-3/05-comparacion.png)<br>Product comparison |
 | [![CI passing](propio/docs/img/parcial-3/06-ci.png)](propio/docs/img/parcial-3/06-ci.png)<br>CI rebuilding the database from migrations and passing all tests |
+| [![One command](propio/docs/img/parcial-3/07-comando-unico.png)](propio/docs/img/parcial-3/07-comando-unico.png)<br>The single command rebuilds the database and finishes without errors |
