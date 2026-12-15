@@ -75,7 +75,7 @@ Versión final de **Boutique Style** publicada mediante túnel público (`https:
 
 [Watch the original project demo on YouTube](https://youtu.be/dvEIrd6KniU)
 
-### Assigned project · PROJECT_NAME
+### Assigned project · Boutique Style
 
 <!-- Explain what the assigned project does and which improvements the team implemented. -->
 
