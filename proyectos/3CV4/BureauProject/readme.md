@@ -1,6 +1,6 @@
 # Database projects · Bureau-Manager
 
-Semester 2027-1 · 3CV4 · IPN · ESCOM
+Semester 2027-1 · 3CV4 · IPN · ESCOM . TEAM
 
 <p align="center">
   <a href="#partial-1"><img src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge" alt="See Partial 1" loading="lazy"></a>
