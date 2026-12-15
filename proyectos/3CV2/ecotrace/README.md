@@ -26,10 +26,11 @@ Semester 2027-1 · Group 3CV2 · Computer Systems Engineering · IPN · ESCOM
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram | [[Artículo original](principal/img/par1/artc_orig.png)]<br>Artículo original: título, autores y fuente de publicación (ICOKG 2026, Springer, en prensa). |
-| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram | Pending upload |
-| [![Complete relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Complete relational model | Pending upload |
-| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Initial simulated landing page | Pending upload |
+| [![ER diagram](propio/docs/img/parcial-1/01-er.png)](propio/docs/img/parcial-1/01-er.png)<br>ER diagram | [![Original article: title, authors and publication source (ICOKG 2026, Springer, in press)](principal/img/par1/artc_orig.png)](principal/img/par1/artc_orig.png)<br>Original article: title, authors and publication source (ICOKG 2026, Springer, in press) |
+| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram | [![Original repository and its review: versions v0 (base) and v3 (updated)](principal/img/par1/rep_original.png)](principal/img/par1/rep_original.png)<br>Original repository and its review: versions v0 (base) and v3 (updated) |
+| [![Complete relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Complete relational model | [![Downloaded project: folder cloned on the computer (pwd and ls)](principal/img/par1/proy_desc.jpeg)](principal/img/par1/proy_desc.jpeg)<br>Downloaded project: folder cloned on the computer |
+| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Initial simulated landing page | [![Data in PostgreSQL: warehouse tables and COUNT(*) of fact_consumo_agua = 70,886](principal/img/par1/DatosPostSQL.png)](principal/img/par1/DatosPostSQL.png)<br>Data in PostgreSQL: warehouse tables and COUNT(*) of fact_consumo_agua = 70,886, same as the article|
+
 
 ## Partial 2
 
@@ -42,10 +43,10 @@ Semester 2027-1 · Group 3CV2 · Computer Systems Engineering · IPN · ESCOM
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| [![Entry screen of the application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Application entry screen | Pending upload |
-| [![Backend and PostgreSQL + Docker](propio/docs/img/parcial-2/02-backend-docker.png)](propio/docs/img/parcial-2/02-backend-docker.png)<br>Backend connection and PostgreSQL + Docker | Pending upload |
-| [![Normalization 1FN to FNBC](propio/docs/img/parcial-2/03-normalizacion.png)](propio/docs/img/parcial-2/03-normalizacion.png)<br>Normalization analysis (1FN to FNBC) | Pending upload |
-| [![Relational algebra vs SQL in RelaX](propio/docs/img/parcial-2/04-relax-sql.png)](propio/docs/img/parcial-2/04-relax-sql.png)<br>Relational algebra in RelaX vs. SQL | Pending upload |
+| [![Entry screen of the application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Application entry screen | [![Updated manuscript v3: first page with title and authors](principal/img/par2/art_act.png)](principal/img/par2/art_act.png)<br>Updated manuscript v3: first page with title and authors |
+| [![Backend and PostgreSQL + Docker](propio/docs/img/parcial-2/02-backend-docker.png)](propio/docs/img/parcial-2/02-backend-docker.png)<br>Backend connection and PostgreSQL + Docker |  [![Cloned repository](principal/img/par2/rep_clonado.png)](principal/img/par2/rep_clonado.png)<br>Cloned repository |
+| [![Normalization 1FN to FNBC](propio/docs/img/parcial-2/03-normalizacion.png)](propio/docs/img/parcial-2/03-normalizacion.png)<br>Normalization analysis (1FN to FNBC) | [![Normalization checks run in pgAdmin 4 with their results](principal/img/par2/norm.png)](principal/img/par2/norm.png)<br>Normalization checks run in pgAdmin 4 with their results |
+| [![Relational algebra vs SQL in RelaX](propio/docs/img/parcial-2/04-relax-sql.png)](propio/docs/img/parcial-2/04-relax-sql.png)<br>Relational algebra in RelaX vs. SQL | |
 
 ## Partial 3
 
@@ -78,8 +79,8 @@ Data Warehouse de Consumo de Agua de la CDMX. Documentation and evidence for the
 
 | Original project · 5 distinct captures | Assigned project · implemented improvements |
 | --- | --- |
-| [![Public application on GitHub Pages](propio/docs/img/parcial-3/01-inicio-publico.png)](propio/docs/img/parcial-3/01-inicio-publico.png)<br>Public entry screen on GitHub Pages | Pending upload |
-| [![Live registration in the UI](propio/docs/img/parcial-3/02-registro-ui.png)](propio/docs/img/parcial-3/02-registro-ui.png)<br>Live reception registration in the UI | Pending upload |
-| [![Updated receptions table](propio/docs/img/parcial-3/03-tabla-actualizada.png)](propio/docs/img/parcial-3/03-tabla-actualizada.png)<br>Updated receptions table with generated folio | Pending upload |
-| [![Render backend service live](propio/docs/img/parcial-3/04-render-live.png)](propio/docs/img/parcial-3/04-render-live.png)<br>Render backend service in Live state | |
+| [![Public application on GitHub Pages](propio/docs/img/parcial-3/01-inicio-publico.png)](propio/docs/img/parcial-3/01-inicio-publico.png)<br>Public entry screen on GitHub Pages | [![Improvement 1 · Data cube: cube grand total equals the fact table total](principal/img/par3/1mejora.png)](principal/img/par3/1mejora.png)<br>Improvement · cube grand total equals the fact table total |
+| [![Live registration in the UI](propio/docs/img/parcial-3/02-registro-ui.png)](propio/docs/img/parcial-3/02-registro-ui.png)<br>Live reception registration in the UI | [![Improvement 1 · Roll-up by borough (Cuauhtémoc first)](principal/img/par3/2mejora_rollup_Alcaldia.png)](principal/img/par3/2mejora_rollup_Alcaldia.png)<br>Improvement · Roll-up by borough (Cuauhtémoc first) |
+| [![Updated receptions table](propio/docs/img/parcial-3/03-tabla-actualizada.png)](propio/docs/img/parcial-3/03-tabla-actualizada.png)<br>Updated receptions table with generated folio |  [![Improvement 2 · Neighborhood classification (29 with no volume)](principal/img/par3/3mejclasificacion_colonias.png)](principal/img/par3/3mejclasificacion_colonias.png)<br>Improvement  · Neighborhood classification (29 with no volume) |
+| [![Render backend service live](propio/docs/img/parcial-3/04-render-live.png)](propio/docs/img/parcial-3/04-render-live.png)<br>Render backend service in Live state | [![Improvement 2 · Distribution of the 29 neighborhoods by borough](principal/img/par3/4reparto_col_Alc.png)](principal/img/par3/4reparto_col_Alc.png)<br>Improvement · Distribution of the 29 neighborhoods by borough |
 | [![SELECT in Neon confirming persisted data](propio/docs/img/parcial-3/05-neon-select.png)](propio/docs/img/parcial-3/05-neon-select.png)<br>SELECT in Neon confirming persisted record | |
