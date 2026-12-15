@@ -6,7 +6,7 @@
 2. **Proyecto asignado:** [Almacén de Sismos (`Seismic_Data_Geosciences`)](./sismos.md)
 
 ---
-
+Hola mundo
 ## 👥 Integrantes y aportaciones
 
 | Integrante | GitHub | Aportaciones principales |
