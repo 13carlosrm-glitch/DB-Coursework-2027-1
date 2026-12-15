@@ -15,7 +15,7 @@ Semester 2027-1 · GROUP · IPN · ESCOM
 | Eugenio Arredondo Ari Sebastian | [@Ari_Sebastian](https://github.com/EugenioArr) | Database design, SQL scripts, and application development |
 | Alvarez Hernandez Miguel Angel | [@Borshe10](https://github.com/Borshe10) | Database design, frontend development, and documentation |
 
-[Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
+[Team pull request](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/68). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
 ## Partial 1
 
