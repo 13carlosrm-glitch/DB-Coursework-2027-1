@@ -27,12 +27,13 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 ### Gallery · Partial 1
 
+
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| [![ER diagram](proyectos/3CV2/polimercado/evidencias/ModeloER.png)](proyectos/3CV2/polimercado/evidencias/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](proyectos/3CV2/polimercado/evidencias/ModeloER.png)](proyectos/3CV2/polimercado/evidencias/ModeloER.png)<br>Original article with title, authors, and DOI or source |
-| [![EER diagram](propio/docs/img/parcial-1/02-eer.png)](propio/docs/img/parcial-1/02-eer.png)<br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.png)](principal/docs/img/parcial-1/02-repositorio-revision.png)<br>Original repository and downloaded revision |
-| [![Complete relational model](propio/docs/img/parcial-1/03-relacional.png)](propio/docs/img/parcial-1/03-relacional.png)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.png)](principal/docs/img/parcial-1/03-carpeta-descargada.png)<br>Downloaded folder |
-| [![Public landing page](propio/docs/img/parcial-1/04-landing-publica.png)](propio/docs/img/parcial-1/04-landing-publica.png)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)](principal/docs/img/parcial-1/04-fuente-datos-esquema.png)<br>Source, data, or schema in the repository or article |
+| [![ER diagram](evidencias/ModeloER.png)](evidencias/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](evidencias/autor.png)](evidencias/autor.png)<br>Original article with title, authors, and DOI or source |
+| [![EER diagram](evidencias/ModeloEER.jpg)](evidencias/ModeloEER.jpg)<br>EER diagram | [![Original repository and revision](evidencias/entrada.png)](evidencias/entrada.png)<br>Original repository and downloaded revision |
+| [![Complete relational model](evidencias/ModeloRelacionalCompleto.png)](evidencias/ModeloRelacionalCompleto.png)<br>Complete relational model | [![Downloaded local project folder](evidencias/poblacion.png)](evidencias/poblacion.png)<br>Downloaded folder |
+| [![Public landing page](evidencias/landing.png)](evidencias/landing.png)<br>Public landing page | [![Source, data, or schema](evidencias/sismos.png)](evidencias/sismos.png)<br>Source, data, or schema in the repository or article |
 
 ## Partial 2
 
