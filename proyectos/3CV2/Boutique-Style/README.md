@@ -45,10 +45,19 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | ![Updated manuscript](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Updated manuscript |
-| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](principal/docs/img/parcial-2/clon-ValeAlonso-star.png)](principal/docs/img/parcial-2/clon-ValeAlonso-star.png)<br>Clone on GITHUB_USER's PC |
-| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result |
-| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
+| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
+| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by ValeAlonso-star](principal/docs/img/parcial-2/clon-ValeAlonso-star.png)](principal/docs/img/parcial-2/clon-ValeAlonso-star.png)<br>Clone on ValeAlonso-star's PC |
+| [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Repository cloned by Irvin](principal/docs/img/parcial-2/clon-GITHUB_USER.png)](principal/docs/img/parcial-2/clon-GITHUB_USER.png)<br>Clone on Irvin's PC |
+| [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Relational algebra query 1](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query 1 and result |
+| | [![Relational algebra query 2](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png)<br>Relational algebra query 2 and result |
+| | [![Relational algebra query 3](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png)<br>Relational algebra query 3 and result |
+| | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
+
+
+### Dos detalles importantes antes de dar **Commit changes**
+
+1. **Asegúrate de haber subido los archivos a GitHub:** Ahorita estás editando directo sobre `gabrielhuav/DB-Coursework-2027-1` (el aviso azul arriba dice que GitHub creará una rama nueva en tu fork `ValeAlonso-star/DB-Coursework-2027-1`). Verifica que en esa misma rama dentro de `proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/` estén subidas **`01-articulo-actualizado.png`** y **`clon-GITHUB_USER.png`** (que vimos en tu carpeta local, pero si no se suben al repo se verán rotas)[cite: 22, 23].
+2. **Abre el Pull Request:** Cuando hagas **Commit changes...**, GitHub te llevará a crear el PR hacia `gabrielhuav:main`; envíalo para que el profesor lo fusione[cite: 23].
 
 <!-- Add one clone capture per member and the captures for all relational algebra queries and their results. -->
 
