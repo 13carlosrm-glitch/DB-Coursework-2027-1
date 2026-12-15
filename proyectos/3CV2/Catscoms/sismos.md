@@ -3,8 +3,6 @@
 **Repositorio del equipo (`Catscoms`):** <https://github.com/pablo140706/Catscoms>  
 **Fork / Demo publicado del equipo:** <https://ayddoous10.github.io/Seismic_Data_Geosciences/> (mejoras de Parcial 3 en <https://github.com/pablo140706/Seismic_Data_Geosciences>)
 
-> **Nota para completar antes del PR:** Los archivos del proyecto asignado Sismos viven en el repositorio del equipo [`pablo140706/Catscoms`](https://github.com/pablo140706/Catscoms) y [`Ayddoous10/Seismic_Data_Geosciences`](https://github.com/Ayddoous10/Seismic_Data_Geosciences). Reemplaza los marcadores `<...>` con los enlaces exactos a los commits, PDFs/manuscritos y capturas que ya generaron Emiliano, David y tú.
-
 ---
 
 ## Primer parcial · Repositorio y lectura de partida
