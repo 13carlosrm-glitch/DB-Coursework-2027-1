@@ -67,7 +67,7 @@ The team designed the database structure, developed the relational model, implem
 
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/EugenioArr/EA_Ari_Sebastian_proyecto_BD/tree/entrega/proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/LaMesa_Supabase"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&logo=github"></a>
   <a href="https://chimerical-unicorn-dbf174.netlify.app"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
   <a href="https://youtu.be/4_AqvtXyFQg"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
@@ -97,7 +97,7 @@ The team documented the original project, analyzed its relational structure, dev
   <a href="ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
 
-[Team contributions](ASSIGNED_CONTRIBUTIONS_URL)
+[Team contributions](https://github.com/Borshe10/Proyecto-la-mesa/tree/main/P9-12)
 
 #### Demo video
 
