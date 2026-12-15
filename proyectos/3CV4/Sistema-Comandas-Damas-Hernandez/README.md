@@ -55,7 +55,7 @@ Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
 
 ## Partial 3
 
-Each complete project gets its own YouTube demo of up to 15 minutes: [original project demo](https://youtu.be/Tbbw1C0w1AY). The assigned project's video is *coming soon*.
+One [YouTube video](https://youtu.be/esat5GoIlaw) covers both projects: the [assigned project demo starts at 13:00](https://youtu.be/esat5GoIlaw?t=780) and the [original project demo at 17:30](https://youtu.be/esat5GoIlaw?t=1050).
 
 ### Original project · Sistema de Comandas Profesional
 
@@ -66,7 +66,7 @@ The finished system covers a whole night at an event hall: waiters take orders p
   <a href="https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca14d8380a4c86a4452a5096daa922a9ab85"><img alt="Database source at the submitted revision" src="https://img.shields.io/badge/Database%20source-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://github.com/Actronix09/Sistema-de-Comandas/tree/98ea7b471b092b65741006a5ac61916f399ea08e"><img alt="Application source at the submitted revision" src="https://img.shields.io/badge/App%20source-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://actronix09.github.io/Sistema-de-Comandas/"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
-  <a href="https://youtu.be/Tbbw1C0w1AY"><img alt="Watch the demo on YouTube" src="https://img.shields.io/badge/Demo%20video-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="https://youtu.be/esat5GoIlaw?t=1050"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/Demo%20video-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](propio/README.md#contributions-and-credits) · [GitHub Pages](https://actronix09.github.io/BD-Sistema-de-Comandas/)
@@ -79,6 +79,7 @@ We kept the original model of each of the three warehouses and added a fact from
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/Actronix09/fuentes-alternas/tree/55ba6ae"><img alt="Assigned project at the submitted revision" src="https://img.shields.io/badge/Repository-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://actronix09.github.io/fuentes-alternas/"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
+  <a href="https://youtu.be/esat5GoIlaw?t=780"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/Demo%20video-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](principal/README.md#contributions-and-credits)
