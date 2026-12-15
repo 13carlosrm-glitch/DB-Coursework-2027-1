@@ -31,7 +31,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | --- | --- |
 | [![ER diagram](propio/docs/img/parcial-1/diagrama-er.png)](propio/docs/img/parcial-1/diagrama-er.png)<br>ER diagram | [![Title and authors of the original article](principal/docs/img/parcial-1/01-articulo-original.png)](principal/docs/img/parcial-1/01-articulo-original.png)<br>Original article with title, authors, and DOI or source |
 | [![EER diagram](propio/docs/img/parcial-1/diagrama-eer.png)](propio/docs/img/parcial-1/diagrama-eer.png)<br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.jpeg)](principal/docs/img/parcial-1/02-repositorio-revision.jpeg)<br>Original repository and downloaded revision |
-| [![Complete relational model](propio/docs/img/parcial-1/modelo-relacional.png)](propio/docs/img/parcial-1/modelo-relacional.png)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.jpeg)](principal/docs/img/parcial-1/03-carpeta-descargada.jpeg)<br>Downloaded folder |
+| [![Complete relational model](propio/docs/img/parcial-1/modelo-relacional-d.png)](propio/docs/img/parcial-1/modelo-relacional-d.png)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.jpeg)](principal/docs/img/parcial-1/03-carpeta-descargada.jpeg)<br>Downloaded folder |
 | [![Public landing page](propio/docs/img/parcial-1/landing-page.png)](propio/docs/img/parcial-1/landing-page.png)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-1/04-fuente-datos-esquema.jpeg)](principal/docs/img/parcial-1/04-fuente-datos-esquema.jpeg)<br>Source, data, or schema in the repository or article |
 
 ## Partial 2
@@ -52,12 +52,6 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | | [![Relational algebra query 2](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png)<br>Relational algebra query 2 and result |
 | | [![Relational algebra query 3](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png)<br>Relational algebra query 3 and result |
 | | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
-
-
-### Dos detalles importantes antes de dar **Commit changes**
-
-1. **Asegúrate de haber subido los archivos a GitHub:** Ahorita estás editando directo sobre `gabrielhuav/DB-Coursework-2027-1` (el aviso azul arriba dice que GitHub creará una rama nueva en tu fork `ValeAlonso-star/DB-Coursework-2027-1`). Verifica que en esa misma rama dentro de `proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/` estén subidas **`01-articulo-actualizado.png`** y **`clon-GITHUB_USER.png`** (que vimos en tu carpeta local, pero si no se suben al repo se verán rotas)[cite: 22, 23].
-2. **Abre el Pull Request:** Cuando hagas **Commit changes...**, GitHub te llevará a crear el PR hacia `gabrielhuav:main`; envíalo para que el profesor lo fusione[cite: 23].
 
 <!-- Add one clone capture per member and the captures for all relational algebra queries and their results. -->
 
@@ -97,18 +91,13 @@ Versión final de **Boutique Style** publicada mediante túnel público (`https:
 
 [Team contributions](ASSIGNED_CONTRIBUTIONS_URL)
 
-#### Demo video
-
-[![Assigned project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/dvEIrd6KniU)
-
-[Watch the assigned project demo on YouTube](https://youtu.be/dvEIrd6KniU)
 
 ### Gallery · Partial 3
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01-despues.png)](principal/docs/img/parcial-3/mejora-01-despues.png)<br>Implemented improvement · [Before-and-after verification](principal/docs/img/parcial-3/mejora-01-despues.png) |
-| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | |
+| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01-antes.png)](principal/docs/img/parcial-3/mejora-01-antes.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
+| [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | [![After improvement](principal/docs/img/parcial-3/mejora-01-despues.png)](principal/docs/img/parcial-3/mejora-01-despues.png)<br>After improvement |
 | [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
 | [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | |
 | [![Validation in the final application](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
