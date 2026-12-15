@@ -72,7 +72,6 @@ The team designed the database structure, developed the relational model, implem
   <a href="https://youtu.be/4_AqvtXyFQg"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
 
-[Original page](https://chimerical-unicorn-dbf174.netlify.app/)
 
 #### Demo video
 
@@ -92,8 +91,7 @@ The team documented the original project, analyzed its relational structure, dev
 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ASSIGNED_SOURCE_TREE_URL"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&logo=github"></a>
-  <a href="ASSIGNED_PAGES_URL"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
+  <a href="https://github.com/gabrielhuav/Seismic-Data-Visualization-System"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&logo=github"></a>
   <a href="https://youtu.be/dpOcX7hT5RU"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
 
@@ -101,9 +99,9 @@ The team documented the original project, analyzed its relational structure, dev
 
 #### Demo video
 
-[![Sismos de México project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](ASSIGNED_YOUTUBE_URL)
+[![Sismos de México project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/dpOcX7hT5RU)
 
-[Watch the Sismos de México project demo on YouTube](ASSIGNED_YOUTUBE_URL)
+[Watch the Sismos de México project demo on YouTube](https://youtu.be/dpOcX7hT5RU)
 
 ### Gallery · Partial 3
 
