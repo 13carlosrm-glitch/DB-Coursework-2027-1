@@ -44,10 +44,10 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Original project · 4 captures                                                                                                                                                    | Assigned project                                                                                                                                                                   |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![Entry screen](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Entry screen of the public application                          | ![Updated manuscript](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Updated manuscript                  |
-| ![Test record](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Test record submitted through the public application           | ![Clone by alexcor7](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Clone on alexcor7's PC                                   |
-| ![Backend connection](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Backend connection to the DBMS, credentials out of view | [![Relational algebra query](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result                   |
-| ![SELECT](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>SELECT for the same test record                               | [![Normalization](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
+| [![Entry screen](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application                          | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript                  |
+| [![Test record](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application           | [![Clone by alexcor7](principal/docs/img/parcial-2/clon-alexcor7.png)](principal/docs/img/parcial-2/clon-alexcor7.png)<br>Clone on alexcor7's PC                                   |
+| [![Backend connection](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS, credentials out of view | [![Relational algebra query](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result                   |
+| [![SELECT](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record                               | [![Normalization](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
 
 ## Partial 3
 
@@ -61,16 +61,16 @@ A finished, publicly accessible web application for school sports management: lo
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/alexcor7/bd-practica2/tree/v3-final"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://sistemadeportivo-escom.onrender.com/"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
-  <a href="TODO_ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="https://youtu.be/YBeDxRJVcYs"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](https://github.com/alexcor7/bd-practica2/commits/v3-final) · [GitHub Pages](https://alexcor7.github.io/BD-Practica2/)
 
 #### Demo video
 
-![Original project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Video%20not%20submitted&color=6E7781&style=for-the-badge)
+[![Original project demo video thumbnail](principal/docs/img/parcial-3/miniatua.png)](https://youtu.be/YBeDxRJVcYs)
 
-[Watch the original project demo on YouTube](TODO_ORIGINAL_YOUTUBE_URL)
+[Watch the original project demo on YouTube](https://youtu.be/YBeDxRJVcYs)
 
 ### Assigned project · Cuando México tiembla
 
@@ -80,16 +80,11 @@ A data warehouse of 319,592 Mexican earthquakes with a dashboard (article: AZCAT
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/alexcor7/seismic-data-visualization-system/tree/v3-final"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="TODO_ASSIGNED_PAGES_URL"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
-  <a href="TODO_ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Team contributions](https://github.com/alexcor7/seismic-data-visualization-system/commits/v3-final)
 
-#### Demo video
 
-![Assigned project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Video%20not%20submitted&color=6E7781&style=for-the-badge)
-
-[Watch the assigned project demo on YouTube](TODO_ASSIGNED_YOUTUBE_URL)
 
 ### Gallery · Partial 3
 
