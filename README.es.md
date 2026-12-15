@@ -52,7 +52,7 @@ Los equipos están ordenados por grupo. Abre un equipo para ver lo que entregó 
 <p align="center">
   <img src="https://img.shields.io/badge/29%20equipos-6F1D46?style=for-the-badge" alt="29 equipos" loading="lazy">
   <img src="https://img.shields.io/badge/65%20estudiantes-116466?style=for-the-badge" alt="65 estudiantes" loading="lazy">
-  <img src="https://img.shields.io/badge/798%20capturas-B42339?style=for-the-badge" alt="798 capturas" loading="lazy">
+  <img src="https://img.shields.io/badge/809%20capturas-B42339?style=for-the-badge" alt="809 capturas" loading="lazy">
   <img src="https://img.shields.io/badge/72%20pull%20requests-4B5563?style=for-the-badge" alt="72 pull requests" loading="lazy">
 </p>
 
@@ -128,7 +128,7 @@ The team reports data integrity constraints and query indexes on the spatial and
 </details>
 
 <details>
-<summary><b>lisie02</b> · EcoData · Municipal Public Works Data Warehouse · <i>28 capturas</i></summary>
+<summary><b>lisie02</b> · EcoData · Municipal Public Works Data Warehouse · <i>31 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/lisie02"><img src="https://img.shields.io/badge/lisie02-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="lisie02" loading="lazy"></a>
@@ -150,16 +150,16 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 
 | Original project | Assigned project |
 | --- | --- |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Schema of the assigned warehouse" width="260" loading="lazy"><br>Extended model of the public works schema |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="260" loading="lazy"><br>Original article with title, authors and source |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/03-relacional.png" alt="Relational model" width="260" loading="lazy"><br>Relational model of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Repository and revision" width="260" loading="lazy"><br>Original repository at revision 59a0f9d |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Landing page at its public URL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded folder" width="260" loading="lazy"><br>Downloaded folder of the warehouse on the local computer |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Schema of the assigned warehouse" width="400" loading="lazy"><br>Extended model of the public works schema |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="400" loading="lazy"><br>Original article with title, authors and source |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/03-relacional.png" alt="Relational model" width="400" loading="lazy"><br>Relational model of EcoData | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Repository and revision" width="400" loading="lazy"><br>Original repository at revision 59a0f9d |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Landing page at its public URL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded folder" width="400" loading="lazy"><br>Downloaded folder of the warehouse on the local computer |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/05-verificacion-almacen.png" width="260" alt="Datos del almacén cargados y verificados" loading="lazy"><br><sub>Datos del almacén cargados y verificados</sub></td>
+<td align="center" width="50%"><img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-1/05-verificacion-almacen.png" width="400" alt="Datos del almacén cargados y verificados" loading="lazy"><br><sub>Datos del almacén cargados y verificados</sub></td>
 </tr>
 </table>
 
@@ -174,18 +174,23 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 
 | Original project | Assigned project |
 | --- | --- |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model" width="260" loading="lazy"><br>Relational model of the assigned project |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/02-app-registro.png" alt="User registration" width="260" loading="lazy"><br>Registration form of the public application | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript (IJCOPI) |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="260" loading="lazy"><br>Connection to the ecodata database in PostgreSQL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/clon-lisie02.png" alt="Clone" width="260" loading="lazy"><br>Clone on lisie02's PC |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/04-select-registro.png" alt="Verification in PostgreSQL" width="260" loading="lazy"><br>Verification query in PostgreSQL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-01.png" alt="Q1" width="260" loading="lazy"><br>Q1 selection in RelaX |
-| <img src="proyectos/3BV1/EcoData/propio/docs/arquitectura.png" alt="Architecture" width="260" loading="lazy"><br>Deployment architecture | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-02.png" alt="Q2" width="260" loading="lazy"><br>Q2 projection in RelaX |
-| | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-03.png" alt="Q3" width="260" loading="lazy"><br>Q3 join in RelaX |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model" width="400" loading="lazy"><br>Relational model of the assigned project |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/02-app-registro.png" alt="User registration" width="400" loading="lazy"><br>Registration form of the public application | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript (IJCOPI) |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="400" loading="lazy"><br>Connection to the ecodata database in PostgreSQL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/clon-lisie02.png" alt="Clone" width="400" loading="lazy"><br>Clone on lisie02's PC |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/04-select-registro.png" alt="Verification in PostgreSQL" width="400" loading="lazy"><br>Verification query in PostgreSQL | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-01.png" alt="Q1" width="400" loading="lazy"><br>Q1 selection in RelaX |
+| <img src="proyectos/3BV1/EcoData/propio/docs/arquitectura.png" alt="Architecture" width="400" loading="lazy"><br>Deployment architecture | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-02.png" alt="Q2" width="400" loading="lazy"><br>Q2 projection in RelaX |
+| | <img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/consulta-03.png" alt="Q3" width="400" loading="lazy"><br>Q3 join in RelaX |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/relax.png" width="260" alt="Relax" loading="lazy"><br><sub>Relax</sub></td>
+<td align="center" width="50%"><img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/05-calculo-relax.png" width="400" alt="Árbol de consulta de cálculo relacional en RelaX" loading="lazy"><br><sub>Árbol de consulta de cálculo relacional en RelaX</sub></td>
+<td align="center" width="50%"><img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/06-normalizacion-3fn.png" width="400" alt="Verificación de tercera forma normal en PostgreSQL" loading="lazy"><br><sub>Verificación de tercera forma normal en PostgreSQL</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-2/relax.png" width="400" alt="Relax" loading="lazy"><br><sub>Relax</sub></td>
+<td align="center" width="50%"><img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-2/05-modelo-eer-obras.png" width="400" alt="Modelo ER extendido del almacén de Obras Públicas" loading="lazy"><br><sub>Modelo ER extendido del almacén de Obras Públicas</sub></td>
 </tr>
 </table>
 
@@ -221,18 +226,18 @@ The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded 
 
 | Original project |
 | --- |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/02-inicio-sesion.png" alt="Sign in" width="260" loading="lazy"><br>Sign in to the public application |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/03-consulta.png" alt="Product query" width="260" loading="lazy"><br>Product query |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/04-filtros.png" alt="PET filter" width="260" loading="lazy"><br>Filter by material (PET) |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/05-comparacion.png" alt="Product comparison" width="260" loading="lazy"><br>Product comparison |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/06-ci.png" alt="CI passing" width="260" loading="lazy"><br>CI rebuilding the database from migrations and passing all tests |
-| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/07-comando-unico.png" alt="One command" width="260" loading="lazy"><br>The single command rebuilds the database and finishes without errors |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/02-inicio-sesion.png" alt="Sign in" width="400" loading="lazy"><br>Sign in to the public application |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/03-consulta.png" alt="Product query" width="400" loading="lazy"><br>Product query |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/04-filtros.png" alt="PET filter" width="400" loading="lazy"><br>Filter by material (PET) |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/05-comparacion.png" alt="Product comparison" width="400" loading="lazy"><br>Product comparison |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/06-ci.png" alt="CI passing" width="400" loading="lazy"><br>CI rebuilding the database from migrations and passing all tests |
+| <img src="proyectos/3BV1/EcoData/propio/docs/img/parcial-3/07-comando-unico.png" alt="One command" width="400" loading="lazy"><br>The single command rebuilds the database and finishes without errors |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-3/mejora-01.png" width="260" alt="Mejora 01" loading="lazy"><br><sub>Mejora 01</sub></td>
+<td align="center" width="50%"><img src="proyectos/3BV1/EcoData/principal/docs/img/parcial-3/mejora-01.png" width="400" alt="Mejora 01" loading="lazy"><br><sub>Mejora 01</sub></td>
 </tr>
 </table>
 
@@ -263,17 +268,17 @@ The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded 
 
 | Original project · HuellaRed | Assigned project · Sismos |
 | --- | --- |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/01-er.png" alt="ER · rescue network" width="260" loading="lazy"><br>ER · rescue network | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/01-articulo-original.png" alt="AZCATL · title, authors and DOI" width="260" loading="lazy"><br>AZCATL · title, authors and DOI |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/eer.png" alt="EER · three specializations" width="260" loading="lazy"><br>EER · three specializations | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Upstream · 8569667" width="260" loading="lazy"><br>Upstream · 8569667 |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/schema.png" alt="Relational model · keys and cardinalities" width="260" loading="lazy"><br>Relational model · keys and cardinalities | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Local checkout · Gael" width="260" loading="lazy"><br>Local checkout · Gael |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="State population in pgAdmin" width="260" loading="lazy"><br>State population in pgAdmin |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/05-mapa.png" alt="Original map running locally" width="260" loading="lazy"><br>Original map running locally |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/01-er.png" alt="ER · rescue network" width="400" loading="lazy"><br>ER · rescue network | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/01-articulo-original.png" alt="AZCATL · title, authors and DOI" width="400" loading="lazy"><br>AZCATL · title, authors and DOI |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/eer.png" alt="EER · three specializations" width="400" loading="lazy"><br>EER · three specializations | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Upstream · 8569667" width="400" loading="lazy"><br>Upstream · 8569667 |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/schema.png" alt="Relational model · keys and cardinalities" width="400" loading="lazy"><br>Relational model · keys and cardinalities | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Local checkout · Gael" width="400" loading="lazy"><br>Local checkout · Gael |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="State population in pgAdmin" width="400" loading="lazy"><br>State population in pgAdmin |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-1/05-mapa.png" alt="Original map running locally" width="400" loading="lazy"><br>Original map running locally |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/03-relacional.png" width="260" alt="Relacional" loading="lazy"><br><sub>Relacional</sub></td>
+<td align="center" width="50%"><img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-1/03-relacional.png" width="400" alt="Relacional" loading="lazy"><br><sub>Relacional</sub></td>
 </tr>
 </table>
 
@@ -288,16 +293,16 @@ The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded 
 
 | Original project · HuellaRed | Assigned project · Sismos |
 | --- | --- |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/01-app-entrada.png" alt="Public sign-in" width="260" loading="lazy"><br>Public sign-in | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="R3 · title page excerpt" width="260" loading="lazy"><br>R3 · title page excerpt |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/02-app-registro.png" alt="HR3BV1Demo registered" width="260" loading="lazy"><br>HR3BV1Demo registered | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/clon-GaelZamudio.png" alt="GaelZamudio · local R3 checkout" width="260" loading="lazy"><br>GaelZamudio · local R3 checkout |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Web container connection" width="260" loading="lazy"><br>Web container connection | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Dimension analysis" width="260" loading="lazy"><br>Dimension analysis |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/04-select-registro.png" alt="Stored record · ID 7" width="260" loading="lazy"><br>Stored record · ID 7 | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-01.png" alt="Q1 · state population" width="260" loading="lazy"><br>Q1 · state population |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/relax.png" alt="RelaX · available animals" width="260" loading="lazy"><br>RelaX · available animals | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-02.png" alt="Q2 · economic output" width="260" loading="lazy"><br>Q2 · economic output |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-03.png" alt="Q3 · impacts in 2017" width="260" loading="lazy"><br>Q3 · impacts in 2017 |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-03-final.png" alt="Q3 · final row count" width="260" loading="lazy"><br>Q3 · final row count |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-01.png" alt="RelaX · Q1 sample" width="260" loading="lazy"><br>RelaX · Q1 sample |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-02.png" alt="RelaX · Q2 sample" width="260" loading="lazy"><br>RelaX · Q2 sample |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-03.png" alt="RelaX · Q3 sample" width="260" loading="lazy"><br>RelaX · Q3 sample |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/01-app-entrada.png" alt="Public sign-in" width="400" loading="lazy"><br>Public sign-in | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="R3 · title page excerpt" width="400" loading="lazy"><br>R3 · title page excerpt |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/02-app-registro.png" alt="HR3BV1Demo registered" width="400" loading="lazy"><br>HR3BV1Demo registered | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/clon-GaelZamudio.png" alt="GaelZamudio · local R3 checkout" width="400" loading="lazy"><br>GaelZamudio · local R3 checkout |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Web container connection" width="400" loading="lazy"><br>Web container connection | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Dimension analysis" width="400" loading="lazy"><br>Dimension analysis |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/04-select-registro.png" alt="Stored record · ID 7" width="400" loading="lazy"><br>Stored record · ID 7 | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-01.png" alt="Q1 · state population" width="400" loading="lazy"><br>Q1 · state population |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/relax.png" alt="RelaX · available animals" width="400" loading="lazy"><br>RelaX · available animals | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-02.png" alt="Q2 · economic output" width="400" loading="lazy"><br>Q2 · economic output |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-03.png" alt="Q3 · impacts in 2017" width="400" loading="lazy"><br>Q3 · impacts in 2017 |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/consulta-03-final.png" alt="Q3 · final row count" width="400" loading="lazy"><br>Q3 · final row count |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-01.png" alt="RelaX · Q1 sample" width="400" loading="lazy"><br>RelaX · Q1 sample |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-02.png" alt="RelaX · Q2 sample" width="400" loading="lazy"><br>RelaX · Q2 sample |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-2/relax-03.png" alt="RelaX · Q3 sample" width="400" loading="lazy"><br>RelaX · Q3 sample |
 
 Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-boop.
 
@@ -305,7 +310,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/05-urls.png" width="260" alt="Urls" loading="lazy"><br><sub>Urls</sub></td>
+<td align="center" width="50%"><img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-2/05-urls.png" width="400" alt="Urls" loading="lazy"><br><sub>Urls</sub></td>
 </tr>
 </table>
 
@@ -325,7 +330,7 @@ The team implemented rescue intake, medical care, foster placement and adoption 
 
 ###### Demo video
 
-<a href="https://www.youtube.com/watch?v=54LdIGpRBtY"><img src="https://img.youtube.com/vi/54LdIGpRBtY/maxresdefault.jpg" alt="Demo de HuellaRed" width="260" loading="lazy"></a>
+<a href="https://www.youtube.com/watch?v=54LdIGpRBtY"><img src="https://img.youtube.com/vi/54LdIGpRBtY/maxresdefault.jpg" alt="Demo de HuellaRed" width="400" loading="lazy"></a>
 
 ##### Assigned project · Seismic Data Visualization
 
@@ -347,12 +352,12 @@ YouTube recording and public link pending.
 
 | Original project · HuellaRed | Assigned project · Sismos |
 | --- | --- |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/01-inicio.png" alt="Operations dashboard" width="260" loading="lazy"><br>Operations dashboard | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/mejora-01-antes.png" alt="Independent R3 aggregation" width="260" loading="lazy"><br>Independent R3 aggregation |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/02-ficha.png" alt="Canela’s clinical record" width="260" loading="lazy"><br>Canela’s clinical record | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/mejora-01.png" alt="Saved R3 comparison" width="260" loading="lazy"><br>Saved R3 comparison |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/03-solicitudes.png" alt="Adoption applications" width="260" loading="lazy"><br>Adoption applications | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/mejora-02.png" alt="Domain checks · before and after" width="260" loading="lazy"><br>Domain checks · before and after |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/04-reporte.png" alt="Animals by area and status" width="260" loading="lazy"><br>Animals by area and status | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/prototipos.png" alt="Schema prototypes · transaction log" width="260" loading="lazy"><br>Schema prototypes · transaction log |
-| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/05-hogares.png" alt="Foster capacity" width="260" loading="lazy"><br>Foster capacity | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/catalogo.png" alt="R3 · verified SSN snapshot" width="260" loading="lazy"><br>R3 · verified SSN snapshot |
-|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/pruebas.png" alt="Automated verification" width="260" loading="lazy"><br>Automated verification |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/01-inicio.png" alt="Operations dashboard" width="400" loading="lazy"><br>Operations dashboard | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/mejora-01-antes.png" alt="Independent R3 aggregation" width="400" loading="lazy"><br>Independent R3 aggregation |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/02-ficha.png" alt="Canela’s clinical record" width="400" loading="lazy"><br>Canela’s clinical record | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/mejora-01.png" alt="Saved R3 comparison" width="400" loading="lazy"><br>Saved R3 comparison |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/03-solicitudes.png" alt="Adoption applications" width="400" loading="lazy"><br>Adoption applications | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/mejora-02.png" alt="Domain checks · before and after" width="400" loading="lazy"><br>Domain checks · before and after |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/04-reporte.png" alt="Animals by area and status" width="400" loading="lazy"><br>Animals by area and status | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/prototipos.png" alt="Schema prototypes · transaction log" width="400" loading="lazy"><br>Schema prototypes · transaction log |
+| <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/05-hogares.png" alt="Foster capacity" width="400" loading="lazy"><br>Foster capacity | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/catalogo.png" alt="R3 · verified SSN snapshot" width="400" loading="lazy"><br>R3 · verified SSN snapshot |
+|  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/pruebas.png" alt="Automated verification" width="400" loading="lazy"><br>Automated verification |
 
 </details>
 
@@ -378,10 +383,10 @@ YouTube recording and public link pending.
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram (`Diagrama-ER-E5`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/01-articulo-original.jpg" alt="Original article" width="260" loading="lazy"><br>Article identification (title, authors, source) |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram (Chen notation) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/02-repositorio-revision.jpg" alt="Original repository and revision" width="260" loading="lazy"><br>Repository and revision reviewed |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/03-relacional.jpg" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model (10 tables aligned 1:1 with DDL) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded and running local project in Docker |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/04-landing-publica.jpg" alt="Public landing page" width="260" loading="lazy"><br>Public landing page (`omarfloresiia.github.io/Proyecto-ORBON/`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Database schema & tables verified against the article |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram (`Diagrama-ER-E5`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/01-articulo-original.jpg" alt="Original article" width="400" loading="lazy"><br>Article identification (title, authors, source) |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram (Chen notation) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/02-repositorio-revision.jpg" alt="Original repository and revision" width="400" loading="lazy"><br>Repository and revision reviewed |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/03-relacional.jpg" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model (10 tables aligned 1:1 with DDL) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded and running local project in Docker |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-1/04-landing-publica.jpg" alt="Public landing page" width="400" loading="lazy"><br>Public landing page (`omarfloresiia.github.io/Proyecto-ORBON/`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Database schema & tables verified against the article |
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -394,13 +399,13 @@ YouTube recording and public link pending.
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/01-app-entrada.jpg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application connected (`En línea`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/01-articulo-actualizado.jpg" alt="Updated manuscript" width="260" loading="lazy"><br>Updated IJCOPI extended manuscript (`Paper37_IJCOPI_v1_extendida`) |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test client `#42` (`elspd`) submitted through the public web app | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/clon-OmarFloresIIA.jpg" alt="Repository cloned by OmarFloresIIA" width="260" loading="lazy"><br>Fork/clone of Omar Flores Olivares (`@OmarFloresIIA`) |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/03-backend-sgbd.jpg" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to PostgreSQL 17 (`pg-ventas-expo`, 10 tables in 3FN/BCNF) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/clon-oatbrend.jpg" alt="Repository cloned by oatbrend" width="260" loading="lazy"><br>Fork/clone of Brenda Roa Venegas (`@oatbrend`) |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/04-select-registro.jpg" alt="SELECT shows the same test record" width="260" loading="lazy"><br>`SELECT` in pgAdmin verifying test client `#42` (`elspd`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query 1" width="260" loading="lazy"><br>Query 1 ($\gamma$): progress reports count per public work |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/arquitectura.svg" alt="Deployment architecture diagram" width="260" loading="lazy"><br>Actual deployment architecture (`Browser → GitHub Pages → ngrok → Flask 3.1.0 → PostgreSQL 17`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2" width="260" loading="lazy"><br>Query 2 ($\text{⟕}, \sigma, \pi, \bowtie, \gamma$): citizen participation by region |
-| | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-03.jpg" alt="Relational algebra query 3" width="260" loading="lazy"><br>Query 3 ($\bowtie, \sigma, \pi$): critical audit alerts |
-| | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model" width="260" loading="lazy"><br>Operational relational model & dimensional normalization analysis |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/01-app-entrada.jpg" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application connected (`En línea`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/01-articulo-actualizado.jpg" alt="Updated manuscript" width="400" loading="lazy"><br>Updated IJCOPI extended manuscript (`Paper37_IJCOPI_v1_extendida`) |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test client `#42` (`elspd`) submitted through the public web app | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/clon-OmarFloresIIA.jpg" alt="Repository cloned by OmarFloresIIA" width="400" loading="lazy"><br>Fork/clone of Omar Flores Olivares (`@OmarFloresIIA`) |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/03-backend-sgbd.jpg" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to PostgreSQL 17 (`pg-ventas-expo`, 10 tables in 3FN/BCNF) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/clon-oatbrend.jpg" alt="Repository cloned by oatbrend" width="400" loading="lazy"><br>Fork/clone of Brenda Roa Venegas (`@oatbrend`) |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/04-select-registro.jpg" alt="SELECT shows the same test record" width="400" loading="lazy"><br>`SELECT` in pgAdmin verifying test client `#42` (`elspd`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query 1" width="400" loading="lazy"><br>Query 1 ($\gamma$): progress reports count per public work |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-2/arquitectura.svg" alt="Deployment architecture diagram" width="400" loading="lazy"><br>Actual deployment architecture (`Browser → GitHub Pages → ngrok → Flask 3.1.0 → PostgreSQL 17`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2" width="400" loading="lazy"><br>Query 2 ($\text{⟕}, \sigma, \pi, \bowtie, \gamma$): citizen participation by region |
+| | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/consulta-03.jpg" alt="Relational algebra query 3" width="400" loading="lazy"><br>Query 3 ($\bowtie, \sigma, \pi$): critical audit alerts |
+| | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model" width="400" loading="lazy"><br>Operational relational model & dimensional normalization analysis |
 
 #### Parcial 3 · Aplicación terminada y mejoras
 
@@ -419,7 +424,7 @@ ORBON is a normalized PostgreSQL 17 (10 tables in 3FN/BCNF) database system and 
 
 ###### Demo video
 
-<a href="https://youtu.be/AUEYb0LRWOY"><img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/miniatura-video.png" alt="Original project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/AUEYb0LRWOY"><img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/miniatura-video.png" alt="Original project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the ORBON project demo on YouTube](https://youtu.be/AUEYb0LRWOY)
 
@@ -440,7 +445,7 @@ On top of the updated IJCOPI dimensional warehouse and Flask API (`PublicMunicip
 
 ###### Demo video
 
-<a href="https://youtu.be/qhwYLW99vjY"><img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-3/miniatura-video.png" alt="Assigned project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/qhwYLW99vjY"><img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-3/miniatura-video.png" alt="Assigned project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the assigned project demo on YouTube](https://youtu.be/qhwYLW99vjY)
 
@@ -448,11 +453,11 @@ On top of the updated IJCOPI dimensional warehouse and Flask API (`PublicMunicip
 
 | Original project · 5 distinct captures | Assigned project · 2 implemented improvements |
 | --- | --- |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/01-inicio.jpg" alt="Final public application" width="260" loading="lazy"><br>1. Public entry screen (`En línea`, KPIs `83 / 500 / 452`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-3/mejora-01.jpg" alt="Improvement 1 INPC C1" width="260" loading="lazy"><br>Improvement 1: INEGI INPC 2020–2025 catalog & C1 before/after comparison · [Commit `360f86a`](https://github.com/OmarFloresIIA/PublicMunicipalWorks_IJCOPI/commit/360f86abb48ab69d18a0b631175ca0651784ccbf) |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/02-pedidos.jpg" alt="Order tracking" width="260" loading="lazy"><br>2. Main operation: Order & shipment tracking | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-3/mejora-02.jpg" alt="Improvement 2 API pagination" width="260" loading="lazy"><br>Improvement 2: Validated pagination (`-93.8%` latency, `-96.0%` payload) · [Commit `df29e66`](https://github.com/OmarFloresIIA/PublicMunicipalWorks_IJCOPI/commit/df29e66bd9d15971515cab958ab9b9dace2d6a91) |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/03-clientes.png" alt="Client directory" width="260" loading="lazy"><br>3. Client directory (national & export clients) | |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/04-registro.png" alt="Registration in final application" width="260" loading="lazy"><br>4. New client registration saved (`#42`, counter `84`) | |
-| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/05-diagramas.jpg" alt="Diagrams and documentation" width="260" loading="lazy"><br>5. Integrated ER/EER/Relational diagrams & DDL access | |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/01-inicio.jpg" alt="Final public application" width="400" loading="lazy"><br>1. Public entry screen (`En línea`, KPIs `83 / 500 / 452`) | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-3/mejora-01.jpg" alt="Improvement 1 INPC C1" width="400" loading="lazy"><br>Improvement 1: INEGI INPC 2020–2025 catalog & C1 before/after comparison · [Commit `360f86a`](https://github.com/OmarFloresIIA/PublicMunicipalWorks_IJCOPI/commit/360f86abb48ab69d18a0b631175ca0651784ccbf) |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/02-pedidos.jpg" alt="Order tracking" width="400" loading="lazy"><br>2. Main operation: Order & shipment tracking | <img src="proyectos/3BV1/ORBON/principal/docs/img/parcial-3/mejora-02.jpg" alt="Improvement 2 API pagination" width="400" loading="lazy"><br>Improvement 2: Validated pagination (`-93.8%` latency, `-96.0%` payload) · [Commit `df29e66`](https://github.com/OmarFloresIIA/PublicMunicipalWorks_IJCOPI/commit/df29e66bd9d15971515cab958ab9b9dace2d6a91) |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/03-clientes.png" alt="Client directory" width="400" loading="lazy"><br>3. Client directory (national & export clients) | |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/04-registro.png" alt="Registration in final application" width="400" loading="lazy"><br>4. New client registration saved (`#42`, counter `84`) | |
+| <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/05-diagramas.jpg" alt="Diagrams and documentation" width="400" loading="lazy"><br>5. Integrated ER/EER/Relational diagrams & DDL access | |
 
 </details>
 
@@ -482,10 +487,10 @@ On top of the updated IJCOPI dimensional warehouse and Flask API (`PublicMunicip
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema in the repository or article |
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -498,14 +503,14 @@ On top of the updated IJCOPI dimensional warehouse and Flask API (`PublicMunicip
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/clon-Kazuto834.png" alt="Repository cloned by Kazuto834" width="260" loading="lazy"><br>Clone on Kazuto834's PC (Mario Garcia) |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge" alt="Repository cloned by Danaet" loading="lazy"><br>Clone on [COMPLETAR_USER_DANAET]'s PC (Danaet González) |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/clon-DiegoIslasRamirez.png" alt="Repository cloned by Diego" width="260" loading="lazy"><br>Clone on DiegoIslasRamirez's PC (Diego Islas) |
-| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query 1" width="260" loading="lazy"><br>Relational algebra query 1 and result |
-| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2" width="260" loading="lazy"><br>Relational algebra query 2 and result |
-| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query 3" width="260" loading="lazy"><br>Relational algebra query 3 and result |
-| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Dimensional normalization analysis |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/clon-Kazuto834.png" alt="Repository cloned by Kazuto834" width="400" loading="lazy"><br>Clone on Kazuto834's PC (Mario Garcia) |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge" alt="Repository cloned by Danaet" loading="lazy"><br>Clone on [COMPLETAR_USER_DANAET]'s PC (Danaet González) |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="400" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/clon-DiegoIslasRamirez.png" alt="Repository cloned by Diego" width="400" loading="lazy"><br>Clone on DiegoIslasRamirez's PC (Diego Islas) |
+| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query 1" width="400" loading="lazy"><br>Relational algebra query 1 and result |
+| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2" width="400" loading="lazy"><br>Relational algebra query 2 and result |
+| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query 3" width="400" loading="lazy"><br>Relational algebra query 3 and result |
+| | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="400" loading="lazy"><br>Dimensional normalization analysis |
 
 #### Parcial 3 · Aplicación terminada y mejoras
 
@@ -525,7 +530,7 @@ Web-based Warehouse and Automotive Distribution Center Management System (**"El 
 
 ###### Demo video
 
-<a href="https://youtu.be/Yqqzslec6c0"><img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/miniatura-video.png" alt="Original project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/Yqqzslec6c0"><img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/miniatura-video.png" alt="Original project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the original project demo on YouTube](https://youtu.be/Yqqzslec6c0) *(Timestamp: `00:00` – `43:20`)*
 
@@ -541,24 +546,24 @@ Geospatial dimensional data warehouse for monitoring municipal public works (`Pu
 
 ###### Demo video
 
-<a href="https://youtu.be/Yqqzslec6c0"><img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/miniatura-video.png" alt="Assigned project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/Yqqzslec6c0"><img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/miniatura-video.png" alt="Assigned project demo video thumbnail" width="400" loading="lazy"></a>
 [Watch the assigned project demo on YouTube](https://youtu.be/Yqqzslec6c0) *(Timestamp: `43:20` – `1:15:18`)*
 
 ##### Gallery · Partial 3
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="260" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-3/mejora-01.png" alt="Result of implemented improvement 1" width="260" loading="lazy"><br>Implemented improvement |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/02-registro.png" alt="Registration in the final application" width="260" loading="lazy"><br>Successful registration | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-3/mejora-02.png" alt="Result of implemented improvement 2" width="260" loading="lazy"><br>Implemented improvement |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/03-consulta.png" alt="Query result in the final application" width="260" loading="lazy"><br>Query result | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-3/mejora-03.png" alt="Result of implemented improvement 3" width="260" loading="lazy"><br>Implemented improvement |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/04-reporte.png" alt="Report in the final application" width="260" loading="lazy"><br>Report | |
-| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/05-validacion.png" alt="Validation in the final application" width="260" loading="lazy"><br>Validation with test data | |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="400" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-3/mejora-01.png" alt="Result of implemented improvement 1" width="400" loading="lazy"><br>Implemented improvement |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/02-registro.png" alt="Registration in the final application" width="400" loading="lazy"><br>Successful registration | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-3/mejora-02.png" alt="Result of implemented improvement 2" width="400" loading="lazy"><br>Implemented improvement |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/03-consulta.png" alt="Query result in the final application" width="400" loading="lazy"><br>Query result | <img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-3/mejora-03.png" alt="Result of implemented improvement 3" width="400" loading="lazy"><br>Implemented improvement |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/04-reporte.png" alt="Report in the final application" width="400" loading="lazy"><br>Report | |
+| <img src="proyectos/3CV2/Almacen-El-Piston/propio/docs/img/parcial-3/05-validacion.png" alt="Validation in the final application" width="400" loading="lazy"><br>Validation with test data | |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-3/modelo-final-asignado.png" width="260" alt="Modelo final asignado" loading="lazy"><br><sub>Modelo final asignado</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Almacen-El-Piston/principal/docs/img/parcial-3/modelo-final-asignado.png" width="400" alt="Modelo final asignado" loading="lazy"><br><sub>Modelo final asignado</sub></td>
 </tr>
 </table>
 
@@ -685,11 +690,11 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
 
 | Proyecto propio (`Gestorix`) | Proyecto asignado (`Seismic_Data_Geosciences`) |
 |---|---|
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/01-er.png" alt="Modelo ER (Peter Chen)" width="260" loading="lazy"><br>*01 · Modelo ER (Peter Chen)* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/01-er.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/01-articulo-original.jpg" alt="Artículo original Azcatl" width="260" loading="lazy"><br>*01 · Artículo original (DOI `10.24275/AZC2026E1004`)* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/02-eer.png" alt="Modelo EER (Peter Chen)" width="260" loading="lazy"><br>*02 · Modelo EER con `ISA (d, t)`* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/02-eer.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/02-repositorio-original.png" alt="Repositorio original" width="260" loading="lazy"><br>*02 · Repositorio original (`gabrielhuav`, commit `8569667`)* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/03-relacional.png" alt="Modelo Relacional (28 tablas)" width="260" loading="lazy"><br>*03 · Modelo Relacional (28 tablas con `ISA (d, t)`)* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/03-relacional.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/03-proyecto-descargado.png" alt="Proyecto descargado" width="260" loading="lazy"><br>*03 · Proyecto descargado en local* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/04-landing-publica.png" alt="Landing pública" width="260" loading="lazy"><br>*04 · Landing page en URL pública* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/04-docker-corriendo.png" alt="Docker corriendo" width="260" loading="lazy"><br>*04 · Contenedores Docker en ejecución* |
-| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/05-vista-datos-esquema.jpg" alt="Vista datos y esquema" width="260" loading="lazy"><br>*05 · Vista de datos y esquema correspondiente al artículo* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/01-er.png" alt="Modelo ER (Peter Chen)" width="400" loading="lazy"><br>*01 · Modelo ER (Peter Chen)* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/01-er.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/01-articulo-original.jpg" alt="Artículo original Azcatl" width="400" loading="lazy"><br>*01 · Artículo original (DOI `10.24275/AZC2026E1004`)* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/02-eer.png" alt="Modelo EER (Peter Chen)" width="400" loading="lazy"><br>*02 · Modelo EER con `ISA (d, t)`* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/02-eer.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/02-repositorio-original.png" alt="Repositorio original" width="400" loading="lazy"><br>*02 · Repositorio original (`gabrielhuav`, commit `8569667`)* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/03-relacional.png" alt="Modelo Relacional (28 tablas)" width="400" loading="lazy"><br>*03 · Modelo Relacional (28 tablas con `ISA (d, t)`)* ([editable `.svg`](proyectos/3CV2/Catscoms/modelos/03-relacional.svg)) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/03-proyecto-descargado.png" alt="Proyecto descargado" width="400" loading="lazy"><br>*03 · Proyecto descargado en local* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-1/04-landing-publica.png" alt="Landing pública" width="400" loading="lazy"><br>*04 · Landing page en URL pública* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/04-docker-corriendo.png" alt="Docker corriendo" width="400" loading="lazy"><br>*04 · Contenedores Docker en ejecución* |
+| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-1/05-vista-datos-esquema.jpg" alt="Vista datos y esquema" width="400" loading="lazy"><br>*05 · Vista de datos y esquema correspondiente al artículo* |
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -697,15 +702,15 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
 
 | Proyecto propio (`Gestorix`) | Proyecto asignado (`Seismic_Data_Geosciences`) |
 |---|---|
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/01-publica-inicio.png" alt="Página pública al abrir" width="260" loading="lazy"><br>*01 · Página pública al abrirla* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/01-manuscrito-r3.jpg" alt="Manuscrito R3/R4" width="260" loading="lazy"><br>*01 · Manuscrito actualizado `R3/R4`* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/02-registro-completado.png" alt="Registro completado" width="260" loading="lazy"><br>*02 · Flujo de registro completado* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/01b-zenodo-r3.jpg" alt="Zenodo R3" width="260" loading="lazy"><br>*01b · Registro Zenodo `2026.11.19-r3`* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/03-conexion-backend-bd.png" alt="Conexión backend y BD" width="260" loading="lazy"><br>*03 · Conexión backend ↔ PostgreSQL* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/02-clon-pablo.png" alt="Clon Pablo" width="260" loading="lazy"><br>*02 · Clon local — Mora Acosta Pablo* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/04-select-pgadmin.png" alt="SELECT en pgAdmin/Neon" width="260" loading="lazy"><br>*04 · `SELECT` de comprobación en Neon / pgAdmin* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/03-fork-emiliano.jpg" alt="Fork Emiliano" width="260" loading="lazy"><br>*03 · Fork — Estrada Sánchez Emiliano* |
-| [📐 Ver diagrama de arquitectura completo](proyectos/3CV2/Catscoms/arquitectura.md) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/04-fork-david.jpg" alt="Fork David" width="260" loading="lazy"><br>*04 · Fork — Espinosa Gómez David Enrique* |
-| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/05-consulta-1-algebra.jpg" alt="Consulta 1 RelaX" width="260" loading="lazy"><br>*05 · Consulta 1 en RelaX (proyección)* |
-| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/06-consulta-2-algebra.jpg" alt="Consulta 2 RelaX" width="260" loading="lazy"><br>*06 · Consulta 2 en RelaX (selección)* |
-| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/07-consulta-3-algebra.jpg" alt="Consulta 3 RelaX" width="260" loading="lazy"><br>*07 · Consulta 3 en RelaX (reunión)* |
-| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/08-modelo-normalizacion.png" alt="Modelo y normalización SQLite" width="260" loading="lazy"><br>*08 · Modelo SQLite y análisis de normalización* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/01-publica-inicio.png" alt="Página pública al abrir" width="400" loading="lazy"><br>*01 · Página pública al abrirla* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/01-manuscrito-r3.jpg" alt="Manuscrito R3/R4" width="400" loading="lazy"><br>*01 · Manuscrito actualizado `R3/R4`* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/02-registro-completado.png" alt="Registro completado" width="400" loading="lazy"><br>*02 · Flujo de registro completado* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/01b-zenodo-r3.jpg" alt="Zenodo R3" width="400" loading="lazy"><br>*01b · Registro Zenodo `2026.11.19-r3`* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/03-conexion-backend-bd.png" alt="Conexión backend y BD" width="400" loading="lazy"><br>*03 · Conexión backend ↔ PostgreSQL* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/02-clon-pablo.png" alt="Clon Pablo" width="400" loading="lazy"><br>*02 · Clon local — Mora Acosta Pablo* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-2/04-select-pgadmin.png" alt="SELECT en pgAdmin/Neon" width="400" loading="lazy"><br>*04 · `SELECT` de comprobación en Neon / pgAdmin* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/03-fork-emiliano.jpg" alt="Fork Emiliano" width="400" loading="lazy"><br>*03 · Fork — Estrada Sánchez Emiliano* |
+| [📐 Ver diagrama de arquitectura completo](proyectos/3CV2/Catscoms/arquitectura.md) | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/04-fork-david.jpg" alt="Fork David" width="400" loading="lazy"><br>*04 · Fork — Espinosa Gómez David Enrique* |
+| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/05-consulta-1-algebra.jpg" alt="Consulta 1 RelaX" width="400" loading="lazy"><br>*05 · Consulta 1 en RelaX (proyección)* |
+| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/06-consulta-2-algebra.jpg" alt="Consulta 2 RelaX" width="400" loading="lazy"><br>*06 · Consulta 2 en RelaX (selección)* |
+| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/07-consulta-3-algebra.jpg" alt="Consulta 3 RelaX" width="400" loading="lazy"><br>*07 · Consulta 3 en RelaX (reunión)* |
+| — | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-2/08-modelo-normalizacion.png" alt="Modelo y normalización SQLite" width="400" loading="lazy"><br>*08 · Modelo SQLite y análisis de normalización* |
 
 #### Parcial 3 · Aplicación terminada y mejoras
 
@@ -713,12 +718,12 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
 
 | Proyecto propio (`Gestorix` · versión final) | Proyecto asignado (`Seismic_Data_Geosciences` · mejoras) |
 |---|---|
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/01-acceso-publico.png" alt="Acceso público en la nube" width="260" loading="lazy"><br>*01 · Acceso público con catálogo real* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-3/01-mejora-1.png" alt="Mejora 1 SQL Explorer" width="260" loading="lazy"><br>*01 · Mejora 1: paginación `LIMIT/OFFSET` y memoria Worker* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/02-operacion-avance.png" alt="Operación de avance" width="260" loading="lazy"><br>*02 · Mapa curricular y avance académico* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-3/02-mejora-2.png" alt="Mejora 2 Alerta Delta M" width="260" loading="lazy"><br>*02 · Mejora 2: alerta <code>&#124;ΔM&#124; ≥ 0.3</code> (`1,112`) y `mag_type NULL`* |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/03-maestros.png" alt="Directorio de maestros" width="260" loading="lazy"><br>*03 · Directorio unificado de profesores* | — |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/04-horario-y-validacion.png" alt="Horario y validación" width="260" loading="lazy"><br>*04 · Generación de horario y validación de choques* | — |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/05-optativas.png" alt="Rutas de optativas" width="260" loading="lazy"><br>*05 · Trayectorias optativas (ISC/IA/LCD)* | — |
-| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/06-calendario.png" alt="Calendario y agenda" width="260" loading="lazy"><br>*06 · Calendario IPN y recordatorios personales* | — |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/01-acceso-publico.png" alt="Acceso público en la nube" width="400" loading="lazy"><br>*01 · Acceso público con catálogo real* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-3/01-mejora-1.png" alt="Mejora 1 SQL Explorer" width="400" loading="lazy"><br>*01 · Mejora 1: paginación `LIMIT/OFFSET` y memoria Worker* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/02-operacion-avance.png" alt="Operación de avance" width="400" loading="lazy"><br>*02 · Mapa curricular y avance académico* | <img src="proyectos/3CV2/Catscoms/capturas/sismos/parcial-3/02-mejora-2.png" alt="Mejora 2 Alerta Delta M" width="400" loading="lazy"><br>*02 · Mejora 2: alerta <code>&#124;ΔM&#124; ≥ 0.3</code> (`1,112`) y `mag_type NULL`* |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/03-maestros.png" alt="Directorio de maestros" width="400" loading="lazy"><br>*03 · Directorio unificado de profesores* | — |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/04-horario-y-validacion.png" alt="Horario y validación" width="400" loading="lazy"><br>*04 · Generación de horario y validación de choques* | — |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/05-optativas.png" alt="Rutas de optativas" width="400" loading="lazy"><br>*05 · Trayectorias optativas (ISC/IA/LCD)* | — |
+| <img src="proyectos/3CV2/Catscoms/capturas/gestorix/parcial-3/06-calendario.png" alt="Calendario y agenda" width="400" loading="lazy"><br>*06 · Calendario IPN y recordatorios personales* | — |
 
 ---
 
@@ -750,10 +755,10 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram (Chen) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page (`zoulessag.github.io/practica1-bd/`) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram (Chen) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page (`zoulessag.github.io/practica1-bd/`) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema in the repository or article |
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -766,21 +771,23 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated R3 manuscript |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-ZoulessAG.png" alt="Repository cloned by Ian" width="260" loading="lazy"><br>Clone on ZoulessAG's PC |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to PostgreSQL (`usr_app`, credentials out of view) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-AlooXoX.png" alt="Repository cloned by Alondra" width="260" loading="lazy"><br>Clone on AlooXoX's PC |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>`SELECT` for the same test record | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-alcatel04.png" alt="Repository cloned by Joel" width="260" loading="lazy"><br>Clone on alcatel04's PC |
-| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-ElSlowee.png" alt="Repository cloned by Kevin" width="260" loading="lazy"><br>Clone on ElSlowee's PC |
-| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Dimensional normalization analysis (`dim_zonas` / `dim_economia`) |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated R3 manuscript |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-ZoulessAG.png" alt="Repository cloned by Ian" width="400" loading="lazy"><br>Clone on ZoulessAG's PC |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to PostgreSQL (`usr_app`, credentials out of view) | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-AlooXoX.png" alt="Repository cloned by Alondra" width="400" loading="lazy"><br>Clone on AlooXoX's PC |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="400" loading="lazy"><br>`SELECT` for the same test record | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-alcatel04.png" alt="Repository cloned by Joel" width="400" loading="lazy"><br>Clone on alcatel04's PC |
+| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/clon-ElSlowee.png" alt="Repository cloned by Kevin" width="400" loading="lazy"><br>Clone on ElSlowee's PC |
+| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="400" loading="lazy"><br>Relational algebra query and result |
+| | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="400" loading="lazy"><br>Dimensional normalization analysis (`dim_zonas` / `dim_economia`) |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/diagrama-arquitectura.png" width="260" alt="Diagrama arquitectura" loading="lazy"><br><sub>Diagrama arquitectura</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-2/diagrama-arquitectura.png" width="400" alt="Diagrama arquitectura" loading="lazy"><br><sub>Diagrama arquitectura</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-02.png" width="400" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-2/consulta-03.png" width="400" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
 </tr>
 </table>
 
@@ -805,7 +812,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ###### Demo video
 
-<a href="https://youtu.be/8XcWMVbCQl8"><img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/miniatura-video.png" alt="Original project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/8XcWMVbCQl8"><img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/miniatura-video.png" alt="Original project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the original project demo on YouTube](https://youtu.be/8XcWMVbCQl8)
 
@@ -824,7 +831,7 @@ Implemented two improvements on top of the updated R3 observatory: (1) normalize
 
 ###### Demo video
 
-<a href="https://www.youtube.com/watch?v=Z_7UMVTjtz4"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/miniatura-video.png" alt="Assigned project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://www.youtube.com/watch?v=Z_7UMVTjtz4"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/miniatura-video.png" alt="Assigned project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the assigned project demo on YouTube](https://www.youtube.com/watch?v=Z_7UMVTjtz4) 
 
@@ -832,22 +839,22 @@ Implemented two improvements on top of the updated R3 observatory: (1) normalize
 
 | Original project · 5 distinct captures | Assigned project · 2 implemented improvements |
 | --- | --- |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="260" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/mejora-01.png" alt="Result of improvement 1" width="260" loading="lazy"><br>Improvement 1 (`v-mejora-1`): `countries`, `admin1_regions`, `candidate_pairs` & `7.69×` index speedup |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/02-registro.png" alt="Registration in the final application" width="260" loading="lazy"><br>Successful patient registration | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/mejora-02.png" alt="Result of improvement 2" width="260" loading="lazy"><br>Improvement 2 (`v-mejora-2`): Stratified `w` + `horizontalError` uncertainty (`87.40%` agreement) |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/03-consulta.png" alt="Query result in the final application" width="260" loading="lazy"><br>SQL query result & appointments table | |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/04-reporte.png" alt="Report in the final application" width="260" loading="lazy"><br>Clinical results & KPIs report | |
-| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/05-validacion.png" alt="Validation in the final application" width="260" loading="lazy"><br>Trigger / domain rule validation | |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="400" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/mejora-01.png" alt="Result of improvement 1" width="400" loading="lazy"><br>Improvement 1 (`v-mejora-1`): `countries`, `admin1_regions`, `candidate_pairs` & `7.69×` index speedup |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/02-registro.png" alt="Registration in the final application" width="400" loading="lazy"><br>Successful patient registration | <img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/mejora-02.png" alt="Result of improvement 2" width="400" loading="lazy"><br>Improvement 2 (`v-mejora-2`): Stratified `w` + `horizontalError` uncertainty (`87.40%` agreement) |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/03-consulta.png" alt="Query result in the final application" width="400" loading="lazy"><br>SQL query result & appointments table | |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/04-reporte.png" alt="Report in the final application" width="400" loading="lazy"><br>Clinical results & KPIs report | |
+| <img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/05-validacion.png" alt="Validation in the final application" width="400" loading="lazy"><br>Trigger / domain rule validation | |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/eer-final.png" width="260" alt="Eer final" loading="lazy"><br><sub>Eer final</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/mejora-01-b.png" width="260" alt="Mejora 01 b" loading="lazy"><br><sub>Mejora 01 b</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/mejora-02-b.png" width="260" alt="Mejora 02 b" loading="lazy"><br><sub>Mejora 02 b</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/CitasMed/propio/docs/img/parcial-3/eer-final.png" width="400" alt="Eer final" loading="lazy"><br><sub>Eer final</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/mejora-01-b.png" width="400" alt="Mejora 01 b" loading="lazy"><br><sub>Mejora 01 b</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/mejora-02-c.png" width="260" alt="Mejora 02 c" loading="lazy"><br><sub>Mejora 02 c</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/mejora-02-b.png" width="400" alt="Mejora 02 b" loading="lazy"><br><sub>Mejora 02 b</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/CitasMed/principal/docs/img/parcial-3/mejora-02-c.png" width="400" alt="Mejora 02 c" loading="lazy"><br><sub>Mejora 02 c</sub></td>
 </tr>
 </table>
 
@@ -876,10 +883,10 @@ Implemented two improvements on top of the updated R3 observatory: (1) normalize
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema in the repository or article |
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -892,18 +899,18 @@ Implemented two improvements on top of the updated R3 observatory: (1) normalize
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-naxxinivaldezadame.png" alt="Repository cloned by naxxinivaldezadame" width="260" loading="lazy"><br>Clone on naxxinivaldezadame's PC |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-alejamartin.png" alt="Repository cloned by alejamartin" width="260" loading="lazy"><br>Clone on alejamartin's PC |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-renemalagon.png" alt="Repository cloned by renemalagon" width="260" loading="lazy"><br>Clone on renemalagon's PC |
-| | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-naxxinivaldezadame.png" alt="Repository cloned by naxxinivaldezadame" width="400" loading="lazy"><br>Clone on naxxinivaldezadame's PC |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-alejamartin.png" alt="Repository cloned by alejamartin" width="400" loading="lazy"><br>Clone on alejamartin's PC |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="400" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/clon-renemalagon.png" alt="Repository cloned by renemalagon" width="400" loading="lazy"><br>Clone on renemalagon's PC |
+| | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="400" loading="lazy"><br>Relational algebra query and result |
+| | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="400" loading="lazy"><br>Relational model or normalization analysis |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/arquitectura-despliegue.png" width="260" alt="Arquitectura despliegue" loading="lazy"><br><sub>Arquitectura despliegue</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-2/arquitectura-despliegue.png" width="400" alt="Arquitectura despliegue" loading="lazy"><br><sub>Arquitectura despliegue</sub></td>
 </tr>
 </table>
 
@@ -953,11 +960,11 @@ The Municipal Public Works Data Warehouse (`PublicMunicipalWorks_IJCOPI`) models
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="260" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-3/mejora-01.png" alt="Result of an implemented improvement" width="260" loading="lazy"><br>Contractor AI performance rating (`calificacion_contratista`) · [Before-and-after verification](proyectos/3CV2/Compila-Pero-No-Corre/principal/README.md#verification) |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-3/02-registro.png" alt="Registration in the final application" width="260" loading="lazy"><br>Successful patient registration | |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-3/03-consulta.png" alt="Query result in the final application" width="260" loading="lazy"><br>Real-time inventory and branch query | |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-3/04-reporte.png" alt="Report in the final application" width="260" loading="lazy"><br>Normalized 3FN sales detail report | |
-| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-3/05-validacion.png" alt="Validation in the final application" width="260" loading="lazy"><br>ACID stock deduction validation | |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="400" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/Compila-Pero-No-Corre/principal/docs/img/parcial-3/mejora-01.png" alt="Result of an implemented improvement" width="400" loading="lazy"><br>Contractor AI performance rating (`calificacion_contratista`) · [Before-and-after verification](proyectos/3CV2/Compila-Pero-No-Corre/principal/README.md#verification) |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-3/02-registro.png" alt="Registration in the final application" width="400" loading="lazy"><br>Successful patient registration | |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-3/03-consulta.png" alt="Query result in the final application" width="400" loading="lazy"><br>Real-time inventory and branch query | |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-3/04-reporte.png" alt="Report in the final application" width="400" loading="lazy"><br>Normalized 3FN sales detail report | |
+| <img src="proyectos/3CV2/Compila-Pero-No-Corre/propio/docs/img/parcial-3/05-validacion.png" alt="Validation in the final application" width="400" loading="lazy"><br>ACID stock deduction validation | |
 
 </details>
 
@@ -983,21 +990,21 @@ The Municipal Public Works Data Warehouse (`PublicMunicipalWorks_IJCOPI`) models
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/ecotrace/principal/img/par1/artc_orig.png" alt="Original article: title, authors and publication source (ICOKG 2026, Springer, in press)" width="260" loading="lazy"><br>Original article: title, authors and publication source (ICOKG 2026, Springer, in press) |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/ecotrace/principal/img/par1/rep_original.png" alt="Original repository and its review: versions v0 (base) and v3 (updated)" width="260" loading="lazy"><br>Original repository and its review: versions v0 (base) and v3 (updated) |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/ecotrace/principal/img/par1/proy_desc.jpeg" alt="Downloaded project: folder cloned on the computer (pwd and ls)" width="260" loading="lazy"><br>Downloaded project: folder cloned on the computer |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Initial simulated landing page | <img src="proyectos/3CV2/ecotrace/principal/img/par1/DatosPostSQL.png" alt="Data in PostgreSQL: warehouse tables and COUNT(*) of fact_consumo_agua = 70,886" width="260" loading="lazy"><br>Data in PostgreSQL: warehouse tables and COUNT(*) of fact_consumo_agua = 70,886, same as the article|
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/ecotrace/principal/img/par1/artc_orig.png" alt="Original article: title, authors and publication source (ICOKG 2026, Springer, in press)" width="400" loading="lazy"><br>Original article: title, authors and publication source (ICOKG 2026, Springer, in press) |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/ecotrace/principal/img/par1/rep_original.png" alt="Original repository and its review: versions v0 (base) and v3 (updated)" width="400" loading="lazy"><br>Original repository and its review: versions v0 (base) and v3 (updated) |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/ecotrace/principal/img/par1/proy_desc.jpeg" alt="Downloaded project: folder cloned on the computer (pwd and ls)" width="400" loading="lazy"><br>Downloaded project: folder cloned on the computer |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Initial simulated landing page | <img src="proyectos/3CV2/ecotrace/principal/img/par1/DatosPostSQL.png" alt="Data in PostgreSQL: warehouse tables and COUNT(*) of fact_consumo_agua = 70,886" width="400" loading="lazy"><br>Data in PostgreSQL: warehouse tables and COUNT(*) of fact_consumo_agua = 70,886, same as the article|
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/01-articulo-original.png" width="260" alt="Artículo original" loading="lazy"><br><sub>Artículo original</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/02-repositorio.png" width="260" alt="Repositorio original" loading="lazy"><br><sub>Repositorio original</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/03-clon.png" width="260" alt="Clon local" loading="lazy"><br><sub>Clon local</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/01-articulo-original.png" width="400" alt="Artículo original" loading="lazy"><br><sub>Artículo original</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/02-repositorio.png" width="400" alt="Repositorio original" loading="lazy"><br><sub>Repositorio original</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/04-esquema-datos.png" width="260" alt="Esquema y datos del almacén en pgAdmin" loading="lazy"><br><sub>Esquema y datos del almacén en pgAdmin</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/03-clon.png" width="400" alt="Clon local" loading="lazy"><br><sub>Clon local</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-1/04-esquema-datos.png" width="400" alt="Esquema y datos del almacén en pgAdmin" loading="lazy"><br><sub>Esquema y datos del almacén en pgAdmin</sub></td>
 </tr>
 </table>
 
@@ -1012,31 +1019,33 @@ The Municipal Public Works Data Warehouse (`PublicMunicipalWorks_IJCOPI`) models
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the application" width="260" loading="lazy"><br>Application entry screen | <img src="proyectos/3CV2/ecotrace/principal/img/par2/art_act.png" alt="Updated manuscript v3: first page with title and authors" width="260" loading="lazy"><br>Updated manuscript v3: first page with title and authors |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/02-backend-docker.png" alt="Backend and PostgreSQL + Docker" width="260" loading="lazy"><br>Backend connection and PostgreSQL + Docker |  <img src="proyectos/3CV2/ecotrace/principal/img/par2/rep_clonado.png" alt="Cloned repository" width="260" loading="lazy"><br>Cloned repository |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/03-normalizacion.png" alt="Normalization 1FN to FNBC" width="260" loading="lazy"><br>Normalization analysis (1FN to FNBC) | <img src="proyectos/3CV2/ecotrace/principal/img/par2/norm.png" alt="Normalization checks run in pgAdmin 4 with their results" width="260" loading="lazy"><br>Normalization checks run in pgAdmin 4 with their results |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/04-relax-sql.png" alt="Relational algebra vs SQL in RelaX" width="260" loading="lazy"><br>Relational algebra in RelaX vs. SQL | |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the application" width="400" loading="lazy"><br>Application entry screen | <img src="proyectos/3CV2/ecotrace/principal/img/par2/art_act.png" alt="Updated manuscript v3: first page with title and authors" width="400" loading="lazy"><br>Updated manuscript v3: first page with title and authors |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/02-backend-docker.png" alt="Backend and PostgreSQL + Docker" width="400" loading="lazy"><br>Backend connection and PostgreSQL + Docker |  <img src="proyectos/3CV2/ecotrace/principal/img/par2/rep_clonado.png" alt="Cloned repository" width="400" loading="lazy"><br>Cloned repository |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/03-normalizacion.png" alt="Normalization 1FN to FNBC" width="400" loading="lazy"><br>Normalization analysis (1FN to FNBC) | <img src="proyectos/3CV2/ecotrace/principal/img/par2/norm.png" alt="Normalization checks run in pgAdmin 4 with their results" width="400" loading="lazy"><br>Normalization checks run in pgAdmin 4 with their results |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/04-relax-sql.png" alt="Relational algebra vs SQL in RelaX" width="400" loading="lazy"><br>Relational algebra in RelaX vs. SQL | |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Cloud deployment architecture" loading="lazy"><br><sub>Cloud deployment architecture</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/01-manuscrito-actualizado.png" width="260" alt="Manuscrito actualizado" loading="lazy"><br><sub>Manuscrito actualizado</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/02-git-log.png" width="260" alt="Clon e historial de commits" loading="lazy"><br><sub>Clon e historial de commits</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-2/arquitectura.png" width="400" alt="Cloud deployment architecture" loading="lazy"><br><sub>Cloud deployment architecture</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/01-manuscrito-actualizado.png" width="400" alt="Manuscrito actualizado" loading="lazy"><br><sub>Manuscrito actualizado</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/03-arbol-consulta.png" width="260" alt="Árbol de consulta de álgebra relacional" loading="lazy"><br><sub>Árbol de consulta de álgebra relacional</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/04-resultado-consulta.png" width="260" alt="Resultado de la consulta en pgAdmin" loading="lazy"><br><sub>Resultado de la consulta en pgAdmin</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/05-consulta-sql.png" width="260" alt="Consulta SQL equivalente" loading="lazy"><br><sub>Consulta SQL equivalente</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/02-git-log.png" width="400" alt="Clon e historial de commits" loading="lazy"><br><sub>Clon e historial de commits</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/03-arbol-consulta.png" width="400" alt="Árbol de consulta de álgebra relacional" loading="lazy"><br><sub>Árbol de consulta de álgebra relacional</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/06-corpus-fuentes.png" width="260" alt="Corpus ampliado de fuentes abiertas" loading="lazy"><br><sub>Corpus ampliado de fuentes abiertas</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/par2/cons1_pg.png" width="260" alt="Consulta 1 de álgebra relacional en PostgreSQL" loading="lazy"><br><sub>Consulta 1 de álgebra relacional en PostgreSQL</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/par2/cons2_pg.png" width="260" alt="Consulta 2 de álgebra relacional en PostgreSQL" loading="lazy"><br><sub>Consulta 2 de álgebra relacional en PostgreSQL</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/04-resultado-consulta.png" width="400" alt="Resultado de la consulta en pgAdmin" loading="lazy"><br><sub>Resultado de la consulta en pgAdmin</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/05-consulta-sql.png" width="400" alt="Consulta SQL equivalente" loading="lazy"><br><sub>Consulta SQL equivalente</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/par2/cons3_pg.png" width="260" alt="Consulta 3 de álgebra relacional en PostgreSQL" loading="lazy"><br><sub>Consulta 3 de álgebra relacional en PostgreSQL</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-2/06-corpus-fuentes.png" width="400" alt="Corpus ampliado de fuentes abiertas" loading="lazy"><br><sub>Corpus ampliado de fuentes abiertas</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/img/par2/cons1_pg.png" width="400" alt="Consulta 1 de álgebra relacional en PostgreSQL" loading="lazy"><br><sub>Consulta 1 de álgebra relacional en PostgreSQL</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/img/par2/cons2_pg.png" width="400" alt="Consulta 2 de álgebra relacional en PostgreSQL" loading="lazy"><br><sub>Consulta 2 de álgebra relacional en PostgreSQL</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/img/par2/cons3_pg.png" width="400" alt="Consulta 3 de álgebra relacional en PostgreSQL" loading="lazy"><br><sub>Consulta 3 de álgebra relacional en PostgreSQL</sub></td>
 </tr>
 </table>
 
@@ -1070,33 +1079,37 @@ EcoTrace E-Waste tracks electronic waste from reception at the scale through com
 
 | Original project · 5 distinct captures | Assigned project · implemented improvements |
 | --- | --- |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/01-inicio-publico.png" alt="Public application on GitHub Pages" width="260" loading="lazy"><br>Public entry screen on GitHub Pages | <img src="proyectos/3CV2/ecotrace/principal/img/par3/1mejora.png" alt="Improvement 1 · Data cube: cube grand total equals the fact table total" width="260" loading="lazy"><br>Improvement · cube grand total equals the fact table total |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/02-registro-ui.png" alt="Live registration in the UI" width="260" loading="lazy"><br>Live reception registration in the UI | <img src="proyectos/3CV2/ecotrace/principal/img/par3/2mejora_rollup_Alcaldia.png" alt="Improvement 1 · Roll-up by borough (Cuauhtémoc first)" width="260" loading="lazy"><br>Improvement · Roll-up by borough (Cuauhtémoc first) |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/03-tabla-actualizada.png" alt="Updated receptions table" width="260" loading="lazy"><br>Updated receptions table with generated folio |  <img src="proyectos/3CV2/ecotrace/principal/img/par3/3mejclasificacion_colonias.png" alt="Improvement 2 · Neighborhood classification (29 with no volume)" width="260" loading="lazy"><br>Improvement  · Neighborhood classification (29 with no volume) |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/04-render-live.png" alt="Render backend service live" width="260" loading="lazy"><br>Render backend service in Live state | <img src="proyectos/3CV2/ecotrace/principal/img/par3/4reparto_col_Alc.png" alt="Improvement 2 · Distribution of the 29 neighborhoods by borough" width="260" loading="lazy"><br>Improvement · Distribution of the 29 neighborhoods by borough |
-| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/05-neon-select.png" alt="SELECT in Neon confirming persisted data" width="260" loading="lazy"><br>SELECT in Neon confirming persisted record | |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/01-inicio-publico.png" alt="Public application on GitHub Pages" width="400" loading="lazy"><br>Public entry screen on GitHub Pages | <img src="proyectos/3CV2/ecotrace/principal/img/par3/1mejora.png" alt="Improvement 1 · Data cube: cube grand total equals the fact table total" width="400" loading="lazy"><br>Improvement · cube grand total equals the fact table total |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/02-registro-ui.png" alt="Live registration in the UI" width="400" loading="lazy"><br>Live reception registration in the UI | <img src="proyectos/3CV2/ecotrace/principal/img/par3/2mejora_rollup_Alcaldia.png" alt="Improvement 1 · Roll-up by borough (Cuauhtémoc first)" width="400" loading="lazy"><br>Improvement · Roll-up by borough (Cuauhtémoc first) |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/03-tabla-actualizada.png" alt="Updated receptions table" width="400" loading="lazy"><br>Updated receptions table with generated folio |  <img src="proyectos/3CV2/ecotrace/principal/img/par3/3mejclasificacion_colonias.png" alt="Improvement 2 · Neighborhood classification (29 with no volume)" width="400" loading="lazy"><br>Improvement  · Neighborhood classification (29 with no volume) |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/04-render-live.png" alt="Render backend service live" width="400" loading="lazy"><br>Render backend service in Live state | <img src="proyectos/3CV2/ecotrace/principal/img/par3/4reparto_col_Alc.png" alt="Improvement 2 · Distribution of the 29 neighborhoods by borough" width="400" loading="lazy"><br>Improvement · Distribution of the 29 neighborhoods by borough |
+| <img src="proyectos/3CV2/ecotrace/propio/docs/img/parcial-3/05-neon-select.png" alt="SELECT in Neon confirming persisted data" width="400" loading="lazy"><br>SELECT in Neon confirming persisted record | |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/01-plan-antes.png" width="260" alt="Plan de ejecución antes de la mejora" loading="lazy"><br><sub>Plan de ejecución antes de la mejora</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/02-vista-materializada.png" width="260" alt="Vista materializada" loading="lazy"><br><sub>Vista materializada</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/03-plan-despues.png" width="260" alt="Plan de ejecución después de la mejora" loading="lazy"><br><sub>Plan de ejecución después de la mejora</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/01-plan-antes.png" width="400" alt="Plan de ejecución antes de la mejora" loading="lazy"><br><sub>Plan de ejecución antes de la mejora</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/02-vista-materializada.png" width="400" alt="Vista materializada" loading="lazy"><br><sub>Vista materializada</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/04-consumo-alcaldia.png" width="260" alt="Consumo de agua por alcaldía" loading="lazy"><br><sub>Consumo de agua por alcaldía</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/05-vista-calidad.png" width="260" alt="Vista de calidad de datos y restricción CHECK" loading="lazy"><br><sub>Vista de calidad de datos y restricción CHECK</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/06-colonias-sin-volumen.png" width="260" alt="Colonias sin volumen registrado" loading="lazy"><br><sub>Colonias sin volumen registrado</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/03-plan-despues.png" width="400" alt="Plan de ejecución después de la mejora" loading="lazy"><br><sub>Plan de ejecución después de la mejora</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/04-consumo-alcaldia.png" width="400" alt="Consumo de agua por alcaldía" loading="lazy"><br><sub>Consumo de agua por alcaldía</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/07-anomalias.png" width="260" alt="Evaluación de detección de anomalías" loading="lazy"><br><sub>Evaluación de detección de anomalías</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_xml.png" width="260" alt="Definición del cubo de datos en consumo_agua.xml" loading="lazy"><br><sub>Definición del cubo de datos en consumo_agua.xml</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_saiku_panel.png" width="260" alt="Panel de Saiku con el cubo de consumo de agua" loading="lazy"><br><sub>Panel de Saiku con el cubo de consumo de agua</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/05-vista-calidad.png" width="400" alt="Vista de calidad de datos y restricción CHECK" loading="lazy"><br><sub>Vista de calidad de datos y restricción CHECK</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/06-colonias-sin-volumen.png" width="400" alt="Colonias sin volumen registrado" loading="lazy"><br><sub>Colonias sin volumen registrado</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_mdx_top5.png" width="260" alt="Consulta MDX: 5 alcaldías con más consumo" loading="lazy"><br><sub>Consulta MDX: 5 alcaldías con más consumo</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_mdx_bimestre.png" width="260" alt="Consulta MDX: consumo por alcaldía y bimestre" loading="lazy"><br><sub>Consulta MDX: consumo por alcaldía y bimestre</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/docs/img/parcial-3/07-anomalias.png" width="400" alt="Evaluación de detección de anomalías" loading="lazy"><br><sub>Evaluación de detección de anomalías</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_xml.png" width="400" alt="Definición del cubo de datos en consumo_agua.xml" loading="lazy"><br><sub>Definición del cubo de datos en consumo_agua.xml</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_saiku_panel.png" width="400" alt="Panel de Saiku con el cubo de consumo de agua" loading="lazy"><br><sub>Panel de Saiku con el cubo de consumo de agua</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_mdx_top5.png" width="400" alt="Consulta MDX: 5 alcaldías con más consumo" loading="lazy"><br><sub>Consulta MDX: 5 alcaldías con más consumo</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/ecotrace/principal/img/cubo/cubo_mdx_bimestre.png" width="400" alt="Consulta MDX: consumo por alcaldía y bimestre" loading="lazy"><br><sub>Consulta MDX: consumo por alcaldía y bimestre</sub></td>
 </tr>
 </table>
 
@@ -1125,22 +1138,22 @@ EcoTrace E-Waste tracks electronic waste from reception at the scale through com
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/er_propio_1.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors and DOI 
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/relacional_propio.png" alt="Complete relational model" width="260" loading="lazy"></a><br>Complete relational model | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/conexionBD.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/er_propio_1.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors and DOI 
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/relacional_propio.png" alt="Complete relational model" width="400" loading="lazy"></a><br>Complete relational model | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/conexionBD.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema in the repository or article |
 .
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png" width="260" alt="Modelo Relacional Proyecto Propio 1" loading="lazy"><br><sub>Modelo Relacional Proyecto Propio 1</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/folder_propio.png" width="260" alt="Folder propio" loading="lazy"><br><sub>Folder propio</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/revision_propio.jpeg" width="260" alt="Revision propio" loading="lazy"><br><sub>Revision propio</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png" width="400" alt="Modelo Relacional Proyecto Propio 1" loading="lazy"><br><sub>Modelo Relacional Proyecto Propio 1</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/folder_propio.png" width="400" alt="Folder propio" loading="lazy"><br><sub>Folder propio</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/data_sismic.png" width="260" alt="README del repositorio original con las fuentes de datos" loading="lazy"><br><sub>README del repositorio original con las fuentes de datos</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/revision_propio.jpeg" width="400" alt="Revision propio" loading="lazy"><br><sub>Revision propio</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/data_sismic.png" width="400" alt="README del repositorio original con las fuentes de datos" loading="lazy"><br><sub>README del repositorio original con las fuentes de datos</sub></td>
 </tr>
 </table>
 
@@ -1155,22 +1168,24 @@ EcoTrace E-Waste tracks electronic waste from reception at the scale through com
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/test_app.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" alt="Repository cloned by a team member" width="260" loading="lazy"><br>Clone on @AndriuxGzX PC |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/supabase_rela.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/test_app.png" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" alt="Repository cloned by a team member" width="400" loading="lazy"><br>Clone on @AndriuxGzX PC |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png" alt="Relational algebra query with its result" width="400" loading="lazy"><br>Relational algebra query and result |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png" alt="SELECT shows the same test record" width="400" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/supabase_rela.png" alt="Relational model or normalization analysis" width="400" loading="lazy"><br>Relational model or normalization analysis |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/clone_repo_a.jpeg" width="260" alt="Clone repo a" loading="lazy"><br><sub>Clone repo a</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/clone_x.png" width="260" alt="Clone x" loading="lazy"><br><sub>Clone x</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/arquitectura.png" width="400" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/clone_repo_a.jpeg" width="400" alt="Clone repo a" loading="lazy"><br><sub>Clone repo a</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/sismic_x.jpeg" width="260" alt="Sismic x" loading="lazy"><br><sub>Sismic x</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/sismic_a.png" width="260" alt="Fork del equipo del repositorio de sismos en GitHub" loading="lazy"><br><sub>Fork del equipo del repositorio de sismos en GitHub</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/clone_x.png" width="400" alt="Clone x" loading="lazy"><br><sub>Clone x</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/sismic_x.jpeg" width="400" alt="Sismic x" loading="lazy"><br><sub>Sismic x</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/sismic_a.png" width="400" alt="Fork del equipo del repositorio de sismos en GitHub" loading="lazy"><br><sub>Fork del equipo del repositorio de sismos en GitHub</sub></td>
 </tr>
 </table>
 
@@ -1188,7 +1203,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ###### Demo video
 
-<a href="https://youtu.be/A8mDS2NndLQ"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Original project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/A8mDS2NndLQ"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Original project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the original project demo on YouTube](https://youtu.be/A8mDS2NndLQ)
 
@@ -1202,7 +1217,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ###### Demo video
 
-<a href="https://youtu.be/A8mDS2NndLQ"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png" alt="Assigned project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/A8mDS2NndLQ"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png" alt="Assigned project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the assigned project demo on YouTube](https://youtu.be/A8mDS2NndLQ)
 
@@ -1210,17 +1225,19 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Original project · 5 distinct captures | |
 | --- | --- |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Final public application" width="260" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/login_propio.png" alt="Registration in the final application" width="260" loading="lazy"><br>Successful registration |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/select_prueba.png" alt="Query result in the final application" width="260" loading="lazy"><br>Query result | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/registro_propio.png" alt="Report in the final application" width="260" loading="lazy"><br>Report |
-| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg" alt="Validation in the final application" width="260" loading="lazy"><br>Validation with test data | |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" alt="Final public application" width="400" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/login_propio.png" alt="Registration in the final application" width="400" loading="lazy"><br>Successful registration |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/select_prueba.png" alt="Query result in the final application" width="400" loading="lazy"><br>Query result | <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/registro_propio.png" alt="Report in the final application" width="400" loading="lazy"><br>Report |
+| <img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg" alt="Validation in the final application" width="400" loading="lazy"><br>Validation with test data | |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/principal/docs/img/parcial-3/01-mapa-sismos.png" width="260" alt="Nuevo mapa de sismos registrados en México" loading="lazy"><br><sub>Nuevo mapa de sismos registrados en México</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/principal/docs/img/parcial-3/02-mapa-poblacion.png" width="260" alt="Nuevo mapa de distribución de la población" loading="lazy"><br><sub>Nuevo mapa de distribución de la población</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Ekaizen/principal/docs/img/parcial-3/03-mapa-economia.png" width="260" alt="Nuevo mapa de distribución económica" loading="lazy"><br><sub>Nuevo mapa de distribución económica</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/principal/docs/img/parcial-3/01-mapa-sismos.png" width="400" alt="Nuevo mapa de sismos registrados en México" loading="lazy"><br><sub>Nuevo mapa de sismos registrados en México</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/principal/docs/img/parcial-3/02-mapa-poblacion.png" width="400" alt="Nuevo mapa de distribución de la población" loading="lazy"><br><sub>Nuevo mapa de distribución de la población</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/Ekaizen/principal/docs/img/parcial-3/03-mapa-economia.png" width="400" alt="Nuevo mapa de distribución económica" loading="lazy"><br><sub>Nuevo mapa de distribución económica</sub></td>
 </tr>
 </table>
 
@@ -1249,16 +1266,16 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-ER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-EER.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-antiguo.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-descargado.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/landing-page.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/consulta-bdconectada.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-ER.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/articulo-original.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-EER.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-antiguo.png" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/Modelo-relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-descargado.png" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-1/landing-page.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/consulta-bdconectada.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema in the repository or article |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-actualizado.png" width="260" alt="Repositorio actualizado" loading="lazy"><br><sub>Repositorio actualizado</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-1/repositorio-actualizado.png" width="400" alt="Repositorio actualizado" loading="lazy"><br><sub>Repositorio actualizado</sub></td>
 </tr>
 </table>
 
@@ -1273,21 +1290,21 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/app-publica-inio.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/manuscrito-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/Registro-formulario.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/angelica-clon.jpeg" alt="Repository cloned by a team member" width="260" loading="lazy"><br>Clone on a teammate's computer |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/conexion-backend-bd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/prueba-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/modelo-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
-| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/valeria-clon.png" alt="Repository cloned by ValeAR1" width="260" loading="lazy"><br>Clone on ValeAR1's PC |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/app-publica-inio.png" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/manuscrito-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/Registro-formulario.png" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/angelica-clon.jpeg" alt="Repository cloned by a team member" width="400" loading="lazy"><br>Clone on a teammate's computer |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/conexion-backend-bd.png" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="400" loading="lazy"><br>Relational algebra query and result |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-2/prueba-registro.png" alt="SELECT shows the same test record" width="400" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/modelo-normalizacion.png" alt="Relational model or normalization analysis" width="400" loading="lazy"><br>Relational model or normalization analysis |
+| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/valeria-clon.png" alt="Repository cloned by ValeAR1" width="400" loading="lazy"><br>Clone on ValeAR1's PC |
 
-| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2 and result" width="260" loading="lazy"><br>Relational algebra query 2 and result |
-| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query 3 and result" width="260" loading="lazy"><br>Relational algebra query 3 and result |
+| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query 2 and result" width="400" loading="lazy"><br>Relational algebra query 2 and result |
+| | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query 3 and result" width="400" loading="lazy"><br>Relational algebra query 3 and result |
 | | **TODO:** clone on DaichiMercer’s PC |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/clon-DaichiMercer.png" width="260" alt="Clon DaichiMercer" loading="lazy"><br><sub>Clon DaichiMercer</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/clon-DaichiMercer.png" width="400" alt="Clon DaichiMercer" loading="lazy"><br><sub>Clon DaichiMercer</sub></td>
 </tr>
 </table>
 
@@ -1308,7 +1325,7 @@ A pharmacy management application with a FastAPI backend and PostgreSQL database
 
 [Team contributions](https://github.com/AngelaItzelRoldan/Practica2-Base-de-Datos/commits/main) · Landing page: **TODO: public URL**.
 
-<a href="https://youtu.be/Csw7lIiGwYI"><img src="https://img.youtube.com/vi/Csw7lIiGwYI/hqdefault.jpg" alt="Demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/Csw7lIiGwYI"><img src="https://img.youtube.com/vi/Csw7lIiGwYI/hqdefault.jpg" alt="Demo video thumbnail" width="400" loading="lazy"></a>
 
 ##### Assigned project · Water consumption in Mexico City
 
@@ -1323,15 +1340,15 @@ The assigned data warehouse includes three interface improvements: neighborhood 
 
 [Team contributions](https://github.com/ValeAR1/Data_Warehouse_IJCOPI/commits/main) · Team GitHub Pages: **TODO: confirm URL or indicate local-only demo**.
 
-<a href="https://youtu.be/Csw7lIiGwYI"><img src="https://img.youtube.com/vi/Csw7lIiGwYI/hqdefault.jpg" alt="Demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/Csw7lIiGwYI"><img src="https://img.youtube.com/vi/Csw7lIiGwYI/hqdefault.jpg" alt="Demo video thumbnail" width="400" loading="lazy"></a>
 
 ##### Gallery · Partial 3
 
 | Original project · five distinct application captures | Assigned project · implemented improvements |
 | --- | --- |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-productos.png" alt="Product catalog" width="260" loading="lazy"><br>Product catalog | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-despues.png" alt="Neighborhood consumption history" width="260" loading="lazy"><br>Neighborhood consumption history · [Before and after](proyectos/3CV2/FARMACONTROL/principal/README.md#improvement-1--consumption-history-per-neighborhood) |
-| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-lotes.png" alt="Batches and expiration dates" width="260" loading="lazy"><br>Batches and expiration dates | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba2-despues.png" alt="Season and climatic-period filters" width="260" loading="lazy"><br>Season and climatic-period filters · [Before and after](proyectos/3CV2/FARMACONTROL/principal/README.md#improvement-2--filters-by-season-and-climatic-period) |
-| **TODO:** final public entry screen | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba3-despues.png" alt="Borough consumption comparison" width="260" loading="lazy"><br>Borough consumption comparison · [Before and after](proyectos/3CV2/FARMACONTROL/principal/README.md#improvement-3--consumption-comparison-between-boroughs) |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-productos.png" alt="Product catalog" width="400" loading="lazy"><br>Product catalog | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-despues.png" alt="Neighborhood consumption history" width="400" loading="lazy"><br>Neighborhood consumption history · [Before and after](proyectos/3CV2/FARMACONTROL/principal/README.md#improvement-1--consumption-history-per-neighborhood) |
+| <img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-lotes.png" alt="Batches and expiration dates" width="400" loading="lazy"><br>Batches and expiration dates | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba2-despues.png" alt="Season and climatic-period filters" width="400" loading="lazy"><br>Season and climatic-period filters · [Before and after](proyectos/3CV2/FARMACONTROL/principal/README.md#improvement-2--filters-by-season-and-climatic-period) |
+| **TODO:** final public entry screen | <img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba3-despues.png" alt="Borough consumption comparison" width="400" loading="lazy"><br>Borough consumption comparison · [Before and after](proyectos/3CV2/FARMACONTROL/principal/README.md#improvement-3--consumption-comparison-between-boroughs) |
 | **TODO:** successful test registration and persisted record | |
 | **TODO:** application validation or another distinct user-facing result | |
 
@@ -1341,14 +1358,16 @@ Supplementary technical evidence: [API validation](proyectos/3CV2/FARMACONTROL/p
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/consulta-optimizada-explain.png" width="260" alt="Consulta optimizada explain" loading="lazy"><br><sub>Consulta optimizada explain</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/esquema-mejoras-sql.png" width="260" alt="Esquema mejoras sql" loading="lazy"><br><sub>Esquema mejoras sql</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/validacion-errores-api.png" width="260" alt="Validacion errores api" loading="lazy"><br><sub>Validacion errores api</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/consulta-optimizada-explain.png" width="400" alt="Consulta optimizada explain" loading="lazy"><br><sub>Consulta optimizada explain</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/esquema-mejoras-sql.png" width="400" alt="Esquema mejoras sql" loading="lazy"><br><sub>Esquema mejoras sql</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-antes2.png" width="260" alt="Before improvement 1" loading="lazy"><br><sub>Before improvement 1</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba2yprueba3-antes.png" width="260" alt="Before improvement 2" loading="lazy"><br><sub>Before improvement 2</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-antes.png" width="260" alt="Imagen prueba1 antes" loading="lazy"><br><sub>Imagen prueba1 antes</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/validacion-errores-api.png" width="400" alt="Validacion errores api" loading="lazy"><br><sub>Validacion errores api</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-antes2.png" width="400" alt="Before improvement 1" loading="lazy"><br><sub>Before improvement 1</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba2yprueba3-antes.png" width="400" alt="Before improvement 2" loading="lazy"><br><sub>Before improvement 2</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-antes.png" width="400" alt="Imagen prueba1 antes" loading="lazy"><br><sub>Imagen prueba1 antes</sub></td>
 </tr>
 </table>
 
@@ -1376,18 +1395,20 @@ Supplementary technical evidence: [API validation](proyectos/3CV2/FARMACONTROL/p
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/ModeloER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/articulo.jpg" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/ModeloEER.jpg" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/02-repositorio-revision.jpeg" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/relacional.jpg" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/03-carpeta-descargada.jpeg" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/04-landing-publica2.jpeg" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/ModeloER.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/articulo.jpg" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/ModeloEER.jpg" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/02-repositorio-revision.jpeg" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/relacional.jpg" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/03-carpeta-descargada.jpeg" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/04-landing-publica2.jpeg" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema in the repository or article |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/estrella.JPG" width="260" alt="Estrella" loading="lazy"><br><sub>Estrella</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/pregunta.JPG" width="260" alt="Pregunta" loading="lazy"><br><sub>Pregunta</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/EER_Model.jpeg" width="260" alt="EER Model" loading="lazy"><br><sub>EER Model</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/estrella.JPG" width="400" alt="Estrella" loading="lazy"><br><sub>Estrella</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-1/pregunta.JPG" width="400" alt="Pregunta" loading="lazy"><br><sub>Pregunta</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-1/EER_Model.jpeg" width="400" alt="EER Model" loading="lazy"><br><sub>EER Model</sub></td>
 </tr>
 </table>
 
@@ -1402,16 +1423,16 @@ Supplementary technical evidence: [API validation](proyectos/3CV2/FARMACONTROL/p
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/01-app-entrada.jpeg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/01-articulo-actualizado.jpeg" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/SQL_Web.jpeg" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/clon-GITHUB_USER.jpeg" alt="Repository cloned by a team member" width="260" loading="lazy"><br>Clone on GITHUB_USER's PC |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/DB_Connection.jpeg" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/consulta-01.jpg" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/SQL_DB.jpeg" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/01-app-entrada.jpeg" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/01-articulo-actualizado.jpeg" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/SQL_Web.jpeg" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/clon-GITHUB_USER.jpeg" alt="Repository cloned by a team member" width="400" loading="lazy"><br>Clone on GITHUB_USER's PC |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/DB_Connection.jpeg" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/consulta-01.jpg" alt="Relational algebra query with its result" width="400" loading="lazy"><br>Relational algebra query and result |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/SQL_DB.jpeg" alt="SELECT shows the same test record" width="400" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg" alt="Relational model or normalization analysis" width="400" loading="lazy"><br>Relational model or normalization analysis |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/Arquitecture_Diagram.jpeg" width="260" alt="Arquitecture Diagram" loading="lazy"><br><sub>Arquitecture Diagram</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/Parcial2/Arquitecture_Diagram.jpeg" width="400" alt="Arquitecture Diagram" loading="lazy"><br><sub>Arquitecture Diagram</sub></td>
 </tr>
 </table>
 
@@ -1438,7 +1459,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ###### Demo video
 
-<a href="https://youtu.be/a6F-JCisVsM"><img src="https://img.youtube.com/vi/a6F-JCisVsM/hqdefault.jpg" alt="Original project demo video" width="260" loading="lazy"></a>
+<a href="https://youtu.be/a6F-JCisVsM"><img src="https://img.youtube.com/vi/a6F-JCisVsM/hqdefault.jpg" alt="Original project demo video" width="400" loading="lazy"></a>
 
 [Watch the original project demo on YouTube](https://youtu.be/a6F-JCisVsM)
 
@@ -1455,7 +1476,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ###### Demo video
 
-<a href="https://youtu.be/aZWA_gxk1y4"><img src="https://img.youtube.com/vi/aZWA_gxk1y4/hqdefault.jpg" alt="Assigned project demo video" width="260" loading="lazy"></a>
+<a href="https://youtu.be/aZWA_gxk1y4"><img src="https://img.youtube.com/vi/aZWA_gxk1y4/hqdefault.jpg" alt="Assigned project demo video" width="400" loading="lazy"></a>
 
 [Watch the assigned project demo on YouTube](https://youtu.be/aZWA_gxk1y4)
 
@@ -1463,11 +1484,11 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-3/entrada.JPG" alt="Final public application" width="260" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-3/Mejora1.jpeg" alt="Result of an implemented improvement" width="260" loading="lazy"><br>Implemented improvement · Before-and-after verification |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-3/registro.JPG" alt="Registration in the final application" width="260" loading="lazy"><br>Successful registration | |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-3/consulta.JPG" alt="Query result in the final application" width="260" loading="lazy"><br>Query result | |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-3/resumen.JPG" alt="Report in the final application" width="260" loading="lazy"><br>Report | |
-| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-3/validacion.JPG" alt="Validation in the final application" width="260" loading="lazy"><br>Validation with test data | |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-3/entrada.JPG" alt="Final public application" width="400" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/Lucero-Piccolo/principal/docs/img/parcial-3/Mejora1.jpeg" alt="Result of an implemented improvement" width="400" loading="lazy"><br>Implemented improvement · Before-and-after verification |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-3/registro.JPG" alt="Registration in the final application" width="400" loading="lazy"><br>Successful registration | |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-3/consulta.JPG" alt="Query result in the final application" width="400" loading="lazy"><br>Query result | |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-3/resumen.JPG" alt="Report in the final application" width="400" loading="lazy"><br>Report | |
+| <img src="proyectos/3CV2/Lucero-Piccolo/propio/docs/img/parcial-3/validacion.JPG" alt="Validation in the final application" width="400" loading="lazy"><br>Validation with test data | |
 
 </details>
 
@@ -1585,10 +1606,10 @@ A data warehouse of municipal public works used to query progress and follow up 
  
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/ModeloER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/Modelo_EER.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/Modelo_Relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/ModeloER.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/Modelo_EER.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/Modelo_Relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema in the repository or article |
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -1601,21 +1622,23 @@ A data warehouse of municipal public works used to query progress and follow up 
  
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/01-app-entrada.jpeg" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/02-app-registro.jpeg" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/clon-jcmj3256-collab.png" alt="Repository cloned by jcmj3256-collab" width="260" loading="lazy"><br>Clone on jcmj3256-collab's PC |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/clon-FERVERDZ18.png" alt="Repository cloned by FERVERDZ18" width="260" loading="lazy"><br>Clone on FERVERDZ18's PC |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query A" width="260" loading="lazy"><br>Relational algebra query A and result |
-| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query B" width="260" loading="lazy"><br>Relational algebra query B and result |
-| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query C" width="260" loading="lazy"><br>Relational algebra query C and result |
-| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model or normalization analysis |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/01-app-entrada.jpeg" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/02-app-registro.jpeg" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/clon-jcmj3256-collab.png" alt="Repository cloned by jcmj3256-collab" width="400" loading="lazy"><br>Clone on jcmj3256-collab's PC |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/clon-FERVERDZ18.png" alt="Repository cloned by FERVERDZ18" width="400" loading="lazy"><br>Clone on FERVERDZ18's PC |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial2/04-select-registro.png" alt="SELECT shows the same test record" width="400" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query A" width="400" loading="lazy"><br>Relational algebra query A and result |
+| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-02.png" alt="Relational algebra query B" width="400" loading="lazy"><br>Relational algebra query B and result |
+| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query C" width="400" loading="lazy"><br>Relational algebra query C and result |
+| | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="400" loading="lazy"><br>Relational model or normalization analysis |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-a.png" width="260" alt="Arbol consulta a" loading="lazy"><br><sub>Arbol consulta a</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-b.png" width="260" alt="Arbol consulta b" loading="lazy"><br><sub>Arbol consulta b</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-c.png" width="260" alt="Arbol consulta c" loading="lazy"><br><sub>Arbol consulta c</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-a.png" width="400" alt="Arbol consulta a" loading="lazy"><br><sub>Arbol consulta a</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-b.png" width="400" alt="Arbol consulta b" loading="lazy"><br><sub>Arbol consulta b</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-2/arbol-consulta-c.png" width="400" alt="Arbol consulta c" loading="lazy"><br><sub>Arbol consulta c</sub></td>
 </tr>
 </table>
 
@@ -1666,9 +1689,9 @@ A browser-based observatory that compares earthquake sequences across four North
  
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial3/01-inicio.png" alt="Final public application" width="260" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/mejora-01.png" alt="Result of an implemented improvement" width="260" loading="lazy"><br>Implemented improvement 1 · [Before-and-after verification](proyectos/3CV2/Munoz-Verduzco/principal/README.md#partial-3) |
-| <img src="https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge" alt="Registration in the final application" loading="lazy"><br>Successful registration | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/mejora-02.png" alt="Result of an implemented improvement" width="260" loading="lazy"><br>Implemented improvement 2 · [Before-and-after verification](proyectos/3CV2/Munoz-Verduzco/principal/README.md#partial-3) |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial3/03-consulta.png" alt="Query result in the final application" width="260" loading="lazy"><br>Query result | |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial3/01-inicio.png" alt="Final public application" width="400" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/mejora-01.png" alt="Result of an implemented improvement" width="400" loading="lazy"><br>Implemented improvement 1 · [Before-and-after verification](proyectos/3CV2/Munoz-Verduzco/principal/README.md#partial-3) |
+| <img src="https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge" alt="Registration in the final application" loading="lazy"><br>Successful registration | <img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/mejora-02.png" alt="Result of an implemented improvement" width="400" loading="lazy"><br>Implemented improvement 2 · [Before-and-after verification](proyectos/3CV2/Munoz-Verduzco/principal/README.md#partial-3) |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/imgParcial3/03-consulta.png" alt="Query result in the final application" width="400" loading="lazy"><br>Query result | |
 | <img src="https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge" alt="Report in the final application" loading="lazy"><br>Report | |
 | <img src="https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge" alt="Validation in the final application" loading="lazy"><br>Validation with test data | |
  
@@ -1682,11 +1705,11 @@ On the local database only, we attacked a deliberately vulnerable owner search w
  
 | Lab evidence | |
 | --- | --- |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-01-error.png" alt="Syntax error" width="260" loading="lazy"><br>1 · A single quote exposes the PostgreSQL error | <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-02-or-vulnerable.png" alt="Filter bypass on the vulnerable page" width="260" loading="lazy"><br>2 · `%' OR 1=1 --` returns all 200 owners |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-03-or-seguro.png" alt="Same input on the safe page" width="260" loading="lazy"><br>2 · The safe page finds nothing for the same input | <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-04-tablas.png" alt="Tables listed through UNION" width="260" loading="lazy"><br>3 · UNION lists the five tables |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-05-veterinarios.png" alt="Veterinarians read through UNION" width="260" loading="lazy"><br>4 · UNION reads the veterinarians | <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-06-correos.png" alt="Owners&#x27; e-mails read through UNION" width="260" loading="lazy"><br>5 · UNION reads e-mails and addresses |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-07-citas.png" alt="Appointments read through UNION" width="260" loading="lazy"><br>6 · UNION reads appointment diagnoses | <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-08-insert.png" alt="Stacked INSERT" width="260" loading="lazy"><br>7 · A stacked `INSERT` reports no rows… |
-| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-09-insert-verificado.png" alt="Injected owner found" width="260" loading="lazy"><br>7 · …but owner 999 "Hacker" was created |  |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-01-error.png" alt="Syntax error" width="400" loading="lazy"><br>1 · A single quote exposes the PostgreSQL error | <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-02-or-vulnerable.png" alt="Filter bypass on the vulnerable page" width="400" loading="lazy"><br>2 · `%' OR 1=1 --` returns all 200 owners |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-03-or-seguro.png" alt="Same input on the safe page" width="400" loading="lazy"><br>2 · The safe page finds nothing for the same input | <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-04-tablas.png" alt="Tables listed through UNION" width="400" loading="lazy"><br>3 · UNION lists the five tables |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-05-veterinarios.png" alt="Veterinarians read through UNION" width="400" loading="lazy"><br>4 · UNION reads the veterinarians | <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-06-correos.png" alt="Owners&#x27; e-mails read through UNION" width="400" loading="lazy"><br>5 · UNION reads e-mails and addresses |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-07-citas.png" alt="Appointments read through UNION" width="400" loading="lazy"><br>6 · UNION reads appointment diagnoses | <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-08-insert.png" alt="Stacked INSERT" width="400" loading="lazy"><br>7 · A stacked `INSERT` reports no rows… |
+| <img src="proyectos/3CV2/Munoz-Verduzco/propio/docs/extras/sqli-09-insert-verificado.png" alt="Injected owner found" width="400" loading="lazy"><br>7 · …but owner 999 "Hacker" was created |  |
  
 ---
 
@@ -1694,24 +1717,26 @@ On the local database only, we attacked a deliberately vulnerable owner search w
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/extra-benchmark.png" width="260" alt="Extra benchmark" loading="lazy"><br><sub>Extra benchmark</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/extra-cache-primera-vez.png" width="260" alt="Extra cache primera vez" loading="lazy"><br><sub>Extra cache primera vez</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/extra-cache.png" width="260" alt="Extra cache" loading="lazy"><br><sub>Extra cache</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/extra-benchmark.png" width="400" alt="Extra benchmark" loading="lazy"><br><sub>Extra benchmark</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/extra-cache-primera-vez.png" width="400" alt="Extra cache primera vez" loading="lazy"><br><sub>Extra cache primera vez</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/extra-explain-plan.png" width="260" alt="Extra explain plan" loading="lazy"><br><sub>Extra explain plan</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/mejora-01-antes.png" width="260" alt="Mejora 01 antes" loading="lazy"><br><sub>Mejora 01 antes</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/mejora-01-despues.png" width="260" alt="Mejora 01 despues" loading="lazy"><br><sub>Mejora 01 despues</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/extra-cache.png" width="400" alt="Extra cache" loading="lazy"><br><sub>Extra cache</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/extra-explain-plan.png" width="400" alt="Extra explain plan" loading="lazy"><br><sub>Extra explain plan</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/mejora-02-antes.png" width="260" alt="Mejora 02 antes" loading="lazy"><br><sub>Mejora 02 antes</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/mejora-01-antes.png" width="400" alt="Mejora 01 antes" loading="lazy"><br><sub>Mejora 01 antes</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/mejora-01-despues.png" width="400" alt="Mejora 01 despues" loading="lazy"><br><sub>Mejora 01 despues</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/Munoz-Verduzco/principal/docs/img/parcial-3/mejora-02-antes.png" width="400" alt="Mejora 02 antes" loading="lazy"><br><sub>Mejora 02 antes</sub></td>
 </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>giovaniscoo / Yair07rm / emoctezumap</b> · PoliMercado · Seismic Data Visualization System · <i>18 capturas</i></summary>
+<summary><b>giovaniscoo / Yair07rm / emoctezumap</b> · PoliMercado · Seismic Data Visualization System · <i>21 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/giovaniscoo"><img src="https://img.shields.io/badge/giovaniscoo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="giovaniscoo" loading="lazy"></a>
@@ -1734,10 +1759,10 @@ On the local database only, we attacked a deliberately vulnerable owner search w
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/polimercado/evidencias/ModeloER.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/polimercado/evidencias/autor.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV2/polimercado/evidencias/ModeloEER.jpg" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial2.jpeg" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/polimercado/evidencias/ModeloRelacionalCompleto.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial%283%29.jpeg" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/polimercado/evidencias/landingPage.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial%284%29.jpeg" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+| <img src="proyectos/3CV2/polimercado/evidencias/ModeloER.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/polimercado/evidencias/autor.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV2/polimercado/evidencias/ModeloEER.jpg" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial2.jpeg" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/polimercado/evidencias/ModeloRelacionalCompleto.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial%283%29.jpeg" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/polimercado/evidencias/landingPage.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/polimercado/evidencias/PrimerParcial%284%29.jpeg" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema in the repository or article |
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -1750,10 +1775,22 @@ On the local database only, we attacked a deliberately vulnerable owner search w
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV2/polimercado/evidencias/landingPage.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="https://img.shields.io/badge/Screenshot%20not%20submitted-6c757d?style=for-the-badge" alt="Screenshot not submitted" loading="lazy"><br>Updated manuscript (R3) |
-| <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/TestRecord.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial2.png" alt="Local repository clone" width="260" loading="lazy"><br>Local repository clone |
-| <img src="proyectos/3CV2/polimercado/evidencias/SegundoParcial.jpeg" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial3.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Relational algebra query and result |
-| <img src="proyectos/3CV2/polimercado/evidencias/prueba_select.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial4.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Dimensional normalization analysis |
+| <img src="proyectos/3CV2/polimercado/evidencias/landingPage.png" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="https://img.shields.io/badge/Screenshot%20not%20submitted-6c757d?style=for-the-badge" alt="Screenshot not submitted" loading="lazy"><br>Updated manuscript (R3) |
+| <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/TestRecord.png" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial2.png" alt="Local repository clone" width="400" loading="lazy"><br>Local repository clone |
+| <img src="proyectos/3CV2/polimercado/evidencias/SegundoParcial.jpeg" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial3.png" alt="Relational algebra query with its result" width="400" loading="lazy"><br>Relational algebra query and result |
+| <img src="proyectos/3CV2/polimercado/evidencias/prueba_select.png" alt="SELECT shows the same test record" width="400" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/polimercado/evidencias/2Parcial/SegundoParcial4.png" alt="Relational model or normalization analysis" width="400" loading="lazy"><br>Dimensional normalization analysis |
+
+##### Más evidencia del equipo
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/polimercado/propio/docs/img/parcial-2/algebra-01.jpg" width="400" alt="Consulta 1 de álgebra relacional en RelaX" loading="lazy"><br><sub>Consulta 1 de álgebra relacional en RelaX</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/polimercado/propio/docs/img/parcial-2/algebra-02.jpg" width="400" alt="Consulta 2 de álgebra relacional en RelaX" loading="lazy"><br><sub>Consulta 2 de álgebra relacional en RelaX</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/polimercado/propio/docs/img/parcial-2/algebra-03.jpg" width="400" alt="Consulta 3 de álgebra relacional en RelaX" loading="lazy"><br><sub>Consulta 3 de álgebra relacional en RelaX</sub></td>
+</tr>
+</table>
 
 #### Parcial 3 · Aplicación terminada y mejoras
 
@@ -1789,7 +1826,7 @@ The assigned project implements a containerized PostgreSQL Data Warehouse based 
 
 ###### Demo video
 
-<a href="https://www.youtube.com/watch?v=HOmBKGRZy5k"><img src="https://img.youtube.com/vi/HOmBKGRZy5k/hqdefault.jpg" alt="Assigned project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://www.youtube.com/watch?v=HOmBKGRZy5k"><img src="https://img.youtube.com/vi/HOmBKGRZy5k/hqdefault.jpg" alt="Assigned project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the assigned project demo on YouTube](https://youtu.be/H-3kx6mvEEE)
 
@@ -1799,10 +1836,10 @@ The assigned project implements a containerized PostgreSQL Data Warehouse based 
 
 | Original project · 5 distinct captures |  |
 | --- | --- |
-| <img src="proyectos/3CV2/polimercado/evidencias/prueba_2.png" alt="Final public application" width="260" loading="lazy"><br>Public entry screen | 
-| <img src="proyectos/3CV2/polimercado/evidencias/prueba_2.png" alt="Registration in the final application" width="260" loading="lazy"><br> |
-| <img src="proyectos/3CV2/polimercado/evidencias/prueba_3.png" alt="Query result in the final application" width="260" loading="lazy"><br> |
-| <img src="proyectos/3CV2/polimercado/evidencias/prueba_4.png" alt="Report in the final application" width="260" loading="lazy"><br> |
+| <img src="proyectos/3CV2/polimercado/evidencias/prueba_2.png" alt="Final public application" width="400" loading="lazy"><br>Public entry screen | 
+| <img src="proyectos/3CV2/polimercado/evidencias/prueba_2.png" alt="Registration in the final application" width="400" loading="lazy"><br> |
+| <img src="proyectos/3CV2/polimercado/evidencias/prueba_3.png" alt="Query result in the final application" width="400" loading="lazy"><br> |
+| <img src="proyectos/3CV2/polimercado/evidencias/prueba_4.png" alt="Report in the final application" width="400" loading="lazy"><br> |
 
 </details>
 
@@ -1911,16 +1948,16 @@ A browser-based observatory of North American earthquake catalogs. The student u
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI (`10.24275/AZC2026E1004`) |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI (`10.24275/AZC2026E1004`) |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema in the repository or article |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/05-pagina-demo.png" width="260" alt="Pagina demo" loading="lazy"><br><sub>Pagina demo</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-1/05-pagina-demo.png" width="400" alt="Pagina demo" loading="lazy"><br><sub>Pagina demo</sub></td>
 </tr>
 </table>
 
@@ -1935,20 +1972,22 @@ A browser-based observatory of North American earthquake catalogs. The student u
 
 | Original project · 4 captures | Assigned project · 6 captures |
 | --- | --- |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript (`Seismic_CG_manuscript_R3.docx`) |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-local.png" alt="Local clone of DWSismos" width="260" loading="lazy"><br>Local clone of `DWSismos` |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-1.png" alt="Relational algebra query tree 1" width="260" loading="lazy"><br>Relational algebra query tree 1 and result |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-2.png" alt="Relational algebra query tree 2" width="260" loading="lazy"><br>Relational algebra query tree 2 and result |
-| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-3.png" alt="Relational algebra query tree 3" width="260" loading="lazy"><br>Relational algebra query tree 3 and result |
-| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-local.png" alt="Relational model or normalization analysis" width="260" loading="lazy"><br>Relational model and star-schema normalization analysis |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript (`Seismic_CG_manuscript_R3.docx`) |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-local.png" alt="Local clone of DWSismos" width="400" loading="lazy"><br>Local clone of `DWSismos` |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-1.png" alt="Relational algebra query tree 1" width="400" loading="lazy"><br>Relational algebra query tree 1 and result |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="400" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-2.png" alt="Relational algebra query tree 2" width="400" loading="lazy"><br>Relational algebra query tree 2 and result |
+| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-arbol-3.png" alt="Relational algebra query tree 3" width="400" loading="lazy"><br>Relational algebra query tree 3 and result |
+| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-2/dwsismos-local.png" alt="Relational model or normalization analysis" width="400" loading="lazy"><br>Relational model and star-schema normalization analysis |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/diagrama-arquitectura.png" width="260" alt="Deployment Architecture Diagram" loading="lazy"><br><sub>Deployment Architecture Diagram</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/05-tunel-cloudflare.png" width="260" alt="Cloudflare Tunnel Active Connection" loading="lazy"><br><sub>Cloudflare Tunnel Active Connection</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/equipo-seguros/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Arquitectura del despliegue" loading="lazy"><br><sub>Arquitectura del despliegue</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/diagrama-arquitectura.png" width="400" alt="Deployment Architecture Diagram" loading="lazy"><br><sub>Deployment Architecture Diagram</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-2/05-tunel-cloudflare.png" width="400" alt="Cloudflare Tunnel Active Connection" loading="lazy"><br><sub>Cloudflare Tunnel Active Connection</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV2/equipo-seguros/propio/docs/img/parcial-2/arquitectura.png" width="400" alt="Arquitectura del despliegue" loading="lazy"><br><sub>Arquitectura del despliegue</sub></td>
 </tr>
 </table>
 
@@ -1975,7 +2014,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ###### Demo video
 
-<a href="https://youtu.be/fSCwRJ1HeOA?si=i6O7TN6bKFEoPcJA"><img src="https://img.youtube.com/vi/fSCwRJ1HeOA/hqdefault.jpg" alt="Original project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/fSCwRJ1HeOA?si=i6O7TN6bKFEoPcJA"><img src="https://img.youtube.com/vi/fSCwRJ1HeOA/hqdefault.jpg" alt="Original project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the original project demo on YouTube](https://youtu.be/fSCwRJ1HeOA?si=i6O7TN6bKFEoPcJA)
 
@@ -1999,7 +2038,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ###### Demo video
 
-<a href="https://youtu.be/fSCwRJ1HeOA?t=660s"><img src="https://img.youtube.com/vi/fSCwRJ1HeOA/hqdefault.jpg" alt="Assigned project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/fSCwRJ1HeOA?t=660s"><img src="https://img.youtube.com/vi/fSCwRJ1HeOA/hqdefault.jpg" alt="Assigned project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the assigned project demo on YouTube (starts at 11:00)](https://youtu.be/fSCwRJ1HeOA?t=660s)
 
@@ -2007,18 +2046,18 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 | Original project · 3 verified captures | Assigned project · 5 implemented improvements |
 | --- | --- |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-3/01-docker-containers.png" alt="Docker Desktop containers" width="260" loading="lazy"><br>Docker Desktop containers (`postgres-practica4-5` and `api-seguros-escom`) | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-01.png" alt="Improvement 01 - Staging validation gate" width="260" loading="lazy"><br>**Improvement 01** · Staging layer & physical `CHECK` constraints (`stg_sismos`) |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-3/02-pgadmin-select-cliente.png" alt="pgAdmin 4 SELECT verification" width="260" loading="lazy"><br>pgAdmin 4 `SELECT` verification (`ID_CLIENTE = 2026`) | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-02.png" alt="Improvement 02 - ETL batch lineage" width="260" loading="lazy"><br>**Improvement 02** · ETL batch control & metric versioning (`etl_batch_control` & `fact_sismos_versionado`) |
-| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-3/03-cloudflared-tunnel.png" alt="cloudflared public HTTPS tunnel" width="260" loading="lazy"><br>`cloudflared` public HTTPS tunnel to `http://localhost:8000` | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-03.png" alt="Improvement 03 - Referential integrity audit" width="260" loading="lazy"><br>**Improvement 03** · Referential integrity & surrogate key audit across dimensions |
-| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-04.png" alt="Improvement 04 - OLAP query optimization" width="260" loading="lazy"><br>**Improvement 04** · OLAP analytical indexing & batch threshold comparison |
-| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-05.png" alt="Improvement 05 - End-to-end verification" width="260" loading="lazy"><br>**Improvement 05** · Controlled `CHECK` rejection & `batch_id` audit verification |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-3/01-docker-containers.png" alt="Docker Desktop containers" width="400" loading="lazy"><br>Docker Desktop containers (`postgres-practica4-5` and `api-seguros-escom`) | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-01.png" alt="Improvement 01 - Staging validation gate" width="400" loading="lazy"><br>**Improvement 01** · Staging layer & physical `CHECK` constraints (`stg_sismos`) |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-3/02-pgadmin-select-cliente.png" alt="pgAdmin 4 SELECT verification" width="400" loading="lazy"><br>pgAdmin 4 `SELECT` verification (`ID_CLIENTE = 2026`) | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-02.png" alt="Improvement 02 - ETL batch lineage" width="400" loading="lazy"><br>**Improvement 02** · ETL batch control & metric versioning (`etl_batch_control` & `fact_sismos_versionado`) |
+| <img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-3/03-cloudflared-tunnel.png" alt="cloudflared public HTTPS tunnel" width="400" loading="lazy"><br>`cloudflared` public HTTPS tunnel to `http://localhost:8000` | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-03.png" alt="Improvement 03 - Referential integrity audit" width="400" loading="lazy"><br>**Improvement 03** · Referential integrity & surrogate key audit across dimensions |
+| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-04.png" alt="Improvement 04 - OLAP query optimization" width="400" loading="lazy"><br>**Improvement 04** · OLAP analytical indexing & batch threshold comparison |
+| | <img src="proyectos/3CV2/SegurosAuto-ESCOM/principal/docs/img/parcial-3/mejora-05.png" alt="Improvement 05 - End-to-end verification" width="400" loading="lazy"><br>**Improvement 05** · Controlled `CHECK` rejection & `batch_id` audit verification |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-3/diagrama-arquitectura-repositorio.png" width="260" alt="Architecture Diagram" loading="lazy"><br><sub>Architecture Diagram</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV2/equipo-seguros/propio/docs/img/parcial-3/06-adicionjoshua.png" width="260" alt="Aportación de Joshua a la aplicación" loading="lazy"><br><sub>Aportación de Joshua a la aplicación</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/SegurosAuto-ESCOM/propio/docs/img/parcial-3/diagrama-arquitectura-repositorio.png" width="400" alt="Architecture Diagram" loading="lazy"><br><sub>Architecture Diagram</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV2/equipo-seguros/propio/docs/img/parcial-3/06-adicionjoshua.png" width="400" alt="Aportación de Joshua a la aplicación" loading="lazy"><br><sub>Aportación de Joshua a la aplicación</sub></td>
 </tr>
 </table>
 
@@ -2112,7 +2151,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/err_propio.jpeg" width="260" alt="Diagrama EER" loading="lazy"><br><sub>Diagrama EER</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/err_propio.jpeg" width="400" alt="Diagrama EER" loading="lazy"><br><sub>Diagrama EER</sub></td>
 </tr>
 </table>
 
@@ -2137,17 +2176,19 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/carpeta_local.jpeg" width="260" alt="Carpeta local del proyecto descargado" loading="lazy"><br><sub>Carpeta local del proyecto descargado</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/clonado_repo.png" width="260" alt="Repositorio clonado por Carapia" loading="lazy"><br><sub>Repositorio clonado por Carapia</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/carpeta_local_taylinn.jpg" width="260" alt="Repositorio clonado por Taylin" loading="lazy"><br><sub>Repositorio clonado por Taylin</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/carpeta_local.jpeg" width="400" alt="Carpeta local del proyecto descargado" loading="lazy"><br><sub>Carpeta local del proyecto descargado</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/clonado_repo.png" width="400" alt="Repositorio clonado por Carapia" loading="lazy"><br><sub>Repositorio clonado por Carapia</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/castillo_ruiz_local.png" width="260" alt="Repositorio clonado por Yerai" loading="lazy"><br><sub>Repositorio clonado por Yerai</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/query1.jpeg" width="260" alt="Consulta 1 de álgebra relacional con su resultado" loading="lazy"><br><sub>Consulta 1 de álgebra relacional con su resultado</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/query2.jpeg" width="260" alt="Consulta 2 de álgebra relacional con su resultado" loading="lazy"><br><sub>Consulta 2 de álgebra relacional con su resultado</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/carpeta_local_taylinn.jpg" width="400" alt="Repositorio clonado por Taylin" loading="lazy"><br><sub>Repositorio clonado por Taylin</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/castillo_ruiz_local.png" width="400" alt="Repositorio clonado por Yerai" loading="lazy"><br><sub>Repositorio clonado por Yerai</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/BureauProject/docs/img/query3.jpeg" width="260" alt="Consulta 3 de álgebra relacional con su resultado" loading="lazy"><br><sub>Consulta 3 de álgebra relacional con su resultado</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/query1.jpeg" width="400" alt="Consulta 1 de álgebra relacional con su resultado" loading="lazy"><br><sub>Consulta 1 de álgebra relacional con su resultado</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/query2.jpeg" width="400" alt="Consulta 2 de álgebra relacional con su resultado" loading="lazy"><br><sub>Consulta 2 de álgebra relacional con su resultado</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/BureauProject/docs/img/query3.jpeg" width="400" alt="Consulta 3 de álgebra relacional con su resultado" loading="lazy"><br><sub>Consulta 3 de álgebra relacional con su resultado</sub></td>
 </tr>
 </table>
 
@@ -2219,10 +2260,10 @@ A dimensional data warehouse for monitoring municipal public works in Temascalte
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="260" loading="lazy"><br>Downloaded folder |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema in the repository or article |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="400" loading="lazy"><br>Downloaded folder |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema in the repository or article |
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -2235,22 +2276,24 @@ A dimensional data warehouse for monitoring municipal public works in Temascalte
 
 | Original project · 4 captures | Assigned project · 5 captures |
 | --- | --- |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/clon-romerosj26.png" alt="Repository cloned by @romerosj26" width="260" loading="lazy"><br>Clone on @romerosj26's PC |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra queries with their results" width="260" loading="lazy"><br>Relational algebra queries and results |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization analysis" width="260" loading="lazy"><br>Dependency checks for the normalization analysis |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record submitted through the public application | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/clon-romerosj26.png" alt="Repository cloned by @romerosj26" width="400" loading="lazy"><br>Clone on @romerosj26's PC |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra queries with their results" width="400" loading="lazy"><br>Relational algebra queries and results |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="400" loading="lazy"><br>SELECT for the same test record | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization analysis" width="400" loading="lazy"><br>Dependency checks for the normalization analysis |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/arquitectura.png" width="260" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q1.png" width="260" alt="Árbol de la consulta 1" loading="lazy"><br><sub>Árbol de la consulta 1</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q2.png" width="260" alt="Árbol de la consulta 2" loading="lazy"><br><sub>Árbol de la consulta 2</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-2/arquitectura.png" width="400" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q1.png" width="400" alt="Árbol de la consulta 1" loading="lazy"><br><sub>Árbol de la consulta 1</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q3.png" width="260" alt="Árbol de la consulta 3" loading="lazy"><br><sub>Árbol de la consulta 3</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/clon-EMMAUELMG15.png" width="260" alt="Clon EMMAUELMG15" loading="lazy"><br><sub>Clon EMMAUELMG15</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q2.png" width="400" alt="Árbol de la consulta 2" loading="lazy"><br><sub>Árbol de la consulta 2</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/arbol-q3.png" width="400" alt="Árbol de la consulta 3" loading="lazy"><br><sub>Árbol de la consulta 3</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-2/clon-EMMAUELMG15.png" width="400" alt="Clon EMMAUELMG15" loading="lazy"><br><sub>Clon EMMAUELMG15</sub></td>
 </tr>
 </table>
 
@@ -2273,7 +2316,7 @@ A FastAPI backend and web application over PostgreSQL, with a local container fo
 
 ###### Demo video
 
-<a href="https://youtu.be/ZFG6hP2Cnfc"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/miniatura-video.png" alt="Original project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/ZFG6hP2Cnfc"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/miniatura-video.png" alt="Original project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the original project demo on YouTube](https://youtu.be/ZFG6hP2Cnfc)
 
@@ -2292,7 +2335,7 @@ Static dashboard and PostgreSQL data warehouse in Docker, with two improvements 
 
 ###### Demo video
 
-<a href="https://youtu.be/eBteSox7LZI"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/miniatura-video.png" alt="Assigned project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/eBteSox7LZI"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/miniatura-video.png" alt="Assigned project demo video thumbnail" width="400" loading="lazy"></a>
  
 [Watch the assigned project demo on YouTube](https://youtu.be/eBteSox7LZI)
  
@@ -2300,11 +2343,11 @@ Static dashboard and PostgreSQL data warehouse in Docker, with two improvements 
  
 | Original project · 5 distinct captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="260" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/mejora-alertas.png" alt="Atypical alerts and review flow" width="260" loading="lazy"><br>Atypical alerts and their review in the public dashboard · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora1_despues.txt)|
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/02-registro.png" alt="Registration in the final application" width="260" loading="lazy"><br>Successful registration | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/mejora-01.png" alt="Atypical alerts and review flow" width="260" loading="lazy"><br>Atypical alerts and review flow in the database · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora1_despues.txt) |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/03-consulta.png" alt="Query result in the final application" width="260" loading="lazy"><br>Query result | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/mejora-tipo.png" alt="Consumption by usage type" width="260" loading="lazy"><br>Consumption by usage type in the public dashboard · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora2_despues.txt) |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/04-reporte.png" alt="Report in the final application" width="260" loading="lazy"><br>Report | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/mejora-02.png" alt="Consumption by usage type" width="260" loading="lazy"><br>Consumption by usage type in the database · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora2_despues.txt) |
-| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/05-validacion.png" alt="Validation in the final application" width="260" loading="lazy"><br>Validation with test data | |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="400" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/mejora-alertas.png" alt="Atypical alerts and review flow" width="400" loading="lazy"><br>Atypical alerts and their review in the public dashboard · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora1_despues.txt)|
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/02-registro.png" alt="Registration in the final application" width="400" loading="lazy"><br>Successful registration | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/mejora-01.png" alt="Atypical alerts and review flow" width="400" loading="lazy"><br>Atypical alerts and review flow in the database · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora1_despues.txt) |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/03-consulta.png" alt="Query result in the final application" width="400" loading="lazy"><br>Query result | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/mejora-tipo.png" alt="Consumption by usage type" width="400" loading="lazy"><br>Consumption by usage type in the public dashboard · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora2_despues.txt) |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/04-reporte.png" alt="Report in the final application" width="400" loading="lazy"><br>Report | <img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/mejora-02.png" alt="Consumption by usage type" width="400" loading="lazy"><br>Consumption by usage type in the database · [Before-and-after verification](https://github.com/romerosj26/Data_Warehouse_static/blob/a562b6098da5d362913fa135b54b528eab96066c/warehouse/verificacion/resultados/mejora2_despues.txt) |
+| <img src="proyectos/3CV4/Concesionaria-Morales-Romero/propio/docs/img/parcial-3/05-validacion.png" alt="Validation in the final application" width="400" loading="lazy"><br>Validation with test data | |
 
 </details>
 
@@ -2329,10 +2372,10 @@ Static dashboard and PostgreSQL data warehouse in Docker, with two improvements 
 
 | Original project · Captures | Assigned project · Captures |
 | :--- | :--- |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/01-er.png" alt="ER Diagram" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/01-articulo-original.png" alt="Assigned Partial 1" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/02-eer.png" alt="EER Diagram" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Assigned Partial 1 Alt" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/03-relacional.png" alt="Relational Model" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Assigned Partial 1 Rel" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/04-landing-publica.png" alt="Landing Page" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Assigned Partial 1 View" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/01-er.png" alt="ER Diagram" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/01-articulo-original.png" alt="Assigned Partial 1" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/02-eer.png" alt="EER Diagram" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Assigned Partial 1 Alt" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/03-relacional.png" alt="Relational Model" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Assigned Partial 1 Rel" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-1/04-landing-publica.png" alt="Landing Page" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Assigned Partial 1 View" width="400" loading="lazy"> |
 
 ---
 
@@ -2340,7 +2383,7 @@ Static dashboard and PostgreSQL data warehouse in Docker, with two improvements 
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/eer-reconstruido.png" width="260" alt="Eer reconstruido" loading="lazy"><br><sub>Eer reconstruido</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-1/eer-reconstruido.png" width="400" alt="Eer reconstruido" loading="lazy"><br><sub>Eer reconstruido</sub></td>
 </tr>
 </table>
 
@@ -2355,11 +2398,11 @@ Static dashboard and PostgreSQL data warehouse in Docker, with two improvements 
 
 | Original project · Captures | Assigned project · Captures |
 | :--- | :--- |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/01-app-entrada.png" alt="App Entry" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Assigned Partial 2" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/02-app-registro.png" alt="App Register" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/clon-SebasTMC.png" alt="Assigned Partial 2 Alt" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend DB" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/clon-bRYANNDAVID78.png" alt="Assigned Partial 2 Query" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/04-select-registro.png" alt="Select Record" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-01.png" alt="Assigned Partial 2 Model" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/arquitectura.png" alt="Architecture Diagram" width="260" loading="lazy"> | — |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/01-app-entrada.png" alt="App Entry" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Assigned Partial 2" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/02-app-registro.png" alt="App Register" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/clon-SebasTMC.png" alt="Assigned Partial 2 Alt" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend DB" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/clon-bRYANNDAVID78.png" alt="Assigned Partial 2 Query" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/04-select-registro.png" alt="Select Record" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-01.png" alt="Assigned Partial 2 Model" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-2/arquitectura.png" alt="Architecture Diagram" width="400" loading="lazy"> | — |
 
 ---
 
@@ -2367,9 +2410,11 @@ Static dashboard and PostgreSQL data warehouse in Docker, with two improvements 
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="260" alt="Modelo o normalizacion" loading="lazy"><br><sub>Modelo o normalizacion</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-02.png" width="400" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/consulta-03.png" width="400" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="400" alt="Modelo o normalizacion" loading="lazy"><br><sub>Modelo o normalizacion</sub></td>
 </tr>
 </table>
 
@@ -2402,28 +2447,30 @@ We documented and reviewed the assigned seismic warehouse and partial deliverabl
 
 | Original project · Captures | Assigned project · Captures |
 | :--- | :--- |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/01-inicio.png" alt="Final Home" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/mejora-01.png" alt="Improvement 01" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/02-registro.png" alt="Final Register" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/mejora-02.png" alt="Improvement 02" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/03-consulta.png" alt="Final Query" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/mejora-03.png" alt="Improvement 03" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/04-reporte.png" alt="Final Report" width="260" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/miniatura-video.png" alt="Video Thumbnail" width="260" loading="lazy"> |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/05-validacion.png" alt="Final Validation" width="260" loading="lazy"> | — |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/modelo-relacional-final.png" alt="Relational Model Final" width="260" loading="lazy"> | — |
-| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/miniatura-video.png" alt="Video Thumbnail" width="260" loading="lazy"> | — |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/01-inicio.png" alt="Final Home" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/mejora-01.png" alt="Improvement 01" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/02-registro.png" alt="Final Register" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/mejora-02.png" alt="Improvement 02" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/03-consulta.png" alt="Final Query" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/mejora-03.png" alt="Improvement 03" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/04-reporte.png" alt="Final Report" width="400" loading="lazy"> | <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/miniatura-video.png" alt="Video Thumbnail" width="400" loading="lazy"> |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/05-validacion.png" alt="Final Validation" width="400" loading="lazy"> | — |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/modelo-relacional-final.png" alt="Relational Model Final" width="400" loading="lazy"> | — |
+| <img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/miniatura-video.png" alt="Video Thumbnail" width="400" loading="lazy"> | — |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/04-reporte-pgadmin.png" width="260" alt="Reporte pgadmin" loading="lazy"><br><sub>Reporte pgadmin</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/mejora-01-despues.png" width="260" alt="Plan de ejecución tras agregar índices B-Tree (4.071 ms)" loading="lazy"><br><sub>Plan de ejecución tras agregar índices B-Tree (4.071 ms)</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/mejora-01-antes.png" width="260" alt="Mejora 01 antes" loading="lazy"><br><sub>Mejora 01 antes</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/propio/docs/img/parcial-3/04-reporte-pgadmin.png" width="400" alt="Reporte pgadmin" loading="lazy"><br><sub>Reporte pgadmin</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/mejora-01-despues.png" width="400" alt="Plan de ejecución tras agregar índices B-Tree (4.071 ms)" loading="lazy"><br><sub>Plan de ejecución tras agregar índices B-Tree (4.071 ms)</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/Gestion-Primaria-Tovar-Encarnacion/principal/docs/img/parcial-3/mejora-01-antes.png" width="400" alt="Mejora 01 antes" loading="lazy"><br><sub>Mejora 01 antes</sub></td>
 </tr>
 </table>
 
 </details>
 
 <details>
-<summary><b>EugenioArr / Borshe10</b> · La Mesa — Restaurant Management System · Sismos de México · <i>27 capturas</i></summary>
+<summary><b>EugenioArr / Borshe10</b> · La Mesa — Restaurant Management System · Sismos de México · <i>32 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/EugenioArr"><img src="https://img.shields.io/badge/EugenioArr-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EugenioArr" loading="lazy"></a>
@@ -2445,10 +2492,22 @@ We documented and reviewed the assigned seismic warehouse and partial deliverabl
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI or source |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/03-relacional.png" alt="Relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded project" width="260" loading="lazy"><br>Downloaded project folder |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Original source" width="260" loading="lazy"><br>Source code, data, or original database schema |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI or source |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/03-relacional.png" alt="Relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded project" width="400" loading="lazy"><br>Downloaded project folder |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Original source" width="400" loading="lazy"><br>Source code, data, or original database schema |
+
+##### Más evidencia del equipo
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/05-sismos-estadisticas.png" width="400" alt="Aplicación original de Sismos en ejecución: estadísticas" loading="lazy"><br><sub>Aplicación original de Sismos en ejecución: estadísticas</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/06-sismos-mapa.png" width="400" alt="Aplicación original de Sismos en ejecución: mapa de sismos" loading="lazy"><br><sub>Aplicación original de Sismos en ejecución: mapa de sismos</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/07-sismos-poblacion.png" width="400" alt="Aplicación original de Sismos en ejecución: mapa de población" loading="lazy"><br><sub>Aplicación original de Sismos en ejecución: mapa de población</sub></td>
+</tr>
+</table>
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -2461,18 +2520,24 @@ We documented and reviewed the assigned seismic warehouse and partial deliverabl
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/01-app-entrada.png" alt="Application entry screen" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record" width="260" loading="lazy"><br>Test record submitted through the application | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/clon-GITHUB_USER.png" alt="Repository clone" width="260" loading="lazy"><br>Repository clone on the first team member's computer |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="260" loading="lazy"><br>Backend connection to Supabase, with credentials out of view | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query" width="260" loading="lazy"><br>Relational algebra query and result |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/04-select-registro.png" alt="SQL record" width="260" loading="lazy"><br>SELECT showing the same test record | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/modelo-normalizado.png" alt="Relational model" width="260" loading="lazy"><br>Relational model or normalization analysis |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/01-app-entrada.png" alt="Application entry screen" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record" width="400" loading="lazy"><br>Test record submitted through the application | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/clon-GITHUB_USER.png" alt="Repository clone" width="400" loading="lazy"><br>Repository clone on the first team member's computer |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="400" loading="lazy"><br>Backend connection to Supabase, with credentials out of view | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query" width="400" loading="lazy"><br>Relational algebra query and result |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/04-select-registro.png" alt="SQL record" width="400" loading="lazy"><br>SELECT showing the same test record | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/modelo-normalizado.png" alt="Relational model" width="400" loading="lazy"><br>Relational model or normalization analysis |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/05-arquitectura.png" width="260" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/05-algebra-agregacion.png" width="400" alt="Álgebra relacional con agregación y su resultado" loading="lazy"><br><sub>Álgebra relacional con agregación y su resultado</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/06-algebra-outer-join.png" width="400" alt="Reunión externa izquierda: cada cliente y sus pedidos" loading="lazy"><br><sub>Reunión externa izquierda: cada cliente y sus pedidos</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-2/05-arquitectura.png" width="400" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-02.png" width="400" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-2/consulta-03.png" width="400" alt="Consulta 03" loading="lazy"><br><sub>Consulta 03</sub></td>
 </tr>
 </table>
 
@@ -2499,7 +2564,7 @@ The team designed the database structure, developed the relational model, implem
 
 ###### Demo video
 
-<a href="https://youtu.be/4_AqvtXyFQg"><img src="https://img.youtube.com/vi/4_AqvtXyFQg/hqdefault.jpg" alt="La Mesa project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/4_AqvtXyFQg"><img src="https://img.youtube.com/vi/4_AqvtXyFQg/hqdefault.jpg" alt="La Mesa project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the La Mesa project demo on YouTube](https://youtu.be/4_AqvtXyFQg)
 
@@ -2523,7 +2588,7 @@ The team documented the original project, analyzed its relational structure, dev
 
 ###### Demo video
 
-<a href="https://youtu.be/dpOcX7hT5RU"><img src="https://img.youtube.com/vi/dpOcX7hT5RU/hqdefault.jpg" alt="Sismos de México project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/dpOcX7hT5RU"><img src="https://img.youtube.com/vi/dpOcX7hT5RU/hqdefault.jpg" alt="Sismos de México project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the Sismos de México project demo on YouTube](https://youtu.be/dpOcX7hT5RU)
 
@@ -2531,18 +2596,18 @@ The team documented the original project, analyzed its relational structure, dev
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="260" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-3/mejora-01.png" alt="Implemented improvement" width="260" loading="lazy"><br>Implemented improvement · 3D visualization of seismic events · Before-and-after verification |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/02-registro.png" alt="Registration" width="260" loading="lazy"><br>Successful registration | |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/03-consulta.png" alt="Query result" width="260" loading="lazy"><br>Query result | |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/04-reporte.png" alt="Administration report" width="260" loading="lazy"><br>Administration report | |
-| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/05-validacion.png" alt="Validation" width="260" loading="lazy"><br>Validation with test data | |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="400" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-3/mejora-01.png" alt="Implemented improvement" width="400" loading="lazy"><br>Implemented improvement · 3D visualization of seismic events · Before-and-after verification |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/02-registro.png" alt="Registration" width="400" loading="lazy"><br>Successful registration | |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/03-consulta.png" alt="Query result" width="400" loading="lazy"><br>Query result | |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/04-reporte.png" alt="Administration report" width="400" loading="lazy"><br>Administration report | |
+| <img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-3/05-validacion.png" alt="Validation" width="400" loading="lazy"><br>Validation with test data | |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-3/mejora-02.png" width="260" alt="Mejora 02" loading="lazy"><br><sub>Mejora 02</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-3/mejora-03.png" width="260" alt="Mejora 03" loading="lazy"><br><sub>Mejora 03</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-3/mejora-02.png" width="400" alt="Mejora 02" loading="lazy"><br><sub>Mejora 02</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-3/mejora-03.png" width="400" alt="Mejora 03" loading="lazy"><br><sub>Mejora 03</sub></td>
 </tr>
 </table>
 
@@ -2668,21 +2733,21 @@ A browser-based observatory that compares earthquake sequences across four North
 
 **Semanal Autos · 4 capturas**
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/01-er.png" alt="ER original de la renta semanal" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/02-eer.png" alt="EER de la práctica 2" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/01-er.png" alt="ER original de la renta semanal" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/02-eer.png" alt="EER de la práctica 2" width="400" loading="lazy"> |
 | --- | --- |
 | ER original de la renta semanal | EER de la práctica 2 |
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/03-relacional.png" alt="Modelo relacional del primer parcial" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/04-landing-publica.jpg" alt="Página de presentación en GitHub Pages" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/03-relacional.png" alt="Modelo relacional del primer parcial" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-1/04-landing-publica.jpg" alt="Página de presentación en GitHub Pages" width="400" loading="lazy"> |
 | --- | --- |
 | Modelo relacional del primer parcial | Página de presentación en GitHub Pages |
 
 **Sismos · 4 capturas**
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/01-articulo-original.jpg" alt="Página de AZCATL con título, autores y DOI" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/02-repositorio-revision.jpg" alt="Repositorio original del mapa en la revisión 8569667" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/01-articulo-original.jpg" alt="Página de AZCATL con título, autores y DOI" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/02-repositorio-revision.jpg" alt="Repositorio original del mapa en la revisión 8569667" width="400" loading="lazy"> |
 | --- | --- |
 | Página de AZCATL con título, autores y DOI | Repositorio original del mapa en la revisión 8569667 |
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Carpeta local de la descarga parcial de revisión" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="DDL de las cuatro dimensiones y la tabla de hechos" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Carpeta local de la descarga parcial de revisión" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="DDL de las cuatro dimensiones y la tabla de hechos" width="400" loading="lazy"> |
 | --- | --- |
 | Carpeta local de la descarga parcial de revisión | DDL de las cuatro dimensiones y la tabla de hechos |
 
@@ -2697,25 +2762,25 @@ A browser-based observatory that compares earthquake sequences across four North
 
 **Semanal Autos · 4 capturas**
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/01-app-entrada.png" alt="Inicio de la aplicación en Render" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/02-app-registro.png" alt="Respuesta del alta con el código de cliente" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/01-app-entrada.png" alt="Inicio de la aplicación en Render" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/02-app-registro.png" alt="Respuesta del alta con el código de cliente" width="400" loading="lazy"> |
 | --- | --- |
 | Inicio de la aplicación en Render | Respuesta del alta con el código de cliente |
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Catálogo consultado desde PostgreSQL" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/04-select-registro.png" alt="Consulta de pgAdmin por correo de prueba" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Catálogo consultado desde PostgreSQL" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-2/04-select-registro.png" alt="Consulta de pgAdmin por correo de prueba" width="400" loading="lazy"> |
 | --- | --- |
 | Catálogo consultado desde PostgreSQL | Consulta de pgAdmin por correo de prueba |
 
 **Sismos · 6 capturas**
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Título y autores del manuscrito R3" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/modelo-actual.png" alt="Modelo de SQLite en el explorador de consultas" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Título y autores del manuscrito R3" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/modelo-actual.png" alt="Modelo de SQLite en el explorador de consultas" width="400" loading="lazy"> |
 | --- | --- |
 | Título y autores del manuscrito R3 | Modelo de SQLite en el explorador de consultas |
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/clon-Danonnninoooo.png" alt="Clon del observatorio en la computadora de Daniel" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-01.png" alt="Selección y proyección ejecutadas en RelaX" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/clon-Danonnninoooo.png" alt="Clon del observatorio en la computadora de Daniel" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-01.png" alt="Selección y proyección ejecutadas en RelaX" width="400" loading="lazy"> |
 | --- | --- |
 | Clon del observatorio en la computadora de Daniel | Selección y proyección ejecutadas en RelaX |
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-02.png" alt="Reunión con catálogos en RelaX" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-03.png" alt="Agrupación anual en RelaX" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-02.png" alt="Reunión con catálogos en RelaX" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/consulta-03.png" alt="Agrupación anual en RelaX" width="400" loading="lazy"> |
 | --- | --- |
 | Reunión con catálogos en RelaX | Agrupación anual en RelaX |
 
@@ -2725,8 +2790,8 @@ El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/arquitectura.png" width="260" alt="Arquitectura desde el navegador hasta PostgreSQL en Neon" loading="lazy"><br><sub>Arquitectura desde el navegador hasta PostgreSQL en Neon</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/observatorio.jpg" width="260" alt="Observatorio de cuatro catálogos sísmicos" loading="lazy"><br><sub>Observatorio de cuatro catálogos sísmicos</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/arquitectura.png" width="400" alt="Arquitectura desde el navegador hasta PostgreSQL en Neon" loading="lazy"><br><sub>Arquitectura desde el navegador hasta PostgreSQL en Neon</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-2/observatorio.jpg" width="400" alt="Observatorio de cuatro catálogos sísmicos" loading="lazy"><br><sub>Observatorio de cuatro catálogos sísmicos</sub></td>
 </tr>
 </table>
 
@@ -2739,21 +2804,21 @@ El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath
 
 **Semanal Autos · 5 capturas**
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/01-acceso.png" alt="Portada de Autos con el dominio público" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/02-alta.png" alt="Confirmación del alta del cliente 6" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/01-acceso.png" alt="Portada de Autos con el dominio público" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/02-alta.png" alt="Confirmación del alta del cliente 6" width="400" loading="lazy"> |
 | --- | --- |
 | Portada de Autos con el dominio público | Confirmación del alta del cliente 6 |
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/03-consulta.png" alt="Respuesta JSON del cliente 6" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/04-catalogo.png" alt="Cinco Nissan sin contrato vigente" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/03-consulta.png" alt="Respuesta JSON del cliente 6" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/04-catalogo.png" alt="Cinco Nissan sin contrato vigente" width="400" loading="lazy"> |
 | --- | --- |
 | Respuesta JSON del cliente 6 | Cinco Nissan sin contrato vigente |
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/05-validacion.png" alt="Rechazo del registro repetido" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/05-validacion.png" alt="Rechazo del registro repetido" width="400" loading="lazy"> |
 | --- |
 | Rechazo del registro repetido |
 
 **Sismos · 2 capturas**
 
-| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-3/mejora-01.png" alt="Informe ejecutado de revisión por distancia y estado" width="260" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-3/mejora-02.png" alt="Informe de cobertura, exclusiones y acuerdos" width="260" loading="lazy"> |
+| <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-3/mejora-01.png" alt="Informe ejecutado de revisión por distancia y estado" width="400" loading="lazy"> | <img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-3/mejora-02.png" alt="Informe de cobertura, exclusiones y acuerdos" width="400" loading="lazy"> |
 | --- | --- |
 | Informe ejecutado de revisión por distancia y estado | Informe de cobertura, exclusiones y acuerdos |
 
@@ -2765,13 +2830,15 @@ El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/integracion.png" width="260" alt="Integracion" loading="lazy"><br><sub>Integracion</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/procedimientos.png" width="260" alt="Procedimientos" loading="lazy"><br><sub>Procedimientos</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-3/mapa-2017.jpg" width="260" alt="Dos eventos en el mapa de 2017" loading="lazy"><br><sub>Dos eventos en el mapa de 2017</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/integracion.png" width="400" alt="Integracion" loading="lazy"><br><sub>Integracion</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/propio/docs/img/parcial-3/procedimientos.png" width="400" alt="Procedimientos" loading="lazy"><br><sub>Procedimientos</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-3/mapa-2017-m8.jpg" width="260" alt="Un evento en el mapa de 2017" loading="lazy"><br><sub>Un evento en el mapa de 2017</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-3/analiticas.png" width="260" alt="Analiticas" loading="lazy"><br><sub>Analiticas</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-3/mapa-2017.jpg" width="400" alt="Dos eventos en el mapa de 2017" loading="lazy"><br><sub>Dos eventos en el mapa de 2017</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-3/mapa-2017-m8.jpg" width="400" alt="Un evento en el mapa de 2017" loading="lazy"><br><sub>Un evento en el mapa de 2017</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/Semanal-Autos-Sismos/principal/docs/img/parcial-3/analiticas.png" width="400" alt="Analiticas" loading="lazy"><br><sub>Analiticas</sub></td>
 </tr>
 </table>
 
@@ -2803,12 +2870,12 @@ El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath
 
 | Original project · 4 captures | Assigned project · 6 captures |
 | --- | --- |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/05-eer-sismos.png" alt="EER model of the earthquake warehouse" width="260" loading="lazy"><br>EER model of the earthquake warehouse (Chen) |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/06-correspondencia-eer-tablas.png" alt="From the EER model to the tables" width="260" loading="lazy"><br>From the EER model to the five warehouse tables |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="260" loading="lazy"><br>Original article with title, authors and DOI |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository at the downloaded revision |
-| | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded project running" width="260" loading="lazy"><br>Downloaded project running |
-| | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Warehouse tables and data" width="260" loading="lazy"><br>Warehouse tables and data |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/05-eer-sismos.png" alt="EER model of the earthquake warehouse" width="400" loading="lazy"><br>EER model of the earthquake warehouse (Chen) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/06-correspondencia-eer-tablas.png" alt="From the EER model to the tables" width="400" loading="lazy"><br>From the EER model to the five warehouse tables |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors and DOI |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository at the downloaded revision |
+| | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded project running" width="400" loading="lazy"><br>Downloaded project running |
+| | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Warehouse tables and data" width="400" loading="lazy"><br>Warehouse tables and data |
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -2821,28 +2888,30 @@ El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath
 
 | Original project · 6 captures | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="260" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-sismos.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript R3 (earthquakes). Also [water v3](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-agua.png) and [public works extended](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-obras.png) |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="260" loading="lazy"><br>Test record `231-1-9` submitted through the public application | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Actronix09.png" alt="Repository cloned by Actronix09" width="260" loading="lazy"><br>Clone on Actronix09's PC · [Clone on Samuel-Hdzx07's PC](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Samuel-Hdzx07.png) |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="260" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query with its result" width="260" loading="lazy"><br>Query I3 in RelaX with its result. Also [I1](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-01.png) and [I2](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-02.png) |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="260" loading="lazy"><br>SELECT for order `37530` and account `(231, 9)` | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization analysis" width="260" loading="lazy"><br>Normalization analysis of the earthquake warehouse |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/arquitectura.png" alt="Deployment architecture diagram" width="260" loading="lazy"><br>Deployment architecture diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/diagrama-sistema.png" alt="System diagram of fuentes alternas" width="260" loading="lazy"><br>System diagram: the common pattern and the data flow of each warehouse |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/05-restricciones.png" alt="Database constraints" width="260" loading="lazy"><br>Constraints per table and the `CHECK` rules of `comanda` and `pago` | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-sismos.png" alt="Constraints of the earthquake warehouse" width="260" loading="lazy"><br>Constraints of the earthquake warehouse · [Water and public works](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-agua-obras.png) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen of the public application" width="400" loading="lazy"><br>Entry screen of the public application | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-sismos.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript R3 (earthquakes). Also [water v3](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-agua.png) and [public works extended](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-obras.png) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record submitted through the public application" width="400" loading="lazy"><br>Test record `231-1-9` submitted through the public application | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Actronix09.png" alt="Repository cloned by Actronix09" width="400" loading="lazy"><br>Clone on Actronix09's PC · [Clone on Samuel-Hdzx07's PC](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Samuel-Hdzx07.png) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection to the DBMS" width="400" loading="lazy"><br>Backend connection to the DBMS with credentials out of view | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-03.png" alt="Relational algebra query with its result" width="400" loading="lazy"><br>Query I3 in RelaX with its result. Also [I1](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-01.png) and [I2](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-02.png) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT shows the same test record" width="400" loading="lazy"><br>SELECT for order `37530` and account `(231, 9)` | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization analysis" width="400" loading="lazy"><br>Normalization analysis of the earthquake warehouse |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/arquitectura.png" alt="Deployment architecture diagram" width="400" loading="lazy"><br>Deployment architecture diagram | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/diagrama-sistema.png" alt="System diagram of fuentes alternas" width="400" loading="lazy"><br>System diagram: the common pattern and the data flow of each warehouse |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/05-restricciones.png" alt="Database constraints" width="400" loading="lazy"><br>Constraints per table and the `CHECK` rules of `comanda` and `pago` | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-sismos.png" alt="Constraints of the earthquake warehouse" width="400" loading="lazy"><br>Constraints of the earthquake warehouse · [Water and public works](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-agua-obras.png) |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/02a-app-confirmar.png" width="260" alt="A app confirmar" loading="lazy"><br><sub>A app confirmar</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-agua.png" width="260" alt="Articulo actualizado agua" loading="lazy"><br><sub>Articulo actualizado agua</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-obras.png" width="260" alt="Articulo actualizado obras" loading="lazy"><br><sub>Articulo actualizado obras</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-2/02a-app-confirmar.png" width="400" alt="A app confirmar" loading="lazy"><br><sub>A app confirmar</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-agua.png" width="400" alt="Articulo actualizado agua" loading="lazy"><br><sub>Articulo actualizado agua</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Samuel-Hdzx07.png" width="260" alt="Clon Samuel Hdzx07" loading="lazy"><br><sub>Clon Samuel Hdzx07</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-01.png" width="260" alt="Consulta 01" loading="lazy"><br><sub>Consulta 01</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/01-articulo-actualizado-obras.png" width="400" alt="Articulo actualizado obras" loading="lazy"><br><sub>Articulo actualizado obras</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/clon-Samuel-Hdzx07.png" width="400" alt="Clon Samuel Hdzx07" loading="lazy"><br><sub>Clon Samuel Hdzx07</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-agua-obras.png" width="260" alt="Restricciones agua obras" loading="lazy"><br><sub>Restricciones agua obras</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-01.png" width="400" alt="Consulta 01" loading="lazy"><br><sub>Consulta 01</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/consulta-02.png" width="400" alt="Consulta 02" loading="lazy"><br><sub>Consulta 02</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-agua-obras.png" width="400" alt="Restricciones agua obras" loading="lazy"><br><sub>Restricciones agua obras</sub></td>
 </tr>
 </table>
 
@@ -2881,25 +2950,27 @@ We kept the original model of each of the three warehouses and added a fact from
 
 | Original project · 6 distinct captures | Assigned project · at least 1 capture per implemented improvement, plus the tables |
 | --- | --- |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="260" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-01-sismos-fechas.png" alt="Earthquake dates before and after" width="260" loading="lazy"><br>Earthquakes: 64.2 % → 83.5 % confirmed after correcting the date · [Verification](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/README.md#evidence-for-partial-3) |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/02-cocina.png" alt="Kitchen receiving orders" width="260" loading="lazy"><br>Kitchen receiving the orders | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-02-agua-despues.png" alt="Water after the improvement" width="260" loading="lazy"><br>Water: 555,752 SACMEX reports integrated · [Before](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-02-agua-antes.png) |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/03-consulta.png" alt="Orders stored in PostgreSQL" width="260" loading="lazy"><br>Orders stored in PostgreSQL | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-despues.png" alt="Public works after the improvement" width="260" loading="lazy"><br>Public works: 59 real SHCP works · [Before](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-antes.png) |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/04-caja.png" alt="Cashier with open accounts" width="260" loading="lazy"><br>Cashier with open accounts | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/verificacion.png" alt="All checks pass" width="260" loading="lazy"><br>42 of 42 checks pass |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/05-validacion.png" alt="Rules enforced by the database" width="260" loading="lazy"><br>Rules enforced by the database | |
-| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/06-tablas.png" alt="Tables of the system" width="260" loading="lazy"><br>The 20 tables with their columns, rows and size | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/tablas-sismos.png" alt="Tables of the earthquake warehouse" width="260" loading="lazy"><br>Tables of the earthquake warehouse · [Water](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/tablas-agua.png) · [Public works](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/tablas-obras.png) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/01-inicio.png" alt="Final public application" width="400" loading="lazy"><br>Public entry screen | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-01-sismos-fechas.png" alt="Earthquake dates before and after" width="400" loading="lazy"><br>Earthquakes: 64.2 % → 83.5 % confirmed after correcting the date · [Verification](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/README.md#evidence-for-partial-3) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/02-cocina.png" alt="Kitchen receiving orders" width="400" loading="lazy"><br>Kitchen receiving the orders | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-02-agua-despues.png" alt="Water after the improvement" width="400" loading="lazy"><br>Water: 555,752 SACMEX reports integrated · [Before](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-02-agua-antes.png) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/03-consulta.png" alt="Orders stored in PostgreSQL" width="400" loading="lazy"><br>Orders stored in PostgreSQL | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-despues.png" alt="Public works after the improvement" width="400" loading="lazy"><br>Public works: 59 real SHCP works · [Before](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-antes.png) |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/04-caja.png" alt="Cashier with open accounts" width="400" loading="lazy"><br>Cashier with open accounts | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/verificacion.png" alt="All checks pass" width="400" loading="lazy"><br>42 of 42 checks pass |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/05-validacion.png" alt="Rules enforced by the database" width="400" loading="lazy"><br>Rules enforced by the database | |
+| <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/propio/docs/img/parcial-3/06-tablas.png" alt="Tables of the system" width="400" loading="lazy"><br>The 20 tables with their columns, rows and size | <img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/tablas-sismos.png" alt="Tables of the earthquake warehouse" width="400" loading="lazy"><br>Tables of the earthquake warehouse · [Water](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/tablas-agua.png) · [Public works](proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/tablas-obras.png) |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-01-sismos-cruce.png" width="260" alt="Mejora 01 sismos cruce" loading="lazy"><br><sub>Mejora 01 sismos cruce</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-02-agua-antes.png" width="260" alt="Mejora 02 agua antes" loading="lazy"><br><sub>Mejora 02 agua antes</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-antes.png" width="260" alt="Mejora 03 obras antes" loading="lazy"><br><sub>Mejora 03 obras antes</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-01-sismos-cruce.png" width="400" alt="Mejora 01 sismos cruce" loading="lazy"><br><sub>Mejora 01 sismos cruce</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-02-agua-antes.png" width="400" alt="Mejora 02 agua antes" loading="lazy"><br><sub>Mejora 02 agua antes</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-expedientes.png" width="260" alt="Mejora 03 obras expedientes" loading="lazy"><br><sub>Mejora 03 obras expedientes</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/tablas-agua.png" width="260" alt="Tablas agua" loading="lazy"><br><sub>Tablas agua</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/tablas-obras.png" width="260" alt="Tablas obras" loading="lazy"><br><sub>Tablas obras</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-antes.png" width="400" alt="Mejora 03 obras antes" loading="lazy"><br><sub>Mejora 03 obras antes</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/mejora-03-obras-expedientes.png" width="400" alt="Mejora 03 obras expedientes" loading="lazy"><br><sub>Mejora 03 obras expedientes</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/tablas-agua.png" width="400" alt="Tablas agua" loading="lazy"><br><sub>Tablas agua</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-3/tablas-obras.png" width="400" alt="Tablas obras" loading="lazy"><br><sub>Tablas obras</sub></td>
 </tr>
 </table>
 
@@ -2929,10 +3000,10 @@ We kept the original model of each of the three warehouses and added a fact from
 
 | Original project · 4 captures                                                                                                                         | Assigned project · 4 captures                                                                                                                                                                            |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER diagram                                               | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="260" loading="lazy"><br>Original article with title, authors, and DOI                     |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER diagram                                           | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="260" loading="lazy"><br>Original repository and downloaded revision |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="260" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded folder" width="260" loading="lazy"><br>Downloaded folder                                              |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>Public landing page   | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="260" loading="lazy"><br>Source, data, or schema                              |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram                                               | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI                     |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram                                           | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="400" loading="lazy"><br>Original repository and downloaded revision |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete relational model | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded folder" width="400" loading="lazy"><br>Downloaded folder                                              |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>Public landing page   | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Source, data, or schema                              |
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
@@ -2945,16 +3016,16 @@ We kept the original model of each of the three warehouses and added a fact from
 
 | Original project · 4 captures                                                                                                                                                    | Assigned project                                                                                                                                                                   |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen" width="260" loading="lazy"><br>Entry screen of the public application                          | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="260" loading="lazy"><br>Updated manuscript                  |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record" width="260" loading="lazy"><br>Test record submitted through the public application           | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/clon-alexcor7.png" alt="Clone by alexcor7" width="260" loading="lazy"><br>Clone on alexcor7's PC                                   |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="260" loading="lazy"><br>Backend connection to the DBMS, credentials out of view | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query" width="260" loading="lazy"><br>Relational algebra query and result                   |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT" width="260" loading="lazy"><br>SELECT for the same test record                               | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization" width="260" loading="lazy"><br>Relational model or normalization analysis |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/01-app-entrada.png" alt="Entry screen" width="400" loading="lazy"><br>Entry screen of the public application                          | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Updated manuscript                  |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/02-app-registro.png" alt="Test record" width="400" loading="lazy"><br>Test record submitted through the public application           | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/clon-alexcor7.png" alt="Clone by alexcor7" width="400" loading="lazy"><br>Clone on alexcor7's PC                                   |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend connection" width="400" loading="lazy"><br>Backend connection to the DBMS, credentials out of view | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query" width="400" loading="lazy"><br>Relational algebra query and result                   |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT" width="400" loading="lazy"><br>SELECT for the same test record                               | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Normalization" width="400" loading="lazy"><br>Relational model or normalization analysis |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/arquitectura-despliegue.png" width="260" alt="Arquitectura despliegue" loading="lazy"><br><sub>Arquitectura despliegue</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-2/arquitectura-despliegue.png" width="400" alt="Arquitectura despliegue" loading="lazy"><br><sub>Arquitectura despliegue</sub></td>
 </tr>
 </table>
 
@@ -2977,7 +3048,7 @@ A finished, publicly accessible web application for school sports management: lo
 
 ###### Demo video
 
-<a href="https://youtu.be/YBeDxRJVcYs"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/miniatua.png" alt="Original project demo video thumbnail" width="260" loading="lazy"></a>
+<a href="https://youtu.be/YBeDxRJVcYs"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/miniatua.png" alt="Original project demo video thumbnail" width="400" loading="lazy"></a>
 
 [Watch the original project demo on YouTube](https://youtu.be/YBeDxRJVcYs)
 
@@ -2996,28 +3067,30 @@ A data warehouse of 319,592 Mexican earthquakes with a dashboard (article: AZCAT
 
 | Original project · 5 distinct captures                                                                                                           | Assigned project · 1 capture per improvement                                                                                                                                                                                                                                                     |
 | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/01-inicio.png" alt="Entry screen" width="260" loading="lazy"><br>Public entry screen (login)               | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-01.png" alt="Improvement 1" width="260" loading="lazy"><br>3D view filter index · [Before-and-after verification](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/evidencias/mejoras/antes-despues-indice-3d.txt) |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/02-registro.png" alt="Registration" width="260" loading="lazy"><br>Student registration                  | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-02.png" alt="Improvement 2" width="260" loading="lazy"><br>Territorial layers · [Verification](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/evidencias/mejoras/capas-consulta.txt)                             |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/03-consulta.png" alt="Query" width="260" loading="lazy"><br>Coach query: pending requests                | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-03.png" alt="Improvement 3" width="260" loading="lazy"><br>Alerts model and tests · [Verification](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/pruebas/mejoras.sh)                                            |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/04-reporte.png" alt="Report" width="260" loading="lazy"><br>Manager report                                |                                                                                                                                                                                                                                                                                                  |
-| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/05-validacion.png" alt="Validation" width="260" loading="lazy"><br>Validation: wrong password rejected |                                                                                                                                                                                                                                                                                                  |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/01-inicio.png" alt="Entry screen" width="400" loading="lazy"><br>Public entry screen (login)               | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-01.png" alt="Improvement 1" width="400" loading="lazy"><br>3D view filter index · [Before-and-after verification](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/evidencias/mejoras/antes-despues-indice-3d.txt) |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/02-registro.png" alt="Registration" width="400" loading="lazy"><br>Student registration                  | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-02.png" alt="Improvement 2" width="400" loading="lazy"><br>Territorial layers · [Verification](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/evidencias/mejoras/capas-consulta.txt)                             |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/03-consulta.png" alt="Query" width="400" loading="lazy"><br>Coach query: pending requests                | <img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-03.png" alt="Improvement 3" width="400" loading="lazy"><br>Alerts model and tests · [Verification](https://github.com/alexcor7/seismic-data-visualization-system/blob/v3-final/pruebas/mejoras.sh)                                            |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/04-reporte.png" alt="Report" width="400" loading="lazy"><br>Manager report                                |                                                                                                                                                                                                                                                                                                  |
+| <img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/05-validacion.png" alt="Validation" width="400" loading="lazy"><br>Validation: wrong password rejected |                                                                                                                                                                                                                                                                                                  |
 
 ##### Más evidencia del equipo
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-03-registro-entrenador.png" width="260" alt="Extra 03 registro entrenador" loading="lazy"><br><sub>Extra 03 registro entrenador</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-06-admin-cuentas-pendientes.png" width="260" alt="Extra 06 admin cuentas pendientes" loading="lazy"><br><sub>Extra 06 admin cuentas pendientes</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-07-admin-selecciones.png" width="260" alt="Extra 07 admin selecciones" loading="lazy"><br><sub>Extra 07 admin selecciones</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-03-registro-entrenador.png" width="400" alt="Extra 03 registro entrenador" loading="lazy"><br><sub>Extra 03 registro entrenador</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-06-admin-cuentas-pendientes.png" width="400" alt="Extra 06 admin cuentas pendientes" loading="lazy"><br><sub>Extra 06 admin cuentas pendientes</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-10-entrenador-actividades.png" width="260" alt="Extra 10 entrenador actividades" loading="lazy"><br><sub>Extra 10 entrenador actividades</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-14-movil-admin.png" width="260" alt="Extra 14 movil admin" loading="lazy"><br><sub>Extra 14 movil admin</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-admin.png" width="260" alt="Extra admin" loading="lazy"><br><sub>Extra admin</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-07-admin-selecciones.png" width="400" alt="Extra 07 admin selecciones" loading="lazy"><br><sub>Extra 07 admin selecciones</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-10-entrenador-actividades.png" width="400" alt="Extra 10 entrenador actividades" loading="lazy"><br><sub>Extra 10 entrenador actividades</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-estudiante.png" width="260" alt="Extra estudiante" loading="lazy"><br><sub>Extra estudiante</sub></td>
-<td align="center" width="33%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-justificante.png" width="260" alt="Extra justificante" loading="lazy"><br><sub>Extra justificante</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-14-movil-admin.png" width="400" alt="Extra 14 movil admin" loading="lazy"><br><sub>Extra 14 movil admin</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-admin.png" width="400" alt="Extra admin" loading="lazy"><br><sub>Extra admin</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-estudiante.png" width="400" alt="Extra estudiante" loading="lazy"><br><sub>Extra estudiante</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/extra-justificante.png" width="400" alt="Extra justificante" loading="lazy"><br><sub>Extra justificante</sub></td>
 </tr>
 </table>
 
@@ -3133,10 +3206,10 @@ A star-schema data warehouse of Mexico City water consumption and weather data i
 
 | Original project | Assigned project |
 | --- | --- |
-| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="260" loading="lazy"><br>ER model, reconstructed | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="260" loading="lazy"><br>Title and authors; contact details omitted |
-| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="260" loading="lazy"><br>EER model, revised | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository" width="260" loading="lazy"><br>Archived revision c4de86d |
-| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/03-relacional.png" alt="Relational model" width="260" loading="lazy"><br>Relational model | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded folder" width="260" loading="lazy"><br>Original revision downloaded on @adamighti2’s computer |
-| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="260" loading="lazy"><br>[GitHub Pages](https://adamighti2.github.io/DB-Coursework-2027-1/proyectos/3CV4/TRAZEX/propio/landing/) | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Original SQL schema" width="260" loading="lazy"><br>Exported view of verified upstream DDL |
+| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER model, reconstructed | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/01-articulo-original.png" alt="Original article" width="400" loading="lazy"><br>Title and authors; contact details omitted |
+| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER model, revised | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository" width="400" loading="lazy"><br>Archived revision c4de86d |
+| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/03-relacional.png" alt="Relational model" width="400" loading="lazy"><br>Relational model | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded folder" width="400" loading="lazy"><br>Original revision downloaded on @adamighti2’s computer |
+| <img src="proyectos/3CV4/TRAZEX/propio/docs/img/parcial-1/04-landing-publica.png" alt="Public landing page" width="400" loading="lazy"><br>[GitHub Pages](https://adamighti2.github.io/DB-Coursework-2027-1/proyectos/3CV4/TRAZEX/propio/landing/) | <img src="proyectos/3CV4/TRAZEX/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Original SQL schema" width="400" loading="lazy"><br>Exported view of verified upstream DDL |
 
 #### Parcial 2 · Aplicación pública y álgebra relacional
 
