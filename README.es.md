@@ -515,6 +515,56 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
+<summary><b>3CV2 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>9 capturas</i></summary>
+
+<p align="center">
+  <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/static/v1?label=&amp;message=AndresGzX&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
+  <a href="https://github.com/Xavxd"><img src="https://img.shields.io/static/v1?label=&amp;message=Xavxd&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Xavxd" loading="lazy"></a>
+  <a href="proyectos/3CV2/Ekaizen/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/22"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2322&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #22" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2338&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
+</p>
+
+#### Proyecto propio · eKaizen
+
+<p>
+  <a href="proyectos/3CV2/Ekaizen/propio/README.md#partial-1"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/er_propio_1.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/er_propio_1.png" width="260" alt="ER diagram" loading="lazy"></a><br><sub>ER diagram</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png" width="260" alt="EER diagram" loading="lazy"></a><br><sub>EER diagram</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/relacional_propio.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/relacional_propio.png" width="260" alt="Complete relational model" loading="lazy"></a><br><sub>Complete relational model</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" width="260" alt="Public landing page" loading="lazy"></a><br><sub>Public landing page</sub></td>
+</tr>
+</table>
+
+#### Proyecto asignado · Seismic Data Visualization System (Sismos)
+
+<p>
+  <a href="proyectos/3CV2/Ekaizen/principal/README.md#partial-1"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X"><img src="https://img.shields.io/static/v1?label=&amp;message=Fork%20del%20equipo&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fork del equipo" loading="lazy"></a>
+  <a href="https://doi.org/10.24275/AZC2026E1004"><img src="https://img.shields.io/static/v1?label=&amp;message=Art%C3%ADculo%20original%20%28DOI%29&amp;color=116466&amp;style=for-the-badge" alt="Artículo original (DOI)" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/01-articulo-original.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/01-articulo-original.png" width="260" alt="Title and authors of the original article" loading="lazy"></a><br><sub>Title and authors of the original article</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png" width="260" alt="Original repository and revision" loading="lazy"></a><br><sub>Original repository and revision</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" width="260" alt="Downloaded local project folder" loading="lazy"></a><br><sub>Downloaded local project folder</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/conexionBD.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/conexionBD.png" width="260" alt="Source, data, or schema" loading="lazy"></a><br><sub>Source, data, or schema</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/data_sismic.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/data_sismic.png" width="260" alt="README del repositorio original con las fuentes de datos" loading="lazy"></a><br><sub>README del repositorio original con las fuentes de datos</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details>
 <summary><b>3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>8 capturas</i></summary>
 
 <p align="center">
@@ -878,56 +928,6 @@ _El portafolio del equipo no documenta el proyecto asignado._
 </tr>
 <tr>
 <td align="center" width="33%"><a href="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/04-fuente-datos-esquema.png"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" width="260" alt="Source, data, or schema" loading="lazy"></a><br><sub>Source, data, or schema</sub></td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>3CV4 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>9 capturas</i></summary>
-
-<p align="center">
-  <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/static/v1?label=&amp;message=AndresGzX&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
-  <a href="https://github.com/Xavxd"><img src="https://img.shields.io/static/v1?label=&amp;message=Xavxd&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Xavxd" loading="lazy"></a>
-  <a href="proyectos/3CV4/Ekaizen/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/22"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2322&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #22" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2338&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
-</p>
-
-#### Proyecto propio · eKaizen
-
-<p>
-  <a href="proyectos/3CV4/Ekaizen/propio/README.md#partial-1"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
-</p>
-
-<table>
-<tr>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/er_propio_1.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/er_propio_1.png" width="260" alt="ER diagram" loading="lazy"></a><br><sub>ER diagram</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png" width="260" alt="EER diagram" loading="lazy"></a><br><sub>EER diagram</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/relacional_propio.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/relacional_propio.png" width="260" alt="Complete relational model" loading="lazy"></a><br><sub>Complete relational model</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" width="260" alt="Public landing page" loading="lazy"></a><br><sub>Public landing page</sub></td>
-</tr>
-</table>
-
-#### Proyecto asignado · Seismic Data Visualization System (Sismos)
-
-<p>
-  <a href="proyectos/3CV4/Ekaizen/principal/README.md#partial-1"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
-  <a href="https://github.com/Xavxd/Seismic-Data-Visualization-System-A-X"><img src="https://img.shields.io/static/v1?label=&amp;message=Fork%20del%20equipo&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fork del equipo" loading="lazy"></a>
-  <a href="https://doi.org/10.24275/AZC2026E1004"><img src="https://img.shields.io/static/v1?label=&amp;message=Art%C3%ADculo%20original%20%28DOI%29&amp;color=116466&amp;style=for-the-badge" alt="Artículo original (DOI)" loading="lazy"></a>
-</p>
-
-<table>
-<tr>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/01-articulo-original.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/01-articulo-original.png" width="260" alt="Title and authors of the original article" loading="lazy"></a><br><sub>Title and authors of the original article</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png" width="260" alt="Original repository and revision" loading="lazy"></a><br><sub>Original repository and revision</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" width="260" alt="Downloaded local project folder" loading="lazy"></a><br><sub>Downloaded local project folder</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/conexionBD.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/conexionBD.png" width="260" alt="Source, data, or schema" loading="lazy"></a><br><sub>Source, data, or schema</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/data_sismic.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/data_sismic.png" width="260" alt="README del repositorio original con las fuentes de datos" loading="lazy"></a><br><sub>README del repositorio original con las fuentes de datos</sub></td>
 </tr>
 </table>
 
@@ -1719,6 +1719,53 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
+<summary><b>3CV2 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>8 capturas</i></summary>
+
+<p align="center">
+  <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/static/v1?label=&amp;message=AndresGzX&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
+  <a href="https://github.com/Xavxd"><img src="https://img.shields.io/static/v1?label=&amp;message=Xavxd&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Xavxd" loading="lazy"></a>
+  <a href="proyectos/3CV2/Ekaizen/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/22"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2322&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #22" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2338&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
+</p>
+
+#### Proyecto propio · eKaizen
+
+<p>
+  <a href="proyectos/3CV2/Ekaizen/propio/README.md#partial-2"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="https://github.com/Xavxd/eKaizen/tree/main"><img src="https://img.shields.io/static/v1?label=&amp;message=C%C3%B3digo%20fuente&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Código fuente" loading="lazy"></a>
+  <a href="https://xavxd.github.io/eKaizen/"><img src="https://img.shields.io/static/v1?label=&amp;message=Aplicaci%C3%B3n%20p%C3%BAblica&amp;color=116466&amp;style=for-the-badge" alt="Aplicación pública" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" width="260" alt="Entry screen of the public application" loading="lazy"></a><br><sub>Entry screen of the public application</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/test_app.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/test_app.png" width="260" alt="Test record submitted through the public application" loading="lazy"></a><br><sub>Test record submitted through the public application</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png" width="260" alt="Backend connection to the DBMS" loading="lazy"></a><br><sub>Backend connection to the DBMS</sub></td>
+</tr>
+</table>
+
+#### Proyecto asignado · Seismic Data Visualization System (Sismos)
+
+<p>
+  <a href="proyectos/3CV2/Ekaizen/principal/README.md#partial-2"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png" width="260" alt="Updated manuscript" loading="lazy"></a><br><sub>Updated manuscript</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" width="260" alt="Repository cloned by a team member" loading="lazy"></a><br><sub>Repository cloned by a team member</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png" width="260" alt="Relational algebra query with its result" loading="lazy"></a><br><sub>Relational algebra query with its result</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/supabase_rela.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/supabase_rela.png" width="260" alt="Relational model or normalization analysis" loading="lazy"></a><br><sub>Relational model or normalization analysis</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/sismic_a.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/sismic_a.png" width="260" alt="Fork del equipo del repositorio de sismos en GitHub" loading="lazy"></a><br><sub>Fork del equipo del repositorio de sismos en GitHub</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details>
 <summary><b>3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>11 capturas</i></summary>
 
 <p align="center">
@@ -2110,53 +2157,6 @@ _El equipo no entregó capturas en este parcial._
 </table>
 
 <sub><a href="proyectos/3CV4/Concesionaria-Morales-Romero/principal/README.md">1 más en la página del proyecto</a></sub>
-
-</details>
-
-<details>
-<summary><b>3CV4 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>8 capturas</i></summary>
-
-<p align="center">
-  <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/static/v1?label=&amp;message=AndresGzX&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
-  <a href="https://github.com/Xavxd"><img src="https://img.shields.io/static/v1?label=&amp;message=Xavxd&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Xavxd" loading="lazy"></a>
-  <a href="proyectos/3CV4/Ekaizen/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/22"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2322&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #22" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2338&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
-</p>
-
-#### Proyecto propio · eKaizen
-
-<p>
-  <a href="proyectos/3CV4/Ekaizen/propio/README.md#partial-2"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
-  <a href="https://github.com/Xavxd/eKaizen/tree/main"><img src="https://img.shields.io/static/v1?label=&amp;message=C%C3%B3digo%20fuente&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Código fuente" loading="lazy"></a>
-  <a href="https://xavxd.github.io/eKaizen/"><img src="https://img.shields.io/static/v1?label=&amp;message=Aplicaci%C3%B3n%20p%C3%BAblica&amp;color=116466&amp;style=for-the-badge" alt="Aplicación pública" loading="lazy"></a>
-</p>
-
-<table>
-<tr>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" width="260" alt="Entry screen of the public application" loading="lazy"></a><br><sub>Entry screen of the public application</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/test_app.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/test_app.png" width="260" alt="Test record submitted through the public application" loading="lazy"></a><br><sub>Test record submitted through the public application</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/conexionSGBD.png" width="260" alt="Backend connection to the DBMS" loading="lazy"></a><br><sub>Backend connection to the DBMS</sub></td>
-</tr>
-</table>
-
-#### Proyecto asignado · Seismic Data Visualization System (Sismos)
-
-<p>
-  <a href="proyectos/3CV4/Ekaizen/principal/README.md#partial-2"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
-</p>
-
-<table>
-<tr>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/01-articulo-actualizado-sismos.png" width="260" alt="Updated manuscript" loading="lazy"></a><br><sub>Updated manuscript</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/cloneProyectoProfesor.png" width="260" alt="Repository cloned by a team member" loading="lazy"></a><br><sub>Repository cloned by a team member</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png" width="260" alt="Relational algebra query with its result" loading="lazy"></a><br><sub>Relational algebra query with its result</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/supabase_rela.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/supabase_rela.png" width="260" alt="Relational model or normalization analysis" loading="lazy"></a><br><sub>Relational model or normalization analysis</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/sismic_a.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/sismic_a.png" width="260" alt="Fork del equipo del repositorio de sismos en GitHub" loading="lazy"></a><br><sub>Fork del equipo del repositorio de sismos en GitHub</sub></td>
-</tr>
-</table>
 
 </details>
 
@@ -2969,6 +2969,53 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
+<summary><b>3CV2 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>6 capturas</i></summary>
+
+<p align="center">
+  <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/static/v1?label=&amp;message=AndresGzX&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
+  <a href="https://github.com/Xavxd"><img src="https://img.shields.io/static/v1?label=&amp;message=Xavxd&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Xavxd" loading="lazy"></a>
+  <a href="proyectos/3CV2/Ekaizen/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/22"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2322&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #22" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2338&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
+</p>
+
+#### Proyecto propio · eKaizen
+
+Plataforma web que premia acciones ecológicas: los miembros ganan EcoPoints por reciclar, usar transporte público o participar en campañas ambientales, verificadas con códigos de un solo uso, y los canjean por recompensas de aliados, mientras las organizaciones gestionan campañas, recompensas, personal y verificaciones. El equipo la construyó sobre Supabase (PostgreSQL con Auth, Row Level Security, funciones RPC y una Edge Function de API abierta) con un frontend estático HTML/CSS/JavaScript en GitHub Pages.
+
+<p>
+  <a href="proyectos/3CV2/Ekaizen/propio/README.md#partial-3"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="https://xavxd.github.io/eKaizen/"><img src="https://img.shields.io/static/v1?label=&amp;message=Aplicaci%C3%B3n%20p%C3%BAblica&amp;color=116466&amp;style=for-the-badge" alt="Aplicación pública" loading="lazy"></a>
+  <a href="https://youtu.be/A8mDS2NndLQ"><img src="https://img.shields.io/static/v1?label=&amp;message=Demo%20en%20YouTube&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Demo en YouTube" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://youtu.be/A8mDS2NndLQ"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" width="260" alt="Original project demo video thumbnail" loading="lazy"></a><br><sub>Original project demo video thumbnail</sub></td>
+<td align="center" width="33%"><a href="https://youtu.be/A8mDS2NndLQ"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png" width="260" alt="Assigned project demo video thumbnail" loading="lazy"></a><br><sub>Assigned project demo video thumbnail</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/login_propio.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-1/login_propio.png" width="260" alt="Registration in the final application" loading="lazy"></a><br><sub>Registration in the final application</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/select_prueba.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-2/select_prueba.png" width="260" alt="Query result in the final application" loading="lazy"></a><br><sub>Query result in the final application</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/registro_propio.png"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/registro_propio.png" width="260" alt="Report in the final application" loading="lazy"></a><br><sub>Report in the final application</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg"><img src="proyectos/3CV2/Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg" width="260" alt="Validation in the final application" loading="lazy"></a><br><sub>Validation in the final application</sub></td>
+</tr>
+</table>
+
+#### Proyecto asignado · Seismic Data Visualization System (Sismos)
+
+Sistema de visualización de datos sísmicos que relaciona registros del SSN con datos demográficos y económicos del INEGI usando PHP, PostgreSQL y Docker. El equipo hizo fork y clonó el repositorio y documentó el artículo original; las secciones de álgebra relacional, normalización y mejoras del Parcial 3 siguen con texto de plantilla sin llenar.
+
+<p>
+  <a href="proyectos/3CV2/Ekaizen/principal/README.md#partial-3"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
+  <a href="https://youtu.be/A8mDS2NndLQ"><img src="https://img.shields.io/static/v1?label=&amp;message=Demo%20en%20YouTube&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Demo en YouTube" loading="lazy"></a>
+</p>
+
+_El equipo no entregó capturas en este parcial._
+
+</details>
+
+<details>
 <summary><b>3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>7 capturas</i></summary>
 
 <p align="center">
@@ -3369,53 +3416,6 @@ Tablero estático y almacén de datos en PostgreSQL sobre el consumo de agua en 
 <td align="center" width="33%"><a href="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/mejora-02.png"><img src="proyectos/3CV4/Concesionaria-Morales-Romero/principal/docs/img/parcial-3/mejora-02.png" width="260" alt="Consumption by usage type" loading="lazy"></a><br><sub>Consumption by usage type</sub></td>
 </tr>
 </table>
-
-</details>
-
-<details>
-<summary><b>3CV4 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>6 capturas</i></summary>
-
-<p align="center">
-  <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/static/v1?label=&amp;message=AndresGzX&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
-  <a href="https://github.com/Xavxd"><img src="https://img.shields.io/static/v1?label=&amp;message=Xavxd&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Xavxd" loading="lazy"></a>
-  <a href="proyectos/3CV4/Ekaizen/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/22"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2322&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #22" loading="lazy"></a>
-  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2338&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
-</p>
-
-#### Proyecto propio · eKaizen
-
-Plataforma web que premia acciones ecológicas: los miembros ganan EcoPoints por reciclar, usar transporte público o participar en campañas ambientales, verificadas con códigos de un solo uso, y los canjean por recompensas de aliados, mientras las organizaciones gestionan campañas, recompensas, personal y verificaciones. El equipo la construyó sobre Supabase (PostgreSQL con Auth, Row Level Security, funciones RPC y una Edge Function de API abierta) con un frontend estático HTML/CSS/JavaScript en GitHub Pages.
-
-<p>
-  <a href="proyectos/3CV4/Ekaizen/propio/README.md#partial-3"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
-  <a href="https://xavxd.github.io/eKaizen/"><img src="https://img.shields.io/static/v1?label=&amp;message=Aplicaci%C3%B3n%20p%C3%BAblica&amp;color=116466&amp;style=for-the-badge" alt="Aplicación pública" loading="lazy"></a>
-  <a href="https://youtu.be/A8mDS2NndLQ"><img src="https://img.shields.io/static/v1?label=&amp;message=Demo%20en%20YouTube&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Demo en YouTube" loading="lazy"></a>
-</p>
-
-<table>
-<tr>
-<td align="center" width="33%"><a href="https://youtu.be/A8mDS2NndLQ"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" width="260" alt="Original project demo video thumbnail" loading="lazy"></a><br><sub>Original project demo video thumbnail</sub></td>
-<td align="center" width="33%"><a href="https://youtu.be/A8mDS2NndLQ"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png" width="260" alt="Assigned project demo video thumbnail" loading="lazy"></a><br><sub>Assigned project demo video thumbnail</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/login_propio.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/login_propio.png" width="260" alt="Registration in the final application" loading="lazy"></a><br><sub>Registration in the final application</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/select_prueba.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/select_prueba.png" width="260" alt="Query result in the final application" loading="lazy"></a><br><sub>Query result in the final application</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/registro_propio.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/registro_propio.png" width="260" alt="Report in the final application" loading="lazy"></a><br><sub>Report in the final application</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg" width="260" alt="Validation in the final application" loading="lazy"></a><br><sub>Validation in the final application</sub></td>
-</tr>
-</table>
-
-#### Proyecto asignado · Seismic Data Visualization System (Sismos)
-
-Sistema de visualización de datos sísmicos que relaciona registros del SSN con datos demográficos y económicos del INEGI usando PHP, PostgreSQL y Docker. El equipo hizo fork y clonó el repositorio y documentó el artículo original; las secciones de álgebra relacional, normalización y mejoras del Parcial 3 siguen con texto de plantilla sin llenar.
-
-<p>
-  <a href="proyectos/3CV4/Ekaizen/principal/README.md#partial-3"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
-  <a href="https://youtu.be/A8mDS2NndLQ"><img src="https://img.shields.io/static/v1?label=&amp;message=Demo%20en%20YouTube&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Demo en YouTube" loading="lazy"></a>
-</p>
-
-_El equipo no entregó capturas en este parcial._
 
 </details>
 

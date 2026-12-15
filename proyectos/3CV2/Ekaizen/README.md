@@ -1,6 +1,6 @@
 # Database projects · Ekaizen
 
-Semester 2027-1 · Group 3CV4 · Computer Systems Engineering · IPN · ESCOM
+Semester 2027-1 · Group 3CV2 · Computer Systems Engineering · IPN · ESCOM
 
 <p align="center">
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
