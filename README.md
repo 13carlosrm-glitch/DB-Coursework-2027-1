@@ -381,6 +381,7 @@ Assigned project. A browser-based observatory that compares 287,936 earthquake r
   <a href="https://github.com/ElSlowee"><img src="https://img.shields.io/static/v1?label=&amp;message=ElSlowee&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ElSlowee" loading="lazy"></a>
   <a href="proyectos/3CV2/CitasMed/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/6"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%236&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #6" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/31"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2331&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #31" loading="lazy"></a>
 </p>
 
 ### CitasMed
