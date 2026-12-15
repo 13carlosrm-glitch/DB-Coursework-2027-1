@@ -6,7 +6,7 @@
 
 <a href="README.es.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Espa%C3%B1ol&amp;color=6F1D46&amp;style=for-the-badge" alt="Español" loading="lazy"></a>
 
-Student project portfolio for **Databases**, semester **2027-1**, for Computer Systems Engineering (ISC) and Artificial Intelligence Engineering (IIA).
+Student project portfolio for **Databases**, semester **2027-1**, for Computer Systems Engineering (ISC) and Artificial Intelligence Engineering (IIA)..
 
 <p align="center">
   <a href="PROJECT_3.md"><img src="https://img.shields.io/badge/Project%203-Instructions-6F1D46?style=for-the-badge" alt="Read the Project 3 instructions"></a>
