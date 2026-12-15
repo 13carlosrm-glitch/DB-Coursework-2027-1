@@ -124,3 +124,7 @@ On the local database only, we attacked a deliberately vulnerable owner search w
 | [![Injected owner found](propio/docs/extras/sqli-09-insert-verificado.png)](propio/docs/extras/sqli-09-insert-verificado.png)<br>7 · …but owner 999 "Hacker" was created |  |
  
 ---
+
+---
+
+**Individual submission confirmation:** Fernando García Verduzco (`@FERVERDZ18`) — confirms authorship and deliverables merged in PR #74.
