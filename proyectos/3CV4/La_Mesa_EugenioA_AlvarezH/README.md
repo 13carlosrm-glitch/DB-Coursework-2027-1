@@ -45,9 +45,9 @@ Semester 2027-1 · GROUP 3CV4 · IPN · ESCOM
 | Original project · 4 captures | Assigned project |
 | --- | --- |
 | [![Application entry screen](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
-| [![Test record](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the application | [![Repository clone](principal/docs/img/parcial-2/clon-GITHUB_USER_1.png)](principal/docs/img/parcial-2/clon-GITHUB_USER_1.png)<br>Repository clone on the first team member's computer |
+| [![Test record](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the application | [![Repository clone](principal/docs/img/parcial-2/clon-GITHUB_USER.png)](principal/docs/img/parcial-2/clon-GITHUB_USER_1.png)<br>Repository clone on the first team member's computer |
 | [![Backend connection](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to Supabase, with credentials out of view | [![Relational algebra query](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result |
-| [![SQL record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT showing the same test record | [![Relational model](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
+| [![SQL record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT showing the same test record | [![Relational model](principal/docs/img/parcial-2/modelo-normalizado.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
 
 <!-- Add one clone capture per member and the captures for all relational algebra queries and their results. -->
 
