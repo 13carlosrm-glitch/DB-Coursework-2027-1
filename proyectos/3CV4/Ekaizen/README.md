@@ -89,10 +89,8 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 
 ### Gallery · Partial 3
 
-| Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
+| Original project · 5 distinct captures | |
 | --- | --- |
-| [![Final public application](../Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | 
-| [![Registration in the final application](../Ekaizen/propio/docs/img/parcial-1/login_propio.png)](../Ekaizen/propio/docs/img/parcial-1/login_propio.png)<br>Successful registration | |
-| [![Query result in the final application](../Ekaizen/propio/docs/img/parcial-2/select_prueba.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
-| [![Report in the final application](../Ekaizen/propio/docs/img/parcial-3/registro_propio.png)](../Ekaizen/propio/docs/img/parcial-3/registro_propio.png)<br>Report | |
-| [![Validation in the final application](../Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg)](../Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg)<br>Validation with test data | |
+| [![Final public application](propio/docs/img/parcial-1/landing_propio.jpg)](propio/docs/img/parcial-1/landing_propio.jpg)<br>Public entry screen | [![Registration in the final application](propio/docs/img/parcial-1/login_propio.png)](propio/docs/img/parcial-1/login_propio.png)<br>Successful registration |
+| [![Query result in the final application](propio/docs/img/parcial-2/select_prueba.png)](propio/docs/img/parcial-2/select_prueba.png)<br>Query result | [![Report in the final application](propio/docs/img/parcial-3/registro_propio.png)](propio/docs/img/parcial-3/registro_propio.png)<br>Report |
+| [![Validation in the final application](propio/docs/img/parcial-3/validacion_propio.jpeg)](propio/docs/img/parcial-3/validacion_propio.jpeg)<br>Validation with test data | |
