@@ -1091,6 +1091,53 @@ _The team portfolio does not document the assigned project._
 </details>
 
 <details>
+<summary><b>3CV4 · alexcor7 / luisvillamo13</b> · ESCOM Deportes · Cuando México tiembla · <i>8 screenshots</i></summary>
+
+<p align="center">
+  <a href="https://github.com/alexcor7"><img src="https://img.shields.io/static/v1?label=&amp;message=alexcor7&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alexcor7" loading="lazy"></a>
+  <a href="https://github.com/luisvillamo13"><img src="https://img.shields.io/static/v1?label=&amp;message=luisvillamo13&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="luisvillamo13" loading="lazy"></a>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/39"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2339&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #39" loading="lazy"></a>
+</p>
+
+#### Original project · ESCOM Deportes
+
+<p>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/propio/README.md#partial-1"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/01-er.png"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/01-er.png" width="260" alt="ER diagram" loading="lazy"></a><br><sub>ER diagram</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/02-eer.png"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/02-eer.png" width="260" alt="EER diagram" loading="lazy"></a><br><sub>EER diagram</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/03-relacional.png"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/03-relacional.png" width="260" alt="Complete relational model" loading="lazy"></a><br><sub>Complete relational model</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/04-landing-publica.png"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-1/04-landing-publica.png" width="260" alt="Public landing page" loading="lazy"></a><br><sub>Public landing page</sub></td>
+</tr>
+</table>
+
+#### Assigned project · Cuando México tiembla
+
+<p>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/principal/README.md#partial-1"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/alexcor7/seismic-data-visualization-system/tree/v3-final"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20fork&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team fork" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/01-articulo-original.png"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/01-articulo-original.png" width="260" alt="Original article" loading="lazy"></a><br><sub>Original article</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/02-repositorio-revision.png"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/02-repositorio-revision.png" width="260" alt="Original repository and revision" loading="lazy"></a><br><sub>Original repository and revision</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/03-carpeta-descargada.png"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/03-carpeta-descargada.png" width="260" alt="Downloaded folder" loading="lazy"></a><br><sub>Downloaded folder</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/04-fuente-datos-esquema.png"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" width="260" alt="Source, data, or schema" loading="lazy"></a><br><sub>Source, data, or schema</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details>
 <summary><b>3CV4 · AngelSL1405</b> · Material receiving appointments (recibo-citas) · Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · <i>3 screenshots</i></summary>
 
 <p align="center">
@@ -2257,6 +2304,42 @@ _No screenshots were submitted for this partial._
 <td align="center" width="33%"><a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/modelo-o-normalizacion.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="260" alt="Normalization analysis" loading="lazy"></a><br><sub>Normalization analysis</sub></td>
 <td align="center" width="33%"><a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/diagrama-sistema.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/diagrama-sistema.png" width="260" alt="System diagram of fuentes alternas" loading="lazy"></a><br><sub>System diagram of fuentes alternas</sub></td>
 <td align="center" width="33%"><a href="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-sismos.png"><img src="proyectos/3CV4/Sistema-Comandas-Damas-Hernandez/principal/docs/img/parcial-2/restricciones-sismos.png" width="260" alt="Constraints of the earthquake warehouse" loading="lazy"></a><br><sub>Constraints of the earthquake warehouse</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>3CV4 · alexcor7 / luisvillamo13</b> · ESCOM Deportes · Cuando México tiembla · <i>2 screenshots</i></summary>
+
+<p align="center">
+  <a href="https://github.com/alexcor7"><img src="https://img.shields.io/static/v1?label=&amp;message=alexcor7&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alexcor7" loading="lazy"></a>
+  <a href="https://github.com/luisvillamo13"><img src="https://img.shields.io/static/v1?label=&amp;message=luisvillamo13&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="luisvillamo13" loading="lazy"></a>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/39"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2339&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #39" loading="lazy"></a>
+</p>
+
+#### Original project · ESCOM Deportes
+
+<p>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/propio/README.md#partial-2"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/alexcor7/bd-practica2/tree/v3-final"><img src="https://img.shields.io/static/v1?label=&amp;message=Source%20code&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" loading="lazy"></a>
+  <a href="https://sistemadeportivo-escom.onrender.com/"><img src="https://img.shields.io/static/v1?label=&amp;message=Public%20application&amp;color=116466&amp;style=for-the-badge" alt="Public application" loading="lazy"></a>
+  <a href="https://alexcor7.github.io/BD-Practica2/"><img src="https://img.shields.io/static/v1?label=&amp;message=GitHub%20Pages&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Pages" loading="lazy"></a>
+</p>
+
+_No screenshots were submitted for this partial._
+
+#### Assigned project · Cuando México tiembla
+
+<p>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/principal/README.md#partial-2"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/consulta-01.png"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/consulta-01.png" width="260" alt="Relational algebra query" loading="lazy"></a><br><sub>Relational algebra query</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/modelo-o-normalizacion.png"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="260" alt="Normalization" loading="lazy"></a><br><sub>Normalization</sub></td>
 </tr>
 </table>
 
@@ -3453,6 +3536,56 @@ The team extended the earthquake warehouse by cross-matching records from the SS
 </details>
 
 <details>
+<summary><b>3CV4 · alexcor7 / luisvillamo13</b> · ESCOM Deportes · Cuando México tiembla · <i>8 screenshots</i></summary>
+
+<p align="center">
+  <a href="https://github.com/alexcor7"><img src="https://img.shields.io/static/v1?label=&amp;message=alexcor7&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alexcor7" loading="lazy"></a>
+  <a href="https://github.com/luisvillamo13"><img src="https://img.shields.io/static/v1?label=&amp;message=luisvillamo13&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="luisvillamo13" loading="lazy"></a>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/39"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2339&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #39" loading="lazy"></a>
+</p>
+
+#### Original project · ESCOM Deportes
+
+A school sports management system: login with four roles, student registration, justificante requests signed in order by the coach and the sports manager, printable justificantes, reports and administration. PostgreSQL on Neon, PHP API on Render.
+
+<p>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/propio/README.md#partial-3"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://sistemadeportivo-escom.onrender.com/"><img src="https://img.shields.io/static/v1?label=&amp;message=Public%20application&amp;color=116466&amp;style=for-the-badge" alt="Public application" loading="lazy"></a>
+  <a href="https://alexcor7.github.io/BD-Practica2/"><img src="https://img.shields.io/static/v1?label=&amp;message=GitHub%20Pages&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Pages" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/01-inicio.png"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/01-inicio.png" width="260" alt="Entry screen" loading="lazy"></a><br><sub>Entry screen</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/02-registro.png"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/02-registro.png" width="260" alt="Registration" loading="lazy"></a><br><sub>Registration</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/03-consulta.png"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/03-consulta.png" width="260" alt="Query" loading="lazy"></a><br><sub>Query</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/04-reporte.png"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/04-reporte.png" width="260" alt="Report" loading="lazy"></a><br><sub>Report</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/05-validacion.png"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/05-validacion.png" width="260" alt="Validation" loading="lazy"></a><br><sub>Validation</sub></td>
+</tr>
+</table>
+
+#### Assigned project · Cuando México tiembla
+
+The team extended the earthquake warehouse with a 3D view and its filter index, territorial layers, and a seismic-alert model.
+
+<p>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/principal/README.md#partial-3"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-01.png"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-01.png" width="260" alt="Improvement 1" loading="lazy"></a><br><sub>Improvement 1</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-02.png"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-02.png" width="260" alt="Improvement 2" loading="lazy"></a><br><sub>Improvement 2</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-03.png"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-03.png" width="260" alt="Improvement 3" loading="lazy"></a><br><sub>Improvement 3</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details>
 <summary><b>3CV4 · AngelSL1405</b> · Material receiving appointments (recibo-citas) · Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · <i>9 screenshots</i></summary>
 
 <p align="center">
@@ -3501,48 +3634,5 @@ A star-schema data warehouse of Mexico City water consumption and weather data i
 <td align="center" width="33%"><a href="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p3_asig_mejora2_explain.png"><img src="proyectos/3CV4/Sistema-Recibo-Materiales/capturas/p3_asig_mejora2_explain.png" width="260" alt="EXPLAIN ANALYZE Mejora 2" loading="lazy"></a><br><sub>EXPLAIN ANALYZE Mejora 2</sub></td>
 </tr>
 </table>
-
-</details>
-
-<details>
-<summary><b>3CV4 · alexcor7 / luisvillamo13</b> · ESCOM Deportes · Cuando México tiembla</summary>
-
-<p align="center">
-  <a href="https://github.com/alexcor7"><img src="https://img.shields.io/static/v1?label=&amp;message=alexcor7&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alexcor7" loading="lazy"></a>
-  <a href="https://github.com/luisvillamo13"><img src="https://img.shields.io/static/v1?label=&amp;message=luisvillamo13&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="luisvillamo13" loading="lazy"></a>
-  <a href="proyectos/3CV4/sistema-deportivo-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
-  <a href="TODO_TEAM_PR_URL"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23TODO&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Team pull request" loading="lazy"></a>
-</p>
-
-### ESCOM Deportes
-
-Original project. A school sports management system: login with four roles, student registration, justificante requests signed in order by the coach and the sports manager, printable justificantes, reports and administration. PostgreSQL on Neon, PHP API on Render.
-
-<p>
-  <a href="proyectos/3CV4/sistema-deportivo-escom/propio/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
-  <a href="https://github.com/alexcor7/bd-practica2/tree/v3-final"><img src="https://img.shields.io/static/v1?label=&amp;message=Source%20code&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" loading="lazy"></a>
-  <a href="TODO_ORIGINAL_APP_URL"><img src="https://img.shields.io/static/v1?label=&amp;message=Public%20application&amp;color=116466&amp;style=for-the-badge" alt="Public application" loading="lazy"></a>
-</p>
-
-<p align="center">
-  <a href="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/04-reporte.png"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/04-reporte.png" width="720" alt="Sports manager report" loading="lazy"></a><br>
-  <sub>Sports manager report</sub>
-</p>
-
-### Cuando México tiembla
-
-Assigned project. The team extended the earthquake warehouse with a 3D view and its filter index, territorial layers, and a seismic-alert model.
-
-<p>
-  <a href="proyectos/3CV4/sistema-deportivo-escom/principal/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
-  <a href="https://github.com/alexcor7/seismic-data-visualization-system/tree/v3-final"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
-</p>
-
-<p align="center">
-  <a href="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-02.png"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-02.png" width="720" alt="Territorial layers" loading="lazy"></a><br>
-  <sub>Territorial layers</sub>
-</p>
-
-_Add the YouTube demo links here once they exist._
 
 </details>
