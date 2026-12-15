@@ -127,6 +127,6 @@ El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath
 
 [Pull request del equipo · #24](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/24) · [Cinco capturas de Autos](propio/README.md#parcial-3) · [Clon local de Daniel](principal/README.md#ejecución-y-clones)
 
-Video de demostración pendiente.
+[Video de demostración · Semanal Autos y Sismos de México](https://youtu.be/qXvQRZ8ni-4)
 
-[Almacén individual de Daniel Alejandro Patiño Farías · Mediciones de pingüinos de Palmer](https://github.com/Danonnninoooo/dw-pinguinos-palmer)
+[Almacén individual de Daniel Alejandro Patiño Farías · Mediciones de pingüinos de Palmer](https://github.com/Danonnninoooo/dw-pinguinos-palmer/blob/main/README.md)
