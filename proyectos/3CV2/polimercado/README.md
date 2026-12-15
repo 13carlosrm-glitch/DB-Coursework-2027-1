@@ -13,8 +13,8 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
 | Antonio Giovanni García Carrasco | [@giovaniscoo](https://github.com/giovaniscoo) | ER/EER modeling, 3NF/BCNF normalization, PoliMercado SPA frontend & Supabase integration, Docker setup, and SQL improvements for the Seismic Data Warehouse |
-| Yair Tereso Ramirez | [@Yair07rm](https://github.com/<YAIR_GITHUB_USER>) | Relational schema transformation, DDL/DML scripts, relational algebra queries (Relax & PostgreSQL), and test validation |
-| Emiliano Moctezuma Pérez | [@<emoctezumap](https://github.com/<EMILIANO_GITHUB_USER>) | Technical documentation, APA 7 literature review (original and R3 manuscripts), functional testing, and portfolio integration |
+| Yair Tereso Ramirez | [@Yair07rm](https://github.com/yair07rm) | Relational schema transformation, DDL/DML scripts, relational algebra queries (Relax & PostgreSQL), and test validation |
+| Emiliano Moctezuma Pérez | [@emoctezumap](https://github.com/emoctezumap) | Technical documentation, APA 7 literature review (original and R3 manuscripts), functional testing, and portfolio integration |
 
 [Team pull request](<TEAM_PR_URL>). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
