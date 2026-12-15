@@ -1,12 +1,10 @@
-# Assigned project · PROJECT_NAME
-
-<!-- Replace the placeholder links and paths with your team's work. -->
+# Assigned project · Seismic-Data-Visualization-System (Sismos de México)
 
 ## Run and verify
 
-- **Tested environment.** Specify the DBMS and version, app stack, ports and prerequisites.
+- **Tested environment.** Almacén de datos con tecnologías abiertas desplegado mediante Docker Compose con contenedor web (Apache + PHP) y contenedor de base de datos `db` (PostgreSQL), y visualizaciones en PHP + Leaflet. Especificar versión exacta de DBMS, puertos y prerrequisitos locales al ejecutar el entorno.
 - **Setup.** Paste the exact commands to start the assigned system, apply any new migrations, load test data, and verify the improvements. Link a sample configuration file with placeholders.
-- **Submitted revision.** Link the [fork at the submitted commit or tag](ASSIGNED_SOURCE_TREE_URL) and identify the upstream revision.
+- **Submitted revision.** Link the [fork at the submitted commit or tag](https://github.com/Borshe10/Seismic-Data-Visualization-System) and identify the upstream revision.
 - **Public demo.** Link [GitHub Pages](ASSIGNED_PAGES_URL) and specify how to reproduce features that need the DBMS or backend.
 
 <p>
@@ -18,9 +16,12 @@
 
 ## Partial 1
 
-- **Download.** Link the [original repository](UPSTREAM_URL) and the [commit or tag you downloaded](UPSTREAM_REVISION_URL). Link your [fork](FORK_URL) if you used one.
-- **Original reading.** Link the [original article](P1_ARTICLE_URL). Identify its title, authors, and DOI or publication source, cite it in APA 7, and explain the problem, data, model, and result your team identified.
-- **Reconstructed model.** Link the [EER domain model and its correspondence with the published schema](P1_EER_MAPPING_URL) if you documented them in the practices.
+- **Download.** Link the [original repository](https://github.com/gabrielhuav/Seismic-Data-Visualization-System). Link your [fork](https://github.com/Borshe10/Seismic-Data-Visualization-System) if you used one.
+- **Original reading.** [original article](https://doi.org/10.24275/AZC2026E1004). Publicado en **Revista AZCATL** (*Seismic-Data-Visualization-System*); Cuando México tiembla: la historia contada por los datos, Gabriel Hurtado Avilés.
+  - **Problema:** Dificultad para interpretar de forma directa el catálogo técnico de sismos y vincularlo con el contexto socioeconómico y demográfico de las zonas cercanas para planeación territorial y protección civil.
+  - **Datos:** Catálogo del Servicio Sismológico Nacional (SSN) integrado con el Censo de Población y los Censos Económicos del INEGI.
+  - **Modelo y resultado:** Almacén de datos en PostgreSQL con esquema en estrella (tabla de hechos de impacto y dimensiones) e interfaz en PHP + Leaflet con mapas y círculos de impacto alrededor del epicentro para facilitar la interpretación territorial.
+
 
 ### Evidence for Partial 1
 
@@ -37,7 +38,10 @@
 - **Local clones.** Each team member clones the repository on their own computer and provides a screenshot identified with their GitHub username.
 - **Relational algebra and SQL.** Link the [three queries from the backend or documentation](P2_ALGEBRA_SQL_URL). Provide the question, algebraic expression, operator tree, runnable SQL, and results from the database you set up.
 - **Relational model or normalization.** Link the [relational model or normalization analysis](P2_MODEL_OR_NORMALIZATION_URL). If you document the warehouse's normalization, identify the normal form of each dimension, the transitive dependencies it retains, and how those dependencies support analysis.
-- **Proposed improvements.** Link the [issues for the proposed improvements](P2_PROPOSALS_URL). For each, describe the limitation, proposed change, and how you would verify it.
+- **Proposed improvements.** Link the [issues for the proposed improvements](P2_PROPOSALS_URL). Las seis propuestas identificadas en el proyecto son:
+  - **Álvarez · Dificultad Media — Simulador de Rutas de Rescate y Suministro Operado con Grafos:** Herramienta para brigadas universitarias o de protección civil para calcular rutas eficientes de entrega de víveres o rescate tras un evento telúrico masivo.
+  - **Álvarez · Dificultad Baja — Exportación de resultados:** `CONSULTA_GUARDADA` genera `EXPORTACIÓN` en CSV, Excel o PDF.
+  - **Álvarez · Dificultad Alta — Análisis Estadístico en Tiempo Real:** Servicio web empaquetado en Docker que consuma automáticamente los reportes diarios del SSN.
 
 ### Evidence for Partial 2
 
@@ -46,7 +50,6 @@
 | [Updated article](docs/img/parcial-2/01-articulo-actualizado.png) | Identity and version of the manuscript used |
 | [Repository cloned by GITHUB_USER](docs/img/parcial-2/clon-GITHUB_USER.png) | Repository cloned on this team member's own computer |
 | [Relational algebra query and result](docs/img/parcial-2/consulta-01.png) | Executed expression and its result |
-| [Relational model or normalization](docs/img/parcial-2/modelo-o-normalizacion.png) | Project schema or analysis of the normal forms |
 
 Include one clone screenshot per team member and screenshots of the relational algebra queries and their results.
 
@@ -55,23 +58,23 @@ Include one clone screenshot per team member and screenshots of the relational a
 - **Implementation.** Build on the proposals from Partial 2. For each improvement, link the issue, the pull request or commit that implements it, and the evidence used to verify the change.
 - **Verification.** Use comparable data and criteria. Record the steps and results before and after the change. Link the scripts and any configuration adjustments needed to reproduce the results.
 - **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
-- **Demo.** Link the [submitted revision](ASSIGNED_SOURCE_TREE_URL), the [complete project demo on YouTube](ASSIGNED_YOUTUBE_URL), and any [applicable analytical queries](ANALYTICAL_QUERIES_URL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
-- **Completed extras.** Where applicable, link the [SQL injection lab report](ASSIGNED_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ASSIGNED_DATA_CUBE_URL).
+- **Demo.** Link the [submitted revision](https://github.com/Borshe10/Seismic-Data-Visualization-System), the [complete project demo on YouTube](ASSIGNED_YOUTUBE_URL), and any [applicable analytical queries](ANALYTICAL_QUERIES_URL) that compare results with the article or dashboard. Include applicable work through Practice 11 or 12, depending on the group. Aim for up to 15 minutes for the demo. If one video covers both projects, link to the timestamp where the assigned project's demo starts.
+
 
 ### Evidence for Partial 3
 
 | Proposed improvement | Implementation | Screenshot | Verification |
 | --- | --- | --- | --- |
-| [Issue from Partial 2](IMPROVEMENT_ISSUE_URL) | [Pull request or commit](IMPROVEMENT_CHANGE_URL) | [Result of the improvement](docs/img/parcial-3/mejora-01.png) | [Test with before-and-after results](IMPROVEMENT_TEST_URL) |
+| Exportación de resultados | [Pull request or commit](https://github.com/Borshe10/Seismic-Data-Visualization-System) | [Result of the improvement](docs/img/parcial-3/mejora-01.png) | [Test with before-and-after results](IMPROVEMENT_TEST_URL) |
 
-Include at least one screenshot per implemented improvement. Describe what it shows and link reproducible evidence for the before-and-after comparison.
 
-[Automated checks](CHECKS_URL), when available.
+
 
 ## Contributions and credits
 
 | Team member | Contribution | Evidence |
 | --- | --- | --- |
-| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
+| Álvarez Hernández Miguel Ángel | Propuestas de mejora en el proyecto asignado (simulador de rutas con grafos, exportación CSV/Excel/PDF y análisis estadístico en tiempo real con Docker) y documentación del proyecto | [Commits or pull requests](https://github.com/Borshe10/Seismic-Data-Visualization-System) |
+| Eugenio Arredondo Ari Sebastián | Propuestas de mejora en el proyecto asignado (validación de datos sísmicos, integración con alerta temprana y nuevas fuentes oficiales de infraestructura) y documentación del proyecto | [Commits or pull requests](https://github.com/Borshe10/Seismic-Data-Visualization-System) |
 
 Credit the original team, data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.
