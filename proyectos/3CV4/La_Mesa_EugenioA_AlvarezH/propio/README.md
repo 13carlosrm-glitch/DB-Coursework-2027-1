@@ -1,13 +1,33 @@
-# Original project · PROJECT_NAME
+# Original project · La Mesa — Restaurante
 
-<!-- Replace the placeholder links and paths with your team's work. -->
+<!-- Replace only the remaining placeholders with your team's actual repository links and evidence. -->
 
 ## Run and verify
 
-- **Tested environment.** Specify the DBMS and version, app stack, ports and prerequisites.
-- **Setup.** Paste the exact commands to start the system, apply migrations, load test data, and run the checks. Link a sample configuration file with placeholders.
-- **Submitted revision.** Link the [source tree at the submitted commit or tag](ORIGINAL_SOURCE_TREE_URL).
-- **Public demo.** Link the [public application](ORIGINAL_APP_URL) and [GitHub Pages](ORIGINAL_PAGES_URL). Identify the functions available in each and explain how to verify that the online database saved a test record.
+- **Tested environment.** PostgreSQL through Supabase, Supabase JavaScript client (v2), HTML5, CSS3 and JavaScript. The frontend is hosted on Netlify. A Supabase project and its public URL and publishable/anon key are required.
+- **Setup.**
+  1. Create or open the Supabase project.
+  2. Open the SQL Editor and execute `sql/01_esquema.sql`.
+  3. If updating an existing database to the 20 × 10 m restaurant layout, execute `sql/03_actualizar_local_20x10.sql`. This migration updates the tables without resetting the rest of the data.
+  4. Configure the Supabase project URL and public key in `js/config.js`. Do not publish private credentials.
+  5. Publish the complete application folder on Netlify.
+  6. Open the public application and test the reservation, orders and administration sections with the corresponding credentials.
+- **Prerequisites.** A Supabase project with PostgreSQL, a web browser and a Netlify account. The application uses the Supabase JavaScript client to communicate with the database.
+- **Sample configuration.** `js/config.example.js` (create this file with placeholders, without real credentials).
+- **Submitted revision.** [Source tree at the submitted commit or tag](ORIGINAL_SOURCE_TREE_URL).
+- **Public demo.** [Public application on Netlify](https://chimerical-unicorn-dbf174.netlify.app/). The application provides access to the restaurant's reservation, orders and administration modules. GitHub Pages is not used for this deployment.
+- **Database verification.** Register a test reservation through the public application. Then open the Supabase SQL Editor and execute:
+
+```sql
+SELECT
+    reservacion.*,
+    cliente.nombre AS nombre_cliente
+FROM reservacion
+JOIN cliente
+    ON reservacion.id_cliente = cliente.id_cliente;
+```
+
+The submitted reservation should appear in the query results with the corresponding customer's name.
 
 <p>
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
@@ -18,61 +38,121 @@
 
 ## Partial 1
 
-- **Project idea.** Describe the problem, who it affects, and what your team proposes.
-- **Models.** Link the [ER diagram](ER_DIAGRAM_URL), [EER diagram](EER_DIAGRAM_URL), and [complete relational model](P1_RELATIONAL_MODEL_URL), including its tables, keys, and constraints. Explain how you preserved each generalization or specialization, including completeness and disjointness. Include the [editable diagrams](EDITABLE_MODELS_URL) and the [schema script you ran](P1_SCHEMA_URL).
-- **Published landing page.** Link the [landing page on GitHub Pages](P1_LANDING_URL) and the [source tree at the revision submitted for this partial](P1_SOURCE_TREE_URL).
+- **Project idea.** La Mesa is a restaurant management system designed to centralize information that would otherwise be handled through separate records or manually. This can lead to duplicated information, lost records and difficulties when searching for reservations, orders, customers or employees. The proposed application brings these operations together in a single system connected to a relational database.
+- **Models.** The project uses an extended entity-relationship model and a relational model with 12 tables:
+  - `cliente`
+  - `telefono_cliente`
+  - `empleados`
+  - `chef`
+  - `mesero`
+  - `administrador`
+  - `platillo`
+  - `chef_platillo`
+  - `mesa`
+  - `reservacion`
+  - `pedido`
+  - `detalles_pedido`
+
+  The models include primary keys, foreign keys and relationships to maintain referential integrity.
+  
+  The employee specialization is represented through the `empleados` table and the subtype tables `chef`, `mesero` and `administrador`. Each subtype uses `id_empleado` as both its primary key and a foreign key to `empleados`. The database structure represents these subtype relationships, but does not enforce total participation or disjointness between the subtypes.
+
+  - [ER diagram](ER_DIAGRAM_URL)
+  - [EER diagram](EER_DIAGRAM_URL)
+  - [Complete relational model](P1_RELATIONAL_MODEL_URL)
+  - [Editable diagrams in DBML format](EDITABLE_MODELS_URL)
+  - [Schema script](P1_SCHEMA_URL)
+
+- **Published landing page.** [Landing page on GitHub Pages](P1_LANDING_URL). If the project was not published through GitHub Pages, indicate that the landing page is available through the Netlify deployment instead.
+- **Submitted revision.** [Source tree at the revision submitted for this partial](P1_SOURCE_TREE_URL).
 
 ### Evidence for Partial 1
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships, and cardinalities in the domain |
-| [EER diagram](docs/img/parcial-1/02-eer.png) | Extended model elements and constraints |
-| [Relational model](docs/img/parcial-1/03-relacional.png) | Tables, keys, and correspondence with the EER model |
-| [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Published introductory page |
+| [ER diagram](docs/img/parcial-1/01-er.png) | Entities, relationships and cardinalities in the restaurant domain |
+| [EER diagram](docs/img/parcial-1/02-eer.png) | Employee specialization and extended model elements |
+| [Relational model](docs/img/parcial-1/03-relacional.png) | Tables, primary keys, foreign keys and correspondence with the EER model |
+| [Public landing page](docs/img/parcial-1/04-landing-publica.png) | Introductory page of the restaurant application |
 
 ## Partial 2
 
-- **Public application connected to the DBMS.** Link the [application for this partial](P2_APP_URL). From outside your local network, verify the path from the form through the backend or API to the DBMS. Submit a test record and verify it by its key.
-- **Architecture.** Link the [diagram of the actual deployment](P2_ARCHITECTURE_URL). Identify technologies, hosts, and any containers. Show how users reach the application over the Internet, including any public hosting, tunnel, domain or DNS, or port forwarding you used. The DBMS can remain on a private network.
-- **Schema.** Link the [updated relational diagram](P2_RELATIONAL_DIAGRAM_URL), [migrations and test data](P2_MIGRATIONS_URL), and [normalization and integrity rationale](P2_DESIGN_EVIDENCE_URL). Identify the tables and keys used during registration.
-- **Verification.** Link the [verification SQL](P2_REGISTRATION_QUERY_URL). Match the key or identifiable test value submitted in the application with the result of the SELECT query.
+- **Public application connected to the DBMS.** [Open La Mesa on Netlify](https://chimerical-unicorn-dbf174.netlify.app/). The application communicates with Supabase through the Supabase JavaScript client. To verify the connection, register a test reservation and check that the record appears in the `reservacion` table in PostgreSQL.
+- **Architecture.** The application uses a browser-based frontend hosted on Netlify and a PostgreSQL database hosted by Supabase. The frontend communicates with the database through the Supabase API.
+
+  The deployment follows this path:
+
+  `User → Web browser → Netlify → HTML/CSS/JavaScript → Supabase API → PostgreSQL`
+
+  - [Architecture diagram](docs/img/parcial-2/05-arquitectura.png)
+
+  Netlify hosts the application files. Supabase hosts the database and provides the API used by the frontend. The application does not require a locally hosted database or port forwarding.
+
+- **Schema.** The database contains tables for customers, customer telephone numbers, employees, chefs, waiters, administrators, dishes, chef-dish assignments, tables, reservations, orders and order details.
+  - [Updated relational diagram](P2_RELATIONAL_DIAGRAM_URL)
+  - [Schema and migration scripts](P2_MIGRATIONS_URL)
+  - [Normalization and referential integrity evidence](P2_DESIGN_EVIDENCE_URL)
+
+- **Verification.** The following query retrieves reservations and their corresponding customer names:
+
+```sql
+SELECT
+    reservacion.*,
+    cliente.nombre AS nombre_cliente
+FROM reservacion
+JOIN cliente
+    ON reservacion.id_cliente = cliente.id_cliente;
+```
+
+  - [Verification SQL](P2_REGISTRATION_QUERY_URL)
 
 ### Evidence for Partial 2
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Entry screen with the public URL visible |
-| [Registration flow](docs/img/parcial-2/02-app-registro.png) | Submitted test record and its identifier |
-| [Backend connection to the DBMS](docs/img/parcial-2/03-backend-sgbd.png) | Working connection with credentials, connection strings, and other secrets out of view |
-| [SELECT for the same record](docs/img/parcial-2/04-select-registro.png) | Stored key and fields match the submitted record |
+| [Public application entry screen](docs/img/parcial-2/01-app-entrada.png) | Application running through its public Netlify URL |
+| [Registration flow](docs/img/parcial-2/02-app-registro.png) | Reservation submitted through the application |
+| [Database connection](docs/img/parcial-2/03-backend-sgbd.png) | Connection between the frontend and Supabase, with credentials hidden |
+| [SELECT query](docs/img/parcial-2/04-select-registro.png) | Reservation saved in PostgreSQL and associated with its customer |
 
-Attach the [architecture diagram](P2_ARCHITECTURE_URL) separately from these four screenshots.
+Attach the [architecture diagram](docs/img/parcial-2/05-arquitectura.png) separately from these four screenshots.
 
 ## Partial 3
 
-- **Finished application.** Link the [final public application](ORIGINAL_APP_URL) and the [submitted revision](ORIGINAL_SOURCE_TREE_URL). Describe what the final version does and how it demonstrates the requirements of the first two partials.
-- **Reproduction.** Link the [final model and scripts](FINAL_SCHEMA_URL), the [applicable queries and tests](PRACTICES_9_12_URL), and any [automated checks](CHECKS_URL). Include applicable work through Practice 11 or 12, depending on the group. Explain how to use test data to reproduce a valid registration and the rejection of an invalid operation.
-- **Final models.** If the design changed, link both the [editable](FINAL_EDITABLE_MODELS_URL) and [exported](FINAL_EXPORTED_MODELS_URL) versions of the final EER and relational models. Explain how they map to the [implemented schema](FINAL_SCHEMA_URL).
-- **Demo.** Link the [complete project demo on YouTube](ORIGINAL_YOUTUBE_URL). Aim for up to 15 minutes. If one video covers both projects, link to the timestamp where the original project's demo starts.
-- **Completed extras.** Where applicable, link the [SQL injection lab report](ORIGINAL_SQL_INJECTION_LAB_URL) with lab evidence free of sensitive data, and the [data cube evidence](ORIGINAL_DATA_CUBE_URL).
+- **Finished application.** [Final public application](https://chimerical-unicorn-dbf174.netlify.app/) and [submitted source tree](ORIGINAL_SOURCE_TREE_URL). The system centralizes restaurant operations, including reservations, orders, table management, dishes, customers and employees.
+- **Reproduction.** The database can be recreated using the SQL schema script. The application can then be configured with the Supabase project URL and public key and deployed through Netlify.
+  - [Final schema and scripts](FINAL_SCHEMA_URL)
+  - [Applicable queries and tests](https://github.com/Borshe10/Proyecto-la-mesa/tree/main/P9-12)
+  - [Automated checks](CHECKS_URL)
 
+  To reproduce a valid reservation, register a customer and submit a reservation with an available table and valid date and time. To verify the result, execute the reservation SELECT query from Partial 2. For an invalid operation, test a reservation that violates one of the application's validation rules and document the result.
+
+- **Final models.** If the model changed during development, include both its editable and exported versions:
+  - [Final editable EER and relational models](FINAL_EDITABLE_MODELS_URL)
+  - [Final exported EER and relational models](FINAL_EXPORTED_MODELS_URL)
+  - [Implemented database schema](FINAL_SCHEMA_URL)
+
+- **Demo.** [Complete project demo on YouTube](https://www.youtube.com/watch?v=4_AqvtXyFQg). Aim for a video of up to 15 minutes. If one video covers both projects, link to the timestamp where La Mesa's demonstration begins.
+- 
 ### Evidence for Partial 3
 
-Include five distinct screenshots of the working final application. Replace the examples with views or results from your own project.
+Include five distinct screenshots of the working final application.
 
 | Screenshot | What it verifies |
 | --- | --- |
-| [Public entry screen](docs/img/parcial-3/01-inicio.png) | Access to the final system |
-| [Registration](docs/img/parcial-3/02-registro.png) | Successful submission |
-| [Query](docs/img/parcial-3/03-consulta.png) | Result that answers a question from the domain |
-| [Report](docs/img/parcial-3/04-reporte.png) | Summary presented to the user |
-| [Validation](docs/img/parcial-3/05-validacion.png) | A rule verified with test data |
+| [Public entry screen](docs/img/parcial-3/01-inicio.png) | Access to the final application |
+| [Registration](docs/img/parcial-3/02-registro.png) | Successful reservation or customer registration |
+| [Query](docs/img/parcial-3/03-consulta.png) | Information retrieved from the database |
+| [Report](docs/img/parcial-3/04-reporte.png) | Information or summary presented by the application |
+| [Validation](docs/img/parcial-3/05-validacion.png) | Validation rule tested with sample data |
 
 ## Contributions and credits
 
 | Team member | Contribution | Evidence |
 | --- | --- | --- |
-| FULL_NAME | CONTRIBUTION_AND_PARTIAL | [Commits or pull requests](CONTRIBUTIONS_URL) |
+| Eugenio Arredondo Ari Sebastian | Database design, relational modeling and application development. | [Commits or pull requests](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/68) |
+| Alvarez Hernandez Miguel Angel | Application development, database implementation and project documentation. | [Commits or pull requests](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/68) |
 
-Credit data sources, reused code, and their licenses. Disclose any use of generative AI tools in the README.
+**Credits and licenses.** The project uses PostgreSQL through Supabase, the Supabase JavaScript client and Netlify for public hosting. Include the licenses and sources of any external resources or reused code incorporated into the project.
+
+**Use of generative AI.** Generative AI tools were used as support during development, debugging, documentation and preparation of database diagrams. The team reviewed and adapted the resulting work for the project.
