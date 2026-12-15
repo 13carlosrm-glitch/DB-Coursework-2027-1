@@ -54,7 +54,7 @@ Original team pull request: [#28](https://github.com/gabrielhuav/DB-Coursework-2
 
 | | [![Relational algebra query 2 and result](principal/docs/img/parcial-2/consulta-02.png)](principal/docs/img/parcial-2/consulta-02.png)<br>Relational algebra query 2 and result |
 | | [![Relational algebra query 3 and result](principal/docs/img/parcial-2/consulta-03.png)](principal/docs/img/parcial-2/consulta-03.png)<br>Relational algebra query 3 and result |
-| | **TODO:** clone on DaichiMercer’s PC |
+| | [![Repository cloned by DaichiMercer](principal/docs/img/parcial-2/clon-DaichiMercer.png)](principal/docs/img/parcial-2/clon-DaichiMercer.png)<br>Clone on DaichiMercer's PC |
 
 ## Partial 3
 
