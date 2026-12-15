@@ -59,6 +59,46 @@ After test 7 the injected row was removed with `DELETE FROM dueno WHERE codigo_d
 
 The row counts were reproduced on a fresh copy of the database built from `db/initdb/`, connected as `usr_app`. On the same copy, `DROP TABLE cita` as `usr_app` fails with `must be owner of table cita`.
 
+## Screenshots
+
+All screenshots were taken on the local lab database; names, phones, e-mails and addresses are generated test data.
+
+**1 · A single quote breaks the query and the vulnerable page prints the PostgreSQL error**
+
+![1 · A single quote breaks the query and the vulnerable page prints the PostgreSQL error](sqli-01-error.png)
+
+**2 · `%' OR 1=1 --` returns all 200 owners on the vulnerable page**
+
+![2 · `%' OR 1=1 --` returns all 200 owners on the vulnerable page](sqli-02-or-vulnerable.png)
+
+**2 · The same input on the safe page finds nothing**
+
+![2 · The same input on the safe page finds nothing](sqli-03-or-seguro.png)
+
+**3 · UNION with `information_schema.tables` lists the five tables**
+
+![3 · UNION with `information_schema.tables` lists the five tables](sqli-04-tablas.png)
+
+**4 · UNION reads the 20 veterinarians and their licence numbers**
+
+![4 · UNION reads the 20 veterinarians and their licence numbers](sqli-05-veterinarios.png)
+
+**5 · UNION reads e-mails and addresses that the page never shows**
+
+![5 · UNION reads e-mails and addresses that the page never shows](sqli-06-correos.png)
+
+**6 · UNION reads appointment dates and diagnoses**
+
+![6 · UNION reads appointment dates and diagnoses](sqli-07-citas.png)
+
+**7 · A stacked `INSERT`: the page says nothing was found…**
+
+![7 · A stacked `INSERT`: the page says nothing was found…](sqli-08-insert.png)
+
+**7 · …but the injected owner 999 "Hacker" was created**
+
+![7 · …but the injected owner 999 "Hacker" was created](sqli-09-insert-verificado.png)
+
 ## 5. What stopped each attack
 
 1. **Parameterized queries.** `pg_query_params` sends the SQL and the values separately, so a quote in the input is just a character (tests 2–6), and it runs a single statement, so `;` cannot add a second one (test 7). In the final application every statement that receives user input uses `pg_query_params`; `pg_query` is only used with fixed SQL text that contains no user input (lists and drop-downs).
