@@ -32,7 +32,9 @@ To get started with this project, follow these instructions:
    ```
 
 2. **Build and run the Docker container:**
+   Copy `.env.example` to `.env` and set your own `POSTGRES_PASSWORD` first.
    ```bash
+   cp .env.example .env
    docker compose up -d
    ```
 

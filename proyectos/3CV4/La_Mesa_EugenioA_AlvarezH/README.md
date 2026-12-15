@@ -1,8 +1,6 @@
-# Database projects · TEAM_NAME
+# Database projects · La Mesa
 
-Semester 2027-1 · GROUP 3CV4 · IPN · ESCOM
-
-<!-- Copy this file and both project folders to proyectos/GROUP/TEAM_NAME/. Replace the placeholders with your team's links and media. -->
+Semester 2027-1 · 3CV4 · IPN · ESCOM
 
 <p align="center">
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
@@ -45,9 +43,9 @@ Semester 2027-1 · GROUP 3CV4 · IPN · ESCOM
 | Original project · 4 captures | Assigned project |
 | --- | --- |
 | [![Application entry screen](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
-| [![Test record](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the application | [![Repository clone](principal/docs/img/parcial-2/clon-GITHUB_USER_1.png)](principal/docs/img/parcial-2/clon-GITHUB_USER_1.png)<br>Repository clone on the first team member's computer |
+| [![Test record](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the application | [![Repository clone](principal/docs/img/parcial-2/clon-GITHUB_USER.png)](principal/docs/img/parcial-2/clon-GITHUB_USER.png)<br>Repository clone on the first team member's computer |
 | [![Backend connection](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to Supabase, with credentials out of view | [![Relational algebra query](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result |
-| [![SQL record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT showing the same test record | [![Relational model](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
+| [![SQL record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT showing the same test record | [![Relational model](principal/docs/img/parcial-2/modelo-normalizado.png)](principal/docs/img/parcial-2/modelo-normalizado.png)<br>Relational model or normalization analysis |
 
 <!-- Add one clone capture per member and the captures for all relational algebra queries and their results. -->
 
@@ -72,11 +70,9 @@ The team designed the database structure, developed the relational model, implem
   <a href="https://youtu.be/4_AqvtXyFQg"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
 
-[GitHub Pages](ORIGINAL_PAGES_URL)
-
 #### Demo video
 
-[![La Mesa project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/4_AqvtXyFQg)
+[![La Mesa project demo video thumbnail](https://img.youtube.com/vi/4_AqvtXyFQg/hqdefault.jpg)](https://youtu.be/4_AqvtXyFQg)
 
 [Watch the La Mesa project demo on YouTube](https://youtu.be/4_AqvtXyFQg)
 
@@ -92,25 +88,20 @@ The team documented the original project, analyzed its relational structure, dev
 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
-  <a href="ASSIGNED_SOURCE_TREE_URL"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&logo=github"></a>
-  <a href="ASSIGNED_PAGES_URL"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge"></a>
-  <a href="ASSIGNED_YOUTUBE_URL"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
 
 [Team contributions](https://github.com/Borshe10/Proyecto-la-mesa/tree/main/P9-12)
 
 #### Demo video
 
-[![Sismos de México project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](ASSIGNED_YOUTUBE_URL)
-
-[Watch the Sismos de México project demo on YouTube](ASSIGNED_YOUTUBE_URL)
+<img alt="Assigned project video not submitted yet" src="https://img.shields.io/badge/Video-Not%20submitted%20yet-4B5563?style=for-the-badge">
 
 ### Gallery · Partial 3
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
 | [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · 3D visualization of seismic events · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
-| [![Registration](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | |
+| [![Registration](propio/docs/img/parcial-3/2-registro.png)](propio/docs/img/parcial-3/2-registro.png)<br>Successful registration | |
 | [![Query result](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
 | [![Administration report](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Administration report | |
 | [![Validation](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |

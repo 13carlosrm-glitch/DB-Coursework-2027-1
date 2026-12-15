@@ -1,5 +1,5 @@
 # Database projects · CitasMed (Equipo 3CV2)
-ae
+
 Semester 2027-1 · 3CV2 · IPN · ESCOM
 
 <p align="center">

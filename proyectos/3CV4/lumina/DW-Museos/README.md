@@ -17,7 +17,7 @@ El propósito es facilitar el análisis de las actividades culturales, identific
 
 ## Estructura del proyecto
 
-- `compose.yml`: configuración del entorno de PostgreSQL mediante Docker Compose.
+- `compose.yml`: configuración del entorno de PostgreSQL mediante Docker Compose. Antes de levantarlo, copia `.env.example` a `.env` y define tu propia `POSTGRES_PASSWORD`.
 - `b2026_07_22_actividades_multidisciplinarias_red_museos2dotrim26.csv`: conjunto de datos utilizado como fuente de información.
 
 ## Fuente de datos

@@ -23,7 +23,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Project | Evidence |
 | --- | --- |
 | [Original project · PoliMercado](propio/README.md#partial-1) | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page |
-| [Assigned project · Seismic Data Visualization System](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+| [Assigned project · Seismic Data Visualization System](#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
 
 ### Gallery · Partial 1
 
@@ -38,8 +38,8 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · PoliMercado](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](propio/docs/img/parcial-2/arquitectura.png) |
-| [Assigned project · Seismic Data Visualization System](principal/README.md#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
+| [Original project · PoliMercado](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. Deployment architecture diagram: pending |
+| [Assigned project · Seismic Data Visualization System](#partial-2) | Updated manuscript, a local clone per team member, relational algebra queries and results, relational model or normalization analysis, and proposed improvements |
 
 ### Gallery · Partial 2
 
@@ -74,7 +74,7 @@ PoliMercado is a full-stack student marketplace web application built for the 26
 The assigned project implements a containerized PostgreSQL Data Warehouse based on the updated R3 seismic impact manuscript (`dim_sismos` and `fact_impacto_sismos_imputed`). For Partial 3, our team implements three warehouse extensions proposed in Partial 2: a structured damage registry (`fact_registro_danos`), an analytical view for spatiotemporal seismic swarm detection (`vw_deteccion_enjambres`), and an automated zone threshold alert trigger (`trg_alerta_sismo`).
 
 <p>
-  <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/giovaniscoo/Seismic-Data-Visualization-System"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="https://github.com/giovaniscoo/Seismic-Data-Visualization-System#readme"><img alt="Open the assigned project documentation" src="https://img.shields.io/badge/Repository%20Docs-116466?style=for-the-badge"></a>
 </p>

@@ -38,7 +38,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Project | Evidence |
 | --- | --- |
-| [Original project · SegurosAuto-ESCOM](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](propio/docs/img/parcial-2/arquitectura.png) |
+| [Original project · SegurosAuto-ESCOM](propio/README.md#partial-2) | Public web application, backend connection to the DBMS, and SQL result for the same test record. [Deployment architecture diagram](propio/docs/img/parcial-2/diagrama-arquitectura.png) |
 | [Assigned project · DWSismos](principal/README.md#partial-2) | Updated manuscript (R3), local clone of `DWSismos`, relational algebra query trees and results, and star-schema normalization analysis |
 
 ### Gallery · Partial 2
