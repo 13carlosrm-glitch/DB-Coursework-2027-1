@@ -11,7 +11,7 @@
   ```
   Test credentials only: roles use `prueba_no_real`, accounts `admin` / `Admin-prueba-2026` and `rosa.vargas@ipn.mx`, `carlos.mendoza@ipn.mx` … (staff log in with their email) / `Personal-prueba-2026`. Sample configuration: [`.env.example`](https://github.com/alexcor7/bd-practica2/blob/v3-final/.env.example). Local with Docker: `cd app && docker compose up --build` → http://localhost:8080 (not run by the author of this README).
 - **Submitted revision.** [Source tree at tag `v3-final`](https://github.com/alexcor7/bd-practica2/tree/v3-final).
-- **Public demo.** [Public application](TODO_ORIGINAL_APP_URL) (Render + Neon, login required) and [GitHub Pages landing page](TODO_ORIGINAL_PAGES_URL). The landing page is static; every function that needs the DBMS (registration, login, requests, signatures, reports, administration) is in the Render application. To verify that the online database saved a record: register a student, then in Neon → SQL Editor run `SELECT e.boleta, e.nombre, u.nombre_usuario, u.hash_clave FROM estudiante e JOIN usuario u USING (boleta) WHERE e.boleta = '<boleta>';` (the hash starts with `$2a$`, the password itself is never stored). Deployment steps: [`app/desplegar.md`](https://github.com/alexcor7/bd-practica2/blob/v3-final/app/desplegar.md).
+- **Public demo.** [Public application](https://sistemadeportivo-escom.onrender.com/) (Render + Neon, login required) and [GitHub Pages landing page](TODO_ORIGINAL_PAGES_URL). The landing page is static; every function that needs the DBMS (registration, login, requests, signatures, reports, administration) is in the Render application. To verify that the online database saved a record: register a student, then in Neon → SQL Editor run `SELECT e.boleta, e.nombre, u.nombre_usuario, u.hash_clave FROM estudiante e JOIN usuario u USING (boleta) WHERE e.boleta = '<boleta>';` (the hash starts with `$2a$`, the password itself is never stored). Deployment steps: [`app/desplegar.md`](https://github.com/alexcor7/bd-practica2/blob/v3-final/app/desplegar.md).
 
 <p>
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
@@ -37,7 +37,7 @@
 
 ## Partial 2
 
-- **Public application connected to the DBMS.** [Application of this partial](TODO_P2_APP_URL): form → PHP API on Render → PostgreSQL on Neon. A test record is submitted and verified by its key (boleta).
+- **Public application connected to the DBMS.** [Application of this partial](https://sistemadeportivo-escom.onrender.com/): form → PHP API on Render → PostgreSQL on Neon. A test record is submitted and verified by its key (boleta).
 - **Architecture.** [Deployment diagram](docs/img/parcial-2/arquitectura-despliegue.png): browser → HTTPS (Render, Docker with Apache+PHP) → SSL (Neon). The DBMS is not exposed to the browser.
 - **Schema.** [Normalization and integrity rationale](https://github.com/alexcor7/bd-practica2/blob/v3-final/practica6-8/normalizacion.md), [migrations and test data](https://github.com/alexcor7/bd-practica2/tree/v3-final/practica6-8/migraciones), [integrity tests (Practice 5)](https://github.com/alexcor7/bd-practica2/blob/v3-final/practica5/integridad-almacen.md).
 - **Verification.** [Registration check](https://github.com/alexcor7/bd-practica2/blob/v3-final/app/pruebas/probar_app.py) (search for "registro") and the SELECT shown in the Neon SQL Editor.
@@ -55,7 +55,7 @@
 
 ## Partial 3
 
-- **Finished application.** [Final public application](TODO_ORIGINAL_APP_URL) and [submitted revision](https://github.com/alexcor7/bd-practica2/tree/v3-final). It is no longer only the registration form of Partial 2: it has **login and roles** (student, coach, sports manager, administrator), sessions, and the complete justificante workflow:
+- **Finished application.** [Final public application](https://sistemadeportivo-escom.onrender.com/) and [submitted revision](https://github.com/alexcor7/bd-practica2/tree/v3-final). It is no longer only the registration form of Partial 2: it has **login and roles** (student, coach, sports manager, administrator), sessions, and the complete justificante workflow:
   - Student: registers with boleta + password (atomic transaction: student + emergency phone + account), sees only their own data, requests and cancels justificantes, and views/prints the issued one.
   - Coach: registers from the sign-up page (the account stays *pending* until the administrator approves it), sees requests of *their* selección, signs (authorize/reject with reason) and schedules activities. Staff log in with their email.
   - Sports manager: validates after the coach; the authorization issues the justificante (J-00001…); dashboard and per-team report.

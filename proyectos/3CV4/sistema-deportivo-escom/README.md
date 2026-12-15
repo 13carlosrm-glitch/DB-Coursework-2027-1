@@ -22,7 +22,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Project                                                                   | Evidence                                                                                                                       |
 | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | [Original project · ESCOM Deportes](propio/README.md#partial-1)           | Project idea, ER diagram, EER diagram, complete relational model, and the published landing page                               |
-| [Assigned project · Cuando México tiembla](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
+| [Assigned project · Sismos](principal/README.md#partial-1) | Original article, repository and revision, downloaded folder, and source, data, or schema visible in the repository or article |
 
 ### Gallery · Partial 1
 
@@ -60,7 +60,7 @@ A finished, publicly accessible web application for school sports management: lo
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/alexcor7/bd-practica2/tree/v3-final"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github"></a>
-  <a href="TODO_ORIGINAL_APP_URL"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
+  <a href="https://sistemadeportivo-escom.onrender.com/"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
   <a href="TODO_ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
