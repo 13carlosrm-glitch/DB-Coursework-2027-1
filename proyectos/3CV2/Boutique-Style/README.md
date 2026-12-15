@@ -45,8 +45,8 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Original project · 4 captures | Assigned project |
 | --- | --- |
-| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | [![Updated manuscript](principal/docs/img/parcial-2/01-articulo-actualizado.png)](principal/docs/img/parcial-2/01-articulo-actualizado.png)<br>Updated manuscript |
-| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](principal/docs/img/parcial-2/clon-GITHUB_USER.png)](principal/docs/img/parcial-2/clon-GITHUB_USER.png)<br>Clone on GITHUB_USER's PC |
+| [![Entry screen of the public application](propio/docs/img/parcial-2/01-app-entrada.png)](propio/docs/img/parcial-2/01-app-entrada.png)<br>Entry screen of the public application | ![Updated manuscript](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Updated manuscript |
+| [![Test record submitted through the public application](propio/docs/img/parcial-2/02-app-registro.png)](propio/docs/img/parcial-2/02-app-registro.png)<br>Test record submitted through the public application | [![Repository cloned by a team member](principal/docs/img/parcial-2/clon-ValeAlonso-star.png)](principal/docs/img/parcial-2/clon-ValeAlonso-star.png)<br>Clone on GITHUB_USER's PC |
 | [![Backend connection to the DBMS](propio/docs/img/parcial-2/03-backend-sgbd.png)](propio/docs/img/parcial-2/03-backend-sgbd.png)<br>Backend connection to the DBMS with credentials out of view | [![Relational algebra query with its result](principal/docs/img/parcial-2/consulta-01.png)](principal/docs/img/parcial-2/consulta-01.png)<br>Relational algebra query and result |
 | [![SELECT shows the same test record](propio/docs/img/parcial-2/04-select-registro.png)](propio/docs/img/parcial-2/04-select-registro.png)<br>SELECT for the same test record | [![Relational model or normalization analysis](principal/docs/img/parcial-2/modelo-o-normalizacion.png)](principal/docs/img/parcial-2/modelo-o-normalizacion.png)<br>Relational model or normalization analysis |
 
@@ -98,7 +98,7 @@ Versión final de **Boutique Style** publicada mediante túnel público (`https:
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](principal/docs/img/parcial-3/mejora-01.png) |
+| [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01-despues.png)](principal/docs/img/parcial-3/mejora-01-despues.png)<br>Implemented improvement · [Before-and-after verification](principal/docs/img/parcial-3/mejora-01-despues.png) |
 | [![Registration in the final application](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | |
 | [![Query result in the final application](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
 | [![Report in the final application](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Report | |

@@ -266,6 +266,8 @@ Assigned project. A geospatial dimensional warehouse for monitoring municipal pu
   <a href="https://github.com/EvelynPerez08"><img src="https://img.shields.io/static/v1?label=&amp;message=EvelynPerez08&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EvelynPerez08" loading="lazy"></a>
   <a href="proyectos/3CV2/Boutique-Style/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/21"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2321&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #21" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/30"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2330&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #30" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/32"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2332&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #32" loading="lazy"></a>
 </p>
 
 <p align="center"><sub>Also on the team, with no GitHub user listed: Irvin Gonzales Martinez.</sub></p>
@@ -323,6 +325,7 @@ Assigned project. A PostgreSQL data warehouse that joins Mexico's National Seism
   <a href="https://github.com/daenesgo"><img src="https://img.shields.io/static/v1?label=&amp;message=daenesgo&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="daenesgo" loading="lazy"></a>
   <a href="proyectos/3CV2/Catscoms/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/8"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%238&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #8" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/33"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2333&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #33" loading="lazy"></a>
 </p>
 
 ### Gestorix — Gestor Académico ESCOM-IPN
