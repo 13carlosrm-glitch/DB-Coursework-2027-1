@@ -129,4 +129,4 @@ El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath
 
 Video de demostración pendiente.
 
-[Almacén individual de Daniel Alejandro Patiño Farías · Préstamos de biblioteca escolar](https://github.com/Danonnninoooo/dw-biblioteca-escolar)
+[Almacén individual de Daniel Alejandro Patiño Farías · Mediciones de pingüinos de Palmer](https://github.com/Danonnninoooo/dw-pinguinos-palmer)
