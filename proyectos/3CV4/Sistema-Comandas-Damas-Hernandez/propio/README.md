@@ -81,7 +81,7 @@ Web pages were captured in Zen with a clean profile.
   - [Practices 6–8](https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca1/docs/practica6-8): normalization, relational algebra and container.
   - [Practices 9–12](https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca1/docs/practica9-12): relational calculus, views, queries, triggers, procedures, performance and the integration workflow.
 - **Final models.** The relational model changed through the migrations, and its [final diagram](https://github.com/Actronix09/BD-Sistema-de-Comandas/blob/92f4ca1/modelo/diagrama-relacional.svg) is regenerated from the database catalog. It shows the 20 tables of the [implemented schema](https://github.com/Actronix09/BD-Sistema-de-Comandas/tree/92f4ca1/sql/migraciones), including `estacion` (migration 004), `comanda_historica` (006) and `bitacora` (007). The full write-up is the [project report](https://github.com/Actronix09/BD-Sistema-de-Comandas/blob/92f4ca1/docs/LaTeX/Proyecto%20BD.pdf).
-- **Demo.** [YouTube demo](https://youtu.be/Tbbw1C0w1AY): «Sistema de Comandas BD».
+- **Demo.** [YouTube demo, from 17:30](https://youtu.be/esat5GoIlaw?t=1050): we show the application and its database live. The same video explains the diagrams from [4:30](https://youtu.be/esat5GoIlaw?t=270).
 - **Completed extras.** None beyond the practices.
 
 ### Evidence for Partial 3
