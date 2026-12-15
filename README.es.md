@@ -63,7 +63,7 @@ Proyecto propio: modelos ER, EER y relacional, y la landing page pública. Proye
 #### Evidencia por equipo
 
 <details>
-<summary><b>3BV1 · angiezains / RamsesSalinas333</b> · D&#x27;tailing Auto · Sismos · <i>3 capturas</i></summary>
+<summary><b>D&#x27;tailing Auto</b> + Sismos · 3BV1 · angiezains / RamsesSalinas333 · <i>3 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/angiezains"><img src="https://img.shields.io/badge/angiezains-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="angiezains" loading="lazy"></a>
@@ -89,7 +89,7 @@ Proyecto propio: modelos ER, EER y relacional, y la landing page pública. Proye
 </details>
 
 <details>
-<summary><b>3BV1 · lisie02</b> · EcoData · Municipal Public Works Data Warehouse · <i>9 capturas</i></summary>
+<summary><b>EcoData</b> + Municipal Public Works Data Warehouse · 3BV1 · lisie02 · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/lisie02"><img src="https://img.shields.io/badge/lisie02-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="lisie02" loading="lazy"></a>
@@ -125,7 +125,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3BV1 · GaelZamudio / alejandrotrc11 / pepeluis280807-boop</b> · HuellaRed · Seismic Data Visualization System · <i>10 capturas</i></summary>
+<summary><b>HuellaRed</b> + Seismic Data Visualization System · 3BV1 · GaelZamudio / alejandrotrc11 / pepeluis280807-boop · <i>10 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/GaelZamudio"><img src="https://img.shields.io/badge/GaelZamudio-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GaelZamudio" loading="lazy"></a>
@@ -164,7 +164,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3BV1 · oatbrend / OmarFloresIIA</b> · ORBON (ERGON Industrial Sales) · Municipal Public Works DWH &amp; Lakehouse (PublicMunicipalWorks_IJCOPI) · <i>8 capturas</i></summary>
+<summary><b>ORBON (ERGON Industrial Sales)</b> + Municipal Public Works DWH &amp; Lakehouse (PublicMunicipalWorks_IJCOPI) · 3BV1 · oatbrend / OmarFloresIIA · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/oatbrend"><img src="https://img.shields.io/badge/oatbrend-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="oatbrend" loading="lazy"></a>
@@ -191,7 +191,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · Kazuto834 / Ouh-danikalol / DiegoIslasRamirez</b> · El Pistón · Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · <i>8 capturas</i></summary>
+<summary><b>El Pistón</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · Kazuto834 / Ouh-danikalol / DiegoIslasRamirez · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Kazuto834"><img src="https://img.shields.io/badge/Kazuto834-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Kazuto834" loading="lazy"></a>
@@ -218,7 +218,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21</b> · Boutique Style · Seismic Data Visualization System · <i>9 capturas</i></summary>
+<summary><b>Boutique Style</b> + Seismic Data Visualization System · 3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21 · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAlonso-star"><img src="https://img.shields.io/badge/ValeAlonso--star-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAlonso-star" loading="lazy"></a>
@@ -251,7 +251,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · pablo140706 / Ayddoous10 / daenesgo</b> · Gestorix — Gestor Académico ESCOM-IPN · Almacén de Sismos (Seismic_Data_Geosciences) · <i>9 capturas</i></summary>
+<summary><b>Gestorix — Gestor Académico ESCOM-IPN</b> + Almacén de Sismos (Seismic_Data_Geosciences) · 3CV2 · pablo140706 / Ayddoous10 / daenesgo · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/pablo140706"><img src="https://img.shields.io/badge/pablo140706-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="pablo140706" loading="lazy"></a>
@@ -278,7 +278,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · ZoulessAG / AlooXoX / alcatel04 / ElSlowee</b> · CitasMed · Sismos (Seismic Data Geosciences) · <i>8 capturas</i></summary>
+<summary><b>CitasMed</b> + Sismos (Seismic Data Geosciences) · 3CV2 · ZoulessAG / AlooXoX / alcatel04 / ElSlowee · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ZoulessAG"><img src="https://img.shields.io/badge/ZoulessAG-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ZoulessAG" loading="lazy"></a>
@@ -309,7 +309,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · naxxinivaldezadame / alejamartin / renemalagon</b> · Farmacia VitalMed · Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · <i>8 capturas</i></summary>
+<summary><b>Farmacia VitalMed</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · naxxinivaldezadame / alejamartin / renemalagon · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/naxxinivaldezadame"><img src="https://img.shields.io/badge/naxxinivaldezadame-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="naxxinivaldezadame" loading="lazy"></a>
@@ -337,7 +337,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · tiagosanchezrod-ux / val0444</b> · EcoTrace E-Waste · Mexico City Water Consumption Data Warehouse (Agua CDMX) · <i>8 capturas</i></summary>
+<summary><b>EcoTrace E-Waste</b> + Mexico City Water Consumption Data Warehouse (Agua CDMX) · 3CV2 · tiagosanchezrod-ux / val0444 · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/tiagosanchezrod-ux"><img src="https://img.shields.io/badge/tiagosanchezrod--ux-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="tiagosanchezrod-ux" loading="lazy"></a>
@@ -377,7 +377,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>12 capturas</i></summary>
+<summary><b>eKaizen</b> + Seismic Data Visualization System (Sismos) · 3CV2 · AndresGzX / Xavxd · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/badge/AndresGzX-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
@@ -419,7 +419,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>9 capturas</i></summary>
+<summary><b>FARMACONTROL</b> + Water consumption in Mexico City (Data Warehouse IJCOPI) · 3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAR1"><img src="https://img.shields.io/badge/ValeAR1-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAR1" loading="lazy"></a>
@@ -455,7 +455,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola</b> · SuperMarket · Consumo de agua en la CDMX (Data Warehouse Agua) · <i>11 capturas</i></summary>
+<summary><b>SuperMarket</b> + Consumo de agua en la CDMX (Data Warehouse Agua) · 3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola · <i>11 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Fkpiccolo22"><img src="https://img.shields.io/badge/Fkpiccolo22-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fkpiccolo22" loading="lazy"></a>
@@ -492,7 +492,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · MADC-FS11</b> · Los Postres de Malu · Obras Públicas Municipales (Public Municipal Works) · <i>7 capturas</i></summary>
+<summary><b>Los Postres de Malu</b> + Obras Públicas Municipales (Public Municipal Works) · 3CV2 · MADC-FS11 · <i>7 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/MADC-FS11"><img src="https://img.shields.io/badge/MADC--FS11-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="MADC-FS11" loading="lazy"></a>
@@ -518,7 +518,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · FERVERDZ18 / jcmj3256-collab</b> · Veterinary Clinic · Seismic Data Geosciences · <i>8 capturas</i></summary>
+<summary><b>Veterinary Clinic</b> + Seismic Data Geosciences · 3CV2 · FERVERDZ18 / jcmj3256-collab · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/FERVERDZ18"><img src="https://img.shields.io/badge/FERVERDZ18-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="FERVERDZ18" loading="lazy"></a>
@@ -545,7 +545,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · giovaniscoo / Yair07rm / emoctezumap</b> · PoliMercado · Seismic Data Visualization System · <i>8 capturas</i></summary>
+<summary><b>PoliMercado</b> + Seismic Data Visualization System · 3CV2 · giovaniscoo / Yair07rm / emoctezumap · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/giovaniscoo"><img src="https://img.shields.io/badge/giovaniscoo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="giovaniscoo" loading="lazy"></a>
@@ -574,7 +574,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>5 capturas</i></summary>
+<summary><b>Sistema de Prevención de Apagones (CFE)</b> + Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · 3CV2 · zacksito6 · <i>5 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/zacksito6"><img src="https://img.shields.io/badge/zacksito6-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="zacksito6" loading="lazy"></a>
@@ -601,7 +601,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1</b> · SegurosAuto-ESCOM (Auto Insurance Management System) · Seismic Data Warehouse (DWSismos) · <i>9 capturas</i></summary>
+<summary><b>SegurosAuto-ESCOM (Auto Insurance Management System)</b> + Seismic Data Warehouse (DWSismos) · 3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1 · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/JoshuaAvalos06"><img src="https://img.shields.io/badge/JoshuaAvalos06-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="JoshuaAvalos06" loading="lazy"></a>
@@ -638,7 +638,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV4 · danniwla</b> · AEROIPN · <i>sin capturas</i></summary>
+<summary><b>AEROIPN</b> · 3CV4 · danniwla · <i>sin capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/danniwla"><img src="https://img.shields.io/badge/danniwla-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="danniwla" loading="lazy"></a>
@@ -658,7 +658,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV4 · Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD</b> · Bureau-Manager · PublicMunicipalWorks_DWH · <i>5 capturas</i></summary>
+<summary><b>Bureau-Manager</b> + PublicMunicipalWorks_DWH · 3CV4 · Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD · <i>5 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Francesbran23"><img src="https://img.shields.io/badge/Francesbran23-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Francesbran23" loading="lazy"></a>
@@ -685,7 +685,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV4 · EMMAUELMG15 / romerosj26</b> · Car Dealership Sales and Rental System · Mexico City water consumption data warehouse (Data_Warehouse_static) · <i>8 capturas</i></summary>
+<summary><b>Car Dealership Sales and Rental System</b> + Mexico City water consumption data warehouse (Data_Warehouse_static) · 3CV4 · EMMAUELMG15 / romerosj26 · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/EMMAUELMG15"><img src="https://img.shields.io/badge/EMMAUELMG15-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EMMAUELMG15" loading="lazy"></a>
@@ -711,7 +711,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV4 · SebasTMC / bRYANNDAVID78</b> · Primary School Management System · Seismic Data Visualization System (Sismos) · <i>9 capturas</i></summary>
+<summary><b>Primary School Management System</b> + Seismic Data Visualization System (Sismos) · 3CV4 · SebasTMC / bRYANNDAVID78 · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/SebasTMC"><img src="https://img.shields.io/badge/SebasTMC-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SebasTMC" loading="lazy"></a>
@@ -747,7 +747,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV4 · EugenioArr / Borshe10</b> · La Mesa — Restaurant Management System · Sismos de México · <i>8 capturas</i></summary>
+<summary><b>La Mesa — Restaurant Management System</b> + Sismos de México · 3CV4 · EugenioArr / Borshe10 · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/EugenioArr"><img src="https://img.shields.io/badge/EugenioArr-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EugenioArr" loading="lazy"></a>
@@ -773,7 +773,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV4 · Monse-Teran / jennifermataa19-oss / chuchin-rp</b> · LUMINA · Seismic data observatory (Seismic_Data_Geosciences) · <i>8 capturas</i></summary>
+<summary><b>LUMINA</b> + Seismic data observatory (Seismic_Data_Geosciences) · 3CV4 · Monse-Teran / jennifermataa19-oss / chuchin-rp · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Monse-Teran"><img src="https://img.shields.io/badge/Monse--Teran-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Monse-Teran" loading="lazy"></a>
@@ -805,7 +805,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV4 · Danonnninoooo / Zuzuuuu2729</b> · Semanal Autos · Sismos de México · <i>8 capturas</i></summary>
+<summary><b>Semanal Autos</b> + Sismos de México · 3CV4 · Danonnninoooo / Zuzuuuu2729 · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Danonnninoooo"><img src="https://img.shields.io/badge/Danonnninoooo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Danonnninoooo" loading="lazy"></a>
@@ -846,7 +846,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV4 · Actronix09 / Samuel-Hdzx07</b> · Sistema de Comandas Profesional · Sismos y fuentes alternas · <i>10 capturas</i></summary>
+<summary><b>Sistema de Comandas Profesional</b> + Sismos y fuentes alternas · 3CV4 · Actronix09 / Samuel-Hdzx07 · <i>10 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Actronix09"><img src="https://img.shields.io/badge/Actronix09-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Actronix09" loading="lazy"></a>
@@ -879,7 +879,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV4 · alexcor7 / luisvillamo13</b> · ESCOM Deportes · Cuando México tiembla · <i>8 capturas</i></summary>
+<summary><b>ESCOM Deportes</b> + Cuando México tiembla · 3CV4 · alexcor7 / luisvillamo13 · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/alexcor7"><img src="https://img.shields.io/badge/alexcor7-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alexcor7" loading="lazy"></a>
@@ -908,7 +908,7 @@ Earlier deliverables: [first-period presentation](https://github.com/lisie02/Pra
 </details>
 
 <details>
-<summary><b>3CV4 · AngelSL1405</b> · Material receiving appointments (recibo-citas) · Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · <i>3 capturas</i></summary>
+<summary><b>Material receiving appointments (recibo-citas)</b> + Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · 3CV4 · AngelSL1405 · <i>3 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/AngelSL1405"><img src="https://img.shields.io/badge/AngelSL1405-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AngelSL1405" loading="lazy"></a>
@@ -941,7 +941,7 @@ Proyecto propio: la aplicación pública, su conexión con la base y la consulta
 #### Evidencia por equipo
 
 <details>
-<summary><b>3BV1 · angiezains / RamsesSalinas333</b> · D&#x27;tailing Auto · Sismos · <i>sin capturas</i></summary>
+<summary><b>D&#x27;tailing Auto</b> + Sismos · 3BV1 · angiezains / RamsesSalinas333 · <i>sin capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/angiezains"><img src="https://img.shields.io/badge/angiezains-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="angiezains" loading="lazy"></a>
@@ -962,7 +962,7 @@ Proyecto propio: la aplicación pública, su conexión con la base y la consulta
 </details>
 
 <details>
-<summary><b>3BV1 · lisie02</b> · EcoData · Municipal Public Works Data Warehouse · <i>12 capturas</i></summary>
+<summary><b>EcoData</b> + Municipal Public Works Data Warehouse · 3BV1 · lisie02 · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/lisie02"><img src="https://img.shields.io/badge/lisie02-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="lisie02" loading="lazy"></a>
@@ -998,7 +998,7 @@ Proyecto propio: la aplicación pública, su conexión con la base y la consulta
 </details>
 
 <details>
-<summary><b>3BV1 · GaelZamudio / alejandrotrc11 / pepeluis280807-boop</b> · HuellaRed · Seismic Data Visualization System · <i>16 capturas</i></summary>
+<summary><b>HuellaRed</b> + Seismic Data Visualization System · 3BV1 · GaelZamudio / alejandrotrc11 / pepeluis280807-boop · <i>16 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/GaelZamudio"><img src="https://img.shields.io/badge/GaelZamudio-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GaelZamudio" loading="lazy"></a>
@@ -1044,7 +1044,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3BV1 · oatbrend / OmarFloresIIA</b> · ORBON (ERGON Industrial Sales) · Municipal Public Works DWH &amp; Lakehouse (PublicMunicipalWorks_IJCOPI) · <i>12 capturas</i></summary>
+<summary><b>ORBON (ERGON Industrial Sales)</b> + Municipal Public Works DWH &amp; Lakehouse (PublicMunicipalWorks_IJCOPI) · 3BV1 · oatbrend / OmarFloresIIA · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/oatbrend"><img src="https://img.shields.io/badge/oatbrend-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="oatbrend" loading="lazy"></a>
@@ -1074,7 +1074,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · Kazuto834 / Ouh-danikalol / DiegoIslasRamirez</b> · El Pistón · Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · <i>11 capturas</i></summary>
+<summary><b>El Pistón</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · Kazuto834 / Ouh-danikalol / DiegoIslasRamirez · <i>11 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Kazuto834"><img src="https://img.shields.io/badge/Kazuto834-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Kazuto834" loading="lazy"></a>
@@ -1105,7 +1105,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21</b> · Boutique Style · Seismic Data Visualization System · <i>11 capturas</i></summary>
+<summary><b>Boutique Style</b> + Seismic Data Visualization System · 3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21 · <i>11 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAlonso-star"><img src="https://img.shields.io/badge/ValeAlonso--star-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAlonso-star" loading="lazy"></a>
@@ -1140,7 +1140,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · pablo140706 / Ayddoous10 / daenesgo</b> · Gestorix — Gestor Académico ESCOM-IPN · Almacén de Sismos (Seismic_Data_Geosciences) · <i>13 capturas</i></summary>
+<summary><b>Gestorix — Gestor Académico ESCOM-IPN</b> + Almacén de Sismos (Seismic_Data_Geosciences) · 3CV2 · pablo140706 / Ayddoous10 / daenesgo · <i>13 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/pablo140706"><img src="https://img.shields.io/badge/pablo140706-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="pablo140706" loading="lazy"></a>
@@ -1171,7 +1171,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · ZoulessAG / AlooXoX / alcatel04 / ElSlowee</b> · CitasMed · Sismos (Seismic Data Geosciences) · <i>14 capturas</i></summary>
+<summary><b>CitasMed</b> + Sismos (Seismic Data Geosciences) · 3CV2 · ZoulessAG / AlooXoX / alcatel04 / ElSlowee · <i>14 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ZoulessAG"><img src="https://img.shields.io/badge/ZoulessAG-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ZoulessAG" loading="lazy"></a>
@@ -1215,7 +1215,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · naxxinivaldezadame / alejamartin / renemalagon</b> · Farmacia VitalMed · Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · <i>11 capturas</i></summary>
+<summary><b>Farmacia VitalMed</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · naxxinivaldezadame / alejamartin / renemalagon · <i>11 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/naxxinivaldezadame"><img src="https://img.shields.io/badge/naxxinivaldezadame-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="naxxinivaldezadame" loading="lazy"></a>
@@ -1253,7 +1253,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · tiagosanchezrod-ux / val0444</b> · EcoTrace E-Waste · Mexico City Water Consumption Data Warehouse (Agua CDMX) · <i>11 capturas</i></summary>
+<summary><b>EcoTrace E-Waste</b> + Mexico City Water Consumption Data Warehouse (Agua CDMX) · 3CV2 · tiagosanchezrod-ux / val0444 · <i>11 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/tiagosanchezrod-ux"><img src="https://img.shields.io/badge/tiagosanchezrod--ux-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="tiagosanchezrod-ux" loading="lazy"></a>
@@ -1298,7 +1298,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>12 capturas</i></summary>
+<summary><b>eKaizen</b> + Seismic Data Visualization System (Sismos) · 3CV2 · AndresGzX / Xavxd · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/badge/AndresGzX-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
@@ -1340,7 +1340,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>12 capturas</i></summary>
+<summary><b>FARMACONTROL</b> + Water consumption in Mexico City (Data Warehouse IJCOPI) · 3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAR1"><img src="https://img.shields.io/badge/ValeAR1-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAR1" loading="lazy"></a>
@@ -1381,7 +1381,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola</b> · SuperMarket · Consumo de agua en la CDMX (Data Warehouse Agua) · <i>9 capturas</i></summary>
+<summary><b>SuperMarket</b> + Consumo de agua en la CDMX (Data Warehouse Agua) · 3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Fkpiccolo22"><img src="https://img.shields.io/badge/Fkpiccolo22-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fkpiccolo22" loading="lazy"></a>
@@ -1416,7 +1416,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · MADC-FS11</b> · Los Postres de Malu · Obras Públicas Municipales (Public Municipal Works) · <i>13 capturas</i></summary>
+<summary><b>Los Postres de Malu</b> + Obras Públicas Municipales (Public Municipal Works) · 3CV2 · MADC-FS11 · <i>13 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/MADC-FS11"><img src="https://img.shields.io/badge/MADC--FS11-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="MADC-FS11" loading="lazy"></a>
@@ -1446,7 +1446,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · FERVERDZ18 / jcmj3256-collab</b> · Veterinary Clinic · Seismic Data Geosciences · <i>14 capturas</i></summary>
+<summary><b>Veterinary Clinic</b> + Seismic Data Geosciences · 3CV2 · FERVERDZ18 / jcmj3256-collab · <i>14 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/FERVERDZ18"><img src="https://img.shields.io/badge/FERVERDZ18-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="FERVERDZ18" loading="lazy"></a>
@@ -1486,7 +1486,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · giovaniscoo / Yair07rm / emoctezumap</b> · PoliMercado · Seismic Data Visualization System · <i>7 capturas</i></summary>
+<summary><b>PoliMercado</b> + Seismic Data Visualization System · 3CV2 · giovaniscoo / Yair07rm / emoctezumap · <i>7 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/giovaniscoo"><img src="https://img.shields.io/badge/giovaniscoo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="giovaniscoo" loading="lazy"></a>
@@ -1515,7 +1515,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>6 capturas</i></summary>
+<summary><b>Sistema de Prevención de Apagones (CFE)</b> + Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · 3CV2 · zacksito6 · <i>6 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/zacksito6"><img src="https://img.shields.io/badge/zacksito6-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="zacksito6" loading="lazy"></a>
@@ -1541,7 +1541,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1</b> · SegurosAuto-ESCOM (Auto Insurance Management System) · Seismic Data Warehouse (DWSismos) · <i>12 capturas</i></summary>
+<summary><b>SegurosAuto-ESCOM (Auto Insurance Management System)</b> + Seismic Data Warehouse (DWSismos) · 3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1 · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/JoshuaAvalos06"><img src="https://img.shields.io/badge/JoshuaAvalos06-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="JoshuaAvalos06" loading="lazy"></a>
@@ -1582,7 +1582,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV4 · danniwla</b> · AEROIPN · <i>sin capturas</i></summary>
+<summary><b>AEROIPN</b> · 3CV4 · danniwla · <i>sin capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/danniwla"><img src="https://img.shields.io/badge/danniwla-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="danniwla" loading="lazy"></a>
@@ -1602,7 +1602,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV4 · Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD</b> · Bureau-Manager · PublicMunicipalWorks_DWH · <i>4 capturas</i></summary>
+<summary><b>Bureau-Manager</b> + PublicMunicipalWorks_DWH · 3CV4 · Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD · <i>4 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Francesbran23"><img src="https://img.shields.io/badge/Francesbran23-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Francesbran23" loading="lazy"></a>
@@ -1630,7 +1630,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV4 · EMMAUELMG15 / romerosj26</b> · Car Dealership Sales and Rental System · Mexico City water consumption data warehouse (Data_Warehouse_static) · <i>13 capturas</i></summary>
+<summary><b>Car Dealership Sales and Rental System</b> + Mexico City water consumption data warehouse (Data_Warehouse_static) · 3CV4 · EMMAUELMG15 / romerosj26 · <i>13 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/EMMAUELMG15"><img src="https://img.shields.io/badge/EMMAUELMG15-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EMMAUELMG15" loading="lazy"></a>
@@ -1670,7 +1670,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV4 · SebasTMC / bRYANNDAVID78</b> · Primary School Management System · Seismic Data Visualization System (Sismos) · <i>12 capturas</i></summary>
+<summary><b>Primary School Management System</b> + Seismic Data Visualization System (Sismos) · 3CV4 · SebasTMC / bRYANNDAVID78 · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/SebasTMC"><img src="https://img.shields.io/badge/SebasTMC-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SebasTMC" loading="lazy"></a>
@@ -1709,7 +1709,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV4 · EugenioArr / Borshe10</b> · La Mesa — Restaurant Management System · Sismos de México · <i>11 capturas</i></summary>
+<summary><b>La Mesa — Restaurant Management System</b> + Sismos de México · 3CV4 · EugenioArr / Borshe10 · <i>11 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/EugenioArr"><img src="https://img.shields.io/badge/EugenioArr-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EugenioArr" loading="lazy"></a>
@@ -1745,7 +1745,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV4 · Monse-Teran / jennifermataa19-oss / chuchin-rp</b> · LUMINA · Seismic data observatory (Seismic_Data_Geosciences) · <i>12 capturas</i></summary>
+<summary><b>LUMINA</b> + Seismic data observatory (Seismic_Data_Geosciences) · 3CV4 · Monse-Teran / jennifermataa19-oss / chuchin-rp · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Monse-Teran"><img src="https://img.shields.io/badge/Monse--Teran-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Monse-Teran" loading="lazy"></a>
@@ -1781,7 +1781,7 @@ Pending individual checkout screenshots from alejandrotrc11 and pepeluis280807-b
 </details>
 
 <details>
-<summary><b>3CV4 · Danonnninoooo / Zuzuuuu2729</b> · Semanal Autos · Sismos de México · <i>12 capturas</i></summary>
+<summary><b>Semanal Autos</b> + Sismos de México · 3CV4 · Danonnninoooo / Zuzuuuu2729 · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Danonnninoooo"><img src="https://img.shields.io/badge/Danonnninoooo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Danonnninoooo" loading="lazy"></a>
@@ -1835,7 +1835,7 @@ El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath
 </details>
 
 <details>
-<summary><b>3CV4 · Actronix09 / Samuel-Hdzx07</b> · Sistema de Comandas Profesional · Sismos y fuentes alternas · <i>19 capturas</i></summary>
+<summary><b>Sistema de Comandas Profesional</b> + Sismos y fuentes alternas · 3CV4 · Actronix09 / Samuel-Hdzx07 · <i>19 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Actronix09"><img src="https://img.shields.io/badge/Actronix09-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Actronix09" loading="lazy"></a>
@@ -1886,7 +1886,7 @@ El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath
 </details>
 
 <details>
-<summary><b>3CV4 · alexcor7 / luisvillamo13</b> · ESCOM Deportes · Cuando México tiembla · <i>9 capturas</i></summary>
+<summary><b>ESCOM Deportes</b> + Cuando México tiembla · 3CV4 · alexcor7 / luisvillamo13 · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/alexcor7"><img src="https://img.shields.io/badge/alexcor7-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alexcor7" loading="lazy"></a>
@@ -1923,7 +1923,7 @@ El clon mostrado es el de Daniel. Queda pendiente la captura del equipo de Arath
 </details>
 
 <details>
-<summary><b>3CV4 · AngelSL1405</b> · Material receiving appointments (recibo-citas) · Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · <i>7 capturas</i></summary>
+<summary><b>Material receiving appointments (recibo-citas)</b> + Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · 3CV4 · AngelSL1405 · <i>7 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/AngelSL1405"><img src="https://img.shields.io/badge/AngelSL1405-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AngelSL1405" loading="lazy"></a>
@@ -1959,7 +1959,7 @@ Proyecto propio: la aplicación terminada en uso y el video de demostración. Pr
 #### Evidencia por equipo
 
 <details>
-<summary><b>3BV1 · angiezains / RamsesSalinas333</b> · D&#x27;tailing Auto · Sismos · <i>sin capturas</i></summary>
+<summary><b>D&#x27;tailing Auto</b> + Sismos · 3BV1 · angiezains / RamsesSalinas333 · <i>sin capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/angiezains"><img src="https://img.shields.io/badge/angiezains-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="angiezains" loading="lazy"></a>
@@ -1999,7 +1999,7 @@ The team reports data integrity constraints and query indexes on the spatial and
 </details>
 
 <details>
-<summary><b>3BV1 · lisie02</b> · EcoData · Municipal Public Works Data Warehouse · <i>7 capturas</i></summary>
+<summary><b>EcoData</b> + Municipal Public Works Data Warehouse · 3BV1 · lisie02 · <i>7 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/lisie02"><img src="https://img.shields.io/badge/lisie02-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="lisie02" loading="lazy"></a>
@@ -2056,7 +2056,7 @@ The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded 
 </details>
 
 <details>
-<summary><b>3BV1 · GaelZamudio / alejandrotrc11 / pepeluis280807-boop</b> · HuellaRed · Seismic Data Visualization System · <i>11 capturas</i></summary>
+<summary><b>HuellaRed</b> + Seismic Data Visualization System · 3BV1 · GaelZamudio / alejandrotrc11 / pepeluis280807-boop · <i>11 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/GaelZamudio"><img src="https://img.shields.io/badge/GaelZamudio-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GaelZamudio" loading="lazy"></a>
@@ -2115,7 +2115,7 @@ YouTube recording and public link pending.
 </details>
 
 <details>
-<summary><b>3BV1 · oatbrend / OmarFloresIIA</b> · ORBON (ERGON Industrial Sales) · Municipal Public Works DWH &amp; Lakehouse (PublicMunicipalWorks_IJCOPI) · <i>9 capturas</i></summary>
+<summary><b>ORBON (ERGON Industrial Sales)</b> + Municipal Public Works DWH &amp; Lakehouse (PublicMunicipalWorks_IJCOPI) · 3BV1 · oatbrend / OmarFloresIIA · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/oatbrend"><img src="https://img.shields.io/badge/oatbrend-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="oatbrend" loading="lazy"></a>
@@ -2178,7 +2178,7 @@ On top of the updated IJCOPI dimensional warehouse and Flask API (`PublicMunicip
 </details>
 
 <details>
-<summary><b>3CV2 · Kazuto834 / Ouh-danikalol / DiegoIslasRamirez</b> · El Pistón · Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · <i>10 capturas</i></summary>
+<summary><b>El Pistón</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · Kazuto834 / Ouh-danikalol / DiegoIslasRamirez · <i>10 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Kazuto834"><img src="https://img.shields.io/badge/Kazuto834-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Kazuto834" loading="lazy"></a>
@@ -2244,7 +2244,7 @@ Geospatial dimensional data warehouse for monitoring municipal public works (`Pu
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21</b> · Boutique Style · Seismic Data Visualization System · <i>8 capturas</i></summary>
+<summary><b>Boutique Style</b> + Seismic Data Visualization System · 3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21 · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAlonso-star"><img src="https://img.shields.io/badge/ValeAlonso--star-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAlonso-star" loading="lazy"></a>
@@ -2304,7 +2304,7 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
 </details>
 
 <details>
-<summary><b>3CV2 · pablo140706 / Ayddoous10 / daenesgo</b> · Gestorix — Gestor Académico ESCOM-IPN · Almacén de Sismos (Seismic_Data_Geosciences) · <i>8 capturas</i></summary>
+<summary><b>Gestorix — Gestor Académico ESCOM-IPN</b> + Almacén de Sismos (Seismic_Data_Geosciences) · 3CV2 · pablo140706 / Ayddoous10 / daenesgo · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/pablo140706"><img src="https://img.shields.io/badge/pablo140706-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="pablo140706" loading="lazy"></a>
@@ -2334,7 +2334,7 @@ A PostgreSQL data warehouse that joins Mexico's National Seismological Service r
 </details>
 
 <details>
-<summary><b>3CV2 · ZoulessAG / AlooXoX / alcatel04 / ElSlowee</b> · CitasMed · Sismos (Seismic Data Geosciences) · <i>13 capturas</i></summary>
+<summary><b>CitasMed</b> + Sismos (Seismic Data Geosciences) · 3CV2 · ZoulessAG / AlooXoX / alcatel04 / ElSlowee · <i>13 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ZoulessAG"><img src="https://img.shields.io/badge/ZoulessAG-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ZoulessAG" loading="lazy"></a>
@@ -2416,7 +2416,7 @@ Implemented two improvements on top of the updated R3 observatory: (1) normalize
 </details>
 
 <details>
-<summary><b>3CV2 · naxxinivaldezadame / alejamartin / renemalagon</b> · Farmacia VitalMed · Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · <i>6 capturas</i></summary>
+<summary><b>Farmacia VitalMed</b> + Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · 3CV2 · naxxinivaldezadame / alejamartin / renemalagon · <i>6 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/naxxinivaldezadame"><img src="https://img.shields.io/badge/naxxinivaldezadame-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="naxxinivaldezadame" loading="lazy"></a>
@@ -2480,7 +2480,7 @@ The Municipal Public Works Data Warehouse (`PublicMunicipalWorks_IJCOPI`) models
 </details>
 
 <details>
-<summary><b>3CV2 · tiagosanchezrod-ux / val0444</b> · EcoTrace E-Waste · Mexico City Water Consumption Data Warehouse (Agua CDMX) · <i>12 capturas</i></summary>
+<summary><b>EcoTrace E-Waste</b> + Mexico City Water Consumption Data Warehouse (Agua CDMX) · 3CV2 · tiagosanchezrod-ux / val0444 · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/tiagosanchezrod-ux"><img src="https://img.shields.io/badge/tiagosanchezrod--ux-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="tiagosanchezrod-ux" loading="lazy"></a>
@@ -2545,7 +2545,7 @@ EcoTrace E-Waste tracks electronic waste from reception at the scale through com
 </details>
 
 <details>
-<summary><b>3CV2 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>9 capturas</i></summary>
+<summary><b>eKaizen</b> + Seismic Data Visualization System (Sismos) · 3CV2 · AndresGzX / Xavxd · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/badge/AndresGzX-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
@@ -2607,7 +2607,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>11 capturas</i></summary>
+<summary><b>FARMACONTROL</b> + Water consumption in Mexico City (Data Warehouse IJCOPI) · 3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan · <i>11 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAR1"><img src="https://img.shields.io/badge/ValeAR1-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAR1" loading="lazy"></a>
@@ -2680,7 +2680,7 @@ Supplementary technical evidence: [API validation](proyectos/3CV2/FARMACONTROL/p
 </details>
 
 <details>
-<summary><b>3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola</b> · SuperMarket · Consumo de agua en la CDMX (Data Warehouse Agua) · <i>6 capturas</i></summary>
+<summary><b>SuperMarket</b> + Consumo de agua en la CDMX (Data Warehouse Agua) · 3CV2 · Fkpiccolo22 / LuceroPenaPiccoloAmendola · <i>6 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Fkpiccolo22"><img src="https://img.shields.io/badge/Fkpiccolo22-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Fkpiccolo22" loading="lazy"></a>
@@ -2745,7 +2745,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 </details>
 
 <details>
-<summary><b>3CV2 · MADC-FS11</b> · Los Postres de Malu · Obras Públicas Municipales (Public Municipal Works) · <i>7 capturas</i></summary>
+<summary><b>Los Postres de Malu</b> + Obras Públicas Municipales (Public Municipal Works) · 3CV2 · MADC-FS11 · <i>7 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/MADC-FS11"><img src="https://img.shields.io/badge/MADC--FS11-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="MADC-FS11" loading="lazy"></a>
@@ -2797,7 +2797,7 @@ A data warehouse of municipal public works used to query progress and follow up 
 </details>
 
 <details>
-<summary><b>3CV2 · FERVERDZ18 / jcmj3256-collab</b> · Veterinary Clinic · Seismic Data Geosciences · <i>20 capturas</i></summary>
+<summary><b>Veterinary Clinic</b> + Seismic Data Geosciences · 3CV2 · FERVERDZ18 / jcmj3256-collab · <i>20 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/FERVERDZ18"><img src="https://img.shields.io/badge/FERVERDZ18-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="FERVERDZ18" loading="lazy"></a>
@@ -2897,7 +2897,7 @@ On the local database only, we attacked a deliberately vulnerable owner search w
 </details>
 
 <details>
-<summary><b>3CV2 · giovaniscoo / Yair07rm / emoctezumap</b> · PoliMercado · Seismic Data Visualization System · <i>3 capturas</i></summary>
+<summary><b>PoliMercado</b> + Seismic Data Visualization System · 3CV2 · giovaniscoo / Yair07rm / emoctezumap · <i>3 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/giovaniscoo"><img src="https://img.shields.io/badge/giovaniscoo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="giovaniscoo" loading="lazy"></a>
@@ -2959,7 +2959,7 @@ The assigned project implements a containerized PostgreSQL Data Warehouse based 
 </details>
 
 <details>
-<summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>9 capturas</i></summary>
+<summary><b>Sistema de Prevención de Apagones (CFE)</b> + Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · 3CV2 · zacksito6 · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/zacksito6"><img src="https://img.shields.io/badge/zacksito6-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="zacksito6" loading="lazy"></a>
@@ -3005,7 +3005,7 @@ A browser-based observatory of North American earthquake catalogs. The student u
 </details>
 
 <details>
-<summary><b>3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1</b> · SegurosAuto-ESCOM (Auto Insurance Management System) · Seismic Data Warehouse (DWSismos) · <i>10 capturas</i></summary>
+<summary><b>SegurosAuto-ESCOM (Auto Insurance Management System)</b> + Seismic Data Warehouse (DWSismos) · 3CV2 · JoshuaAvalos06 / l14mbr4v0 / A7LAS-1 · <i>10 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/JoshuaAvalos06"><img src="https://img.shields.io/badge/JoshuaAvalos06-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="JoshuaAvalos06" loading="lazy"></a>
@@ -3088,7 +3088,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 </details>
 
 <details>
-<summary><b>3CV4 · danniwla</b> · AEROIPN · <i>sin capturas</i></summary>
+<summary><b>AEROIPN</b> · 3CV4 · danniwla · <i>sin capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/danniwla"><img src="https://img.shields.io/badge/danniwla-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="danniwla" loading="lazy"></a>
@@ -3114,7 +3114,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 </details>
 
 <details>
-<summary><b>3CV4 · Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD</b> · Bureau-Manager · PublicMunicipalWorks_DWH · <i>9 capturas</i></summary>
+<summary><b>Bureau-Manager</b> + PublicMunicipalWorks_DWH · 3CV4 · Francesbran23 / taylinjimenez69-rgb / ruizyeraai-CD · <i>9 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Francesbran23"><img src="https://img.shields.io/badge/Francesbran23-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Francesbran23" loading="lazy"></a>
@@ -3170,7 +3170,7 @@ A dimensional data warehouse for monitoring municipal public works in Temascalte
 </details>
 
 <details>
-<summary><b>3CV4 · EMMAUELMG15 / romerosj26</b> · Car Dealership Sales and Rental System · Mexico City water consumption data warehouse (Data_Warehouse_static) · <i>11 capturas</i></summary>
+<summary><b>Car Dealership Sales and Rental System</b> + Mexico City water consumption data warehouse (Data_Warehouse_static) · 3CV4 · EMMAUELMG15 / romerosj26 · <i>11 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/EMMAUELMG15"><img src="https://img.shields.io/badge/EMMAUELMG15-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EMMAUELMG15" loading="lazy"></a>
@@ -3232,7 +3232,7 @@ Static dashboard and PostgreSQL data warehouse in Docker, with two improvements 
 </details>
 
 <details>
-<summary><b>3CV4 · SebasTMC / bRYANNDAVID78</b> · Primary School Management System · Seismic Data Visualization System (Sismos) · <i>14 capturas</i></summary>
+<summary><b>Primary School Management System</b> + Seismic Data Visualization System (Sismos) · 3CV4 · SebasTMC / bRYANNDAVID78 · <i>14 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/SebasTMC"><img src="https://img.shields.io/badge/SebasTMC-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SebasTMC" loading="lazy"></a>
@@ -3289,7 +3289,7 @@ We documented and reviewed the assigned seismic warehouse and partial deliverabl
 </details>
 
 <details>
-<summary><b>3CV4 · EugenioArr / Borshe10</b> · La Mesa — Restaurant Management System · Sismos de México · <i>8 capturas</i></summary>
+<summary><b>La Mesa — Restaurant Management System</b> + Sismos de México · 3CV4 · EugenioArr / Borshe10 · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/EugenioArr"><img src="https://img.shields.io/badge/EugenioArr-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EugenioArr" loading="lazy"></a>
@@ -3365,7 +3365,7 @@ The team documented the original project, analyzed its relational structure, dev
 </details>
 
 <details>
-<summary><b>3CV4 · Monse-Teran / jennifermataa19-oss / chuchin-rp</b> · LUMINA · Seismic data observatory (Seismic_Data_Geosciences) · <i>6 capturas</i></summary>
+<summary><b>LUMINA</b> + Seismic data observatory (Seismic_Data_Geosciences) · 3CV4 · Monse-Teran / jennifermataa19-oss / chuchin-rp · <i>6 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Monse-Teran"><img src="https://img.shields.io/badge/Monse--Teran-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Monse-Teran" loading="lazy"></a>
@@ -3424,7 +3424,7 @@ A browser-based observatory that compares earthquake sequences across four North
 </details>
 
 <details>
-<summary><b>3CV4 · Danonnninoooo / Zuzuuuu2729</b> · Semanal Autos · Sismos de México · <i>12 capturas</i></summary>
+<summary><b>Semanal Autos</b> + Sismos de México · 3CV4 · Danonnninoooo / Zuzuuuu2729 · <i>12 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Danonnninoooo"><img src="https://img.shields.io/badge/Danonnninoooo-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Danonnninoooo" loading="lazy"></a>
@@ -3481,7 +3481,7 @@ A browser-based observatory that compares earthquake sequences across four North
 </details>
 
 <details>
-<summary><b>3CV4 · Actronix09 / Samuel-Hdzx07</b> · Sistema de Comandas Profesional · Sismos y fuentes alternas · <i>17 capturas</i></summary>
+<summary><b>Sistema de Comandas Profesional</b> + Sismos y fuentes alternas · 3CV4 · Actronix09 / Samuel-Hdzx07 · <i>17 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/Actronix09"><img src="https://img.shields.io/badge/Actronix09-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Actronix09" loading="lazy"></a>
@@ -3553,7 +3553,7 @@ We kept the original model of each of the three warehouses and added a fact from
 </details>
 
 <details>
-<summary><b>3CV4 · alexcor7 / luisvillamo13</b> · ESCOM Deportes · Cuando México tiembla · <i>17 capturas</i></summary>
+<summary><b>ESCOM Deportes</b> + Cuando México tiembla · 3CV4 · alexcor7 / luisvillamo13 · <i>17 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/alexcor7"><img src="https://img.shields.io/badge/alexcor7-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alexcor7" loading="lazy"></a>
@@ -3629,7 +3629,7 @@ A data warehouse of 319,592 Mexican earthquakes with a dashboard (article: AZCAT
 </details>
 
 <details>
-<summary><b>3CV4 · AngelSL1405</b> · Material receiving appointments (recibo-citas) · Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · <i>10 capturas</i></summary>
+<summary><b>Material receiving appointments (recibo-citas)</b> + Mexico City water consumption data warehouse (Data_Warehouse_IJCOPI) · 3CV4 · AngelSL1405 · <i>10 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/AngelSL1405"><img src="https://img.shields.io/badge/AngelSL1405-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AngelSL1405" loading="lazy"></a>
