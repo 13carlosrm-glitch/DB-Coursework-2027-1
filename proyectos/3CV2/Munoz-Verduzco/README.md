@@ -56,7 +56,7 @@ Team repository (full course history): [jcmj3256-collab/Practica_2](https://gith
  
 ## Partial 3
  
-Both projects are shown in one shared demo video, attached as a [GitHub release](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) (`video1125744666.mp4`, 52 MB) and also on [YouTube](https://youtu.be/0ROnm81CHyc), which removed it by mistake while an appeal is pending. The original project starts at 0:00 and the assigned project at 13:00.
+Both projects are shown in one shared demo video, attached as a [GitHub release](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) (`video1125744666.mp4`, 52 MB) and also on [YouTube](https://youtu.be/0ROnm81CHyc), which removed it by mistake while an appeal is pending. The original project starts at 0:00 and the assigned project at 13:00. The same video is also stored in this repository as a file: [docs/video/demo-final.mp4](docs/video/demo-final.mp4).
  
 ### Original project · Veterinary Clinic
  
@@ -107,5 +107,20 @@ A browser-based observatory that compares earthquake sequences across four North
 | [![Report in the final application](propio/docs/imgParcial3/04-reporte.png)](propio/docs/imgParcial3/04-reporte.png)<br>Report | |
 | [![Validation in the final application](propio/docs/imgParcial3/05-validacion.png)](propio/docs/imgParcial3/05-validacion.png)<br>Validation with test data | |
  
----
+### Completed extra · SQL injection lab
  
+On the local database only, we attacked a deliberately vulnerable owner search with seven SQL injections and repeated each one on the safe version used by the final application. The vulnerable page, which pastes the input into the SQL and runs it with `pg_query`, exposed the table names, the veterinarians, owners' e-mails and addresses, and appointment diagnoses, and accepted a stacked `INSERT`. The safe page, which sends the input as a parameter with `pg_query_params`, returned nothing in every case. All data shown is generated test data.
+ 
+<p>
+  <a href="propio/docs/extras/sql-injection-report.md"><img alt="SQL injection lab report" src="https://img.shields.io/badge/SQL%20injection%20report-6F1D46?style=for-the-badge"></a>
+</p>
+ 
+| Lab evidence | |
+| --- | --- |
+| [![Syntax error](propio/docs/extras/sqli-01-error.png)](propio/docs/extras/sqli-01-error.png)<br>1 · A single quote exposes the PostgreSQL error | [![Filter bypass on the vulnerable page](propio/docs/extras/sqli-02-or-vulnerable.png)](propio/docs/extras/sqli-02-or-vulnerable.png)<br>2 · `%' OR 1=1 --` returns all 200 owners |
+| [![Same input on the safe page](propio/docs/extras/sqli-03-or-seguro.png)](propio/docs/extras/sqli-03-or-seguro.png)<br>2 · The safe page finds nothing for the same input | [![Tables listed through UNION](propio/docs/extras/sqli-04-tablas.png)](propio/docs/extras/sqli-04-tablas.png)<br>3 · UNION lists the five tables |
+| [![Veterinarians read through UNION](propio/docs/extras/sqli-05-veterinarios.png)](propio/docs/extras/sqli-05-veterinarios.png)<br>4 · UNION reads the veterinarians | [![Owners' e-mails read through UNION](propio/docs/extras/sqli-06-correos.png)](propio/docs/extras/sqli-06-correos.png)<br>5 · UNION reads e-mails and addresses |
+| [![Appointments read through UNION](propio/docs/extras/sqli-07-citas.png)](propio/docs/extras/sqli-07-citas.png)<br>6 · UNION reads appointment diagnoses | [![Stacked INSERT](propio/docs/extras/sqli-08-insert.png)](propio/docs/extras/sqli-08-insert.png)<br>7 · A stacked `INSERT` reports no rows… |
+| [![Injected owner found](propio/docs/extras/sqli-09-insert-verificado.png)](propio/docs/extras/sqli-09-insert-verificado.png)<br>7 · …but owner 999 "Hacker" was created |  |
+ 
+---
