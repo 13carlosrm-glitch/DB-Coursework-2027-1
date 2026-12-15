@@ -98,3 +98,4 @@ Aquí iniciamos
 | Fork con mejoras de Sismos (Parcial 3) | <https://github.com/pablo140706/Seismic_Data_Geosciences/commit/91429f2> |
 | Pull Request del portafolio (3.er parcial) | <https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/8> |
  
+ 
