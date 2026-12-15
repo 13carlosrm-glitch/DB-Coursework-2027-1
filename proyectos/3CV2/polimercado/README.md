@@ -29,10 +29,10 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| [![ER diagram](evidencias/ModeloER.png)](evidencias/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](evidencias/PrimerParcial(1).png)](evidencias/PrimerParcial(1).png)<br>Original article with title, authors, and DOI or source |
-| [![EER diagram](evidencias/ModeloEER.jpg)](evidencias/ModeloEER.jpg)<br>EER diagram | [![Original repository and revision](evidencias/evidencias/PrimerParcial2.jpeg)](evidencias/evidencias/PrimerParcial2.jpeg)<br> |
-| [![Complete relational model](evidencias/ModeloRelacionalCompleto.png)](evidencias/ModeloRelacionalCompleto.png)<br>Complete relational model | [![Downloaded local project folder](evidencias/evidencias/PrimerParcial(3).jpeg)](evidencias/evidencias/PrimerParcial(3).jpeg)<br> |
-| [![Public landing page](evidencias/landingPage.png)](evidencias/landingPage.png)<br>Public landing page | [![Source, data, or schema](evidencias/evidencias/PrimerParcial(4).jpeg)](evidencias/PrimerParcial(4).jpeg)<br> |
+| [![ER diagram](evidencias/ModeloER.png)](evidencias/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](evidencias/PrimerParfcial(1).png)](evidencias/PrimerParfcial(1).png)<br>Original article with title, authors, and DOI or source |
+| [![EER diagram](evidencias/ModeloEER.jpg)](evidencias/ModeloEER.jpg)<br>EER diagram | [![Original repository and revision](evidencias/PrimerParcial2.jpeg)](evidencias/PrimerParcial2.jpeg)<br>Original repository and downloaded revision |
+| [![Complete relational model](evidencias/ModeloRelacionalCompleto.png)](evidencias/ModeloRelacionalCompleto.png)<br>Complete relational model | [![Downloaded local project folder](evidencias/PrimerParcial(3).jpeg)](evidencias/PrimerParcial(3).jpeg)<br>Downloaded folder |
+| [![Public landing page](evidencias/landingPage.png)](evidencias/landingPage.png)<br>Public landing page | [![Source, data, or schema](evidencias/PrimerParcial(4).jpeg)](evidencias/PrimerParcial(4).jpeg)<br>Source, data, or schema in the repository or article |
 
 ## Partial 2
 
