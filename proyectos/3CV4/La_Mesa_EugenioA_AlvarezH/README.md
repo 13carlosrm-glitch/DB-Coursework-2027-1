@@ -88,20 +88,24 @@ The team documented the original project, analyzed its relational structure, dev
 
 <p>
   <a href="principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
+  <a href="https://github.com/gabrielhuav/Seismic-Data-Visualization-System"><img alt="Assigned project repository" src="https://img.shields.io/badge/Repository-116466?style=for-the-badge&logo=github"></a>
+  <a href="https://youtu.be/dpOcX7hT5RU"><img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
 
 [Team contributions](https://github.com/Borshe10/Proyecto-la-mesa/tree/main/P9-12)
 
 #### Demo video
 
-<img alt="Assigned project video not submitted yet" src="https://img.shields.io/badge/Video-Not%20submitted%20yet-4B5563?style=for-the-badge">
+[![Sismos de México project demo video thumbnail](https://img.youtube.com/vi/dpOcX7hT5RU/hqdefault.jpg)](https://youtu.be/dpOcX7hT5RU)
+
+[Watch the Sismos de México project demo on YouTube](https://youtu.be/dpOcX7hT5RU)
 
 ### Gallery · Partial 3
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
 | [![Final public application](propio/docs/img/parcial-3/01-inicio.png)](propio/docs/img/parcial-3/01-inicio.png)<br>Public entry screen | [![Implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · 3D visualization of seismic events · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
-| [![Registration](propio/docs/img/parcial-3/2-registro.png)](propio/docs/img/parcial-3/2-registro.png)<br>Successful registration | |
+| [![Registration](propio/docs/img/parcial-3/02-registro.png)](propio/docs/img/parcial-3/02-registro.png)<br>Successful registration | |
 | [![Query result](propio/docs/img/parcial-3/03-consulta.png)](propio/docs/img/parcial-3/03-consulta.png)<br>Query result | |
 | [![Administration report](propio/docs/img/parcial-3/04-reporte.png)](propio/docs/img/parcial-3/04-reporte.png)<br>Administration report | |
 | [![Validation](propio/docs/img/parcial-3/05-validacion.png)](propio/docs/img/parcial-3/05-validacion.png)<br>Validation with test data | |
