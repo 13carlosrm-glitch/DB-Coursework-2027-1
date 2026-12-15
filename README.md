@@ -3503,3 +3503,46 @@ A star-schema data warehouse of Mexico City water consumption and weather data i
 </table>
 
 </details>
+
+<details>
+<summary><b>3CV4 · alexcor7 / luisvillamo13</b> · ESCOM Deportes · Cuando México tiembla</summary>
+
+<p align="center">
+  <a href="https://github.com/alexcor7"><img src="https://img.shields.io/static/v1?label=&amp;message=alexcor7&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alexcor7" loading="lazy"></a>
+  <a href="https://github.com/luisvillamo13"><img src="https://img.shields.io/static/v1?label=&amp;message=luisvillamo13&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="luisvillamo13" loading="lazy"></a>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Team%20portfolio&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
+  <a href="TODO_TEAM_PR_URL"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%23TODO&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Team pull request" loading="lazy"></a>
+</p>
+
+### ESCOM Deportes
+
+Original project. A school sports management system: login with four roles, student registration, justificante requests signed in order by the coach and the sports manager, printable justificantes, reports and administration. PostgreSQL on Neon, PHP API on Render.
+
+<p>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/propio/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/alexcor7/bd-practica2/tree/v3-final"><img src="https://img.shields.io/static/v1?label=&amp;message=Source%20code&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" loading="lazy"></a>
+  <a href="TODO_ORIGINAL_APP_URL"><img src="https://img.shields.io/static/v1?label=&amp;message=Public%20application&amp;color=116466&amp;style=for-the-badge" alt="Public application" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/04-reporte.png"><img src="proyectos/3CV4/sistema-deportivo-escom/propio/docs/img/parcial-3/04-reporte.png" width="720" alt="Sports manager report" loading="lazy"></a><br>
+  <sub>Sports manager report</sub>
+</p>
+
+### Cuando México tiembla
+
+Assigned project. The team extended the earthquake warehouse with a 3D view and its filter index, territorial layers, and a seismic-alert model.
+
+<p>
+  <a href="proyectos/3CV4/sistema-deportivo-escom/principal/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Project%20page&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Project page" loading="lazy"></a>
+  <a href="https://github.com/alexcor7/seismic-data-visualization-system/tree/v3-final"><img src="https://img.shields.io/static/v1?label=&amp;message=Repository&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repository" loading="lazy"></a>
+</p>
+
+<p align="center">
+  <a href="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-02.png"><img src="proyectos/3CV4/sistema-deportivo-escom/principal/docs/img/parcial-3/mejora-02.png" width="720" alt="Territorial layers" loading="lazy"></a><br>
+  <sub>Territorial layers</sub>
+</p>
+
+_Add the YouTube demo links here once they exist._
+
+</details>
