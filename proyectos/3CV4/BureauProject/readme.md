@@ -1,33 +1,29 @@
-# Database projects · INOVA Software
+# Database projects · Bureau-Manager
 
 Semester 2027-1 · 3CV4 · IPN · ESCOM
 
-<!-- Copy this file and both project folders to proyectos/3CV4/BureauProject/. Replace the placeholders with your team's links and media. -->
-
 <p align="center">
-  <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-2"><img alt="See Partial 2" src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge"></a>
-  <a href="#partial-3"><img alt="See Partial 3" src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge"></a>
+  <a href="#partial-1"><img src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge" alt="See Partial 1" loading="lazy"></a>
+  <a href="#partial-2"><img src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge" alt="See Partial 2" loading="lazy"></a>
+  <a href="#partial-3"><img src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge" alt="See Partial 3" loading="lazy"></a>
 </p>
 
-Format reference · [Android coursework repository](https://github.com/gabrielhuav/MobileApp-Coursework-2027-1) · [Android project README example](https://raw.githubusercontent.com/gabrielhuav/MobileApp-Coursework-2027-1/main/plantillas/README_PROYECTO.md)
+A condominium management system that registers condominiums, buildings, apartments and tenants and generates itemized monthly payment receipts as PDF files. The team built it with React, Express and PostgreSQL on Neon, deployed on Vercel and Render.
 
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
-|  Gonzalez Carapia Brandon Uziel | [@Francesbran23](https://github.com/Francesbran23) | Original project: foundation of the system, data model, tables, and relationships. Assigned project: operational dashboard, financial and physical progress indicators, CSV/PDF report exports, and geographical visualization. |
-| YCastillo Ruiz Adair Yerai | [@ruizyeraai-CD](https://github.com/ruizyeraai-CD) | Original project: Practices 9, 10, and 11, deployment, and integration of Vercel, Resend, and Neon. Assigned project: budget-versus-expenditure monitoring, regional and date filters, and anomaly detection. |
-| Jimenez Sanchez Taylin | [@taylinjimenez69-rgb](https://github.com/taylinjimenez69-rgb) | Original project: report testing and normalization-practice documentation. Assigned project: citizen observations and tracking, role-based access, and performance monitoring. |
+| Gonzalez Carapia Brandon Uziel | [@Francesbran23](https://github.com/Francesbran23) | System foundation, database design, relational structure, and financial and operational dashboard development. |
+| Jimenez Sanchez Taylin | [@taylinjimenez69-rgb](https://github.com/taylinjimenez69-rgb) | Report testing, normalization documentation, citizen participation improvements, and system verification. |
+| Castillo Ruiz Adair Yerai | [@ruizyeraai-CD](https://github.com/ruizyeraai-CD) | Practices 9–11, deployment and service integration, financial analysis, and anomaly detection. |
 
-
+Team pull requests: [#11](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/11). Each student pastes the team pull request URL in their own Classroom submission.
 
 ## Partial 1
 
-| Project | Evidence |
-| --- | --- |
-| [Original project · Bureau-Manager](https://github.com/Francesbran23/DB-Coursework-2027-1/tree/main/proyectos/3CV4/BureauProject/Propio#partial-1) | Project idea (condominium fee and receipt manager), EER diagram, complete relational model, and the [published landing page](https://francesbran23.github.io/practica3_1/) |
-| [Assigned project · PublicMunicipalWorks_DWH](https://github.com/Francesbran23/DB-Coursework-2027-1/tree/main/proyectos/3CV4/BureauProject/Principal#partial-1) | Original article (ICOKG 2026), repository and revision, downloaded folder, and the data warehouse schema visible in the repository |
-
-<!-- Images use direct raw file URLs and a fixed width so GitHub can render them inside the evidence tables. -->
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Bureau-Manager](Propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | 3 of 4 captures |
+| [Assigned project · PublicMunicipalWorks_DWH](Principal/README.md) | Original article, repository and revision, downloaded folder, and its data or schema | 2 of 4 captures |
 
 ### Gallery · Partial 1
 
@@ -42,33 +38,29 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 ## Partial 2
 
-| Project | Evidence |
-| --- | --- |
-| [Original project · Bureau-Manager](https://github.com/Francesbran23/DB-Coursework-2027-1/tree/main/proyectos/3CV4/BureauProject/Propio#partial-2) | Public web application (Vercel), backend connection to the DBMS (Neon PostgreSQL), and SQL result for the same test record (condominium "Mendivil"). [Deployment architecture diagram](https://raw.githubusercontent.com/Francesbran23/proyecto_condominios/main/README.md) |
-| [Assigned project · PublicMunicipalWorks_DWH](https://github.com/Francesbran23/DB-Coursework-2027-1/tree/main/proyectos/3CV4/BureauProject/Principal#partial-2) | Updated manuscript, a local clone per team member (Carapia, Taylin, Yerai), three relational algebra queries and results, relational model or normalization analysis (SCD Types 0, 1, and 2), and proposed improvements |
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Bureau-Manager](Propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | 4 captures |
+| [Assigned project · PublicMunicipalWorks_DWH](Principal/README.md) | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
 
 ### Gallery · Partial 2
 
-| Original project · 4 captures | Assigned project |
-| --- | --- |
-| <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_inicio.png" alt="Entry screen of the public application" width="420"><br>Entry screen of the public application | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/asignado_documento.png" alt="Updated manuscript" width="420"><br>Updated manuscript |
-| <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_registro.png" alt="Test record submitted through the public application" width="420"><br>Test record submitted through the public application | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/clonado_repo.png" alt="Repository cloned by Carapia" width="420"><br>Clone on Carapia's PC |
-| <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_databse.png" alt="Backend connection to the DBMS" width="420"><br>Backend connection to the DBMS with credentials out of view | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/carpeta_local_taylinn.jpg" alt="Repository cloned by Taylin" width="420"><br>Clone on Taylin's PC |
-| <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_select_database.png" alt="SELECT shows the same test record" width="420"><br>SELECT for the same test record | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/castillo_ruiz_local.png" alt="Repository cloned by Yerai" width="420"><br>Clone on Yerai's PC |
-| | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/query1.jpeg" alt="Relational algebra query 1 with its result" width="420"><br>Relational algebra query and result · Public works with delays |
-| | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/query2.jpeg" alt="Relational algebra query 2 with its result" width="420"><br>Relational algebra query and result · Citizen participation by region and year |
-| | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/query3.jpeg" alt="Relational algebra query 3 with its result" width="420"><br>Relational algebra query and result · Budget execution by funding source |
-| | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/asignado_relacional.png" alt="Relational model or normalization analysis" width="420"><br>Relational model or normalization analysis |
-
-<!-- Replace the principal/docs/img/... file names with the real names of your captures. -->
+<table>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 0 captures</th></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_inicio.png" width="260" alt="Public application entry screen" loading="lazy"><br><sub>Public application entry screen</sub></td><td align="center"><img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_registro.png" width="260" alt="Registration flow" loading="lazy"><br><sub>Registration flow</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_databse.png" width="260" alt="Backend-to-DBMS connection" loading="lazy"><br><sub>Backend-to-DBMS connection</sub></td><td></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_select_database.png" width="260" alt="SELECT query for the same record" loading="lazy"><br><sub>SELECT query for the same record</sub></td><td></td></tr>
+</table>
 
 ## Partial 3
 
-Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
+| Project | Required evidence | Submitted |
+| --- | --- | --- |
+| [Original project · Bureau-Manager](Propio/README.md) | Five distinct captures of the finished application in use and the demo video | 4 of 5 captures |
+| [Assigned project · PublicMunicipalWorks_DWH](Principal/README.md) | At least one capture per implemented improvement with before-and-after results, and the demo video | 5 captures |
 
-### Original project · BUREAU-MANAGER
-
-Bureau-Manager is a condominium management system that lets an administrator register condominiums, buildings, apartments, and tenants, generate itemized fee receipts (regular, special, penalties, reserve fund, and previous balances), search and filter receipts, update payment status, download PDF receipts, and recover their password. The team built the PostgreSQL schema, the Express API on Render, the React frontend on Vercel, and the integrations with Neon Storage and Resend.
+### Original project · Bureau-Manager
 
 <p>
   <a href="https://github.com/Francesbran23/DB-Coursework-2027-1/tree/main/proyectos/3CV4/BureauProject/Propio#partial-3">
@@ -89,9 +81,9 @@ Bureau-Manager is a condominium management system that lets an administrator reg
 
 [Watch the original project demo on YouTube](https://youtu.be/XHqwbC3jBpY)
 
-### Assigned project · PUBLICMUNICIPALWORKS_DWH
+### Assigned project · PublicMunicipalWorks_DWH
 
-PublicMunicipalWorks_DWH is a dimensional data warehouse (10 dimensions, 2 fact tables, 12 triggers, and 6 analytical views) for geospatial monitoring, financial analysis, and citizen participation in the municipal public works of Temascaltepec. The team implemented an operational dashboard with CSV and print-to-PDF exports (Carapia), citizen observations with status tracking and role-based access (Taylin), and budget-versus-expenditure filters with anomaly detection (Yerai).
+A dimensional data warehouse for monitoring municipal public works in Temascaltepec. The team studied its model and added dashboards, report exports, citizen observations, budget-versus-expenditure filters and anomaly detection on its fork.
 
 <p>
   <a href="https://github.com/Francesbran23/DB-Coursework-2027-1/tree/main/proyectos/3CV4/BureauProject/Principal#partial-3">
@@ -114,12 +106,158 @@ PublicMunicipalWorks_DWH is a dimensional data warehouse (10 dimensions, 2 fact 
 
 ### Gallery · Partial 3
 
-| Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
-| --- | --- |
-| <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_inicio.png" alt="Final public application" width="420"><br>Public entry screen (Bureau-Manager login) | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/implementacion_retrasos.png" alt="Result of an implemented improvement" width="420"><br>Operational dashboard (Carapia) · [Implementation report](https://raw.githubusercontent.com/Francesbran23/PublicMunicipalWorks_DWH/TestDefinitivo/CARAPIA_MEJORAS_IMPLEMENTADAS.md) |
-| <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_registro_condom.png" alt="Registration in the final application" width="420"><br>Successful registration | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/asignado_implementacion_filtro.png" alt="Result of an implemented improvement" width="420"><br>Citizen observations and tracking (Taylin) · [Implementation report](https://raw.githubusercontent.com/Francesbran23/PublicMunicipalWorks_DWH/TestDefinitivo/TAYLIN_MEJORAS_IMPLEMENTADAS.md) |
-| <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/propio_web_funcionmes.png" alt="Query result in the final application" width="420"><br>Query result: receipt list with filters by tenant, date, and category | <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/main/proyectos/3CV4/BureauProject/docs/img/asignado_implementacion_vista.png" alt="Result of an implemented improvement" width="420"><br>Budget analysis, filters, and anomaly detection (Yerai) · [Implementation report](https://raw.githubusercontent.com/Francesbran23/PublicMunicipalWorks_DWH/TestDefinitivo/YERAI_MEJORAS_IMPLEMENTADAS.md) |
-| <img src="https://raw.githubusercontent.com/Francesbran23/DB-Coursework-2027-1/entrega/proyectos/3CV4/BureauProject/docs/img/recibo.png" alt="Report in the final application" width="420"><br>Report: payment receipt with fee breakdown and total amount due | |
+<table>
+<tr><th>Original project · 4 captures</th><th>Assigned project · 5 captures</th></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_inicio.png" width="260" alt="Public entry screen" loading="lazy"><br><sub>Public entry screen</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_csv.png" width="260" alt="Improvement: CSV export" loading="lazy"><br><sub>Improvement: CSV export</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_registro_condom.png" width="260" alt="Registration" loading="lazy"><br><sub>Registration</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_vista.png" width="260" alt="Improvement: database view" loading="lazy"><br><sub>Improvement: database view</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/propio_web_funcionmes.png" width="260" alt="Lookup" loading="lazy"><br><sub>Lookup</sub></td><td align="center" width="50%"><img src="docs/img/asignado_implementacion_filtro.png" width="260" alt="Improvement: filters" loading="lazy"><br><sub>Improvement: filters</sub></td></tr>
+<tr><td align="center" width="50%"><img src="docs/img/recibo.png" width="260" alt="Report" loading="lazy"><br><sub>Report</sub></td><td align="center" width="50%"><img src="docs/img/implementacion_retrasos.png" width="260" alt="Improvement: delay analysis" loading="lazy"><br><sub>Improvement: delay analysis</sub></td></tr>
+<tr><td></td><td align="center" width="50%"><img src="docs/img/asignado_web_implementaciones.png" width="260" alt="Improvements in the web dashboard" loading="lazy"><br><sub>Improvements in the web dashboard</sub></td></tr>
+</table>
+
+## Team notes
+
+<details>
+<summary>The team's own summary, as submitted</summary>
+
+**Semester 2027-1 · Group 3CV4 · IPN · ESCOM**
+
+This repository documents the academic work developed by **INOVA Software** for the Database Systems course at the Escuela Superior de Cómputo (ESCOM), Instituto Politécnico Nacional (IPN).
+
+The portfolio contains two projects:
+
+1. **Personal Project – Bureau-Manager:** A condominium management system designed to manage condominiums, buildings, apartments, tenants, payment receipts, and financial information.
+2. **Assigned Project – PublicMunicipalWorks_DWH:** A dimensional data warehouse for geospatial monitoring, financial analysis, and citizen participation in municipal public works.
+
+Both projects were developed and documented throughout the three course partials, including database modeling, relational design, implementation, deployment, testing, and documentation.
+
+---
+
+#### Team Members
+
+| Team member | GitHub | Contribution |
+|---|---|---|
+| Gonzalez Carapia Brandon Uziel | [@Francesbran23](https://github.com/Francesbran23) | System foundation, database design, relational structure, and financial and operational dashboard development. |
+| Jimenez Sanchez Taylin | [@taylinjimenez69-rgb](https://github.com/taylinjimenez69-rgb) | Report testing, normalization documentation, citizen participation improvements, and system verification. |
+| Castillo Ruiz Adair Yerai | [@ruizyeraai-CD](https://github.com/ruizyeraai-CD)| Practices 9–11, deployment and service integration, financial analysis, and anomaly detection. |
 
 
 
+**Team:** INOVA Software  
+**Group:** 3CV4  
+**Institution:** Escuela Superior de Cómputo – IPN  
+**Semester:** 2027-1
+
+
+---
+
+#### Project Overview
+
+| Project | Type | Main technologies | Documentation |
+|---|---|---|---|
+| Bureau-Manager | Personal project | React 18, Node.js, Express, PostgreSQL, Neon, Vercel, Render, Resend | [Project README](https://github.com/Francesbran23/DB-Coursework-2027-1/blob/entrega/proyectos/3CV4/BureauProject/readme.md) |
+| PublicMunicipalWorks_DWH | Assigned project | PostgreSQL 16, Python, Flask, Docker, Nginx, JavaScript | [Project README](https://github.com/Francesbran23/DB-Coursework-2027-1/blob/entrega/proyectos/3CV4/BureauProject/Principal/README.md) |
+
+##### Repository Structure
+
+```text
+TEAM_NAME/
+│
+├── README.md
+│
+├── propio/
+│   ├── README.md
+│   └── docs/
+│       └── img/
+│           ├── parcial-1/
+│           ├── parcial-2/
+│           └── parcial-3/
+│
+└── principal/
+    ├── README.md
+    └── docs/
+        └── img/
+            ├── parcial-1/
+            ├── parcial-2/
+            └── parcial-3/
+```
+
+---
+
+### Partials
+
+
+
+| Project | Documentation and evidence |
+|---|---|
+| [Personal Project – Bureau-Manager](https://github.com/Francesbran23/proyecto_condominios) | Project concept, problem statement, EER diagram, relational model, database structure, and public landing page. |
+| [Assigned Project – PublicMunicipalWorks_DWH](https://github.com/Francesbran23/PublicMunicipalWorks_DWH/blob/main/README.md) | Original research article, source repository, downloaded project, dimensional model, and database architecture. |
+
+#### Personal Project – Bureau-Manager
+
+**Project objective:**
+
+Develop a condominium administration system to simplify the management of residential properties and automate the generation of monthly payment receipts.
+
+The project addresses the administrative workload involved in managing multiple condominiums, buildings, apartments, tenants, and payment records.
+
+The database design includes:
+
+- Condominium, building, and apartment hierarchy.
+- Tenant and administrator management.
+- Payment receipt registration.
+- Payment fee specialization.
+- Referential integrity and database constraints.
+- EER and relational modeling.
+
+**Main evidence:**
+
+| Evidence | Description |
+|---|---|
+| ER diagram | Initial entity-relationship model. |
+| EER diagram | Extended model with specialization, weak entities, aggregation, and derived attributes. |
+| Relational model | Tables, primary keys, foreign keys, and relationships. |
+| Public landing page | Published project overview. |
+
+**Project documentation:** [Bureau-Manager – Partial 1](https://github.com/Francesbran23/DB-Coursework-2027-1/blob/entrega/proyectos/3CV4/BureauProject/Propio/README.md)
+
+#### Assigned Project – PublicMunicipalWorks_DWH
+
+**Project objective:**
+
+Study and reconstruct a dimensional data warehouse designed to monitor municipal public works through geographical, financial, and administrative information.
+
+The project is based on the original research article:
+
+*A Dimensional Data Warehouse for Geospatial Monitoring of Municipal Public Works, with an Evolution Path Toward a Lakehouse Architecture.*
+
+Original authors:
+
+- Uriel González Casiano.
+- Marco Tulio Maldonado Mejía.
+- Gabriel Hurtado Avilés.
+
+Institution: Escuela Superior de Cómputo, Instituto Politécnico Nacional.
+
+Publication: ICOKG 2026.
+
+The project includes:
+
+- An operational database and a dimensional warehouse.
+- 10 dimensions and 2 fact tables.
+- Slowly Changing Dimensions (SCD) Types 0, 1, and 2.
+- Analytical views and database triggers.
+- Historical, financial, and geographical analysis.
+
+**Main evidence:**
+
+| Evidence | Description |
+|---|---|
+| Original research article | Identifies the authors and research proposal. |
+| Original repository | Shows the source project and its history. |
+| Downloaded project | Documents the local project files. |
+| Warehouse architecture | Shows the operational and analytical database structure. |
+
+**Project documentation:** [PublicMunicipalWorks_DWH – Partial 1](https://github.com/Francesbran23/DB-Coursework-2027-1/tree/entrega/proyectos/3CV4/BureauProject/Principal)
+
+</details>

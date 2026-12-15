@@ -32,7 +32,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    π MATRICULA, modelo, anio (σ tipo_vehiculo = 'AUTOMOVIL' ∧ anio >= 2020 (VEHICULO))
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 01 - Selección y proyección sobre VEHICULO](evidencias/consulta01.png)
+   ![Consulta 01 - Selección y proyección sobre VEHICULO](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT DISTINCT "MATRICULA", "modelo", "anio"
@@ -52,7 +52,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    π NUM_POLIZA, ID_CLIENTE, prima_total (σ prima_total > 10000 (POLIZA))
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 02 - Selección y proyección sobre POLIZA](evidencias/consulta02.png)
+   ![Consulta 02 - Selección y proyección sobre POLIZA](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT DISTINCT "NUM_POLIZA", "ID_CLIENTE", "prima_total"
@@ -71,7 +71,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    π ID_ACCIDENTE, NUM_POLIZA, NUM_DE_PAGO, estado (σ estado = 'APROBADA' ∨ estado = 'PAGADA' (RECLAMACION))
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 03 - Selección y proyección sobre RECLAMACION](evidencias/consulta03.png)
+   ![Consulta 03 - Selección y proyección sobre RECLAMACION](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT DISTINCT "ID_ACCIDENTE", "NUM_POLIZA", "NUM_DE_PAGO", "estado"
@@ -92,7 +92,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    π MATRICULA (AUTOMOVIL) ∪ π MATRICULA (MOTOCICLETA)
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 04 - Unión de matrículas especializadas](evidencias/consulta04.png)
+   ![Consulta 04 - Unión de matrículas especializadas](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT "MATRICULA" FROM "AUTOMOVIL"
@@ -111,7 +111,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    π MATRICULA (VEHICULO) - π MATRICULA (VEHICULO_ACCIDENTE)
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 05 - Diferencia de vehículos sin accidentes](evidencias/consulta05.png)
+   ![Consulta 05 - Diferencia de vehículos sin accidentes](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT "MATRICULA" FROM "VEHICULO"
@@ -130,7 +130,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    π MATRICULA (AUTOMOVIL) ∩ π MATRICULA (VEHICULO_ACCIDENTE)
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 06 - Intersección de automóviles accidentados](evidencias/consulta06.png)
+   ![Consulta 06 - Intersección de automóviles accidentados](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT "MATRICULA" FROM "AUTOMOVIL"
@@ -152,7 +152,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    π ID_CLIENTE, nombre, ID_COBERTURA, descripcion (CLIENTE ⨯ COBERTURA)
    ```
 5. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 07 - Producto cartesiano CLIENTE y COBERTURA](evidencias/consulta07.png)
+   ![Consulta 07 - Producto cartesiano CLIENTE y COBERTURA](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 6. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT DISTINCT c."ID_CLIENTE", c."nombre", cob."ID_COBERTURA", cob."descripcion"
@@ -174,7 +174,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    π ID_CLIENTE, nombre, codigo_postal, ciudad (CLIENTE ⋈ CODIGO_POSTAL)
    ```
 5. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 08 - Reunión natural CLIENTE y CODIGO_POSTAL](evidencias/consulta08.png)
+   ![Consulta 08 - Reunión natural CLIENTE y CODIGO_POSTAL](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 6. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT DISTINCT "ID_CLIENTE", "nombre", "codigo_postal", "ciudad"
@@ -194,7 +194,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    π VEHICULO.MATRICULA, modelo, anio, tipo_transmision (VEHICULO ⋈ VEHICULO.MATRICULA = AUTOMOVIL.MATRICULA ∧ num_puertas = 4 AUTOMOVIL)
    ```
 5. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 09 - Reunión theta VEHICULO y AUTOMOVIL](evidencias/consulta09.png)
+   ![Consulta 09 - Reunión theta VEHICULO y AUTOMOVIL](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 6. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT DISTINCT v."MATRICULA", v."modelo", v."anio", a."tipo_transmision"
@@ -216,7 +216,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    π ID_CLIENTE, nombre, NUM_POLIZA, prima_total (CLIENTE ⟕ POLIZA)
    ```
 5. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 10 - Reunión externa izquierda CLIENTE y POLIZA](evidencias/consulta10.png)
+   ![Consulta 10 - Reunión externa izquierda CLIENTE y POLIZA](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 6. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT DISTINCT c."ID_CLIENTE", c."nombre", p."NUM_POLIZA", p."prima_total"
@@ -239,7 +239,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    γ marca; count(MATRICULA)→total_vehiculos, avg(anio)→anio_promedio (VEHICULO ⋈ CATALOGO_MODELO)
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 11 - Agrupación por marca fabricante](evidencias/consulta11.png)
+   ![Consulta 11 - Agrupación por marca fabricante](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT cm."marca",
@@ -261,7 +261,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    γ NUM_POLIZA; count(ID_PAGO_REC)→num_pagos, sum(monto)→monto_total_pagado (PAGO_RECLAMACION)
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 12 - Agrupación de pagos por póliza](evidencias/consulta12.png)
+   ![Consulta 12 - Agrupación de pagos por póliza](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT "NUM_POLIZA",
@@ -286,7 +286,7 @@ El script recorre las **17 tablas** del esquema en orden topológico (primero ca
    π NUM_POLIZA, ID_COBERTURA (POLIZA_COBERTURA) ÷ π ID_COBERTURA (COBERTURA)
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 13 - División de pólizas con todas las coberturas](evidencias/consulta13.png)
+   ![Consulta 13 - División de pólizas con todas las coberturas](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT DISTINCT p."NUM_POLIZA"
@@ -318,7 +318,7 @@ Se modelaron y ejecutaron tres consultas analíticas representativas del Sistema
    π fecha, magnitud, profundidad_km, referencia_localidad ((σ magnitud >= 6.0 (HECHOS_SISMOS) ⋈ σ estado = 'Oaxaca' (DIM_UBICACION)) ⋈ DIM_TIEMPO)
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 14 - DWSismos Sismos fuertes en Oaxaca](evidencias/consulta14.png)
+   ![Consulta 14 - DWSismos Sismos fuertes en Oaxaca](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT t.fecha, h.magnitud, h.profundidad_km, u.referencia_localidad
@@ -340,7 +340,7 @@ Se modelaron y ejecutaron tres consultas analíticas representativas del Sistema
    γ estado; count(id_sismo)→total_sismos, max(magnitud)→magnitud_max ((HECHOS_SISMOS ⋈ σ anio = 2024 (DIM_TIEMPO)) ⋈ DIM_UBICACION)
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 15 - DWSismos Conteo y magnitud máxima por estado en 2024](evidencias/consulta15.png)
+   ![Consulta 15 - DWSismos Conteo y magnitud máxima por estado en 2024](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT u.estado,
@@ -364,7 +364,7 @@ Se modelaron y ejecutaron tres consultas analíticas representativas del Sistema
    π estado (DIM_UBICACION) - π estado (σ magnitud >= 7.0 (HECHOS_SISMOS) ⋈ DIM_UBICACION)
    ```
 4. **Evidencia en RelaX (árbol de operadores y tabla de resultados):**  
-   ![Consulta 16 - DWSismos Estados sin sismos mayores a 7.0](evidencias/consulta16.png)
+   ![Consulta 16 - DWSismos Estados sin sismos mayores a 7.0](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)
 5. **Consulta SQL equivalente (PostgreSQL 16):**
    ```sql
    SELECT DISTINCT estado FROM dim_ubicacion

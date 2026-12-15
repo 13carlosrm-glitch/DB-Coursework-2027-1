@@ -56,7 +56,7 @@ Team repository (full course history): [jcmj3256-collab/Practica_2](https://gith
  
 ## Partial 3
  
-Both projects are shown in one shared demo video, attached as a [GitHub release](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) (`video1125744666.mp4`, 52 MB) and also on [YouTube](https://youtu.be/0ROnm81CHyc), which removed it by mistake while an appeal is pending. The original project starts at 0:00 and the assigned project at 13:00.
+Both projects are shown in one shared demo video, attached as a [GitHub release](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) (`video1125744666.mp4`, 52 MB) and also on [YouTube](https://youtu.be/0ROnm81CHyc), which removed it by mistake while an appeal is pending. The original project starts at 0:00 and the assigned project at 13:00. The same video is also stored in this repository as a file: [docs/video/demo-final.mp4](docs/video/demo-final.mp4).
  
 ### Original project · Veterinary Clinic
  
@@ -74,7 +74,7 @@ Clinic management system (agenda, pets, owners, veterinarians, treatments) built
  
 #### Demo video
  
-[![Original project demo video thumbnail](propio/docs/imgParcial3/miniatura-video.png)](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final)
+[![Original project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Watch%20the%20demo&color=B42339&style=for-the-badge&logo=youtube&logoColor=white)](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final)
  
 [Download the demo video](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) · [YouTube](https://youtu.be/0ROnm81CHyc) · original project from 0:00
  
@@ -93,7 +93,7 @@ A browser-based observatory that compares earthquake sequences across four North
  
 #### Demo video
  
-[![Assigned project demo video thumbnail](principal/docs/img/parcial-3/miniatura-video.png)](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final)
+[![Assigned project demo video thumbnail](https://img.shields.io/static/v1?label=&message=Watch%20the%20demo&color=B42339&style=for-the-badge&logo=youtube&logoColor=white)](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final)
  
 [Download the demo video](https://github.com/jcmj3256-collab/Practica_2/releases/tag/video-final) · [YouTube from 13:00](https://youtu.be/0ROnm81CHyc?t=780) · assigned project from 13:00
  
@@ -102,10 +102,25 @@ A browser-based observatory that compares earthquake sequences across four North
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
 | [![Final public application](propio/docs/imgParcial3/01-inicio.png)](propio/docs/imgParcial3/01-inicio.png)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement 1 · [Before-and-after verification](principal/README.md#partial-3) |
-| [![Registration in the final application](propio/docs/imgParcial3/02-registro.png)](propio/docs/imgParcial3/02-registro.png)<br>Successful registration | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Implemented improvement 2 · [Before-and-after verification](principal/README.md#partial-3) |
+| ![Registration in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Successful registration | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-02.png)](principal/docs/img/parcial-3/mejora-02.png)<br>Implemented improvement 2 · [Before-and-after verification](principal/README.md#partial-3) |
 | [![Query result in the final application](propio/docs/imgParcial3/03-consulta.png)](propio/docs/imgParcial3/03-consulta.png)<br>Query result | |
-| [![Report in the final application](propio/docs/imgParcial3/04-reporte.png)](propio/docs/imgParcial3/04-reporte.png)<br>Report | |
-| [![Validation in the final application](propio/docs/imgParcial3/05-validacion.png)](propio/docs/imgParcial3/05-validacion.png)<br>Validation with test data | |
+| ![Report in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Report | |
+| ![Validation in the final application](https://img.shields.io/static/v1?label=&message=Screenshot%20not%20submitted&color=6E7781&style=for-the-badge)<br>Validation with test data | |
+ 
+### Completed extra · SQL injection lab
+ 
+On the local database only, we attacked a deliberately vulnerable owner search with seven SQL injections and repeated each one on the safe version used by the final application. The vulnerable page, which pastes the input into the SQL and runs it with `pg_query`, exposed the table names, the veterinarians, owners' e-mails and addresses, and appointment diagnoses, and accepted a stacked `INSERT`. The safe page, which sends the input as a parameter with `pg_query_params`, returned nothing in every case. All data shown is generated test data.
+ 
+<p>
+  <a href="propio/docs/extras/sql-injection-report.md"><img alt="SQL injection lab report" src="https://img.shields.io/badge/SQL%20injection%20report-6F1D46?style=for-the-badge"></a>
+</p>
+ 
+| Lab evidence | |
+| --- | --- |
+| [![Syntax error](propio/docs/extras/sqli-01-error.png)](propio/docs/extras/sqli-01-error.png)<br>1 · A single quote exposes the PostgreSQL error | [![Filter bypass on the vulnerable page](propio/docs/extras/sqli-02-or-vulnerable.png)](propio/docs/extras/sqli-02-or-vulnerable.png)<br>2 · `%' OR 1=1 --` returns all 200 owners |
+| [![Same input on the safe page](propio/docs/extras/sqli-03-or-seguro.png)](propio/docs/extras/sqli-03-or-seguro.png)<br>2 · The safe page finds nothing for the same input | [![Tables listed through UNION](propio/docs/extras/sqli-04-tablas.png)](propio/docs/extras/sqli-04-tablas.png)<br>3 · UNION lists the five tables |
+| [![Veterinarians read through UNION](propio/docs/extras/sqli-05-veterinarios.png)](propio/docs/extras/sqli-05-veterinarios.png)<br>4 · UNION reads the veterinarians | [![Owners' e-mails read through UNION](propio/docs/extras/sqli-06-correos.png)](propio/docs/extras/sqli-06-correos.png)<br>5 · UNION reads e-mails and addresses |
+| [![Appointments read through UNION](propio/docs/extras/sqli-07-citas.png)](propio/docs/extras/sqli-07-citas.png)<br>6 · UNION reads appointment diagnoses | [![Stacked INSERT](propio/docs/extras/sqli-08-insert.png)](propio/docs/extras/sqli-08-insert.png)<br>7 · A stacked `INSERT` reports no rows… |
+| [![Injected owner found](propio/docs/extras/sqli-09-insert-verificado.png)](propio/docs/extras/sqli-09-insert-verificado.png)<br>7 · …but owner 999 "Hacker" was created |  |
  
 ---
- 

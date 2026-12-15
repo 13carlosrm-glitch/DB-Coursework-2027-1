@@ -17,7 +17,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Fiorella Karina del Carmen Piccolo Amendola | [@Fkpiccolo22](https://github.com/Fkpiccolo22) | EER & relational models, Supermarket DB build, data warehouse (DW), assigned project proposal, local DB cloning, and improvement proposals |
 | Daniel Eduardo Lucero Peña | [@LuceroPenaPiccoloAmendola](https://github.com/LuceroPenaPiccoloAmendola) | ER Model, Website development and database connection, develop of the asggined project and respective proposals |
 
-[Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
+[Team pull request](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/17). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
 ## Partial 1
 
@@ -31,7 +31,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
 | [![ER diagram](propio/docs/img/parcial-1/ModeloER.png)](propio/docs/img/parcial-1/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](principal/docs/img/parcial-1/articulo.jpg)](principal/docs/img/parcial-1/articulo.jpg)<br>Original article with title, authors, and DOI or source |
-| <img width="1543" height="878" alt="ModeloEER1" src="https://github.com/user-attachments/assets/142110ba-afbe-42d8-9267-22e550796c3b" /><br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.jpeg)](principal/docs/img/parcial-1/02-repositorio-revision.jpeg)<br>Original repository and downloaded revision |
+| [![EER diagram](propio/docs/img/parcial-1/ModeloEER.jpg)](propio/docs/img/parcial-1/ModeloEER.jpg)<br>EER diagram | [![Original repository and revision](principal/docs/img/parcial-1/02-repositorio-revision.jpeg)](principal/docs/img/parcial-1/02-repositorio-revision.jpeg)<br>Original repository and downloaded revision |
 | [![Complete relational model](propio/docs/img/parcial-1/relacional.jpg)](propio/docs/img/parcial-1/relacional.jpg)<br>Complete relational model | [![Downloaded local project folder](principal/docs/img/parcial-1/03-carpeta-descargada.jpeg)](principal/docs/img/parcial-1/03-carpeta-descargada.jpeg)<br>Downloaded folder |
 | [![Public landing page](propio/docs/img/parcial-1/04-landing-publica2.jpeg)](propio/docs/img/parcial-1/04-landing-publica2.jpeg)<br>Public landing page | [![Source, data, or schema](principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg)](principal/docs/img/parcial-2/modelo-o-normalizacion.jpeg)<br>Source, data, or schema in the repository or article |
 
@@ -76,46 +76,27 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   </a>
 </p>
 
-
 #### Demo video
+
+[![Original project demo video](https://img.youtube.com/vi/a6F-JCisVsM/hqdefault.jpg)](https://youtu.be/a6F-JCisVsM)
 
 [Watch the original project demo on YouTube](https://youtu.be/a6F-JCisVsM)
 
-### Assigned project · PROJECT_NAME
+### Assigned project · Agua_CDMX
 
 <!-- Explain what the assigned project does and which improvements the team implemented. -->
 <p>
   <a href="principal/README.md#partial-3">
     <img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge">
   </a>
-  <a href="ASSIGNED_SOURCE_TREE_URL">
-    <img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/GitHub%20Fork-181717?style=for-the-badge&logo=github">
-  </a>
-  <a href="ASSIGNED_PAGES_URL">
-    <img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white">
-  </a>
   <a href="https://youtu.be/aZWA_gxk1y4">
     <img alt="Watch the assigned project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
   </a>
 </p>
 
-
-### Qué se ajustó en el botón de YouTube
-* **Enlace (`href`):** Se colocó `[https://youtu.be/aZWA_gxk1y4](https://youtu.be/aZWA_gxk1y4)` para que al hacer clic abra directamente el video[cite: 5].
-* **Imagen (`src`):** Se dejó la URL de `img.shields.io` con color rojo (`FF0000`), estilo `for-the-badge` y logo de YouTube en blanco, evitando que se rompa la imagen.
-
-Solo te faltaría reemplazar `ASSIGNED_SOURCE_TREE_URL` y `ASSIGNED_PAGES_URL` por sus enlaces definitivos cuando actualices el archivo[cite: 5]. ¿Quieres que revisemos algún otro bloque de enlaces de tu repositorio?
-
-
-### Detalles del ajuste
-* Se reemplazaron los enlaces directos a GitHub y GitHub Pages en los `src` de las imágenes intermedias por URLs de `img.shields.io`, manteniendo intactos tus `href` (`ASSIGNED_SOURCE_TREE_URL` y `ASSIGNED_PAGES_URL`)[cite: 3, 4].
-* En el badge de YouTube se cambió el color hexadecimal de `116466` a `FF0000` y se añadió `logoColor=white` para que resalte en rojo[cite: 3, 4].
-
-Recuerda sustituir `ASSIGNED_SOURCE_TREE_URL`, `ASSIGNED_PAGES_URL` y `ASSIGNED_YOUTUBE_URL` por las URLs correspondientes cuando publiques el archivo[cite: 4].
-
-
 #### Demo video
 
+[![Assigned project demo video](https://img.youtube.com/vi/aZWA_gxk1y4/hqdefault.jpg)](https://youtu.be/aZWA_gxk1y4)
 
 [Watch the assigned project demo on YouTube](https://youtu.be/aZWA_gxk1y4)
 
@@ -123,7 +104,7 @@ Recuerda sustituir `ASSIGNED_SOURCE_TREE_URL`, `ASSIGNED_PAGES_URL` y `ASSIGNED_
 
 | Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
 | --- | --- |
-| [![Final public application](propio/docs/img/parcial-3/entrada.JPG)](propio/docs/img/parcial-3/entrada.JPG)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/mejora-01.png)](principal/docs/img/parcial-3/mejora-01.png)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
+| [![Final public application](propio/docs/img/parcial-3/entrada.JPG)](propio/docs/img/parcial-3/entrada.JPG)<br>Public entry screen | [![Result of an implemented improvement](principal/docs/img/parcial-3/Mejora1.jpeg)](principal/docs/img/parcial-3/Mejora1.jpeg)<br>Implemented improvement · [Before-and-after verification](IMPROVEMENT_TEST_URL) |
 | [![Registration in the final application](propio/docs/img/parcial-3/registro.JPG)](propio/docs/img/parcial-3/registro.JPG)<br>Successful registration | |
 | [![Query result in the final application](propio/docs/img/parcial-3/consulta.JPG)](propio/docs/img/parcial-3/consulta.JPG)<br>Query result | |
 | [![Report in the final application](propio/docs/img/parcial-3/resumen.JPG)](propio/docs/img/parcial-3/resumen.JPG)<br>Report | |
