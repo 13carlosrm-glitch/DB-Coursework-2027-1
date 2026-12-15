@@ -1,6 +1,6 @@
 # Database projects · TEAM_NAME
 
-Semester 2027-1 · GROUP · IPN · ESCOM
+Semester 2027-1 · GROUP 3CV4 · IPN · ESCOM
 
 <!-- Copy this file and both project folders to proyectos/GROUP/TEAM_NAME/. Replace the placeholders with your team's links and media. -->
 
@@ -68,17 +68,17 @@ The team designed the database structure, developed the relational model, implem
 <p>
   <a href="propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge"></a>
   <a href="ORIGINAL_SOURCE_TREE_URL"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&logo=github"></a>
-  <a href="ORIGINAL_APP_URL"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
-  <a href="ORIGINAL_YOUTUBE_URL"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
+  <a href="https://chimerical-unicorn-dbf174.netlify.app"><img alt="Open the public application" src="https://img.shields.io/badge/Public%20application-116466?style=for-the-badge"></a>
+  <a href="https://youtu.be/4_AqvtXyFQg"><img alt="Watch the original project demo on YouTube" src="https://img.shields.io/badge/YouTube%20demo-116466?style=for-the-badge&logo=youtube"></a>
 </p>
 
-[Team contributions](ORIGINAL_CONTRIBUTIONS_URL) · [GitHub Pages](ORIGINAL_PAGES_URL)
+[GitHub Pages](ORIGINAL_PAGES_URL)
 
 #### Demo video
 
-[![La Mesa project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](ORIGINAL_YOUTUBE_URL)
+[![La Mesa project demo video thumbnail](propio/docs/img/parcial-3/miniatura-video.png)](https://youtu.be/4_AqvtXyFQg)
 
-[Watch the La Mesa project demo on YouTube](ORIGINAL_YOUTUBE_URL)
+[Watch the La Mesa project demo on YouTube](https://youtu.be/4_AqvtXyFQg)
 
 ### Assigned project · Sismos de México
 
