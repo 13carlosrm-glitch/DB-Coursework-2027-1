@@ -78,7 +78,7 @@ The warehouse is rebuilt with one command (PostgreSQL 16 + the project's seeded 
 
 ### Demo video
 
-Pending: the YouTube demo will be linked here with timestamps for both projects.
+[Watch the demo on YouTube](https://www.youtube.com/watch?v=wzmUbR3i9M8) · walkthrough of the EcoData application and one-command build, the assigned warehouse rebuild, and improvement #6
 
 ### Gallery · Partial 3
 
