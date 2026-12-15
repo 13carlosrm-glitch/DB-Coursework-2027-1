@@ -7,6 +7,8 @@
 
 ---
 
+
+Aquí iniciamos 
 ## 👥 Integrantes y aportaciones
 
 | Integrante | GitHub | Aportaciones principales |
