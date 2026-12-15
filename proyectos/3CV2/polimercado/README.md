@@ -29,10 +29,10 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 
 | Original project · 4 captures | Assigned project · 4 captures |
 | --- | --- |
-| [![ER diagram](evidencias/ModeloER.png)](evidencias/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](evidencias/autor.png)](evidencias/autor.png)<br>Original article with title, authors, and DOI or source |
-| [![EER diagram](evidencias/ModeloEER.jpg)](evidencias/ModeloEER.jpg)<br>EER diagram | [![Original repository and revision](evidencias/entrada.png)](evidencias/entrada.png)<br> |
-| [![Complete relational model](evidencias/ModeloRelacionalCompleto.png)](evidencias/ModeloRelacionalCompleto.png)<br>Complete relational model | [![Downloaded local project folder](evidencias/poblacion.png)](evidencias/poblacion.png)<br> |
-| [![Public landing page](evidencias/landingPage.png)](evidencias/landingPage.png)<br>Public landing page | [![Source, data, or schema](evidencias/sismos.png)](evidencias/sismos.png)<br> |
+| [![ER diagram](evidencias/ModeloER.png)](evidencias/ModeloER.png)<br>ER diagram | [![Title and authors of the original article](evidencias/PrimerParcial(1).png)](evidencias/PrimerParcial(1).png)<br>Original article with title, authors, and DOI or source |
+| [![EER diagram](evidencias/ModeloEER.jpg)](evidencias/ModeloEER.jpg)<br>EER diagram | [![Original repository and revision](evidencias/evidencias/PrimerParcial(2).jpeg)](evidencias/evidencias/PrimerParcial(2).jpeg)<br> |
+| [![Complete relational model](evidencias/ModeloRelacionalCompleto.png)](evidencias/ModeloRelacionalCompleto.png)<br>Complete relational model | [![Downloaded local project folder](evidencias/evidencias/PrimerParcial(3).jpeg)](evidencias/evidencias/PrimerParcial(3).jpeg)<br> |
+| [![Public landing page](evidencias/landingPage.png)](evidencias/landingPage.png)<br>Public landing page | [![Source, data, or schema](evidencias/evidencias/PrimerParcial(4).jpeg)](evidencias/PrimerParcial(4).jpeg)<br> |
 
 ## Partial 2
 
