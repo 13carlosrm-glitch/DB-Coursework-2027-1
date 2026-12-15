@@ -11,7 +11,6 @@ Semester 2027-1 · 3BV1 · IPN · ESCOM
 | Team member | GitHub | Contribution |
 | --- | --- | --- |
 | Team member | GitHub | Contribution |
-| --- | --- | --- |
 | Suárez Mendoza Lis Rosaura | [@lisie02](https://github.com/lisie02) | Active participation and contributions throughout the EcoData project. |
 | Marquez Chávez Kassumy Nallely | [@kassumy19marquez-code](https://github.com/kassumy19marquez-code) | Active participation and contributions throughout the EcoData project. |
 | Gutiérrez Cruz Alison | [@AliGuti01](https://github.com/AliGuti01) | Active participation and contributions throughout the EcoData project. |
