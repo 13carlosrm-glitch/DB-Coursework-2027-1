@@ -84,3 +84,25 @@ Data Warehouse de Consumo de Agua de la CDMX. Documentation and evidence for the
 | [![Updated receptions table](propio/docs/img/parcial-3/03-tabla-actualizada.png)](propio/docs/img/parcial-3/03-tabla-actualizada.png)<br>Updated receptions table with generated folio |  [![Improvement 2 · Neighborhood classification (29 with no volume)](principal/img/par3/3mejclasificacion_colonias.png)](principal/img/par3/3mejclasificacion_colonias.png)<br>Improvement  · Neighborhood classification (29 with no volume) |
 | [![Render backend service live](propio/docs/img/parcial-3/04-render-live.png)](propio/docs/img/parcial-3/04-render-live.png)<br>Render backend service in Live state | [![Improvement 2 · Distribution of the 29 neighborhoods by borough](principal/img/par3/4reparto_col_Alc.png)](principal/img/par3/4reparto_col_Alc.png)<br>Improvement · Distribution of the 29 neighborhoods by borough |
 | [![SELECT in Neon confirming persisted data](propio/docs/img/parcial-3/05-neon-select.png)](propio/docs/img/parcial-3/05-neon-select.png)<br>SELECT in Neon confirming persisted record | |
+
+## Data Cube · Water Consumption Data Warehouse
+
+As an extra for the assigned project, we built an OLAP data cube on top of the existing star schema of the CDMX water consumption Data Warehouse. The cube it´s a description (a Mondrian XML schema) of the measures, dimensions and hierarchies, and every query is translated to SQL over the same warehouse (ROLAP).
+
+**What we built**
+
+- **Fact table:** `fact_consumo_agua` (70,886 records).
+- **Dimensions:** Ubicacion (Alcaldia → Colonia), Tiempo (Anio → Bimestre) and Indice Desarrollo.
+- **Measures:** Consumo Total, Consumo Total Domestico, Consumo Total No Domestico, Consumo Total Mixto, Consumo Promedio, Num Registros, and a calculated measure, Porcentaje No Domestico.
+- **Stack:** Mondrian Server 8 + Saiku web interface, running on Java 11 (Eclipse Temurin), with the cube defined in `consumo_agua.xml`.
+- **Queries:** drag-and-drop analysis in Saiku and MDX queries (total records, consumption by borough, top 5 boroughs, boroughs by bimester, and a slice for bimester 2 of 2019).
+
+**Validation:** the cube returns 70,886 records, the same as the warehouse, and its consumption by borough matches the SQL results from Partial 3 (for example, Cuauhtémoc leads with 18,401,765.79 m³).
+
+| Cube definition (`consumo_agua.xml`) | Saiku panel: measures and dimensions |
+| --- | --- |
+| [![Cube definition in consumo_agua.xml](principal/img/cubo/cubo_xml.png)](principal/img/cubo/cubo_xml.png)<br>Cube definition in `consumo_agua.xml` | [![Saiku panel with the Consumo Agua cube: measures and dimensions](principal/img/cubo/cubo_saiku_panel.png)](principal/img/cubo/cubo_saiku_panel.png)<br>Saiku panel with the Consumo Agua cube: measures and dimensions |
+| **MDX: top 5 boroughs by consumption** | **MDX: boroughs by bimester** |
+| [![MDX query: top 5 boroughs by total consumption](principal/img/cubo/cubo_mdx_top5.png)](principal/img/cubo/cubo_mdx_top5.png)<br>MDX query: top 5 boroughs by total consumption | [![MDX query: total consumption by borough and bimester](principal/img/cubo/cubo_mdx_bimestre.png)](principal/img/cubo/cubo_mdx_bimestre.png)<br>MDX query: total consumption by borough and bimester |
+
+**Detailed Documentation (PDF):** [Data cube construction · Data Warehouse CDMX water consumption](principal/principal/extras/Cubo_Datos_Warehouse.pdf)
