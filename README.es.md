@@ -237,18 +237,19 @@ Proyecto propio: modelos ER, EER y relacional, y la landing page pública. Proye
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAlonso-star / EvelynPerez08</b> · Boutique Style · Seismic Data Visualization System · <i>8 capturas</i></summary>
+<summary><b>3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21</b> · Boutique Style · Seismic Data Visualization System · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAlonso-star"><img src="https://img.shields.io/static/v1?label=&amp;message=ValeAlonso-star&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAlonso-star" loading="lazy"></a>
   <a href="https://github.com/EvelynPerez08"><img src="https://img.shields.io/static/v1?label=&amp;message=EvelynPerez08&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EvelynPerez08" loading="lazy"></a>
+  <a href="https://github.com/irvinho-21"><img src="https://img.shields.io/static/v1?label=&amp;message=irvinho-21&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="irvinho-21" loading="lazy"></a>
   <a href="proyectos/3CV2/Boutique-Style/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/21"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2321&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #21" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/30"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2330&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #30" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/32"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2332&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #32" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/34"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2334&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #34" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/36"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2336&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #36" loading="lazy"></a>
 </p>
-
-<p align="center"><sub>También en el equipo, sin usuario de GitHub registrado: Irvin Gonzales Martinez.</sub></p>
 
 #### Proyecto propio · Boutique Style
 
@@ -262,7 +263,7 @@ Proyecto propio: modelos ER, EER y relacional, y la landing page pública. Proye
 <tr>
 <td align="center" width="33%"><a href="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/diagrama-er.png"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/diagrama-er.png" width="260" alt="ER diagram" loading="lazy"></a><br><sub>ER diagram</sub></td>
 <td align="center" width="33%"><a href="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/diagrama-eer.png"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/diagrama-eer.png" width="260" alt="EER diagram" loading="lazy"></a><br><sub>EER diagram</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/modelo-relacional.png"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/modelo-relacional.png" width="260" alt="Complete relational model" loading="lazy"></a><br><sub>Complete relational model</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/modelo-relacional-d.png"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/modelo-relacional-d.png" width="260" alt="Complete relational model" loading="lazy"></a><br><sub>Complete relational model</sub></td>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/landing-page.png"><img src="proyectos/3CV2/Boutique-Style/propio/docs/img/parcial-1/landing-page.png" width="260" alt="Public landing page" loading="lazy"></a><br><sub>Public landing page</sub></td>
@@ -476,16 +477,16 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAR1 / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>8 capturas</i></summary>
+<summary><b>3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAR1"><img src="https://img.shields.io/static/v1?label=&amp;message=ValeAR1&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAR1" loading="lazy"></a>
+  <a href="https://github.com/DaichiMercer"><img src="https://img.shields.io/static/v1?label=&amp;message=DaichiMercer&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="DaichiMercer" loading="lazy"></a>
   <a href="https://github.com/AngelaItzelRoldan"><img src="https://img.shields.io/static/v1?label=&amp;message=AngelaItzelRoldan&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AngelaItzelRoldan" loading="lazy"></a>
   <a href="proyectos/3CV2/FARMACONTROL/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/28"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2328&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #28" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/35"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2335&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #35" loading="lazy"></a>
 </p>
-
-<p align="center"><sub>También en el equipo, sin usuario de GitHub registrado: David García.</sub></p>
 
 #### Proyecto propio · FARMACONTROL
 
@@ -641,12 +642,13 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
-<summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>sin capturas</i></summary>
+<summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>5 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/zacksito6"><img src="https://img.shields.io/static/v1?label=&amp;message=zacksito6&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="zacksito6" loading="lazy"></a>
   <a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/14"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2314&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #14" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/37"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2337&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #37" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · Sistema de Prevención de Apagones (CFE)
@@ -655,7 +657,16 @@ _El equipo no entregó capturas en este parcial._
   <a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/README.md#primer-parcial-diseño-y-landing-page"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
 </p>
 
-_El equipo no entregó capturas en este parcial._
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/01-eer-infraestructura.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/01-eer-infraestructura.png" width="260" alt="Modelo EER: infraestructura y reportes" loading="lazy"></a><br><sub>Modelo EER: infraestructura y reportes</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/02-eer-atencion-sla.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/02-eer-atencion-sla.png" width="260" alt="Modelo EER: atención operativa y auditoría SLA" loading="lazy"></a><br><sub>Modelo EER: atención operativa y auditoría SLA</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/03-relacional-reportes.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/03-relacional-reportes.png" width="260" alt="Modelo relacional: reportes y suministros" loading="lazy"></a><br><sub>Modelo relacional: reportes y suministros</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/04-relacional-infraestructura.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-1/04-relacional-infraestructura.png" width="260" alt="Modelo relacional: infraestructura, órdenes y vistas" loading="lazy"></a><br><sub>Modelo relacional: infraestructura, órdenes y vistas</sub></td>
+</tr>
+</table>
 
 #### Proyecto asignado · Almacén de Datos Sísmicos (Seismic_Data_Geosciences)
 
@@ -663,7 +674,11 @@ _El equipo no entregó capturas en este parcial._
   <a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/README.md#primer-parcial-repositorio-y-lectura-de-partida"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
 </p>
 
-_El equipo no entregó capturas en este parcial._
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/docs/img/parcial-1/01-observatorio-catalogos.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/principal/docs/img/parcial-1/01-observatorio-catalogos.png" width="260" alt="Observatorio de catálogos sísmicos en ejecución local" loading="lazy"></a><br><sub>Observatorio de catálogos sísmicos en ejecución local</sub></td>
+</tr>
+</table>
 
 </details>
 
@@ -838,6 +853,7 @@ _El portafolio del equipo no documenta el proyecto asignado._
   <a href="https://github.com/Xavxd"><img src="https://img.shields.io/static/v1?label=&amp;message=Xavxd&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Xavxd" loading="lazy"></a>
   <a href="proyectos/3CV4/Ekaizen/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/22"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2322&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #22" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2338&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · eKaizen
@@ -850,7 +866,7 @@ _El portafolio del equipo no documenta el proyecto asignado._
 <tr>
 <td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/er_propio_1.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/er_propio_1.png" width="260" alt="ER diagram" loading="lazy"></a><br><sub>ER diagram</sub></td>
 <td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/eer_proyecto_propio-1.png" width="260" alt="EER diagram" loading="lazy"></a><br><sub>EER diagram</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/Modelo_Relacional_Proyecto_Propio-1.png" width="260" alt="Complete relational model" loading="lazy"></a><br><sub>Complete relational model</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/relacional_propio.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/relacional_propio.png" width="260" alt="Complete relational model" loading="lazy"></a><br><sub>Complete relational model</sub></td>
 </tr>
 <tr>
 <td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" width="260" alt="Public landing page" loading="lazy"></a><br><sub>Public landing page</sub></td>
@@ -1321,18 +1337,19 @@ Proyecto propio: la aplicación pública, su conexión con la base y la consulta
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAlonso-star / EvelynPerez08</b> · Boutique Style · Seismic Data Visualization System · <i>9 capturas</i></summary>
+<summary><b>3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21</b> · Boutique Style · Seismic Data Visualization System · <i>11 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAlonso-star"><img src="https://img.shields.io/static/v1?label=&amp;message=ValeAlonso-star&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAlonso-star" loading="lazy"></a>
   <a href="https://github.com/EvelynPerez08"><img src="https://img.shields.io/static/v1?label=&amp;message=EvelynPerez08&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EvelynPerez08" loading="lazy"></a>
+  <a href="https://github.com/irvinho-21"><img src="https://img.shields.io/static/v1?label=&amp;message=irvinho-21&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="irvinho-21" loading="lazy"></a>
   <a href="proyectos/3CV2/Boutique-Style/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/21"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2321&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #21" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/30"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2330&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #30" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/32"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2332&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #32" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/34"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2334&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #34" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/36"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2336&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #36" loading="lazy"></a>
 </p>
-
-<p align="center"><sub>También en el equipo, sin usuario de GitHub registrado: Irvin Gonzales Martinez.</sub></p>
 
 #### Proyecto propio · Boutique Style
 
@@ -1366,8 +1383,11 @@ Proyecto propio: la aplicación pública, su conexión con la base y la consulta
 <tr>
 <td align="center" width="33%"><a href="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/consulta-03.png"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/consulta-03.png" width="260" alt="Consulta 3" loading="lazy"></a><br><sub>Consulta 3</sub></td>
 <td align="center" width="33%"><a href="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/modelo-o-normalizacion.png"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/modelo-o-normalizacion.png" width="260" alt="Modelo del proyecto asignado" loading="lazy"></a><br><sub>Modelo del proyecto asignado</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/01-articulo-actualizado.png"><img src="proyectos/3CV2/Boutique-Style/principal/docs/img/parcial-2/01-articulo-actualizado.png" width="260" alt="Updated manuscript" loading="lazy"></a><br><sub>Updated manuscript</sub></td>
 </tr>
 </table>
+
+<sub><a href="proyectos/3CV2/Boutique-Style/principal/README.md">1 más en la página del proyecto</a></sub>
 
 </details>
 
@@ -1582,16 +1602,16 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAR1 / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>9 capturas</i></summary>
+<summary><b>3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>11 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAR1"><img src="https://img.shields.io/static/v1?label=&amp;message=ValeAR1&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAR1" loading="lazy"></a>
+  <a href="https://github.com/DaichiMercer"><img src="https://img.shields.io/static/v1?label=&amp;message=DaichiMercer&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="DaichiMercer" loading="lazy"></a>
   <a href="https://github.com/AngelaItzelRoldan"><img src="https://img.shields.io/static/v1?label=&amp;message=AngelaItzelRoldan&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AngelaItzelRoldan" loading="lazy"></a>
   <a href="proyectos/3CV2/FARMACONTROL/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/28"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2328&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #28" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/35"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2335&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #35" loading="lazy"></a>
 </p>
-
-<p align="center"><sub>También en el equipo, sin usuario de GitHub registrado: David García.</sub></p>
 
 #### Proyecto propio · FARMACONTROL
 
@@ -1629,8 +1649,11 @@ _El equipo no entregó capturas en este parcial._
 <tr>
 <td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/modelo-normalizacion.png"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/modelo-normalizacion.png" width="260" alt="Relational model or normalization analysis" loading="lazy"></a><br><sub>Relational model or normalization analysis</sub></td>
 <td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/valeria-clon.png"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/valeria-clon.png" width="260" alt="Repository cloned by ValeAR1" loading="lazy"></a><br><sub>Repository cloned by ValeAR1</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-02.png"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-2/consulta-02.png" width="260" alt="Relational algebra query 2 and result" loading="lazy"></a><br><sub>Relational algebra query 2 and result</sub></td>
 </tr>
 </table>
+
+<sub><a href="proyectos/3CV2/FARMACONTROL/principal/README.md">1 más en la página del proyecto</a></sub>
 
 </details>
 
@@ -1769,12 +1792,13 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
-<summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>sin capturas</i></summary>
+<summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>3 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/zacksito6"><img src="https://img.shields.io/static/v1?label=&amp;message=zacksito6&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="zacksito6" loading="lazy"></a>
   <a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/14"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2314&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #14" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/37"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2337&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #37" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · Sistema de Prevención de Apagones (CFE)
@@ -1783,7 +1807,13 @@ _El equipo no entregó capturas en este parcial._
   <a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/README.md#segundo-parcial-aplicación-conectada-y-normalización"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
 </p>
 
-_El equipo no entregó capturas en este parcial._
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/01-app-inicio.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/01-app-inicio.png" width="260" alt="Página de inicio de la aplicación pública" loading="lazy"></a><br><sub>Página de inicio de la aplicación pública</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/02-app-registro.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/02-app-registro.png" width="260" alt="Registro de un reporte de falla" loading="lazy"></a><br><sub>Registro de un reporte de falla</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/03-select-postgresql.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-2/03-select-postgresql.png" width="260" alt="Consulta SQL con el reporte guardado en PostgreSQL" loading="lazy"></a><br><sub>Consulta SQL con el reporte guardado en PostgreSQL</sub></td>
+</tr>
+</table>
 
 #### Proyecto asignado · Almacén de Datos Sísmicos (Seismic_Data_Geosciences)
 
@@ -1967,13 +1997,14 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
-<summary><b>3CV4 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>7 capturas</i></summary>
+<summary><b>3CV4 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/static/v1?label=&amp;message=AndresGzX&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
   <a href="https://github.com/Xavxd"><img src="https://img.shields.io/static/v1?label=&amp;message=Xavxd&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Xavxd" loading="lazy"></a>
   <a href="proyectos/3CV4/Ekaizen/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/22"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2322&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #22" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2338&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · eKaizen
@@ -2005,6 +2036,7 @@ _El equipo no entregó capturas en este parcial._
 <td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/algebra_relacional.png" width="260" alt="Relational algebra query with its result" loading="lazy"></a><br><sub>Relational algebra query with its result</sub></td>
 </tr>
 <tr>
+<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/supabase_rela.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/supabase_rela.png" width="260" alt="Relational model or normalization analysis" loading="lazy"></a><br><sub>Relational model or normalization analysis</sub></td>
 <td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/sismic_a.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/sismic_a.png" width="260" alt="Fork del equipo del repositorio de sismos en GitHub" loading="lazy"></a><br><sub>Fork del equipo del repositorio de sismos en GitHub</sub></td>
 </tr>
 </table>
@@ -2487,18 +2519,19 @@ Un almacén dimensional geoespacial para monitorear obras públicas municipales.
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAlonso-star / EvelynPerez08</b> · Boutique Style · Seismic Data Visualization System · <i>8 capturas</i></summary>
+<summary><b>3CV2 · ValeAlonso-star / EvelynPerez08 / irvinho-21</b> · Boutique Style · Seismic Data Visualization System · <i>8 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAlonso-star"><img src="https://img.shields.io/static/v1?label=&amp;message=ValeAlonso-star&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAlonso-star" loading="lazy"></a>
   <a href="https://github.com/EvelynPerez08"><img src="https://img.shields.io/static/v1?label=&amp;message=EvelynPerez08&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EvelynPerez08" loading="lazy"></a>
+  <a href="https://github.com/irvinho-21"><img src="https://img.shields.io/static/v1?label=&amp;message=irvinho-21&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="irvinho-21" loading="lazy"></a>
   <a href="proyectos/3CV2/Boutique-Style/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/21"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2321&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #21" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/30"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2330&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #30" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/32"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2332&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #32" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/34"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2334&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #34" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/36"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2336&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #36" loading="lazy"></a>
 </p>
-
-<p align="center"><sub>También en el equipo, sin usuario de GitHub registrado: Irvin Gonzales Martinez.</sub></p>
 
 #### Proyecto propio · Boutique Style
 
@@ -2748,16 +2781,16 @@ _El equipo no entregó capturas en este parcial._
 </details>
 
 <details>
-<summary><b>3CV2 · ValeAR1 / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>9 capturas</i></summary>
+<summary><b>3CV2 · ValeAR1 / DaichiMercer / AngelaItzelRoldan</b> · FARMACONTROL · Water consumption in Mexico City (Data Warehouse IJCOPI) · <i>7 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/ValeAR1"><img src="https://img.shields.io/static/v1?label=&amp;message=ValeAR1&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ValeAR1" loading="lazy"></a>
+  <a href="https://github.com/DaichiMercer"><img src="https://img.shields.io/static/v1?label=&amp;message=DaichiMercer&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="DaichiMercer" loading="lazy"></a>
   <a href="https://github.com/AngelaItzelRoldan"><img src="https://img.shields.io/static/v1?label=&amp;message=AngelaItzelRoldan&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AngelaItzelRoldan" loading="lazy"></a>
   <a href="proyectos/3CV2/FARMACONTROL/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/28"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2328&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #28" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/35"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2335&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #35" loading="lazy"></a>
 </p>
-
-<p align="center"><sub>También en el equipo, sin usuario de GitHub registrado: David García.</sub></p>
 
 #### Proyecto propio · FARMACONTROL
 
@@ -2769,12 +2802,8 @@ Sistema de gestión para una farmacia con backend en FastAPI, interfaz web y bas
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/consulta-optimizada-explain.png"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/consulta-optimizada-explain.png" width="260" alt="Query result in the final application" loading="lazy"></a><br><sub>Query result in the final application</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/validacion-errores-api.png"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/validacion-errores-api.png" width="260" alt="Validation in the final application" loading="lazy"></a><br><sub>Validation in the final application</sub></td>
-<td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-productos.png"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-productos.png" width="260" alt="Aplicación final: vista de productos" loading="lazy"></a><br><sub>Aplicación final: vista de productos</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-lotes.png"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-lotes.png" width="260" alt="Aplicación final: vista de lotes" loading="lazy"></a><br><sub>Aplicación final: vista de lotes</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-productos.png"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-productos.png" width="260" alt="Product catalog" loading="lazy"></a><br><sub>Product catalog</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-lotes.png"><img src="proyectos/3CV2/FARMACONTROL/propio/docs/img/parcial-3/app-mejoras-lotes.png" width="260" alt="Batches and expiration dates" loading="lazy"></a><br><sub>Batches and expiration dates</sub></td>
 </tr>
 </table>
 
@@ -2790,7 +2819,7 @@ Almacén de datos del consumo de agua facturado en la Ciudad de México (70,886 
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-antes.png"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-antes.png" width="260" alt="Before improvement 1" loading="lazy"></a><br><sub>Before improvement 1</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-antes2.png"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-antes2.png" width="260" alt="Before improvement 1" loading="lazy"></a><br><sub>Before improvement 1</sub></td>
 <td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-despues.png"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba1-despues.png" width="260" alt="After improvement 1" loading="lazy"></a><br><sub>After improvement 1</sub></td>
 <td align="center" width="33%"><a href="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba2yprueba3-antes.png"><img src="proyectos/3CV2/FARMACONTROL/principal/docs/img/parcial-3/imagen-prueba2yprueba3-antes.png" width="260" alt="Before improvement 2" loading="lazy"></a><br><sub>Before improvement 2</sub></td>
 </tr>
@@ -2931,12 +2960,13 @@ Observatorio en el navegador que compara secuencias de sismos en cuatro catálog
 </details>
 
 <details>
-<summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>sin capturas</i></summary>
+<summary><b>3CV2 · zacksito6</b> · Sistema de Prevención de Apagones (CFE) · Almacén de Datos Sísmicos (Seismic_Data_Geosciences) · <i>4 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/zacksito6"><img src="https://img.shields.io/static/v1?label=&amp;message=zacksito6&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="zacksito6" loading="lazy"></a>
   <a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/14"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2314&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #14" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/37"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2337&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #37" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · Sistema de Prevención de Apagones (CFE)
@@ -2947,7 +2977,16 @@ Diseño de un sistema operativo interno que monitorea lecturas de carga de trans
   <a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/README.md#tercer-parcial-sistema-final-y-evidencias-integradas"><img src="https://img.shields.io/static/v1?label=&amp;message=P%C3%A1gina%20del%20proyecto&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Página del proyecto" loading="lazy"></a>
 </p>
 
-_El equipo no entregó capturas en este parcial._
+<table>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-3/01-consulta.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-3/01-consulta.png" width="260" alt="Consulta ciudadana por alcaldía o colonia" loading="lazy"></a><br><sub>Consulta ciudadana por alcaldía o colonia</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-3/02-estadisticas.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-3/02-estadisticas.png" width="260" alt="Tablero de estadísticas de la red" loading="lazy"></a><br><sub>Tablero de estadísticas de la red</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-3/03-mapa-riesgo.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-3/03-mapa-riesgo.png" width="260" alt="Mapa interactivo de riesgo" loading="lazy"></a><br><sub>Mapa interactivo de riesgo</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-3/04-portal-personal.png"><img src="proyectos/3CV2/Ramirez_Gonzalez_Jose_Issac/propio/docs/img/parcial-3/04-portal-personal.png" width="260" alt="Portal de acceso del personal de CFE" loading="lazy"></a><br><sub>Portal de acceso del personal de CFE</sub></td>
+</tr>
+</table>
 
 #### Proyecto asignado · Almacén de Datos Sísmicos (Seismic_Data_Geosciences)
 
@@ -3146,13 +3185,14 @@ Tablero estático y almacén de datos en PostgreSQL sobre el consumo de agua en 
 </details>
 
 <details>
-<summary><b>3CV4 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>sin capturas</i></summary>
+<summary><b>3CV4 · AndresGzX / Xavxd</b> · eKaizen · Seismic Data Visualization System (Sismos) · <i>6 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/AndresGzX"><img src="https://img.shields.io/static/v1?label=&amp;message=AndresGzX&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AndresGzX" loading="lazy"></a>
   <a href="https://github.com/Xavxd"><img src="https://img.shields.io/static/v1?label=&amp;message=Xavxd&amp;color=116466&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Xavxd" loading="lazy"></a>
   <a href="proyectos/3CV4/Ekaizen/README.md"><img src="https://img.shields.io/static/v1?label=&amp;message=Portafolio%20del%20equipo&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/22"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2322&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #22" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/38"><img src="https://img.shields.io/static/v1?label=&amp;message=PR%20%2338&amp;color=6F1D46&amp;style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #38" loading="lazy"></a>
 </p>
 
 #### Proyecto propio · eKaizen
@@ -3165,7 +3205,18 @@ Plataforma web que premia acciones ecológicas: los miembros ganan EcoPoints por
   <a href="https://youtu.be/A8mDS2NndLQ"><img src="https://img.shields.io/static/v1?label=&amp;message=Demo%20en%20YouTube&amp;color=B42339&amp;style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Demo en YouTube" loading="lazy"></a>
 </p>
 
-_El equipo no entregó capturas en este parcial._
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://youtu.be/A8mDS2NndLQ"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/landing_propio.jpg" width="260" alt="Original project demo video thumbnail" loading="lazy"></a><br><sub>Original project demo video thumbnail</sub></td>
+<td align="center" width="33%"><a href="https://youtu.be/A8mDS2NndLQ"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/02-repositorio-revision.png" width="260" alt="Assigned project demo video thumbnail" loading="lazy"></a><br><sub>Assigned project demo video thumbnail</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/login_propio.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-1/login_propio.png" width="260" alt="Registration in the final application" loading="lazy"></a><br><sub>Registration in the final application</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/select_prueba.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-2/select_prueba.png" width="260" alt="Query result in the final application" loading="lazy"></a><br><sub>Query result in the final application</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/registro_propio.png"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/registro_propio.png" width="260" alt="Report in the final application" loading="lazy"></a><br><sub>Report in the final application</sub></td>
+<td align="center" width="33%"><a href="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg"><img src="proyectos/3CV4/Ekaizen/propio/docs/img/parcial-3/validacion_propio.jpeg" width="260" alt="Validation in the final application" loading="lazy"></a><br><sub>Validation in the final application</sub></td>
+</tr>
+</table>
 
 #### Proyecto asignado · Seismic Data Visualization System (Sismos)
 
