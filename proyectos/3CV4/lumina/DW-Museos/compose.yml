@@ -1,0 +1,17 @@
+services:
+  postgres_dw:
+    image: postgres:18
+    container_name: dw_museos
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: dw_museos
+      POSTGRES_DB: dw_museos
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata_18_museos:/var/lib/postgresql
+      - ./datos:/datos
+
+volumes:
+  pgdata_18_museos:
