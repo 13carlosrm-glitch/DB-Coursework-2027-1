@@ -2,7 +2,7 @@
 
 Semester 2027-1 · 3BV1 · IPN · ESCOM
 
-<!-- Replace TEAM_PR_URL once the Pull Request is opened. -->
+<!-- Replace https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/107 once the Pull Request is opened. -->
 
 <p align="center">
   <a href="#partial-1"><img alt="See Partial 1" src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge"></a>
@@ -16,7 +16,7 @@ Format reference · [Android coursework repository](https://github.com/gabrielhu
 | --- | --- | --- |
 | Adrian Valencia Villanueva | [@M4VVii](https://github.com/M4VVii) | EER & relational modeling (`mlops_trazabilidad`), PostgreSQL 17 DDL/DML migrations, RBAC security, OpenML ETL pipeline, and `DWSismos` fork setup & referential integrity audit |
 
-[Team pull request](TEAM_PR_URL). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
+[Team pull request](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/107). Each student pastes this URL in their own Classroom submission. All team members use the same pull request URL.
 
 ## Partial 1
 
