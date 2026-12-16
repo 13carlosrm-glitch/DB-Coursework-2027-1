@@ -1,57 +1,198 @@
-# Database projects · AEROIPN
+# Database Projects | AEROIPN
 
-Semester 2027-1 · 3CV4 · IPN · ESCOM
+Semester 2027-1 | Group 3CV4 | IPN - ESCOM
 
-<p align="center">
-  <a href="#partial-1"><img src="https://img.shields.io/badge/Partial%201-6F1D46?style=for-the-badge" alt="See Partial 1" loading="lazy"></a>
-  <a href="#partial-2"><img src="https://img.shields.io/badge/Partial%202-6F1D46?style=for-the-badge" alt="See Partial 2" loading="lazy"></a>
-  <a href="#partial-3"><img src="https://img.shields.io/badge/Partial%203-6F1D46?style=for-the-badge" alt="See Partial 3" loading="lazy"></a>
-</p>
 
-A flight reservation web application, named only in the pull request description. The team has not documented any models, application, database work or evidence yet.
+## Team members and contributions
 
-| Team member | GitHub | Contribution |
-| --- | --- | --- |
-| danniwla | [@danniwla](https://github.com/danniwla) | Not described by the team |
-| Medina Angeles Carlos Antonio | [@carlosmedina12](https://github.com/carlosmedina12) | Not described by the team |
+### Daniela Campos Ramírez (@danniwla)
 
-Team pull requests: [#23](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/23), [#76](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/76) and [#77](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/77). Each student pastes the team pull request URL in their own Classroom submission.
+- Database design and implementation.
+- ER, EER and relational model updates.
+- AEROIPN reservation system development.
+- Docker and PostgreSQL configuration.
+- Public deployment using Render and Neon.
+- Implementation of advanced seismic filters.
+- SQL queries and relational algebra verification.
+- Functional testing and evidence collection.
+- Technical documentation and final portfolio integration.
+
+### Carlos Antonio Medina Ángeles (@carlosmedina12)
+
+- Participation in database coursework and practical activities.
+- Collaboration in database modeling.
+- Team repository management.
+- Collaboration in the preparation of audiovisual material.
+
+### Carlos Rivera Martínez
+
+- Participation in database coursework and practical activities.
+- Collaboration in ER, EER and relational modeling.
+- Collaboration in the preparation of audiovisual material.
+
+
+## Project overview
+
+This portfolio presents the development, implementation, documentation and verification of two database projects throughout the three evaluation periods of the Database course.
+
+### Original project: AEROIPN
+
+A web application for flight reservations that integrates a relational database, flight availability management, passenger registration and reservation processing.
+
+- [Project documentation](propio/README.md)
+- [Source code](https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC/tree/c54aa27/aeroipn)
+- [Public application](https://aeroipn.onrender.com)
+
+### Assigned project: Seismic Data Visualization System
+
+A system for analyzing and visualizing seismic activity in Mexico, integrating historical seismic records, demographic information and economic impact indicators through a PostgreSQL data warehouse.
+
+- [Project documentation](principal/README.md)
+- [Original repository](https://github.com/gabrielhuav/Seismic-Data-Visualization-System)
+- [Submitted source code](https://github.com/danniwla/Seismic-Data-Visualization-System/tree/a9e61c5)
+- [Static public demonstration](https://danniwla.github.io/Seismic-Data-Visualization-System/)
 
 ## Partial 1
 
-| Project | Required evidence | Submitted |
+### Original project
+
+- Project definition and problem statement.
+- Entity-Relationship model.
+- Extended Entity-Relationship model.
+- Relational database model.
+
+| ER model | EER model | Relational model |
 | --- | --- | --- |
-| [Original project · AEROIPN](propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-| Assigned project | Original article, repository and revision, downloaded folder, and its data or schema | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+| ![ER](propio/docs/img/parcial-1/modelo-er.png) | ![EER](propio/docs/img/parcial-1/modelo-eer.png) | ![Relational](propio/docs/img/parcial-1/modelo-relacional.png) |
 
-### Gallery · Partial 1
+### Assigned project
 
-<img src="https://img.shields.io/badge/No%20captures%20submitted%20for%20this%20partial-6E7781?style=for-the-badge" alt="No captures submitted for this partial" loading="lazy">
+- Review of the original research article.
+- Analysis of the original repository.
+- Identification of the data warehouse structure.
+
+[Assigned project documentation](principal/README.md#partial-1)
 
 ## Partial 2
 
-| Project | Required evidence | Submitted |
+### Original project
+
+- Public application deployment.
+- PostgreSQL database hosted on Neon.
+- Backend deployment on Render.
+- Reservation verification from an external network.
+
+| Public application | Mobile reservation |
+| --- | --- |
+| ![Application](propio/docs/img/parcial-2/pagina-publica.png) | ![Reservation](propio/docs/img/parcial-2/reservacion-celular.png) |
+
+| Database verification | Deployment |
+| --- | --- |
+| ![Database](propio/docs/img/parcial-2/registro-neon.png) | ![Deployment](propio/docs/img/parcial-2/despliegue-render.png) |
+
+### Assigned project
+
+- PostgreSQL data warehouse implementation using Docker.
+- SQL queries and relational algebra analysis.
+- Data warehouse normalization analysis.
+- Improvement proposals.
+
+| Query 1 | Query 2 | Query 3 |
 | --- | --- | --- |
-| [Original project · AEROIPN](propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-| Assigned project | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-
-### Gallery · Partial 2
-
-<img src="https://img.shields.io/badge/No%20captures%20submitted%20for%20this%20partial-6E7781?style=for-the-badge" alt="No captures submitted for this partial" loading="lazy">
+| ![Query 1](principal/docs/img/parcial-2/01_sismos_filtrados.png) | ![Query 2](principal/docs/img/parcial-2/02_sismos_por_estado.png) | ![Query 3](principal/docs/img/parcial-2/03_impacto_economico.png) |
 
 ## Partial 3
 
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · AEROIPN](propio/README.md) | Five distinct captures of the finished application in use and the demo video | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-| Assigned project | At least one capture per implemented improvement with before-and-after results, and the demo video | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+### Original project
 
-### Original project · AEROIPN
+The final version integrates flight reservations, database integrity constraints, flight specialization, availability calculations and public deployment.
 
-#### Demo video
+| Public application | Reservation |
+| --- | --- |
+| ![Application](propio/docs/img/parcial-3/pagina-publica.png) | ![Reservation](propio/docs/img/parcial-3/reservacion-celular.png) |
 
-<img src="https://img.shields.io/badge/Video%20not%20submitted%20yet-6E7781?style=for-the-badge" alt="Video not submitted yet" loading="lazy">
+| Database record | Flight availability |
+| --- | --- |
+| ![Database](propio/docs/img/parcial-3/registro-neon.png) | ![Availability](propio/docs/img/parcial-3/disponibilidad-neon.png) |
 
-### Gallery · Partial 3
+| Local installation | Local reservation |
+| --- | --- |
+| ![Installation](propio/docs/img/parcial-3/instalacion-local-tablas.png) | ![Reservation](propio/docs/img/parcial-3/instalacion-local-reservacion.png) |
 
-<img src="https://img.shields.io/badge/No%20captures%20submitted%20for%20this%20partial-6E7781?style=for-the-badge" alt="No captures submitted for this partial" loading="lazy">
+### Assigned project
+
+The implemented improvement adds advanced filters to the seismic statistics module, including date range, state, magnitude and depth.
+
+| Before | After |
+| --- | --- |
+| ![Before](principal/docs/img/parcial-3/01_estadisticas_originales.png) | ![After](principal/docs/img/parcial-3/01_filtros_avanzados.png) |
+
+### Improvement verification
+
+![Filtered results](principal/docs/img/parcial-3/02_resultados_filtrados.png)
+
+
+## Final video demonstration
+
+The final video includes the functional demonstration of both projects:
+
+- AEROIPN: Flight Reservation System.
+- Seismic Data Visualization System.
+
+[Watch the final video demonstration on YouTube](https://youtu.be/7E50fZiQXHg)
+
+
+## Pull requests
+
+### Coursework repository
+
+- [Pull Request #23](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/23)
+- [Pull Request #76](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/76)
+- [Pull Request #77](https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/77)
+
+### Project implementation
+
+- [AEROIPN implementation](https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC/pull/10)
+- [Seismic system improvement](https://github.com/danniwla/Seismic-Data-Visualization-System/pull/1)
+
+
+## Previous coursework and academic evidence
+
+### Practices 4–5: Domains and referential integrity
+
+- [Practices 4–5 repository](https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC/tree/practica-4-5)
+
+### Practices 6–8: Normalization and relational algebra
+
+- [Submitted coursework revision](https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC/tree/86fb22f/practica6-8)
+- [Functional dependencies and normalization](https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC/blob/86fb22f/practica6-8/normalizacion.md)
+- [Relational algebra](https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC/blob/86fb22f/practica6-8/algebra.md)
+- [Data warehouse normalization](https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC/blob/86fb22f/practica6-8/almacen-y-formas-normales.md)
+- [SQL queries](https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC/blob/86fb22f/practica6-8/consultas/01_consultas_algebra.sql)
+- [RelaX sample dataset](https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC/blob/86fb22f/practica6-8/relax/grupo.txt)
+
+These practices document previous stages of the academic project.
+
+The final AEROIPN implementation uses a revised relational schema. Updated database design, normalization analysis and SQL verification are documented in the individual project sections.
+
+
+The previous RelaX documentation contains proposed expressions and sample data.
+
+Updated relational algebra expressions, SQL comparisons and RelaX execution evidence are available in the individual project documentation:
+
+- [AEROIPN documentation](propio/README.md)
+- [Seismic Data Visualization System documentation](principal/README.md)
+
+
+## Credits and AI disclosure
+
+The assigned project is based on the original Seismic Data Visualization System and its associated research.
+
+ChatGPT was used as a supporting tool for technical explanations, database modeling, debugging, code assistance and documentation.
+
+## Institution
+
+
+- Instituto Politécnico Nacional
+- Escuela Superior de Cómputo
+- Ingeniería en Sistemas Computacionales
