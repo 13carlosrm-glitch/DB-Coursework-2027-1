@@ -50,10 +50,10 @@ Teams are listed by group. Open a team to see what it submitted in Partial 1, Pa
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/30%20teams-6F1D46?style=for-the-badge" alt="30 teams" loading="lazy">
-  <img src="https://img.shields.io/badge/68%20students-116466?style=for-the-badge" alt="68 students" loading="lazy">
-  <img src="https://img.shields.io/badge/824%20screenshots-B42339?style=for-the-badge" alt="824 screenshots" loading="lazy">
-  <img src="https://img.shields.io/badge/89%20pull%20requests-4B5563?style=for-the-badge" alt="89 pull requests" loading="lazy">
+  <img src="https://img.shields.io/badge/31%20teams-6F1D46?style=for-the-badge" alt="31 teams" loading="lazy">
+  <img src="https://img.shields.io/badge/69%20students-116466?style=for-the-badge" alt="69 students" loading="lazy">
+  <img src="https://img.shields.io/badge/845%20screenshots-B42339?style=for-the-badge" alt="845 screenshots" loading="lazy">
+  <img src="https://img.shields.io/badge/90%20pull%20requests-4B5563?style=for-the-badge" alt="90 pull requests" loading="lazy">
 </p>
 
 ### Group 3BV1
@@ -363,6 +363,95 @@ YouTube recording and public link pending.
 | <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/04-reporte.png" alt="Animals by area and status" width="400" loading="lazy"><br>Animals by area and status | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/prototipos.png" alt="Schema prototypes · transaction log" width="400" loading="lazy"><br>Schema prototypes · transaction log |
 | <img src="proyectos/3BV1/HuellaRed/propio/docs/img/parcial-3/05-hogares.png" alt="Foster capacity" width="400" loading="lazy"><br>Foster capacity | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/catalogo.png" alt="R3 · verified SSN snapshot" width="400" loading="lazy"><br>R3 · verified SSN snapshot |
 |  | <img src="proyectos/3BV1/HuellaRed/principal/docs/img/parcial-3/pruebas.png" alt="Automated verification" width="400" loading="lazy"><br>Automated verification |
+
+</details>
+
+<details>
+<summary><b>M4VVii</b> · Trazabilidad MLOps · Seismic Data Visualization System (DWSismos) · <i>21 screenshots</i></summary>
+
+<p align="center">
+  <a href="https://github.com/M4VVii"><img src="https://img.shields.io/badge/M4VVii-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="M4VVii" loading="lazy"></a>
+  <a href="proyectos/3BV1/M4VVii/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/107"><img src="https://img.shields.io/badge/PR%20%23107-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #107" loading="lazy"></a>
+</p>
+
+#### Partial 1 · Models and the assigned article
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Trazabilidad MLOps](proyectos/3BV1/M4VVii/propio/README.md#partial-1) | Domain problem definition, ER diagram, EER diagram (Chen & Crow's Feet), complete 3NF relational model (`esquema.sql`), and static project landing page |
+| [Assigned project · Seismic Data Visualization System (`DWSismos`)](proyectos/3BV1/M4VVii/principal/README.md#partial-1) | Original AZCATL 2026 article, fork (`M4VVii/Seismic-Data-Visualization-System`) & upstream revision, local Docker/PostgreSQL setup, and star-schema structure inspection |
+
+##### Gallery · Partial 1
+
+| Original project · 4 captures | Assigned project · 4 captures |
+| --- | --- |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-1/01-er.png" alt="ER diagram" width="400" loading="lazy"><br>ER diagram (Chen notation) | <img src="proyectos/3BV1/M4VVii/principal/docs/img/parcial-1/01-articulo-original.png" alt="Title and authors of the original article" width="400" loading="lazy"><br>Original article with title, authors, and DOI (`10.24275/AZC2026E1004`) |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-1/02-eer.png" alt="EER diagram" width="400" loading="lazy"><br>EER diagram with generalization/specialization and weak entities | <img src="proyectos/3BV1/M4VVii/principal/docs/img/parcial-1/02-repositorio-revision.png" alt="Original repository and revision" width="400" loading="lazy"><br>Fork [`M4VVii/Seismic-Data-Visualization-System`](https://github.com/M4VVii/Seismic-Data-Visualization-System) and upstream revision |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-1/03-relacional.png" alt="Complete relational model" width="400" loading="lazy"><br>Complete 3NF relational model (`mlops_trazabilidad`) | <img src="proyectos/3BV1/M4VVii/principal/docs/img/parcial-1/03-carpeta-descargada.png" alt="Downloaded local project folder" width="400" loading="lazy"><br>Local container and project files running on Linux Mint |
+| *Public landing page not delivered (coursework scope covered through Practice 5.1)* | <img src="proyectos/3BV1/M4VVii/principal/docs/img/parcial-1/04-fuente-datos-esquema.png" alt="Source, data, or schema" width="400" loading="lazy"><br>Dimensional star schema (`DWSismos`) and SSN catalog structure |
+
+#### Partial 2 · Public application and relational algebra
+
+| Project | Evidence |
+| --- | --- |
+| [Original project · Trazabilidad MLOps](proyectos/3BV1/M4VVii/propio/README.md#partial-2) | PostgreSQL 17 database layer, automated Python/OpenML ETL ingestion (`1,240` records), domain `CHECK` constraints, and `SELECT` verification queries. [Deployment & data architecture diagram](proyectos/3BV1/M4VVii/propio/README.md#partial-2) |
+| [Assigned project · Seismic Data Visualization System (`DWSismos`)](proyectos/3BV1/M4VVii/principal/README.md#partial-2) | Literature review & manuscript synthesis, local clone verification (`M4VVii`), three relational algebra queries with SQL & results, star-schema normalization analysis, and proposed AI/integrity improvements |
+
+##### Gallery · Partial 2
+
+| Original project · 4 captures | Assigned project |
+| --- | --- |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-2/01-app-entrada.png" alt="Database container and schema initialization" width="400" loading="lazy"><br>PostgreSQL 17 container (`pg_mlops`) and migrated domains | <img src="proyectos/3BV1/M4VVii/principal/docs/img/parcial-2/01-articulo-actualizado.png" alt="Updated manuscript" width="400" loading="lazy"><br>Literature synthesis and technical review of `DWSismos` |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-2/02-app-registro.png" alt="Automated ETL ingestion from OpenML" width="400" loading="lazy"><br>Idempotent bulk ingestion of real OpenML dataset records | <img src="proyectos/3BV1/M4VVii/principal/docs/img/parcial-2/clon-M4VVii.png" alt="Repository cloned by M4VVii" width="400" loading="lazy"><br>Local clone of `M4VVii/Seismic-Data-Visualization-System` and isolated database copy |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Backend ETL connection to PostgreSQL 17" width="400" loading="lazy"><br>Python (`psycopg`) connection to PostgreSQL 17 using environment variables (credentials hidden) | <img src="proyectos/3BV1/M4VVii/principal/docs/img/parcial-2/consulta-01.png" alt="Relational algebra query with its result" width="400" loading="lazy"><br>Relational algebra expression and SQL query result on `DWSismos` |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT verification of ingested records" width="400" loading="lazy"><br>`SELECT` query verifying stored keys, metrics, and referential links | <img src="proyectos/3BV1/M4VVii/principal/docs/img/parcial-2/modelo-o-normalizacion.png" alt="Relational model or normalization analysis" width="400" loading="lazy"><br>Dimensional denormalization vs. 3NF comparative analysis |
+
+#### Partial 3 · Finished application and improvements
+
+Show each complete project in a YouTube demo, preferably within 15 minutes per project. Use two videos or one shared video. For a shared video, link each project's button and thumbnail to the timestamp where its demo starts.
+
+##### Original project · Trazabilidad MLOps
+
+`Trazabilidad MLOps` implements the complete relational persistence, domain enforcement, role-based access control (RBAC), ACID transaction management (`SAVEPOINT`), and automated OpenML data ingestion layer in PostgreSQL 17 for tracking machine learning models, versions, training datasets, and deployments. *(Note: Development focused on the relational database core, ETL pipeline, and security policies; the public web frontend/API layer remains at the static overview stage.)*
+
+<p>
+  <a href="proyectos/3BV1/M4VVii/propio/README.md#partial-3"><img alt="Original project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge" loading="lazy"></a>
+  <a href="https://github.com/M4VVii/bd-practices/tree/practica4-5"><img alt="Original project source at the submitted revision" src="https://img.shields.io/badge/Source%20code-116466?style=for-the-badge&amp;logo=github" loading="lazy"></a>
+  <a href="https://github.com/M4VVii/bd-practices"><img alt="Open the static project overview" src="https://img.shields.io/badge/Project%20repository-116466?style=for-the-badge" loading="lazy"></a>
+</p>
+
+[Team contributions](https://github.com/M4VVii/bd-practices/commits/practica4-5) · [Coursework Repository](https://github.com/M4VVii/bd-practices)
+
+###### Demo video
+
+*Demo video not included (coursework scope covered through Practice 5.1).*
+
+##### Assigned project · Seismic Data Visualization System (`DWSismos`)
+
+`Seismic Data Visualization System` is a dimensional data warehouse (`DWSismos`) and visualization platform built over historical seismic records from Mexico's National Seismological Service (SSN). Contributions in [`M4VVii/Seismic-Data-Visualization-System`](https://github.com/M4VVii/Seismic-Data-Visualization-System) and [`M4VVii/bd-practices`](https://github.com/M4VVii/bd-practices) include local containerized deployment, reverse engineering of the star schema, comparative normalization analysis, an ML anomaly-detection schema extension, and an integrity audit adding explicit foreign key constraints on an isolated copy.
+
+<p>
+  <a href="proyectos/3BV1/M4VVii/principal/README.md#partial-3"><img alt="Assigned project details" src="https://img.shields.io/badge/Project%20details-6F1D46?style=for-the-badge" loading="lazy"></a>
+  <a href="https://github.com/M4VVii/Seismic-Data-Visualization-System"><img alt="Assigned project fork at the submitted revision" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github" loading="lazy"></a>
+  <a href="https://gabrielhuav.github.io/Seismic-Data-Visualization-System/"><img alt="Open the assigned project in GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-116466?style=for-the-badge" loading="lazy"></a>
+</p>
+
+[Team contributions](https://github.com/M4VVii/bd-practices/tree/practica4-5/P4-5/practica5)
+
+###### Demo video
+
+*Demo video not included (coursework scope covered through Practice 5.1).*
+
+##### Gallery · Partial 3
+
+| Original project · 5 distinct captures | Assigned project · at least 1 capture per implemented improvement |
+| --- | --- |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-3/01-inicio.png" alt="Database domains and RBAC roles" width="400" loading="lazy"><br>Custom `DOMAIN` definitions and RBAC role hierarchy (`app_mlops`, `ro_mlops`, `admin_mlops`) | <img src="proyectos/3BV1/M4VVii/principal/docs/img/parcial-3/mejora-01.png" alt="Result of referential integrity and ML schema improvements" width="400" loading="lazy"><br>Warehouse referential integrity audit & explicit `FOREIGN KEY` validation on isolated copy · [Before-and-after verification](https://github.com/M4VVii/bd-practices/blob/practica4-5/P4-5/practica5/docs-p5/integridad-almacen.md) |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-3/02-registro.png" alt="Idempotent OpenML data ingestion" width="400" loading="lazy"><br>Successful bulk registration of `1,240` OpenML datasets via `COPY` | |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-3/03-consulta.png" alt="Lineage and deployment query" width="400" loading="lazy"><br>Multi-table join tracing models, versions, datasets, and deployments | |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-3/04-reporte.png" alt="Referential integrity and audit report" width="400" loading="lazy"><br>Orphan-key and constraint audit report across all tables | |
+| <img src="proyectos/3BV1/M4VVii/propio/docs/img/parcial-3/05-validacion.png" alt="Domain and ACID transaction validation" width="400" loading="lazy"><br>Domain `CHECK` rejection and atomic `BEGIN` / `SAVEPOINT` / `ROLLBACK` validation | |
 
 </details>
 
@@ -3395,7 +3484,7 @@ _No screenshots were submitted for this partial._
 ### Contributors
 
 <details>
-<summary><b>See the 68 students of the semester by group</b></summary>
+<summary><b>See the 69 students of the semester by group</b></summary>
 
 Every student on a team this semester. Select a photo to open the GitHub profile.
 
@@ -3412,6 +3501,7 @@ Every student on a team this semester. Select a photo to open the GitHub profile
 </tr>
 <tr>
 <td align="center" width="16%"><a href="https://github.com/lisie02"><img src="https://github.com/lisie02.png?size=120" width="64" height="64" alt="lisie02" loading="lazy"><br><sub>lisie02</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/M4VVii"><img src="https://github.com/M4VVii.png?size=120" width="64" height="64" alt="M4VVii" loading="lazy"><br><sub>M4VVii</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/oatbrend"><img src="https://github.com/oatbrend.png?size=120" width="64" height="64" alt="oatbrend" loading="lazy"><br><sub>oatbrend</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/OmarFloresIIA"><img src="https://github.com/OmarFloresIIA.png?size=120" width="64" height="64" alt="OmarFloresIIA" loading="lazy"><br><sub>OmarFloresIIA</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/pepeluis280807-boop"><img src="https://github.com/pepeluis280807-boop.png?size=120" width="64" height="64" alt="pepeluis280807-boop" loading="lazy"><br><sub>pepeluis280807-boop</sub></a></td>
