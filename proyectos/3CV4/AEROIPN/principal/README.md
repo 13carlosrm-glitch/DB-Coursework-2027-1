@@ -727,9 +727,9 @@ The static GitHub Pages demonstration does not execute PHP or connect directly t
 - [Database scripts](https://github.com/danniwla/Seismic-Data-Visualization-System/tree/a9e61c5/sql)
 - [Technical documentation](https://github.com/danniwla/Seismic-Data-Visualization-System/blob/a9e61c5/README.md)
 
-### Demo video
+## Video demonstration
 
-Pending publication on YouTube.
+[Watch the final video demonstration on YouTube](https://youtu.be/7E50fZiQXHg)
 
 ## Contributions
 

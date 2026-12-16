@@ -536,9 +536,9 @@ Public deployment:
 
 [Team coursework repository](https://github.com/carlosmedina12/MedinaAngelesCarlosAntonio3CV4_ISC)
 
-### Demo video
+## Video demonstration
 
-Pending publication on YouTube.
+[Watch the final video demonstration on YouTube](https://youtu.be/7E50fZiQXHg)
 
 ## Contributions
 

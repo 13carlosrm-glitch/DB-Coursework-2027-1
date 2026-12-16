@@ -131,10 +131,16 @@ The implemented improvement adds advanced filters to the seismic statistics modu
 
 ![Filtered results](principal/docs/img/parcial-3/02_resultados_filtrados.png)
 
-## Demo videos
 
-- Original project: Pending publication.
-- Assigned project: Pending publication.
+## Final video demonstration
+
+The final video includes the functional demonstration of both projects:
+
+- AEROIPN: Flight Reservation System.
+- Seismic Data Visualization System.
+
+[Watch the final video demonstration on YouTube](https://youtu.be/7E50fZiQXHg)
+
 
 ## Pull requests
 
@@ -169,7 +175,13 @@ These practices document previous stages of the academic project.
 
 The final AEROIPN implementation uses a revised relational schema. Updated database design, normalization analysis and SQL verification are documented in the individual project sections.
 
-The previous RelaX documentation contains proposed expressions and sample data. Execution evidence remains to be completed.
+
+The previous RelaX documentation contains proposed expressions and sample data.
+
+Updated relational algebra expressions, SQL comparisons and RelaX execution evidence are available in the individual project documentation:
+
+- [AEROIPN documentation](propio/README.md)
+- [Seismic Data Visualization System documentation](principal/README.md)
 
 
 ## Credits and AI disclosure
