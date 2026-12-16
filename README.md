@@ -52,8 +52,8 @@ Teams are listed by group. Open a team to see what it submitted in Partial 1, Pa
 <p align="center">
   <img src="https://img.shields.io/badge/31%20teams-6F1D46?style=for-the-badge" alt="31 teams" loading="lazy">
   <img src="https://img.shields.io/badge/69%20students-116466?style=for-the-badge" alt="69 students" loading="lazy">
-  <img src="https://img.shields.io/badge/845%20screenshots-B42339?style=for-the-badge" alt="845 screenshots" loading="lazy">
-  <img src="https://img.shields.io/badge/90%20pull%20requests-4B5563?style=for-the-badge" alt="90 pull requests" loading="lazy">
+  <img src="https://img.shields.io/badge/886%20screenshots-B42339?style=for-the-badge" alt="886 screenshots" loading="lazy">
+  <img src="https://img.shields.io/badge/94%20pull%20requests-4B5563?style=for-the-badge" alt="94 pull requests" loading="lazy">
 </p>
 
 ### Group 3BV1
@@ -66,6 +66,7 @@ Teams are listed by group. Open a team to see what it submitted in Partial 1, Pa
   <a href="https://github.com/RamsesSalinas333"><img src="https://img.shields.io/badge/RamsesSalinas333-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="RamsesSalinas333" loading="lazy"></a>
   <a href="proyectos/D%C2%B4taling%20auto/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/44"><img src="https://img.shields.io/badge/PR%20%2344-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #44" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/111"><img src="https://img.shields.io/badge/PR%20%23111-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #111" loading="lazy"></a>
 </p>
 
 #### Partial 1 · Models and the assigned article
@@ -677,6 +678,7 @@ Observatorio de datos sísmicos en el navegador (fork del repositorio asignado).
   <a href="proyectos/3CV2/Almacen-El-Piston/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/5"><img src="https://img.shields.io/badge/PR%20%235-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #5" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/83"><img src="https://img.shields.io/badge/PR%20%2383-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #83" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/108"><img src="https://img.shields.io/badge/PR%20%23108-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #108" loading="lazy"></a>
 </p>
 
 #### Partial 1 · Models and the assigned article
@@ -2262,7 +2264,7 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
 ### Group 3CV4
 
 <details>
-<summary><b>danniwla / carlosmedina12</b> · AEROIPN · <i>no screenshots</i></summary>
+<summary><b>danniwla / carlosmedina12</b> · AEROIPN · <i>21 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/danniwla"><img src="https://img.shields.io/badge/danniwla-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="danniwla" loading="lazy"></a>
@@ -2272,46 +2274,148 @@ Show each complete project in a YouTube demo, preferably within 15 minutes per p
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/76"><img src="https://img.shields.io/badge/PR%20%2376-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #76" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/77"><img src="https://img.shields.io/badge/PR%20%2377-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #77" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/80"><img src="https://img.shields.io/badge/PR%20%2380-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #80" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/109"><img src="https://img.shields.io/badge/PR%20%23109-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #109" loading="lazy"></a>
 </p>
 
 #### Partial 1 · Models and the assigned article
 
-| Project | Required evidence | Submitted |
+##### Original project
+
+- Project definition and problem statement.
+- Entity-Relationship model.
+- Extended Entity-Relationship model.
+- Relational database model.
+
+| ER model | EER model | Relational model |
 | --- | --- | --- |
-| [Original project · AEROIPN](proyectos/3CV4/AEROIPN/propio/README.md) | Project idea, ER diagram, EER diagram, complete relational model and the published landing page | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-| Assigned project | Original article, repository and revision, downloaded folder, and its data or schema | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+| <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-1/modelo-er.png" alt="ER" width="400" loading="lazy"> | <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-1/modelo-eer.png" alt="EER" width="400" loading="lazy"> | <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-1/modelo-relacional.png" alt="Relational" width="400" loading="lazy"> |
 
-##### Gallery · Partial 1
+##### Assigned project
 
-<img src="https://img.shields.io/badge/No%20captures%20submitted%20for%20this%20partial-6E7781?style=for-the-badge" alt="No captures submitted for this partial" loading="lazy">
+- Review of the original research article.
+- Analysis of the original repository.
+- Identification of the data warehouse structure.
+
+[Assigned project documentation](proyectos/3CV4/AEROIPN/principal/README.md#partial-1)
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-1/landing-original.png" width="400" alt="Original AEROIPN landing page" loading="lazy"><br><sub>Original AEROIPN landing page</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-1/01-articulo-original.png" width="400" alt="Original article" loading="lazy"><br><sub>Original article</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-1/02-repositorio-original.png" width="400" alt="Original repository" loading="lazy"><br><sub>Original repository</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-1/03-carpeta-descargada.png" width="400" alt="Local repository" loading="lazy"><br><sub>Local repository</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-1/04-esquema-datos.png" width="400" alt="Database tables" loading="lazy"><br><sub>Database tables</sub></td>
+</tr>
+</table>
 
 #### Partial 2 · Public application and relational algebra
 
-| Project | Required evidence | Submitted |
+##### Original project
+
+- Public application deployment.
+- PostgreSQL database hosted on Neon.
+- Backend deployment on Render.
+- Reservation verification from an external network.
+
+| Public application | Mobile reservation |
+| --- | --- |
+| <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-2/pagina-publica.png" alt="Application" width="400" loading="lazy"> | <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-2/reservacion-celular.png" alt="Reservation" width="400" loading="lazy"> |
+
+| Database verification | Deployment |
+| --- | --- |
+| <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-2/registro-neon.png" alt="Database" width="400" loading="lazy"> | <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-2/despliegue-render.png" alt="Deployment" width="400" loading="lazy"> |
+
+##### Assigned project
+
+- PostgreSQL data warehouse implementation using Docker.
+- SQL queries and relational algebra analysis.
+- Data warehouse normalization analysis.
+- Improvement proposals.
+
+| Query 1 | Query 2 | Query 3 |
 | --- | --- | --- |
-| [Original project · AEROIPN](proyectos/3CV4/AEROIPN/propio/README.md) | Public web application, backend connection to the DBMS, and SQL result for the same test record, plus the deployment architecture diagram | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-| Assigned project | Updated manuscript, one local clone per team member, relational algebra queries with results, and the relational model or normalization analysis | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+| <img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-2/01_sismos_filtrados.png" alt="Query 1" width="400" loading="lazy"> | <img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-2/02_sismos_por_estado.png" alt="Query 2" width="400" loading="lazy"> | <img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-2/03_impacto_economico.png" alt="Query 3" width="400" loading="lazy"> |
 
-##### Gallery · Partial 2
+##### More evidence from the team
 
-<img src="https://img.shields.io/badge/No%20captures%20submitted%20for%20this%20partial-6E7781?style=for-the-badge" alt="No captures submitted for this partial" loading="lazy">
+<table>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-2/arquitectura-aeroipn.png" width="400" alt="AEROIPN architecture" loading="lazy"><br><sub>AEROIPN architecture</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-2/relax-consulta.png" width="400" alt="RelaX query" loading="lazy"><br><sub>RelaX query</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-2/relax-arbol.png" width="400" alt="Operator tree" loading="lazy"><br><sub>Operator tree</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-2/relax-resultado.png" width="400" alt="RelaX results" loading="lazy"><br><sub>RelaX results</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-2/sql-resultado.png" width="400" alt="SQL results" loading="lazy"><br><sub>SQL results</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-2/relax-q1-consulta.png" width="400" alt="Query 1" loading="lazy"><br><sub>Query 1</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-2/relax-q1-arbol.png" width="400" alt="Query 1 tree" loading="lazy"><br><sub>Query 1 tree</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-2/relax-q1-resultado.png" width="400" alt="Query 1 result" loading="lazy"><br><sub>Query 1 result</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-2/relax-q1-agregacion.png" width="400" alt="Query 1 aggregation" loading="lazy"><br><sub>Query 1 aggregation</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-2/relax-q2-resultado.png" width="400" alt="Query 2 result" loading="lazy"><br><sub>Query 2 result</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-2/relax-q3-resultado.png" width="400" alt="Query 3 result" loading="lazy"><br><sub>Query 3 result</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-2/sql-muestra-resultados.png" width="400" alt="PostgreSQL sample verification" loading="lazy"><br><sub>PostgreSQL sample verification</sub></td>
+</tr>
+</table>
 
 #### Partial 3 · Finished application and improvements
 
-| Project | Required evidence | Submitted |
-| --- | --- | --- |
-| [Original project · AEROIPN](proyectos/3CV4/AEROIPN/propio/README.md) | Five distinct captures of the finished application in use and the demo video | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
-| Assigned project | At least one capture per implemented improvement with before-and-after results, and the demo video | <img src="https://img.shields.io/badge/Not%20submitted-6E7781?style=for-the-badge" alt="Not submitted" loading="lazy"> |
+##### Original project
 
-##### Original project · AEROIPN
+The final version integrates flight reservations, database integrity constraints, flight specialization, availability calculations and public deployment.
 
-###### Demo video
+| Public application | Reservation |
+| --- | --- |
+| <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-3/pagina-publica.png" alt="Application" width="400" loading="lazy"> | <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-3/reservacion-celular.png" alt="Reservation" width="400" loading="lazy"> |
 
-<img src="https://img.shields.io/badge/Video%20not%20submitted%20yet-6E7781?style=for-the-badge" alt="Video not submitted yet" loading="lazy">
+| Database record | Flight availability |
+| --- | --- |
+| <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-3/registro-neon.png" alt="Database" width="400" loading="lazy"> | <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-3/disponibilidad-neon.png" alt="Availability" width="400" loading="lazy"> |
 
-##### Gallery · Partial 3
+| Local installation | Local reservation |
+| --- | --- |
+| <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-3/instalacion-local-tablas.png" alt="Installation" width="400" loading="lazy"> | <img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-3/instalacion-local-reservacion.png" alt="Reservation" width="400" loading="lazy"> |
 
-<img src="https://img.shields.io/badge/No%20captures%20submitted%20for%20this%20partial-6E7781?style=for-the-badge" alt="No captures submitted for this partial" loading="lazy">
+##### Assigned project
+
+The implemented improvement adds advanced filters to the seismic statistics module, including date range, state, magnitude and depth.
+
+| Before | After |
+| --- | --- |
+| <img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-3/01_estadisticas_originales.png" alt="Before" width="400" loading="lazy"> | <img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-3/01_filtros_avanzados.png" alt="After" width="400" loading="lazy"> |
+
+##### Improvement verification
+
+<img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-3/02_resultados_filtrados.png" alt="Filtered results" width="400" loading="lazy">
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-3/instalacion-local-verificacion.png" width="400" alt="Local verification" loading="lazy"><br><sub>Local verification</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/propio/docs/img/parcial-3/despliegue-render.png" width="400" alt="Render deployment" loading="lazy"><br><sub>Render deployment</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-3/02_mapa_filtros_originales.png" width="400" alt="Original map" loading="lazy"><br><sub>Original map</sub></td>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-3/03_graficas_economicas_originales.png" width="400" alt="Original economic charts" loading="lazy"><br><sub>Original economic charts</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/AEROIPN/principal/docs/img/parcial-3/04_distribucion_poblacional_original.png" width="400" alt="Original population distribution" loading="lazy"><br><sub>Original population distribution</sub></td>
+</tr>
+</table>
 
 </details>
 
@@ -2947,6 +3051,7 @@ A browser-based observatory that compares earthquake sequences across four North
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/69"><img src="https://img.shields.io/badge/PR%20%2369-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #69" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/88"><img src="https://img.shields.io/badge/PR%20%2388-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #88" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/105"><img src="https://img.shields.io/badge/PR%20%23105-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #105" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/110"><img src="https://img.shields.io/badge/PR%20%23110-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #110" loading="lazy"></a>
 </p>
 
 #### Partial 1 · Models and the assigned article
