@@ -50,10 +50,10 @@ Teams are listed by group. Open a team to see what it submitted in Partial 1, Pa
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/29%20teams-6F1D46?style=for-the-badge" alt="29 teams" loading="lazy">
-  <img src="https://img.shields.io/badge/67%20students-116466?style=for-the-badge" alt="67 students" loading="lazy">
-  <img src="https://img.shields.io/badge/812%20screenshots-B42339?style=for-the-badge" alt="812 screenshots" loading="lazy">
-  <img src="https://img.shields.io/badge/85%20pull%20requests-4B5563?style=for-the-badge" alt="85 pull requests" loading="lazy">
+  <img src="https://img.shields.io/badge/30%20teams-6F1D46?style=for-the-badge" alt="30 teams" loading="lazy">
+  <img src="https://img.shields.io/badge/68%20students-116466?style=for-the-badge" alt="68 students" loading="lazy">
+  <img src="https://img.shields.io/badge/824%20screenshots-B42339?style=for-the-badge" alt="824 screenshots" loading="lazy">
+  <img src="https://img.shields.io/badge/89%20pull%20requests-4B5563?style=for-the-badge" alt="89 pull requests" loading="lazy">
 </p>
 
 ### Group 3BV1
@@ -138,6 +138,7 @@ The team reports data integrity constraints and query indexes on the spatial and
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/25"><img src="https://img.shields.io/badge/PR%20%2325-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #25" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/63"><img src="https://img.shields.io/badge/PR%20%2363-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #63" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/85"><img src="https://img.shields.io/badge/PR%20%2385-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #85" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/103"><img src="https://img.shields.io/badge/PR%20%23103-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #103" loading="lazy"></a>
 </p>
 
 #### Partial 1 · Models and the assigned article
@@ -462,6 +463,114 @@ On top of the updated IJCOPI dimensional warehouse and Flask API (`PublicMunicip
 | <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/03-clientes.png" alt="Client directory" width="400" loading="lazy"><br>3. Client directory (national & export clients) | |
 | <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/04-registro.png" alt="Registration in final application" width="400" loading="lazy"><br>4. New client registration saved (`#42`, counter `84`) | |
 | <img src="proyectos/3BV1/ORBON/propio/docs/img/parcial-3/05-diagramas.jpg" alt="Diagrams and documentation" width="400" loading="lazy"><br>5. Integrated ER/EER/Relational diagrams & DDL access | |
+
+</details>
+
+<details>
+<summary><b>hacmoni2</b> · Préstamos ESCOM · Seismic Data Geosciences (datos sísmicos) · <i>11 screenshots</i></summary>
+
+<p align="center">
+  <a href="https://github.com/hacmoni2"><img src="https://img.shields.io/badge/hacmoni2-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="hacmoni2" loading="lazy"></a>
+  <a href="proyectos/3BV1/Prestamos%20Escom/README.md"><img src="https://img.shields.io/badge/Team%20portfolio-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Team portfolio" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/102"><img src="https://img.shields.io/badge/PR%20%23102-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #102" loading="lazy"></a>
+</p>
+
+#### Partial 1 · Models and the assigned article
+
+| Proyecto | Evidencia |
+| --- | --- |
+| [Proyecto propio · Préstamos ESCOM](proyectos/3BV1/Prestamos%20Escom/propio/README.md#parcial-1) | Idea del proyecto y entrevista, diagrama ER, diagrama EER, modelo relacional completo y landing page publicada |
+| [Proyecto asignado · Seismic Data Geosciences](proyectos/3BV1/Prestamos%20Escom/principal/README.md#parcial-1) | Artículo original, repositorio y revisión, carpeta descargada, y fuente, datos o esquema visibles en el repositorio o artículo |
+
+Entrega anterior: [presentación del Parcial 1 (PDF)](proyectos/3BV1/Prestamos%20Escom/propio/docs/entregas/1a-entrega-presentacion.pdf).
+
+##### Galería · Parcial 1
+
+| Proyecto propio · 4 capturas | Proyecto asignado · 4 capturas |
+| --- | --- |
+| <img src="proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-1/01-er.png" alt="Diagrama ER" width="400" loading="lazy"><br>Diagrama ER | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Artículo original con título, autores y DOI o fuente |
+| <img src="proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-1/02-eer.png" alt="Diagrama EER" width="400" loading="lazy"><br>Diagrama EER | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Repositorio original y revisión descargada |
+| <img src="proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-1/03-relacional.png" alt="Modelo relacional" width="400" loading="lazy"><br>Modelo relacional completo | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Carpeta descargada |
+| <img src="proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-1/04-landing-publica.png" alt="Landing page pública" width="400" loading="lazy"><br>Landing page pública | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Fuente, datos o esquema en el repositorio o artículo |
+
+#### Partial 2 · Public application and relational algebra
+
+| Proyecto | Evidencia |
+| --- | --- |
+| [Proyecto propio · Préstamos ESCOM](proyectos/3BV1/Prestamos%20Escom/propio/README.md#parcial-2) | Aplicación web pública, conexión del backend con PostgreSQL 17 y resultado del SELECT del mismo registro de prueba. [Diagrama de arquitectura del despliegue](proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-2/arquitectura.svg) |
+| [Proyecto asignado · Seismic Data Geosciences](proyectos/3BV1/Prestamos%20Escom/principal/README.md#parcial-2) | Manuscrito actualizado (R4), clon local, consultas de álgebra relacional con resultados, análisis de normalización y propuestas de mejora |
+
+Entrega anterior: [presentación del Parcial 2 (PDF)](proyectos/3BV1/Prestamos%20Escom/propio/docs/entregas/2a-entrega-presentacion.pdf).
+
+##### Galería · Parcial 2
+
+| Proyecto propio · 4 capturas | Proyecto asignado |
+| --- | --- |
+| <img src="proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-2/01-app-entrada.png" alt="Pantalla de entrada" width="400" loading="lazy"><br>Pantalla de entrada de la aplicación pública | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Manuscrito actualizado |
+| <img src="proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-2/02-app-registro.png" alt="Registro de prueba" width="400" loading="lazy"><br>Registro de prueba enviado desde la aplicación pública | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Clon en la PC de hacmoni2 |
+| <img src="proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-2/03-backend-sgbd.png" alt="Conexión con el SGBD" width="400" loading="lazy"><br>Conexión del backend con el SGBD, sin credenciales visibles | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Consulta de álgebra relacional 1 y resultado |
+| <img src="proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-2/04-select-registro.png" alt="SELECT del registro" width="400" loading="lazy"><br>SELECT del mismo registro de prueba | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Consulta de álgebra relacional 2 y resultado |
+| | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Consulta de álgebra relacional 3 y resultado |
+| | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Modelo relacional o análisis de normalización |
+
+##### More evidence from the team
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-2/arquitectura.svg" width="400" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
+<td align="center" width="50%"><img src="proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-2/arquitectura.png" width="400" alt="Arquitectura" loading="lazy"><br><sub>Arquitectura</sub></td>
+</tr>
+</table>
+
+#### Partial 3 · Finished application and improvements
+
+Ambos proyectos se muestran en videos de YouTube. **Marcas de tiempo:** proyecto propio `PENDIENTE_MM:SS` · proyecto asignado `PENDIENTE_MM:SS`.
+
+##### Proyecto propio · Préstamos ESCOM
+
+Sistema terminado de gestión de préstamos: registro con verificación por correo, roles (estudiante, personal y administrador), solicitudes y aprobación de préstamos, incidencias con bloqueo temporal de la boleta, recuperación de contraseña y exportación a Excel y PDF.
+
+<p>
+  <a href="proyectos/3BV1/Prestamos%20Escom/propio/README.md#parcial-3"><img alt="Detalles del proyecto propio" src="https://img.shields.io/badge/Detalles%20del%20proyecto-6F1D46?style=for-the-badge" loading="lazy"></a>
+  <a href="https://github.com/hacmoni2/proyecto_propio"><img alt="Código fuente del proyecto propio" src="https://img.shields.io/badge/C%C3%B3digo%20fuente-116466?style=for-the-badge&amp;logo=github" loading="lazy"></a>
+  <a href="https://youtu.be/MsdJQWhF4Ds"><img alt="Ver la demostración en YouTube" src="https://img.shields.io/badge/Demo%20YouTube-116466?style=for-the-badge&amp;logo=youtube" loading="lazy"></a>
+</p>
+
+[Aportaciones del equipo](https://github.com/hacmoni2/proyecto_propio/commits/main) · [GitHub Pages](https://hacmoni2.github.io/ladingpa/)
+
+###### Video de demostración
+
+<a href="https://youtu.be/MsdJQWhF4Ds"><img src="https://img.youtube.com/vi/MsdJQWhF4Ds/hqdefault.jpg" alt="Miniatura del video del proyecto propio" width="400" loading="lazy"></a>
+
+[Ver la demostración del proyecto propio en YouTube](https://youtu.be/MsdJQWhF4Ds)
+
+##### Proyecto asignado · Seismic Data Geosciences
+
+Observatorio de datos sísmicos en el navegador (fork del repositorio asignado). Se implementaron las mejoras propuestas en el Parcial 2 (ver la ficha del proyecto).
+
+<p>
+  <a href="proyectos/3BV1/Prestamos%20Escom/principal/README.md#parcial-3"><img alt="Detalles del proyecto asignado" src="https://img.shields.io/badge/Detalles%20del%20proyecto-6F1D46?style=for-the-badge" loading="lazy"></a>
+  <a href="https://github.com/hacmoni2/Seismic_Data_Geosciences"><img alt="Fork del proyecto asignado" src="https://img.shields.io/badge/Fork-116466?style=for-the-badge&amp;logo=github" loading="lazy"></a>
+  <a href="https://youtu.be/T1_tMn1kD50"><img alt="Ver la demostración en YouTube" src="https://img.shields.io/badge/Demo%20YouTube-116466?style=for-the-badge&amp;logo=youtube" loading="lazy"></a>
+</p>
+
+[Aportaciones del equipo](https://github.com/hacmoni2/Seismic_Data_Geosciences/commits/main)
+
+###### Video de demostración
+
+<a href="https://youtu.be/T1_tMn1kD50"><img src="https://img.youtube.com/vi/T1_tMn1kD50/hqdefault.jpg" alt="Miniatura del video del proyecto asignado" width="400" loading="lazy"></a>
+
+[Ver la demostración del proyecto asignado en YouTube](https://youtu.be/T1_tMn1kD50)
+
+##### Galería · Parcial 3
+
+| Proyecto propio · 5 capturas distintas | Proyecto asignado · 1 captura por mejora implementada |
+| --- | --- |
+| <img src="proyectos/3BV1/Prestamos%20Escom/propio/docs/img/parcial-3/01-inicio.png" alt="Pantalla de inicio" width="400" loading="lazy"><br>Pantalla de entrada pública | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Mejora 1 · [Verificación antes y después](proyectos/3BV1/Prestamos%20Escom/principal/README.md#parcial-3) |
+| <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Registro exitoso | <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Mejora 2 · [Verificación antes y después](proyectos/3BV1/Prestamos%20Escom/principal/README.md#parcial-3) |
+| <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Consulta / historial de préstamos | |
+| <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Reporte del administrador | |
+| <img src="https://img.shields.io/badge/Screenshot%20pending-4B5563?style=for-the-badge" alt="Screenshot pending" loading="lazy"><br>Validación: un estudiante bloqueado no puede solicitar un préstamo | |
 
 </details>
 
@@ -2493,7 +2602,7 @@ We documented and reviewed the assigned seismic warehouse and partial deliverabl
 </details>
 
 <details>
-<summary><b>EugenioArr / Borshe10</b> · La Mesa — Restaurant Management System · Sismos de México · <i>32 screenshots</i></summary>
+<summary><b>EugenioArr / Borshe10</b> · La Mesa — Restaurant Management System · Sismos de México · <i>33 screenshots</i></summary>
 
 <p align="center">
   <a href="https://github.com/EugenioArr"><img src="https://img.shields.io/badge/EugenioArr-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="EugenioArr" loading="lazy"></a>
@@ -2502,6 +2611,7 @@ We documented and reviewed the assigned seismic warehouse and partial deliverabl
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/68"><img src="https://img.shields.io/badge/PR%20%2368-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #68" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/75"><img src="https://img.shields.io/badge/PR%20%2375-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #75" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/78"><img src="https://img.shields.io/badge/PR%20%2378-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #78" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/104"><img src="https://img.shields.io/badge/PR%20%23104-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #104" loading="lazy"></a>
 </p>
 
 #### Partial 1 · Models and the assigned article
@@ -2524,10 +2634,11 @@ We documented and reviewed the assigned seismic warehouse and partial deliverabl
 
 <table>
 <tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/propio/docs/img/parcial-1/03-relacional2.png" width="400" alt="Relacional2" loading="lazy"><br><sub>Relacional2</sub></td>
 <td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/05-sismos-estadisticas.png" width="400" alt="Original Sismos application running: statistics" loading="lazy"><br><sub>Original Sismos application running: statistics</sub></td>
-<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/06-sismos-mapa.png" width="400" alt="Original Sismos application running: earthquake map" loading="lazy"><br><sub>Original Sismos application running: earthquake map</sub></td>
 </tr>
 <tr>
+<td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/06-sismos-mapa.png" width="400" alt="Original Sismos application running: earthquake map" loading="lazy"><br><sub>Original Sismos application running: earthquake map</sub></td>
 <td align="center" width="50%"><img src="proyectos/3CV4/La_Mesa_EugenioA_AlvarezH/principal/docs/img/parcial-1/07-sismos-poblacion.png" width="400" alt="Original Sismos application running: population map" loading="lazy"><br><sub>Original Sismos application running: population map</sub></td>
 </tr>
 </table>
@@ -2746,6 +2857,7 @@ A browser-based observatory that compares earthquake sequences across four North
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/48"><img src="https://img.shields.io/badge/PR%20%2348-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #48" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/69"><img src="https://img.shields.io/badge/PR%20%2369-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #69" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/88"><img src="https://img.shields.io/badge/PR%20%2388-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #88" loading="lazy"></a>
+  <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/105"><img src="https://img.shields.io/badge/PR%20%23105-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #105" loading="lazy"></a>
 </p>
 
 #### Partial 1 · Models and the assigned article
@@ -3283,7 +3395,7 @@ _No screenshots were submitted for this partial._
 ### Contributors
 
 <details>
-<summary><b>See the 67 students of the semester by group</b></summary>
+<summary><b>See the 68 students of the semester by group</b></summary>
 
 Every student on a team this semester. Select a photo to open the GitHub profile.
 
@@ -3295,10 +3407,11 @@ Every student on a team this semester. Select a photo to open the GitHub profile
 <td align="center" width="16%"><a href="https://github.com/AliGuti01"><img src="https://github.com/AliGuti01.png?size=120" width="64" height="64" alt="AliGuti01" loading="lazy"><br><sub>AliGuti01</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/angiezains"><img src="https://github.com/angiezains.png?size=120" width="64" height="64" alt="angiezains" loading="lazy"><br><sub>angiezains</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/GaelZamudio"><img src="https://github.com/GaelZamudio.png?size=120" width="64" height="64" alt="GaelZamudio" loading="lazy"><br><sub>GaelZamudio</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/hacmoni2"><img src="https://github.com/hacmoni2.png?size=120" width="64" height="64" alt="hacmoni2" loading="lazy"><br><sub>hacmoni2</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/kassumy19marquez-code"><img src="https://github.com/kassumy19marquez-code.png?size=120" width="64" height="64" alt="kassumy19marquez-code" loading="lazy"><br><sub>kassumy19marquez-code</sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/lisie02"><img src="https://github.com/lisie02.png?size=120" width="64" height="64" alt="lisie02" loading="lazy"><br><sub>lisie02</sub></a></td>
 </tr>
 <tr>
+<td align="center" width="16%"><a href="https://github.com/lisie02"><img src="https://github.com/lisie02.png?size=120" width="64" height="64" alt="lisie02" loading="lazy"><br><sub>lisie02</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/oatbrend"><img src="https://github.com/oatbrend.png?size=120" width="64" height="64" alt="oatbrend" loading="lazy"><br><sub>oatbrend</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/OmarFloresIIA"><img src="https://github.com/OmarFloresIIA.png?size=120" width="64" height="64" alt="OmarFloresIIA" loading="lazy"><br><sub>OmarFloresIIA</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/pepeluis280807-boop"><img src="https://github.com/pepeluis280807-boop.png?size=120" width="64" height="64" alt="pepeluis280807-boop" loading="lazy"><br><sub>pepeluis280807-boop</sub></a></td>

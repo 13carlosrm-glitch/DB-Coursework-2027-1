@@ -14,7 +14,7 @@
   ```
   Abre http://127.0.0.1:8080. Configuración de ejemplo: [`code/.env.example`](code/.env.example) (solo marcadores; `.env` lo ignora Git). Los scripts se ejecutan en orden con el volumen vacío: [`01-schema.sql`](code/sql/01-schema.sql), [`02-seed.sql`](code/sql/02-seed.sql), [`03-migracion.sql`](code/sql/03-migracion.sql).
 - **Revisión entregada.** [Árbol de código](https://github.com/hacmoni2/proyecto_propio/tree/main). Una copia del código también está en [`code/`](code/).
-- **Demo pública.** [Aplicación pública](PENDIENTE_URL_APP) (Cloudflare Tunnel hacia el servidor local) y [landing en GitHub Pages](https://hacmoni2.github.io/ladingpa/). La landing solo presenta el proyecto; la aplicación ofrece registro, inicio de sesión, solicitud de préstamos, aprobaciones, incidencias y bloqueos. Para comprobar que la base en línea guardó un registro: registra un estudiante de prueba desde la URL pública y ejecuta el SELECT de la sección [Verificar un registro](#verificar-un-registro) con la misma boleta.
+- **Demo pública.** Aplicación pública (pendiente) (Cloudflare Tunnel hacia el servidor local) y [landing en GitHub Pages](https://hacmoni2.github.io/ladingpa/). La landing solo presenta el proyecto; la aplicación ofrece registro, inicio de sesión, solicitud de préstamos, aprobaciones, incidencias y bloqueos. Para comprobar que la base en línea guardó un registro: registra un estudiante de prueba desde la URL pública y ejecuta el SELECT de la sección [Verificar un registro](#verificar-un-registro) con la misma boleta.
 
 <p>
   <a href="#parcial-1"><img alt="Ver Parcial 1" src="https://img.shields.io/badge/Parcial%201-6F1D46?style=for-the-badge"></a>
@@ -54,7 +54,7 @@ Entrevista al personal encargado del préstamo de material deportivo (resumen, t
 
 ## Parcial 2
 
-- **Aplicación pública conectada al SGBD.** [Aplicación](PENDIENTE_URL_APP). Desde fuera de la red local: abre la URL, registra un estudiante de prueba (formulario → `api/registrar.php` → PostgreSQL), verifica el correo y comprueba el registro por boleta con el [SQL de verificación](#verificar-un-registro).
+- **Aplicación pública conectada al SGBD.** Aplicación (pendiente). Desde fuera de la red local: abre la URL, registra un estudiante de prueba (formulario → `api/registrar.php` → PostgreSQL), verifica el correo y comprueba el registro por boleta con el [SQL de verificación](#verificar-un-registro).
 - **Arquitectura.** [Diagrama del despliegue](docs/img/parcial-2/arquitectura.svg): navegador → Cloudflare (dominio y DNS) → contenedor del túnel `cloudflared` → contenedor Apache + PHP 8.3 → PDO → contenedor PostgreSQL 17 (red privada, sin exposición a Internet). Orquestado con Podman Compose ([`compose.yaml`](code/compose.yaml)).
 
   ![Arquitectura](docs/img/parcial-2/arquitectura.svg)
@@ -74,7 +74,7 @@ Diagrama de arquitectura adjunto por separado: [arquitectura.svg](docs/img/parci
 
 ## Parcial 3
 
-- **Aplicación terminada.** [Aplicación pública final](PENDIENTE_URL_APP) y [revisión entregada](https://github.com/hacmoni2/proyecto_propio/tree/main). Gestiona estudiantes, personal y administradores, catálogo y existencias, solicitud y aprobación de préstamos, incidencias con bloqueo, recuperación de contraseña y exportaciones; retoma los modelos del Parcial 1 y el despliegue del Parcial 2.
+- **Aplicación terminada.** Aplicación pública final (pendiente) y [revisión entregada](https://github.com/hacmoni2/proyecto_propio/tree/main). Gestiona estudiantes, personal y administradores, catálogo y existencias, solicitud y aprobación de préstamos, incidencias con bloqueo, recuperación de contraseña y exportaciones; retoma los modelos del Parcial 1 y el despliegue del Parcial 2.
 - **Reproducción.** [Esquema final y scripts](code/sql/), [consultas y pruebas](docs/algebra.md), `PENDIENTE` verificaciones automáticas (el repositorio no tiene). Registro válido: registra un estudiante con una boleta de prueba y compruébalo con el SELECT. Operación rechazada: sanciona a un estudiante (incidencia + bloqueo) e intenta solicitar un préstamo; el sistema lo rechaza.
 - **Modelos finales.** No hubo cambios de diseño después del Parcial 2, salvo la tabla `recuperacion_password`, ya incluida en el [modelo final](docs/modelo-relacional.md) e implementada en [`03-migracion.sql`](code/sql/03-migracion.sql).
 - **Demo.** [Demostración completa en YouTube](https://youtu.be/MsdJQWhF4Ds) · [Código fuente en GitHub](https://github.com/hacmoni2/proyecto_propio). El proyecto propio inicia en `PENDIENTE_MM:SS`.
